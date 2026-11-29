@@ -1,0 +1,1326 @@
+{
+  "profile": "zatsugaku",
+  "generated_at": "2026-11-30T02:36:16+09:00",
+  "title": "星の高さだけでは船の東西の位置は分からない 〜経度のカギは時計だった〜",
+  "audio_path": "zatsugaku_latest.wav",
+  "duration_sec": 771.48,
+  "script_hash": "sha256:bf9fabada0bfc253cc8362ab77d77fb3a9fc1c0ecf4894757ae29df42655ad09",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.56
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "mic",
+      "text": "旅の道ラジオ、雑学チャンネル。あんこもんだもん。",
+      "news_index": 0,
+      "start_sec": 5.56,
+      "end_sec": 9.01
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ずんだもんなのだ! 今日はどんなネタを持ってきたのだ?",
+      "news_index": 0,
+      "start_sec": 9.16,
+      "end_sec": 12.46
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "niyari",
+      "text": "今日こそずんだもんに負けを認めさせるネタだもん。",
+      "news_index": 0,
+      "start_sec": 12.61,
+      "end_sec": 15.32
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "昔の船は、広い海の真ん中で、自分がどこにいるかをどうやって知ったと思う?",
+      "news_index": 0,
+      "start_sec": 15.4,
+      "end_sec": 20.7
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "うーん、地図とにらめっこするのだ?",
+      "news_index": 0,
+      "start_sec": 20.85,
+      "end_sec": 23.56
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "shirake",
+      "text": "海の真ん中の地図なんて、ほとんど青く塗っただけだもん。目印になる物が何も無いでしょ。",
+      "news_index": 0,
+      "start_sec": 23.71,
+      "end_sec": 31.26
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "じゃあ星なのだ! 星を見れば自分の場所が分かるって、聞いたことあるのだ。",
+      "news_index": 0,
+      "start_sec": 31.41,
+      "end_sec": 36.06
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "tsuntsun",
+      "text": "半分だけ正解だもん。星の高さを測るだけで分かるのは、場所の半分だけなんだもん。",
+      "news_index": 0,
+      "start_sec": 36.21,
+      "end_sec": 41.66
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "半分!? 場所って半分に割れるものなのだ?",
+      "news_index": 0,
+      "start_sec": 41.81,
+      "end_sec": 44.96
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "地図の上の場所は、2つの数字で決まるもん。南北の位置が緯度で、東西の位置が経度だもん。",
+      "news_index": 1,
+      "start_sec": 45.11,
+      "end_sec": 51.41
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "地球儀に引いてある、横の線と縦の線のことなのだ?",
+      "news_index": 1,
+      "start_sec": 51.56,
+      "end_sec": 55.53
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、星で分かるのはどっちなのだ?",
+      "news_index": 1,
+      "start_sec": 55.61,
+      "end_sec": 58.02
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "緯度の方だもん。お昼の太陽がどれだけ高く昇るかを測ると、どれだけ北か南かが分かるんだもん。",
+      "news_index": 1,
+      "start_sec": 58.17,
+      "end_sec": 64.54
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "日本みたいな北半球の真ん中あたりなら、北へ行くほどお昼の太陽は低くなるでしょ。北極星も、北へ行くほど空の高いところに見えるもん。",
+      "news_index": 1,
+      "start_sec": 64.62,
+      "end_sec": 74.05
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "なるほど、空の角度を測ればいいのだ。じゃあ経度も星の高さで測れるのだ!",
+      "news_index": 1,
+      "start_sec": 74.2,
+      "end_sec": 79.95
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "shirake",
+      "text": "それが、高さだけじゃ測れないんだもん。経度は、何百年も船乗りを困らせ続けた大問題だったもん。",
+      "news_index": 1,
+      "start_sec": 80.1,
+      "end_sec": 89.01
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、なんで経度だけダメなのだ? 同じ空を見てるのだ。",
+      "news_index": 1,
+      "start_sec": 89.16,
+      "end_sec": 93.01
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "地球は東西の向きにくるくる回ってるでしょ。だから太陽も星も、東から西へずっと流れていくもん。",
+      "news_index": 1,
+      "start_sec": 93.16,
+      "end_sec": 99.76
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "東西にずれた場所でも、ちょっと時間がずれるだけで、同じ空が見えちゃうんだもん。",
+      "news_index": 1,
+      "start_sec": 99.84,
+      "end_sec": 105.02
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "時間がずれると同じ空…頭がぐるぐるしてきたのだ。",
+      "news_index": 1,
+      "start_sec": 105.17,
+      "end_sec": 109.64
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "nagomi",
+      "text": "回転寿司で考えるといいもん。カウンターのどの席でも、待てば同じお皿が流れてくるでしょ。",
+      "news_index": 1,
+      "start_sec": 109.79,
+      "end_sec": 115.84
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "あ、席によって来るのが早いか遅いかだけなのだ。お皿を見ても、自分が何番目の席かは分からないのだ。",
+      "news_index": 1,
+      "start_sec": 115.99,
+      "end_sec": 123.36
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "そういうことだもん。南北の位置は空の傾きに出るけど、東西の位置は時間の中に隠れちゃうんだもん。",
+      "news_index": 1,
+      "start_sec": 123.51,
+      "end_sec": 129.76
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあコンパスがあるのだ! 方角が分かれば迷わないのだ。",
+      "news_index": 1,
+      "start_sec": 129.91,
+      "end_sec": 133.51
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "tsuntsun",
+      "text": "コンパスで分かるのは、今どっちを向いてるかだけだもん。どこにいるかは教えてくれないもん。",
+      "news_index": 1,
+      "start_sec": 133.66,
+      "end_sec": 138.89
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "向きは分かるのに、場所は分からない…なんか切ないのだ。",
+      "news_index": 1,
+      "start_sec": 139.04,
+      "end_sec": 143.15
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "だから昔の船は、推測航法っていうやり方で、場所を見積もってたんだもん。",
+      "news_index": 1,
+      "start_sec": 143.3,
+      "end_sec": 148.47
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、それ何なのだ? 推測って、当てずっぽうなのだ?",
+      "news_index": 1,
+      "start_sec": 148.62,
+      "end_sec": 152.67
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "当てずっぽうよりはマシだもん。進んだ向きと速さとかかった時間から、今このへんだろうって地図に点を打つんだもん。",
+      "news_index": 1,
+      "start_sec": 152.82,
+      "end_sec": 159.6
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "北に10分歩いたから、だいたいこのへんのはず、っていう感じなのだ?",
+      "news_index": 1,
+      "start_sec": 159.75,
+      "end_sec": 164.58
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "まさにそれだもん。でも海には潮の流れも風もあるから、毎日ちょっとずつずれが積み重なるんだもん。",
+      "news_index": 1,
+      "start_sec": 164.73,
+      "end_sec": 170.72
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "何週間も航海したら、ずれが山盛りになるのだ…。",
+      "news_index": 1,
+      "start_sec": 170.87,
+      "end_sec": 175.37
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "こわっ! じゃあ、どうやって経度を測ろうとしたのだ?",
+      "news_index": 1,
+      "start_sec": 175.45,
+      "end_sec": 178.96
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "niyari",
+      "text": "ヒントはさっき言ったもん。経度は時間の中に隠れてるって。",
+      "news_index": 1,
+      "start_sec": 179.11,
+      "end_sec": 182.77
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "時間…時間…。",
+      "news_index": 1,
+      "start_sec": 182.92,
+      "end_sec": 184.17
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "答えを言うもん。経度を知るカギは、港の正確な時刻だもん。それを一番まっすぐ教えてくれるのが時計なんだもん。",
+      "news_index": 2,
+      "start_sec": 184.32,
+      "end_sec": 191.71
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "時計!? 長さじゃなくて、時間で場所を測るのだ?",
+      "news_index": 2,
+      "start_sec": 191.86,
+      "end_sec": 195.49
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "地球は24時間で1回転、つまり360度回るでしょ。だから1時間で15度だもん。",
+      "news_index": 2,
+      "start_sec": 195.64,
+      "end_sec": 202.03
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "360を24で割って15なのだ。それが場所とどうつながるのだ?",
+      "news_index": 2,
+      "start_sec": 202.18,
+      "end_sec": 207.4
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "出発した港の時刻を指したままの時計を、船に積んでいくんだもん。海の上でお昼の太陽が一番高くなった瞬間に、その時計を見るもん。",
+      "news_index": 2,
+      "start_sec": 207.55,
+      "end_sec": 216.86
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "その時計が午後2時を指してたら、港とは2時間ずれてるもん。つまり港から西へ30度来てるって分かるんだもん。",
+      "news_index": 2,
+      "start_sec": 216.94,
+      "end_sec": 224.36
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "えっと、ボクのところがお昼の時に港はもう2時…港の方が先にお昼が来てたから、ボクは西にいるのだ?",
+      "news_index": 2,
+      "start_sec": 224.51,
+      "end_sec": 233.68
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "hazukashi",
+      "text": "…ちゃんと分かってるじゃない。べ、別に褒めてないもん。",
+      "news_index": 2,
+      "start_sec": 233.83,
+      "end_sec": 237.56
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ふふん、ボクにかかればこんなもんなのだ。じゃあ時計を積めば一件落着なのだ!",
+      "news_index": 2,
+      "start_sec": 237.71,
+      "end_sec": 243.56
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "shirake",
+      "text": "その、時計を積むだけ、が長いあいだ誰にもできなかったんだもん。",
+      "news_index": 2,
+      "start_sec": 243.71,
+      "end_sec": 249.34
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "陸の上なら、振り子時計っていう、かなり正確な時計があったもん。でも船に載せると、まともに動かなかったんだもん。",
+      "news_index": 2,
+      "start_sec": 249.42,
+      "end_sec": 257.26
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "振り子を丈夫にすればいいのだ。ガッチリ作れば揺れにも負けないのだ。",
+      "news_index": 2,
+      "start_sec": 257.41,
+      "end_sec": 261.66
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "tsuntsun",
+      "text": "丈夫さの問題じゃないもん。振り子は、揺れのリズムそのものが時計の心臓なんだもん。",
+      "news_index": 2,
+      "start_sec": 261.81,
+      "end_sec": 267.03
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "船がぐらんぐらん揺れたら、振り子の揺れ方まで変わっちゃうもん。心臓のリズムを外から乱されるようなものだもん。",
+      "news_index": 2,
+      "start_sec": 267.11,
+      "end_sec": 273.98
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "心臓をゆさぶられたら、そりゃ調子悪くなるのだ…。",
+      "news_index": 2,
+      "start_sec": 274.13,
+      "end_sec": 278.43
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "それに振り子は重力で揺れてるでしょ。地球の重力は場所によってほんの少し違うから、遠くへ行くと進み方も変わるもん。",
+      "news_index": 2,
+      "start_sec": 278.58,
+      "end_sec": 286.5
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "重力まで場所で違うのだ!? 地球、気まぐれすぎるのだ。",
+      "news_index": 2,
+      "start_sec": 286.65,
+      "end_sec": 290.58
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "さらに暑さ寒さも敵だもん。金属は温まるとほんの少し伸びて、時計の進み方が変わっちゃうんだもん。",
+      "news_index": 2,
+      "start_sec": 290.73,
+      "end_sec": 297.4
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "1時間で15度ってことは、時計が1分ずれたら4分の1度ずれるもん。赤道のあたりだと、だいたい28キロだもん。",
+      "news_index": 2,
+      "start_sec": 297.48,
+      "end_sec": 305.05
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "時計がたった1分ずれるだけで、28キロも違う場所にいることになるのだ!?",
+      "news_index": 2,
+      "start_sec": 305.2,
+      "end_sec": 310.35
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "しかも航海は何週間も続くもん。1日に数秒ずつのずれでも、着く頃には大きなずれになるんだもん。",
+      "news_index": 2,
+      "start_sec": 310.5,
+      "end_sec": 317.35
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "だからイギリスは1,714年に、経度法っていう法律を作ったもん。経度を半度の正確さで測れる方法に、20,000ポンドの賞金を出すって決めたんだもん。",
+      "news_index": 2,
+      "start_sec": 317.43,
+      "end_sec": 327.84
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "法律で懸賞金なのだ!? 国が本気すぎるのだ。",
+      "news_index": 2,
+      "start_sec": 327.99,
+      "end_sec": 331.45
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "半度って、どれくらいなのだ?",
+      "news_index": 2,
+      "start_sec": 331.53,
+      "end_sec": 333.72
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "赤道のあたりで、およそ56キロだもん。時計で言うと、航海の終わりまでのずれを2分以内に抑えなさいってことだもん。",
+      "news_index": 2,
+      "start_sec": 333.87,
+      "end_sec": 341.66
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "揺れる船で、何週間も2分以内…ムリゲーなのだ。",
+      "news_index": 2,
+      "start_sec": 341.81,
+      "end_sec": 346.66
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "niyari",
+      "text": "そのムリゲーに挑んだのが、ジョン・ハリソンっていう人だもん。もともとは大工さんで、時計作りは独学だったんだもん。",
+      "news_index": 2,
+      "start_sec": 346.81,
+      "end_sec": 354.36
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "大工さんが!? 時計屋さんじゃないのだ?",
+      "news_index": 2,
+      "start_sec": 354.51,
+      "end_sec": 357.26
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "そうだもん。1,730年代に1号機を作って、そこから何十年も改良を重ねたんだもん。",
+      "news_index": 2,
+      "start_sec": 357.41,
+      "end_sec": 363.91
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "揺れには、振り子の代わりに、てんぷっていう部品を使ったもん。",
+      "news_index": 2,
+      "start_sec": 363.99,
+      "end_sec": 367.94
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "えっ、てんぷって何なのだ? 天ぷらの親戚なのだ?",
+      "news_index": 2,
+      "start_sec": 368.09,
+      "end_sec": 372.07
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "shirake",
+      "text": "揚げ物じゃないもん。腕時計の中で、チクタク左右にくるくる回ってる小さな輪っかのことだもん。",
+      "news_index": 2,
+      "start_sec": 372.22,
+      "end_sec": 380.19
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "ばねの力で往復するから、重力にも船の傾きにも左右されにくいんだもん。",
+      "news_index": 2,
+      "start_sec": 380.27,
+      "end_sec": 385.26
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "重力に頼らないのだ。振り子とは心臓の作りが違うのだ。",
+      "news_index": 2,
+      "start_sec": 385.41,
+      "end_sec": 390.03
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "暑さ寒さには、2種類の金属を貼り合わせた板を使ったもん。バイメタルって呼ばれるものだもん。",
+      "news_index": 2,
+      "start_sec": 390.18,
+      "end_sec": 396.19
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "バイメタル…それも何なのだ?",
+      "news_index": 2,
+      "start_sec": 396.34,
+      "end_sec": 398.57
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "金属は種類によって、温まった時の伸び方が違うもん。2枚を貼り合わせておくと、温度で板がくにゃっと曲がるんだもん。",
+      "news_index": 2,
+      "start_sec": 398.72,
+      "end_sec": 406.3
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "その曲がりで、温度による進み方のずれを打ち消したんだもん。暑くなったら自動で調整がかかる仕組みだもん。",
+      "news_index": 2,
+      "start_sec": 406.38,
+      "end_sec": 413.33
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "時計が自分で暑さに合わせるのだ!? 賢すぎるのだ!",
+      "news_index": 2,
+      "start_sec": 413.48,
+      "end_sec": 417.15
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "そして4号機は、大きめの懐中時計くらいの大きさだったもん。それまでの大きな箱型から、一気に小さくなったんだもん。",
+      "news_index": 2,
+      "start_sec": 417.3,
+      "end_sec": 424.87
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "niyari",
+      "text": "そこがハリソンのすごいところだもん。1,761年、息子のウィリアムがこの時計を持って、ジャマイカへの航海に出たもん。",
+      "news_index": 2,
+      "start_sec": 424.95,
+      "end_sec": 433.04
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "結果はどうだったのだ?",
+      "news_index": 2,
+      "start_sec": 433.19,
+      "end_sec": 434.88
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "着いた時のずれは数秒だったと伝えられてるもん。ただ、この数字の扱いには、研究者の間で議論もあるんだもん。",
+      "news_index": 2,
+      "start_sec": 435.03,
+      "end_sec": 442.91
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "そのあと1,764年に、バルバドスへもう1回試験したもん。7週間ほどの航海で、ずれは約38秒だったもん。",
+      "news_index": 2,
+      "start_sec": 442.99,
+      "end_sec": 451.59
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "7週間で38秒! 賞金の基準の2分より、ずっと小さいのだ!",
+      "news_index": 2,
+      "start_sec": 451.74,
+      "end_sec": 456.92
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "tsuntsun",
+      "text": "でも賞金は、すぐには全部もらえなかったんだもん。",
+      "news_index": 2,
+      "start_sec": 457.07,
+      "end_sec": 460.25
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、なんでなのだ!? ズルいのだ!",
+      "news_index": 2,
+      "start_sec": 460.4,
+      "end_sec": 462.91
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "審査する経度委員会は、たまたまうまくいっただけかもって疑ったもん。仕組みを全部明かさせて、ほかの職人に複製も作らせたんだもん。",
+      "news_index": 2,
+      "start_sec": 463.06,
+      "end_sec": 471.76
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "複製は、ちゃんと動いたのだ?",
+      "news_index": 2,
+      "start_sec": 471.91,
+      "end_sec": 474.3
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "ケンドールっていう職人の複製が、1,772年からのクックの2回目の航海に積まれたもん。クックは航海日誌で、この時計を頼れる友って呼んだんだもん。",
+      "news_index": 2,
+      "start_sec": 474.45,
+      "end_sec": 484.66
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "探検家に友だち扱いされる時計…かっこいいのだ。",
+      "news_index": 2,
+      "start_sec": 484.81,
+      "end_sec": 488.59
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "それに、天文学者たちが推してた、ライバルの方法もあったんだもん。",
+      "news_index": 2,
+      "start_sec": 488.74,
+      "end_sec": 493.39
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ライバル? ボクとあんこもんみたいなのだ?",
+      "news_index": 2,
+      "start_sec": 493.54,
+      "end_sec": 496.68
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "hazukashi",
+      "text": "い、今その話はしてないもん。月を使う方法だもん。",
+      "news_index": 2,
+      "start_sec": 496.83,
+      "end_sec": 501.2
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "月は星空の中を、1時間に自分の大きさくらいずつ動いていくもん。月と星の間の角度を測れば、それが時計の針の代わりになるんだもん。",
+      "news_index": 2,
+      "start_sec": 501.28,
+      "end_sec": 510.57
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "空そのものが時計なのだ!? それなら壊れないのだ!",
+      "news_index": 2,
+      "start_sec": 510.72,
+      "end_sec": 514.13
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "天文学者のマスケリンが、月の位置を前もって計算した表をまとめて、1,767年用の航海暦として出したもん。",
+      "news_index": 2,
+      "start_sec": 514.28,
+      "end_sec": 522.28
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、時計と月、どっちが勝ったのだ?",
+      "news_index": 2,
+      "start_sec": 522.43,
+      "end_sec": 525.57
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "しばらくは両方使われたもん。月の方法は計算が大変で、表ができる前は1回に3、4時間かかったって言われてるもん。",
+      "news_index": 2,
+      "start_sec": 525.72,
+      "end_sec": 533.88
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "場所を知るたびに3、4時間の宿題…ボクには無理なのだ…。",
+      "news_index": 2,
+      "start_sec": 534.03,
+      "end_sec": 539.84
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "時計がだんだん手に入りやすくなって、主役は時計に移っていったもん。それでも月の表は、1,900年代のはじめまで航海暦に載ってたんだもん。",
+      "news_index": 2,
+      "start_sec": 539.99,
+      "end_sec": 549.2
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ハリソンさん、賞金はどうなったのだ?",
+      "news_index": 2,
+      "start_sec": 549.35,
+      "end_sec": 552.1
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "1,773年、国王のジョージ3世に訴えて、議会から8,750ポンドをもらえたもん。それまでの分と合わせて、やっと報われた形だもん。",
+      "news_index": 2,
+      "start_sec": 552.25,
+      "end_sec": 562.84
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "よかったのだ…。何十年もがんばったかいがあったのだ。",
+      "news_index": 2,
+      "start_sec": 562.99,
+      "end_sec": 566.41
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "要するに、経度には港の正確な時刻が必要で、それを刻む時計を揺れる海で正確に動かすのが一番難しかったんだもん。",
+      "news_index": 2,
+      "start_sec": 566.56,
+      "end_sec": 574.55
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "ここからは寄り道だもん。経度法には、よく語られる有名なきっかけ話があるんだもん。",
+      "news_index": 3,
+      "start_sec": 574.63,
+      "end_sec": 580.2
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "きっかけ話なのだ?",
+      "news_index": 3,
+      "start_sec": 580.35,
+      "end_sec": 581.97
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "1,707年、イギリスの艦隊がシリー諸島の岩に乗り上げて、たくさんの人が亡くなった事故だもん。人数は資料によって、1,300人から2,000人くらいまで幅があるもん。",
+      "news_index": 3,
+      "start_sec": 582.12,
+      "end_sec": 593.24
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "分かったのだ。その事故で経度が測れないのが大問題になって、経度法ができたのだ?",
+      "news_index": 3,
+      "start_sec": 593.39,
+      "end_sec": 599.03
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "tsuntsun",
+      "text": "そう語られることが多いけど、ちょっと話が盛られてるかもしれないもん。",
+      "news_index": 3,
+      "start_sec": 599.18,
+      "end_sec": 603.22
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、違うのだ!?",
+      "news_index": 3,
+      "start_sec": 603.37,
+      "end_sec": 604.94
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "ハリソンの時計を持ってるグリニッジの博物館の人たちが調べたら、事故のあとに経度の問題として騒がれた記録が、ほとんど見つからなかったんだもん。",
+      "news_index": 3,
+      "start_sec": 605.09,
+      "end_sec": 614.04
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "それに、艦隊が間違えてたのは、東西より南北の位置の方だったって指摘もあるもん。フランスのウェサン島のあたりだと思ってたらしいもん。",
+      "news_index": 3,
+      "start_sec": 614.12,
+      "end_sec": 623.12
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "経度の事故の代表みたいな話が、実は緯度の方だったのだ!? ややこしいのだ!",
+      "news_index": 3,
+      "start_sec": 623.27,
+      "end_sec": 630.0
+    },
+    {
+      "index": 109,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "経度法のきっかけとしては、商人や船乗りたちが議会に出した請願の方が、はっきり記録に残ってるもん。",
+      "news_index": 3,
+      "start_sec": 630.15,
+      "end_sec": 636.73
+    },
+    {
+      "index": 110,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "もう1つ寄り道だもん。ガリレオは、木星の周りを回る月を時計にしようとしたもん。",
+      "news_index": 3,
+      "start_sec": 636.81,
+      "end_sec": 642.41
+    },
+    {
+      "index": 111,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "木星の月!? 空の時計、スケールが大きすぎるのだ。",
+      "news_index": 3,
+      "start_sec": 642.56,
+      "end_sec": 646.46
+    },
+    {
+      "index": 112,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "木星の月が影に隠れる瞬間は、地球のどこから見ても同じ時刻だもん。だから陸の上では大成功で、フランスの地図を描き直すのにも使われたんだもん。",
+      "news_index": 3,
+      "start_sec": 646.61,
+      "end_sec": 656.6
+    },
+    {
+      "index": 113,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "陸の上だけってことは、海の上はダメだったのだ?",
+      "news_index": 3,
+      "start_sec": 656.75,
+      "end_sec": 660.25
+    },
+    {
+      "index": 114,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "shirake",
+      "text": "揺れる甲板で、望遠鏡で小さな月を追いかけるのは無理だったもん。ガリレオは観測用のヘルメットまで考えたけど、うまくいかなかったんだもん。",
+      "news_index": 3,
+      "start_sec": 660.4,
+      "end_sec": 672.29
+    },
+    {
+      "index": 115,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "そして今の話だもん。スマホの地図で自分の場所が分かるのも、実は時計のおかげなんだもん。",
+      "news_index": 3,
+      "start_sec": 672.37,
+      "end_sec": 678.16
+    },
+    {
+      "index": 116,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、スマホの地図も時計なのだ!?",
+      "news_index": 3,
+      "start_sec": 678.31,
+      "end_sec": 680.83
+    },
+    {
+      "index": 117,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "GPSの衛星には、原子時計っていう、ものすごく正確な時計が積まれてるもん。衛星から電波が届くまでの時間で、距離を測ってるんだもん。",
+      "news_index": 3,
+      "start_sec": 680.98,
+      "end_sec": 690.37
+    },
+    {
+      "index": 118,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "原子時計って何なのだ?",
+      "news_index": 3,
+      "start_sec": 690.52,
+      "end_sec": 692.48
+    },
+    {
+      "index": 119,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "normal",
+      "text": "原子が持ってる、決まったリズムの揺れを数える時計だもん。振り子の代わりに、原子のリズムを使ってるようなものだもん。",
+      "news_index": 3,
+      "start_sec": 692.63,
+      "end_sec": 700.12
+    },
+    {
+      "index": 120,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "kangae",
+      "text": "電波は1秒で約30万キロ進むから、時計が100万分の1秒ずれるだけで、距離が300メートルずれちゃうんだもん。",
+      "news_index": 3,
+      "start_sec": 700.2,
+      "end_sec": 708.06
+    },
+    {
+      "index": 121,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "100万分の1秒で300メートル!? ハリソンさんの1分で28キロより、桁違いにシビアなのだ!",
+      "news_index": 3,
+      "start_sec": 708.21,
+      "end_sec": 715.03
+    },
+    {
+      "index": 122,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "niyari",
+      "text": "しかもスマホの中には原子時計なんて入ってないもん。だから衛星を4つ使って、場所と一緒に、自分の時計のずれまで計算で出しちゃうんだもん。",
+      "news_index": 3,
+      "start_sec": 715.18,
+      "end_sec": 724.25
+    },
+    {
+      "index": 123,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "4つ目は時計合わせの係なのだ!?",
+      "news_index": 3,
+      "start_sec": 724.4,
+      "end_sec": 726.89
+    },
+    {
+      "index": 124,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "そういうことだもん。300年前も今も、場所を知るってことは、正確な時刻を知ることなんだもん。",
+      "news_index": 3,
+      "start_sec": 727.04,
+      "end_sec": 733.33
+    },
+    {
+      "index": 125,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "今日は、星の高さで分かるのは緯度で、経度には正確な時刻が要るって話だったのだ。",
+      "news_index": 0,
+      "start_sec": 733.48,
+      "end_sec": 739.25
+    },
+    {
+      "index": 126,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "yubisashi",
+      "text": "そうだもん。東西の位置は時間の中に隠れてて、それを揺れる海の上で取り出したのが、ハリソンの時計だったもん。",
+      "news_index": 0,
+      "start_sec": 739.4,
+      "end_sec": 746.38
+    },
+    {
+      "index": 127,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "でも今日は、時差のところでボクが先に気づいたのだ。あんこもん、負けを認めるのだ?",
+      "news_index": 0,
+      "start_sec": 746.53,
+      "end_sec": 752.8
+    },
+    {
+      "index": 128,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "hazukashi",
+      "text": "み、認めないもん。次はもっと手ごわいネタで勝つんだもん。",
+      "news_index": 0,
+      "start_sec": 752.95,
+      "end_sec": 757.27
+    },
+    {
+      "index": 129,
+      "type": "speech",
+      "speaker": "ankomon",
+      "tone": "mic",
+      "text": "聴いてくれてるかた、ありがとうだもん。旅の道ラジオ、雑学チャンネルでした。",
+      "news_index": 0,
+      "start_sec": 757.35,
+      "end_sec": 762.48
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 763.18,
+      "end_sec": 771.48
+    }
+  ],
+  "wall_time_sec": 10.78,
+  "audio_url": "/audio/zatsugaku/20261130_023616.mp3?v=1795974199"
+}
