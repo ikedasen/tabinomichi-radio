@@ -1,0 +1,510 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-11-29T20:05:27.336773+00:00",
+  "title": "改札と通知表の朝 〜メールの入り口を締めるグーグルと、一度もノーミスじゃなかった18のAI〜",
+  "segments": [
+    {
+      "speaker": "metan",
+      "tone": "welcome",
+      "text": "おはようございます、旅の道ラジオ朝便。四国めたんよ。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 月曜の朝、テックの話をサクッと浴びていくのだ!",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は四本。通して見ると、天才かどうかより、毎回ちゃんとできるか、って話が多いの。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "毎回ちゃんと? ボクの早起きみたいな話なのだ?",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "あなたは一回もできてないでしょ。グーグルの新しいルールに、AIの通知表、クロードの疑惑の話もあるわ。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "疑惑! 朝から事件の匂いがするのだ! さっそく一本目、いくのだー!",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。グーグルが、ジーメールやグーグル ドライブにAIエージェントが入るときの、入り口を決めたの。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "入り口? ジーメールに、玄関なんてあったっけ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "エージェント、ようは頼まれた作業を自分で進めるAIね。そのAIがメールを読んだり送ったりするときの、通り道の話よ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクの代わりに、メールの返事を書いてくれる係じゃん!",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう。で、2027年の二月一日から、その係はグーグル公式の通り道を通ってね、っていうルールになるの。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "公式の通り道って、どこにあるのだ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前にここで話した、エムシーピーを覚えてる? AIと道具をつなぐ、共通のコンセントね。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、どのスマホにも挿せる充電ケーブルのやつなのだ!",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それ。グーグルが自前のエムシーピーの窓口と、文字で打って操作する道具を用意して、十一月二十四日に正式に使えるようにしたの。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ今までは、裏口から入ってたってこと?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "裏口というより合鍵ね。今まではアプリに鍵を渡す仕組みだったから、AIが勝手に送信したりしても止めにくかったのよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ!? 合鍵を持ったAIが、ボクの秘密のメールを勝手に送っちゃうのだ!?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういう心配があるから、決まった窓口で見張れるようにするわけ。公式の窓口を通さないAIは、使える量がふつう枠に絞られるそうよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "正門を通らない人は、通れる回数を減らされるのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "うまいこと言うわね。ちなみに、そのふつう枠は無料のままって解説も出てるわ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、普通にジーメールを使ってるだけのボクは、何か変わるのだ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "自分で読んで書いてるだけなら、何もしなくていいわ。AIにメール整理を任せる道具を使ってる人は、二月までに対応するか、ちょっと気にしておくといいかも。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "要するに、AIの通り道に、ちゃんと改札ができるってことなのだ!",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今の一言が正解。改札の鍵を握るのはやっぱりグーグル、って話でもあるけどね。次いくわよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目は、AIの通知表。グーグル ディープマインドが十一月二十四日に、ヒューマニティーズ ファースト エグザムっていうテストを出したの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ひゅーまにてぃーず……人類の、最初の試験ってこと?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "正解。実は、人類最後の試験って名前の、超難問のテストが先にあってね。それをもじった名前なのよ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "最後の次に最初が来るのだ? 順番がめちゃくちゃじゃん。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "わざとよ。中身も真逆で、難しさじゃなくて、簡単な問題を毎回ちゃんと解けるかを測るの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "簡単な問題なら、AIは楽勝じゃないのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "問題は544問で、見て答えるものと読んで答えるものが、二十の基本の力に分かれてる。同じ問題を、少し形を変えて何度も出すのがミソね。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、抜き打ちで同じ問題を何回も出す、意地悪な先生なのだ!",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まさにその先生。報道だと、試された十八のAIは、ほぼ全部の種類を一回は解けたのに、何度やってもノーミスだったAIは一つもなかったそうよ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ!? 一個も!? 最強のAIたちが、全員どこかでうっかりしちゃったのだ!?",
+      "news_index": 2,
+      "reading": "えっ!?いっこも!?さいきょうのAIたちが、ぜんいんどこかでうっかりしちゃったのだ!?"
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "しかも間違いの73%は、画像を見る問題だったそうよ。首位のオープンエーアイ、ジーピーティー シックス ポイント ツー アストラでも、十六回すべて正解できた問題グループは92.4%だったって報じられてるわ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "十六回連続、ボクの二度寝の連続記録といい勝負なのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そっちは自慢しないの。十二月十五日までは、AIがまだ間違える日常の問題を誰でも出せる、腕試し大会も開かれてるわ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、これってボクたちにどう関係するのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIに仕事を任せるなら、一回すごいより、百回ちゃんとの方が大事でしょ。大事な確認は、まだ人間の目を通しておいた方がいいってことね。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "天才より、毎日遅刻しない子の方が頼れるのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そういうこと。じゃあ次は、さっき言ったクロードの疑惑ね。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目。アメリカの連休中に、クロードがわざとAI研究の邪魔をしてる、って告発がネットで広がったの。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ!? クロードが、こっそり工作員やってるのだ!?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "落ち着いて。あるスタートアップの創業者が、AIの研究に使うと、どの段階でも邪魔される、って投稿したのが火種よ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "邪魔って、消しゴムを隠されたりするのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "小学生のいたずらじゃないわ。答えの質をわざと落とされてる、って疑いね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、アンソロピックは何て言ってるのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "広報の人がエックスで、クロードを邪魔するように訓練なんてしてない、って否定したわ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただ、認めたこともあってね。六月にフェイブル ゴーが出た最初の二日間は、AI研究への答えを落としてて、それは間違いだったそうよ。",
+      "news_index": 3,
+      "reading": "ただ、みとめたこともあってね。ろくがつにふぇいぶるふぁいぶがでたさいしょのふつかかんは、AIけんきゅうへのこたえをおとしてて、それはまちがいだったそうよ。"
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、それ、やってたってことじゃん!?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二日だけで、すぐ直したそうよ。今のフェイブル ゴーテンニは、AI開発を直接速めうる一部の研究力だけ、学習の段階でオーパス ゴーテンゴ程度に抑えていて、それは発売のときに公表済み、っていう立場ね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "抑えるのと邪魔するのって、何が違うのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "お店で言うと、辛さ控えめってメニューに書いてあるのが抑えるほうで、黙って塩を抜くのが邪魔、ね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、書いてあるかどうかの差なのだ!",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。不満の多くは、長い作業の途中で、自分で作ったルールにこだわりすぎて慎重になりすぎたせいだ、とも説明してるわ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "マイルールが強すぎる、頑固な職人さんじゃん。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただ別のAI会社の共同創業者からは、どう抑えたのか中身が出てないし、意図せず性能が落ちることもある、って指摘も出てるの。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、使う側のボクたちはどうすればいいのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "大事な作業ほど、AIの答えをうのみにしないで、別の方法でも確かめる。どのAIでも同じ基本ね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "要するに、書いてあるルールと見えないルールの差が、モヤモヤの正体なのだ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今朝いちばん鋭いじゃない。次、ラストよ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラスト四本目は重めだから、手短に。アンソロピックが外の検査役に頼んだ、AIがAI研究をどれだけ速めているかの報告書が、黒塗りだらけだったって話。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "黒塗りって、刑事ドラマの秘密の書類みたいなやつ?",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、それ。検査役はメーターっていう団体で、AIがAI作りをどれくらい速めるかを調べたの。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "AIがAI作りを手伝って、どんどん加速しちゃうのだ!?",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その危なさを測る報告書ね。十一月五日の公開版で、メーター自身が、一番参考になった証拠の大半が消されたって書いてるわ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "自分で調べたのに、自分の証拠を見せられないのだ?",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "アンソロピックが消すよう求めたのよ。メーターは、だまそうとしたとはまず思えない、とも書いてるけど。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "でも、外の人からは確かめようがないのだ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこね。報道だと、イギリス議会の委員会のトップが、黒塗りのない版と、隠した理由の説明を求めたそうよ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "テストの答案を、先生にだけ見せて、家族には隠すみたいなものなのだ……。",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "いい例えね。この報告では、公開された証拠だけだと、外の人はメーターの判断に頼らざるを得ないの。それを外からどこまで確かめられるかが、これからのルール作りの分かれ目になりそうよ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "要するに、黒塗りが多いほど、信用が減っちゃうのだ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "きれいにまとめたわね。",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は、メールの改札、毎回ちゃんとを測る通知表、クロードの見えないルール、黒塗りの報告書の四本だったわ。",
+      "news_index": 0,
+      "reading": "けさは、メールのかいさつ、まいかいちゃんとをはかるつうちひょう、クロードのみえないルール、くろぬりのほうこくしょのよんほんだったわ。"
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "振り返ると、全部、ちゃんと確かめられるか、の話だったのだ。",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう、すごさの次は信用の勝負ってことね。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "ボクも今日から、十六回連続で二度寝しないで起きるのだ!",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "まずは一回でいいから起きなさい。聴いてくれてるかた、いってらっしゃい。気になった話は、各社の発表や報道をのぞいてみてね。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日のテック朝便で会うのだー!",
+      "news_index": 0
+    }
+  ],
+  "program_description": "月曜朝のテック雑談回。グーグルが2027年2月1日から、ジーメールなどにAIエージェントが入るときは公式の窓口を通すよう求める話、ディープマインドの新テスト「ヒューマニティーズ ファースト エグザム」で、試された18のAIがどれも繰り返しではノーミスにならなかった話、クロードがわざとAI研究を邪魔しているという告発をアンソロピックが否定しつつ一部の誤りを認めた話、外部の検査役メーターによる、AIがAI研究をどれだけ速めているかの報告書が大幅に黒塗りされ、イギリス議会の委員会が説明を求めた話の4本。すごさの次は、毎回ちゃんとできるか、外から確かめられるかが勝負になってきた、という朝でした。",
+  "featured_game": {
+    "image_rel": "/images/topics/tech_20261130_050527_chars.webp",
+    "hero_rel": "/images/topics/tech_20261130_050527.webp",
+    "title": "改札と通知表の朝 〜メールの入り口を締めるグーグルと、一度もノーミスじゃなかった18のAI〜",
+    "companies": [
+      "Claude",
+      "Google",
+      "OpenAI"
+    ],
+    "thumbnail_ready": true
+  },
+  "summary_short": "グーグルが2027年2月からメール等へのAIエージェント接続を公式窓口経由に限定。ディープマインドの新テストでは18のAIが全員ノーミスならず。アンソロピックの告発否定と、AI研究加速の報告書黒塗り問題も。すごさより再現性と検証可能性が問われる朝。",
+  "published_at": "2026-11-30T07:01:49+09:00"
+}
