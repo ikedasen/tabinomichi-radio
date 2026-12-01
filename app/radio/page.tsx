@@ -1093,7 +1093,10 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
   }, [])
   const hasVisuals = (program?.visuals || []).length > 0
   const tallJacket = isNarrow && hasVisuals
-  const wideJacket = !isNarrow && hasVisuals
+  // 2026-12-01: PC/タブレットは表の有無に関係なく YouTube 風 (16:9 + 右に一覧)
+  const wideJacket = !isNarrow
+  // YouTube 風の見た目 (細い上部バー / 枠内シークバー / 中央再生マーク / 暗転なし) を使うか
+  const yt = hasVisuals || wideJacket
 
   // 2026-12-01: 全画面表示 (ジャケット右下のボタン)。Fullscreen API が使えればそれ、
   // 使えない端末 (iPhone Safari など) は画面いっぱいに広げる疑似全画面にする。
@@ -1214,9 +1217,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
       </div>
       )}
 
-      <div className={`max-w-md md:max-w-5xl ${wideJacket ? 'lg:max-w-[1440px]' : ''} mx-auto px-4 ${hasVisuals ? 'pt-2' : 'pt-6'} pb-10`}>
+      <div className={`max-w-md md:max-w-5xl ${wideJacket ? 'lg:max-w-[1440px]' : ''} mx-auto px-4 ${yt ? 'pt-2' : 'pt-6'} pb-10`}>
         {/* 上部バー (表のある回は YouTube のように細く詰める) */}
-        <div className={`flex items-center justify-between ${hasVisuals ? 'mb-2 h-8' : 'mb-5'}`}>
+        <div className={`flex items-center justify-between ${yt ? 'mb-2 h-8' : 'mb-5'}`}>
           <Link href={homeHref(profile)} className="text-zinc-300 hover:text-white text-sm">← 戻る</Link>
           <div className="text-xs text-zinc-300 tracking-widest inline-flex items-baseline gap-1.5">
             <span
@@ -1265,7 +1268,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             {/* ジャケット (画像 + タイトル + ▶/字幕 全部オーバーレイ) */}
             <div
               style={isFs ? { width: `min(100vw, calc(100dvh * ${jacketRatio}))` } : undefined}
-              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} ${isFs ? '' : hasVisuals ? 'rounded-t-2xl' : 'rounded-3xl mb-4'} overflow-clip ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
+              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} ${isFs ? '' : yt ? 'rounded-t-2xl' : 'rounded-3xl mb-4'} overflow-clip ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
               onClick={togglePlay}
               role="button"
               aria-label={isPlaying ? '一時停止' : '再生'}
@@ -1425,7 +1428,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                         left: wideJacket ? '-9%' : '-16%',
                         bottom: tallJacket ? '-18%' : '-32%',
                         height: tallJacket ? '56%' : '100%',
-                        zIndex: hasVisuals ? (zundaActive ? 31 : 30) : (zundaActive ? 5 : 4),
+                        zIndex: yt ? (zundaActive ? 31 : 30) : (zundaActive ? 5 : 4),
                         transform: 'scaleX(-1)',
                       }}
                     />
@@ -1435,7 +1438,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                         right: wideJacket ? `calc(${partner.right} * 0.5625)` : partner.right,
                         bottom: tallJacket ? '-18%' : '-32%',
                         height: tallJacket ? '56%' : '100%',
-                        zIndex: hasVisuals ? (partner.active ? 31 : 30) : (partner.active ? 5 : 4),
+                        zIndex: yt ? (partner.active ? 31 : 30) : (partner.active ? 5 : 4),
                       }}
                     />
                   </>
@@ -1477,7 +1480,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 再生中: 背景全体を薄暗化＆軽いぼかし (字幕を前に出す)
                   字幕セグメント切替時のチカチカ防止のため、isPlaying のみを条件にする */}
               {/* 2026-12-01: 表のある回 (縦長/横長) は暗くしない。字幕の後ろだけ下からの薄いグラデで読みやすくする */}
-              {hasVisuals ? (
+              {yt ? (
                 wideJacket ? <div className="absolute inset-x-0 bottom-0 h-[22%] bg-gradient-to-t from-black/75 via-black/50 to-transparent pointer-events-none z-[19]" /> : null
               ) : (
               <div className={[
@@ -1490,7 +1493,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* グラフ/表を出している間は字幕を下 (テレビのテロップ位置) に逃がす */}
               <div className={[
                 // 表のある回はキャラ (z30) を表 (z25) より前に出すので、字幕はさらに前 (z35)
-                `absolute inset-x-0 flex justify-center px-5 pointer-events-none ${hasVisuals ? 'z-[35]' : 'z-20'}`,
+                `absolute inset-x-0 flex justify-center px-5 pointer-events-none ${yt ? 'z-[35]' : 'z-20'}`,
                 // 表のある回 (縦長/横長) は字幕の帯を固定。表の有無で字幕が上下に跳ねない
                 tallJacket
                   ? 'top-[38%] h-[22%] items-center overflow-hidden'
@@ -1547,7 +1550,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   ▶/⏸ は pointer-events-none でジャケットクリック (togglePlay) を素通り。
                   速度ボタンだけは pointer-events-auto + stopPropagation でジャケットクリックを抑止。 */}
               {/* 2026-12-01: 表のある回は再生マークを画面中央に大きく (YouTube 風)。停止中だけ出す */}
-              {hasVisuals && (
+              {yt && (
                 <div className={`absolute inset-0 z-[38] flex items-center justify-center pointer-events-none transition-opacity duration-300 ${isPlaying ? 'opacity-0' : 'opacity-100'}`}>
                   <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-black/60 ring-1 ring-white/30 flex items-center justify-center text-white shadow-2xl">
                     <svg viewBox="0 0 24 24" className="w-10 h-10 md:w-12 md:h-12 ml-1" fill="currentColor">
@@ -1557,7 +1560,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 </div>
               )}
               <div className="absolute left-3 bottom-3 z-40 flex items-end gap-2">
-                <div className={`w-12 h-12 rounded-full bg-black/65 ring-1 ring-white/25 items-center justify-center text-white shadow-lg pointer-events-none ${hasVisuals ? 'hidden' : 'flex'}`}>
+                <div className={`w-12 h-12 rounded-full bg-black/65 ring-1 ring-white/25 items-center justify-center text-white shadow-lg pointer-events-none ${yt ? 'hidden' : 'flex'}`}>
                   {isPlaying ? (
                     <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor">
                       <rect x="6" y="5" width="4" height="14" rx="1" />
@@ -1644,7 +1647,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
 
               {/* 表のある回: YouTube のようにジャケットの一番下で赤いバーが伸びるだけのシークバー。
                   触れる範囲は少し広め (透明)。ジャケットのクリック (再生/停止) には伝えない */}
-              {hasVisuals && (
+              {yt && (
                 <div
                   className="absolute inset-x-0 bottom-0 h-3 z-[45] cursor-pointer select-none touch-none flex items-end"
                   onClick={(e) => e.stopPropagation()}
@@ -1682,7 +1685,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             </div>
 
             {/* 表のある回: YouTube 風の細いシークバーをジャケットの真下にくっつける */}
-            {hasVisuals ? (
+            {yt ? (
             <>
             {/* シークバー本体はジャケットの中 (一番下) に描いている */}
             <div className="flex justify-between text-xs text-zinc-400 mt-1 mb-3 px-1">
@@ -2020,25 +2023,14 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           {wideJacket && (
             // 2026-12-01: YouTube 風の右サイドバー。前後の回ボタン + ほかのエピソード一覧
             <aside className="mt-6 lg:mt-0 lg:col-start-2 lg:row-start-1 min-w-0">
-              <div className="flex items-center gap-2 mb-3">
-                <button
-                  onClick={goNewer}
-                  disabled={!hasNewer}
-                  className="flex-1 h-9 rounded-full bg-white/10 enabled:hover:bg-white/20 disabled:opacity-40 disabled:cursor-not-allowed text-sm text-zinc-100 transition-colors"
-                >‹ 新しい回</button>
-                <button
-                  onClick={goOlder}
-                  disabled={!hasOlder}
-                  className="flex-1 h-9 rounded-full bg-white/10 enabled:hover:bg-white/20 disabled:opacity-40 disabled:cursor-not-allowed text-sm text-zinc-100 transition-colors"
-                >古い回 ›</button>
-              </div>
               <div className="text-sm font-bold text-zinc-200 mb-2">ほかのエピソード</div>
               <ul className="flex flex-col gap-3">
                 {(() => {
                   const list = allEpisodes as any[]
                   const ci = Math.max(0, currentIndex)
                   const start = Math.max(0, ci - 3)
-                  return list.slice(start, start + 16).map((e: any) => {
+                  const curId = currentEpisode || list[0]?.episode_id
+                  return list.slice(start, start + 17).filter((e: any) => e.episode_id !== curId).slice(0, 16).map((e: any) => {
                     const fg = e.featured_game || {}
                     // ずんだもん・めたんが載ったキャラ入り画像 (*_chars.webp) を優先。無ければ OG 画像
                     const thumb = (fg.image_rel && String(fg.image_rel).includes('_chars')) ? fg.image_rel : `/images/og/${e.episode_id}.jpg`
