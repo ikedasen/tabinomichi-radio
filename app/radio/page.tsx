@@ -1256,7 +1256,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           {/* 16:9 (YouTube 風): 左 = プレイヤー、右上 = サムネ+説明、右下 = ほかのエピソード。
               内側の枠を lg:contents にして、プレイヤー列と説明カードを外側の grid に直接並べる */}
           <div className={wideJacket ? 'min-w-0 lg:contents' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
-            <div className={wideJacket ? 'min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2' : 'min-w-0'}>
+            <div className={wideJacket ? 'min-w-0 lg:col-start-1 lg:row-start-1' : 'min-w-0'}>
             {/* 全画面用の外枠。全画面中は黒背景で中央にジャケットを縦横比のまま最大化 */}
             <div
               ref={fsWrapRef}
@@ -1710,6 +1710,94 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             </>
             )}
 
+            {/* 2026-12-01: 16:9 (YouTube 風) はシークバーのすぐ下に概要。サムネは出さない */}
+            {wideJacket && program.featured_game && (
+              <div className="hidden md:block mb-3">
+                  {/* 右カラム header は固定 (rotation せず)、cover 画像 1 枚を表示。
+                      左メイン jacket の方が 30 秒周期で cover+screenshots を rotate */}
+                  <div className="bg-black/30 backdrop-blur-sm rounded-2xl p-5">
+                    <div className="flex items-baseline justify-between gap-3 mb-2">
+                      <h2 className="text-lg font-bold text-zinc-50 leading-tight">
+                        {program.featured_game.title}
+                      </h2>
+                      <ViewCounter episodeId={currentEpisode} isPlaying={isPlaying} />
+                    </div>
+                    <div className="text-xs text-zinc-400 mb-3 flex flex-wrap gap-x-3 gap-y-1">
+                      {program.featured_game.developers?.length ? (
+                        <span>👤 {program.featured_game.developers.join(' / ')}</span>
+                      ) : null}
+                      {program.featured_game.release_date?.trim() ? (
+                        <span className="inline-flex items-center gap-1">
+                          <span
+                            aria-hidden
+                            className="inline-block w-3.5 h-3.5 bg-current -translate-y-px"
+                            style={{
+                              WebkitMaskImage: "url(/icons/calendar.svg)",
+                              maskImage: "url(/icons/calendar.svg)",
+                              WebkitMaskSize: 'contain',
+                              maskSize: 'contain',
+                              WebkitMaskRepeat: 'no-repeat',
+                              maskRepeat: 'no-repeat',
+                              WebkitMaskPosition: 'center',
+                              maskPosition: 'center',
+                            }}
+                          />
+                          リリース: {program.featured_game.release_date.trim()}
+                        </span>
+                      ) : null}
+                      {program.featured_game.price?.trim() ? (
+                        <span className="inline-flex items-center gap-1">
+                          <span
+                            aria-hidden
+                            className="inline-block w-3.5 h-3.5 bg-current -translate-y-px"
+                            style={{
+                              WebkitMaskImage: "url(/icons/bill.svg)",
+                              maskImage: "url(/icons/bill.svg)",
+                              WebkitMaskSize: 'contain',
+                              maskSize: 'contain',
+                              WebkitMaskRepeat: 'no-repeat',
+                              maskRepeat: 'no-repeat',
+                              WebkitMaskPosition: 'center',
+                              maskPosition: 'center',
+                            }}
+                          />
+                          {program.featured_game.price.trim()}
+                        </span>
+                      ) : null}
+                    </div>
+                    {program.featured_game.genres?.length ? (
+                      <div className="flex flex-wrap gap-1.5 mb-3">
+                        {program.featured_game.genres.map((g) => (
+                          <Link
+                            key={g}
+                            href={`/?genre=${encodeURIComponent(g)}&profile=${profile}`}
+                            className="text-[10px] px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 text-zinc-200 hover:text-white transition-colors"
+                          >
+                            {g}
+                          </Link>
+                        ))}
+                      </div>
+                    ) : null}
+                    {(program.program_description || program.featured_game.short_description) ? (
+                      <p className="text-sm text-zinc-200 leading-relaxed whitespace-pre-wrap">
+                        {program.program_description || program.featured_game.short_description}
+                      </p>
+                    ) : null}
+                    {program.featured_game.app_id ? (
+                      <div className="flex justify-end mt-4">
+                        <a
+                          href={`https://store.steampowered.com/app/${program.featured_game.app_id}/`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-xs text-zinc-400 hover:text-zinc-100 border-b border-zinc-600 hover:border-zinc-100 transition-colors pb-px tracking-wide"
+                        >
+                          View on Steam
+                        </a>
+                      </div>
+                    ) : null}
+                  </div>
+              </div>
+            )}
             {/* 折りたたみセグメント一覧 (細め・目立たないトーン) */}
             <div className="bg-black/15 rounded-xl overflow-hidden">
               <button
@@ -1800,7 +1888,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
 
             {/* 右カラム (デスクトップのみ): Steam 横長 header (or fallback) + ゲーム概要 */}
             {program.featured_game && (program.featured_game.app_id || program.featured_game.image_rel) && (
-              <aside className={wideJacket ? 'hidden md:block mt-6 lg:mt-0 lg:col-start-2 lg:row-start-1 space-y-3 min-w-0' : 'hidden md:block sticky top-6 self-start space-y-3'}>
+              <aside className={wideJacket ? 'hidden' : 'hidden md:block sticky top-6 self-start space-y-3'}>
                 {/* 右カラム header は固定 (rotation せず)、cover 画像 1 枚を表示。
                     左メイン jacket の方が 30 秒周期で cover+screenshots を rotate */}
                 {(() => {
@@ -1917,7 +2005,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           </div>
           {wideJacket && (
             // 2026-12-01: YouTube 風の右サイドバー。前後の回ボタン + ほかのエピソード一覧
-            <aside className="mt-6 lg:mt-0 lg:col-start-2 lg:row-start-2 min-w-0">
+            <aside className="mt-6 lg:mt-0 lg:col-start-2 lg:row-start-1 min-w-0">
               <div className="flex items-center gap-2 mb-3">
                 <button
                   onClick={goNewer}
