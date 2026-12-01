@@ -1214,9 +1214,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
       </div>
       )}
 
-      <div className={`max-w-md md:max-w-5xl ${wideJacket ? 'lg:max-w-[1440px]' : ''} mx-auto px-4 pt-6 pb-10`}>
-        {/* 上部バー */}
-        <div className="flex items-center justify-between mb-5">
+      <div className={`max-w-md md:max-w-5xl ${wideJacket ? 'lg:max-w-[1440px]' : ''} mx-auto px-4 ${hasVisuals ? 'pt-2' : 'pt-6'} pb-10`}>
+        {/* 上部バー (表のある回は YouTube のように細く詰める) */}
+        <div className={`flex items-center justify-between ${hasVisuals ? 'mb-2 h-8' : 'mb-5'}`}>
           <Link href={homeHref(profile)} className="text-zinc-300 hover:text-white text-sm">← 戻る</Link>
           <div className="text-xs text-zinc-300 tracking-widest inline-flex items-baseline gap-1.5">
             <span
@@ -1263,7 +1263,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             {/* ジャケット (画像 + タイトル + ▶/字幕 全部オーバーレイ) */}
             <div
               style={isFs ? { width: `min(100vw, calc(100dvh * ${jacketRatio}))` } : undefined}
-              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} ${isFs ? '' : 'rounded-3xl mb-4'} overflow-clip ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
+              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} ${isFs ? '' : hasVisuals ? 'rounded-t-2xl' : 'rounded-3xl mb-4'} overflow-clip ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
               onClick={togglePlay}
               role="button"
               aria-label={isPlaying ? '一時停止' : '再生'}
@@ -1650,6 +1650,32 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             </div>
             </div>
 
+            {/* 表のある回: YouTube 風の細いシークバーをジャケットの真下にくっつける */}
+            {hasVisuals ? (
+            <>
+            <div
+              className="relative h-4 -mt-2 cursor-pointer select-none touch-none group/seek z-10"
+              onPointerDown={onWaveformPointerDown}
+              onPointerMove={onWaveformPointerMove}
+              onPointerUp={onWaveformPointerUp}
+              onPointerCancel={onWaveformPointerUp}
+              title="ドラッグでシーク"
+            >
+              <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-1 group-hover/seek:h-1.5 transition-all bg-white/25">
+                <div className="absolute inset-y-0 left-0 bg-red-600" style={{ width: `${progressFrac * 100}%` }} />
+                <div
+                  className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-600 shadow"
+                  style={{ left: `${progressFrac * 100}%` }}
+                />
+              </div>
+            </div>
+            <div className="flex justify-between text-xs text-zinc-400 mt-0.5 mb-3 px-1">
+              <span>{fmt(currentTime)}</span>
+              <span>{fmt(duration)}</span>
+            </div>
+            </>
+            ) : (
+            <>
             {/* 波形 (クリック/ドラッグでシーク) */}
             <div
               className="relative h-14 mb-2 cursor-pointer select-none touch-none"
@@ -1679,6 +1705,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               <span>{fmt(currentTime)}</span>
               <span>{fmt(duration)}</span>
             </div>
+            </>
+            )}
 
             {/* 折りたたみセグメント一覧 (細め・目立たないトーン) */}
             <div className="bg-black/15 rounded-xl overflow-hidden">
