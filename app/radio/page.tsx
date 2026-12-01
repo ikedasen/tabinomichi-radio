@@ -23,6 +23,38 @@ import { VALID_TONES, NO_BLINK, type Tone } from './generated/valid-tones'
 type SpriteEntry = { img: HTMLImageElement; ready: boolean; waiters: Array<() => void> }
 const spriteCache = new Map<string, SpriteEntry>()
 
+// 2026-12-01: 字幕を短いかたまりに区切る (YouTube の解説動画のテロップ風)。
+// 句読点で切って、1 行 (lineChars 文字) に収まるまで前後をつなぐ。1 つの句が 2 行を
+// 超えるときは 2 行分で機械的に切る。表示は合成音声の進み具合を文字数で按分して切り替える。
+function splitCaption(text: string, lineChars: number): string[] {
+  const pieces = text.match(/[^、。！？!?…]+[、。！？!?…」』）)]*|[、。！？!?…]+/g) || [text]
+  const out: string[] = []
+  let cur = ''
+  for (const raw of pieces) {
+    let piece = raw
+    while (piece.length > lineChars * 2) {
+      if (cur) { out.push(cur); cur = '' }
+      out.push(piece.slice(0, lineChars * 2))
+      piece = piece.slice(lineChars * 2)
+    }
+    if (!cur) { cur = piece; continue }
+    if ((cur + piece).length <= lineChars) cur += piece
+    else { out.push(cur); cur = piece }
+  }
+  if (cur) out.push(cur)
+  return out.length ? out : [text]
+}
+function captionAt(text: string, lineChars: number, frac: number): string {
+  const chunks = splitCaption(text, lineChars)
+  const total = chunks.reduce((n, c) => n + c.length, 0) || 1
+  let acc = 0
+  for (const c of chunks) {
+    acc += c.length
+    if (frac < acc / total) return c
+  }
+  return chunks[chunks.length - 1]
+}
+
 function preloadSprite(src: string): void {
   if (typeof window === 'undefined' || spriteCache.has(src)) return
   const img = new Image()
@@ -1410,7 +1442,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 差し込みグラフ/表 (16:9 カード)。タイトル直下〜キャラの胸あたりに重ねる。
                   全 visual を常にマウントして opacity だけ切替 (= 先読み + クロスフェード) */}
               {(program.visuals || []).length > 0 && (
-                <div className={`absolute ${wideJacket ? 'left-[17%] right-[17%] top-[9%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
+                <div className={`absolute ${wideJacket ? 'left-[11%] right-[11%] top-[2.5%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
                   {(program.visuals || []).map((v) => (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -1429,7 +1461,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               )}
 
               {/* 上端: グラデ + 番組タイトル */}
-              <div className={`absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent transition-opacity duration-500 ${activeVisual && !wideJacket ? 'opacity-0' : 'opacity-100'}`}>
+              <div className={`absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent transition-opacity duration-500 ${activeVisual ? 'opacity-0' : 'opacity-100'}`}>
                 <h1 className="text-xl font-bold leading-tight drop-shadow-2xl text-white line-clamp-2">
                   {titleMain || '(無題)'}
                 </h1>
@@ -1444,7 +1476,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   字幕セグメント切替時のチカチカ防止のため、isPlaying のみを条件にする */}
               {/* 2026-12-01: 表のある回 (縦長/横長) は暗くしない。字幕の後ろだけ下からの薄いグラデで読みやすくする */}
               {hasVisuals ? (
-                wideJacket ? <div className="absolute inset-x-0 bottom-0 h-[30%] bg-gradient-to-t from-black/70 via-black/40 to-transparent pointer-events-none z-[19]" /> : null
+                wideJacket ? <div className="absolute inset-x-0 bottom-0 h-[22%] bg-gradient-to-t from-black/75 via-black/50 to-transparent pointer-events-none z-[19]" /> : null
               ) : (
               <div className={[
                 'absolute inset-0 bg-black/30 backdrop-blur-[1.5px] pointer-events-none transition-opacity duration-500',
@@ -1458,14 +1490,29 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 'absolute inset-x-0 flex justify-center px-5 pointer-events-none z-20',
                 // 表のある回 (縦長/横長) は字幕の帯を固定。表の有無で字幕が上下に跳ねない
                 tallJacket
-                  ? 'top-[38%] h-[24%] items-center overflow-hidden'
+                  ? 'top-[38%] h-[22%] items-center overflow-hidden'
                   : wideJacket
-                  ? 'bottom-0 pb-[2.5%] max-h-[30%] items-end overflow-hidden px-[12%]'
+                  ? 'bottom-0 h-[18%] pb-[1.5%] items-center overflow-hidden px-[10%]'
                   : activeVisual
                   ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden'
                   : 'top-0 pt-16 md:pt-20',
               ].join(' ')}>
-                {currentSegment && currentSegment.type === 'speech' ? (
+                {(tallJacket || wideJacket) && visualSegment && visualSegment.type === 'speech' ? (
+                  // 表のある回: 短く区切った 1〜2 行の大きいテロップ。無音のすき間も直前の行を残す
+                  <p className={[
+                    tallJacket
+                      ? 'text-center text-[19px] leading-snug font-bold px-2 max-w-[98%]'
+                      : 'text-center text-[2.4vw] xl:text-[32px] leading-snug font-bold px-2 max-w-[98%]',
+                    '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
+                    visualSegment.speaker === 'zunda' ? 'text-emerald-200' : visualSegment.speaker === 'ankomon' ? 'text-rose-200' : 'text-zinc-50',
+                  ].join(' ')}>
+                    {captionAt(
+                      visualSegment.text,
+                      tallJacket ? 14 : 24,
+                      Math.min(1, Math.max(0, (currentTime - visualSegment.start_sec) / Math.max(0.1, visualSegment.end_sec - visualSegment.start_sec))),
+                    )}
+                  </p>
+                ) : currentSegment && currentSegment.type === 'speech' ? (
                   <p className={[
                     tallJacket
                       ? 'text-center text-[15px] leading-snug font-medium'
