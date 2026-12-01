@@ -1,0 +1,916 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-02T05:05:18+09:00",
+  "title": "表札とブレーキの朝 〜名前が消えたカーソルと、銀河級の合鍵〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 521.14,
+  "script_hash": "sha256:a7f8cb3129dbcbe54bf21e0089e3bf49942c28795f2ad0e1dcc12158646dea55",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.56
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "welcome",
+      "text": "おはようございます、旅の道ラジオ朝便、テックニュースの回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 5.56,
+      "end_sec": 11.02
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 十二月に入って、布団から出るのがつらい季節なのだ!",
+      "news_index": 0,
+      "start_sec": 11.17,
+      "end_sec": 16.55
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "布団から出られない人のために、今朝は五本、サクッと流していくわ。",
+      "news_index": 0,
+      "start_sec": 16.7,
+      "end_sec": 21.02
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "今日のラインナップは、何なのだ?",
+      "news_index": 0,
+      "start_sec": 21.17,
+      "end_sec": 23.54
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "名前が消えた人気アプリ、自分からブレーキを踏んだAIの会社、暗号が破られたって噂、防衛の新会社、それに透明なCDプレーヤーね。",
+      "news_index": 0,
+      "start_sec": 23.69,
+      "end_sec": 33.22
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "最後だけ急に平成じゃん!",
+      "news_index": 0,
+      "start_sec": 33.37,
+      "end_sec": 35.29
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "締めは軽めにしたの。じゃあ一本目、いくわね。",
+      "news_index": 0,
+      "start_sec": 35.44,
+      "end_sec": 38.69
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。プログラマーに人気のAIの道具、カーソルが、グロック ビルドって名前に変わったの。",
+      "news_index": 1,
+      "start_sec": 38.77,
+      "end_sec": 44.61
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "カーソル? 画面の中でピコピコ動いてる、あの矢印なのだ?",
+      "news_index": 1,
+      "start_sec": 44.76,
+      "end_sec": 49.29
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "矢印じゃないわ。AIと相談しながらプログラムを書ける、エディタっていう作業用のアプリよ。",
+      "news_index": 1,
+      "start_sec": 49.44,
+      "end_sec": 55.05
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、文章を書くワープロの、プログラム版なのだ!",
+      "news_index": 1,
+      "start_sec": 55.2,
+      "end_sec": 58.87
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そういうこと。しかもAIが続きを提案したり、直しを自分で進めたりしてくれるの。",
+      "news_index": 1,
+      "start_sec": 59.02,
+      "end_sec": 64.54
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "でも、なんで名前を変えちゃったのだ? 気分転換?",
+      "news_index": 1,
+      "start_sec": 64.69,
+      "end_sec": 68.23
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "持ち主が変わったのよ。スペースエックスが八月に買って、自分のAI部門に入れたの。",
+      "news_index": 1,
+      "start_sec": 68.38,
+      "end_sec": 73.86
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ロケットの会社が、プログラムの道具を買ったのだ!?",
+      "news_index": 1,
+      "start_sec": 74.01,
+      "end_sec": 77.44
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "スペースエックスは、グロックっていうチャットのAIも抱えてるからね。買収は、カーソルの株式価値を六百億ドルと見積もる形だったわ。",
+      "news_index": 1,
+      "start_sec": 77.59,
+      "end_sec": 86.37
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "数百億ドル!? ボクのお小遣いを恐竜の時代から貯めても、届かないやつじゃん!",
+      "news_index": 1,
+      "start_sec": 86.52,
+      "end_sec": 91.86
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "新しい名前はグロック ビルド。パソコン用のアプリと、文字だけで操作する画面の版がそろってるの。",
+      "news_index": 1,
+      "start_sec": 92.01,
+      "end_sec": 98.0
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "中身は、前と同じってことなのだ?",
+      "news_index": 1,
+      "start_sec": 98.15,
+      "end_sec": 100.87
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "会社は、使い心地は変わらないって説明してるわ。十二月七日からは、チャットで呼び出す合言葉も、アット カーソルからアット ビルドに変わるそうよ。",
+      "news_index": 1,
+      "start_sec": 101.02,
+      "end_sec": 110.03
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "同じ家のまま、表札だけ掛け替えた感じなのだ!",
+      "news_index": 1,
+      "start_sec": 110.18,
+      "end_sec": 113.52
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "近いわね。ただ、カーソルはいろんな会社のAIを選べるのが売りで、グロックしか選べなくなるんじゃって心配もあるの。",
+      "news_index": 1,
+      "start_sec": 113.67,
+      "end_sec": 121.2
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、好きな具を選べたお店が、全部同じ具になっちゃうのだ!?",
+      "news_index": 1,
+      "start_sec": 121.35,
+      "end_sec": 125.63
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "会社側は、AIを選べる仕組みは続けるって言ってるわ。",
+      "news_index": 1,
+      "start_sec": 125.78,
+      "end_sec": 129.56
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、ボクたちには何が関係あるのだ?",
+      "news_index": 1,
+      "start_sec": 129.71,
+      "end_sec": 132.81
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "要するに、人気のAIコーディングツールが、スペースエックス系のブランドに組み込まれたって話。仕事で使ってる人は、名前や連携先の変更を確かめておいてね。",
+      "news_index": 1,
+      "start_sec": 132.96,
+      "end_sec": 143.3
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "名前より中身で選ぶのだ。次いくのだ!",
+      "news_index": 1,
+      "start_sec": 143.45,
+      "end_sec": 146.33
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目。クロードを作ってるアンソロピックが、次の大きなAIの学習を、少なくとも六週間遅らせるって発表したの。",
+      "news_index": 2,
+      "start_sec": 146.48,
+      "end_sec": 154.15
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、自分から遅らせるのだ!? 競争の真っ最中なのに!?",
+      "news_index": 2,
+      "start_sec": 154.3,
+      "end_sec": 158.5
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。トップのダリオ・アモデイさんが、十一月三十日に出したエッセイで書いたのよ。",
+      "news_index": 2,
+      "start_sec": 158.65,
+      "end_sec": 163.92
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "学習って、AIがお勉強する時間のことだっけ?",
+      "news_index": 2,
+      "start_sec": 164.07,
+      "end_sec": 167.85
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "正解、大量の文章を読ませてAIの基礎を作る段階ね。それを十一月に始める予定が、一月にずれたの。",
+      "news_index": 2,
+      "start_sec": 168.0,
+      "end_sec": 175.86
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "なんで遅らせるのだ? 何か事件があったとか?",
+      "news_index": 2,
+      "start_sec": 176.01,
+      "end_sec": 179.48
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "事件じゃないって、本人がはっきり書いてるわ。AIの中身が盗まれない守りと、AIがちゃんと言うことを聞くかの調整を、もっと固めたいって理由よ。",
+      "news_index": 2,
+      "start_sec": 179.63,
+      "end_sec": 188.73
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "車を走らせる前に、鍵とブレーキを先に付けるってことなのだ!",
+      "news_index": 2,
+      "start_sec": 188.88,
+      "end_sec": 193.2
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。そのために、技術者を100人以上、安全や守りの仕事に移すそうよ。",
+      "news_index": 2,
+      "start_sec": 193.35,
+      "end_sec": 199.02
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "100人以上!? クラス三つ分の人が、まるごと配置換えじゃん!",
+      "news_index": 2,
+      "start_sec": 199.17,
+      "end_sec": 203.35
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それと、新しく作ったAIを次のAI作りに使う前に、十四日間待つっていう、お試しのルールも入れるの。",
+      "news_index": 2,
+      "start_sec": 203.5,
+      "end_sec": 211.14
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "十四日間? 一晩寝かせるカレーの、長いやつなのだ?",
+      "news_index": 2,
+      "start_sec": 211.29,
+      "end_sec": 215.54
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "寝かせて味見する、って意味では近いわね。AIがAIを作る流れに、わざと一呼吸はさむってこと。",
+      "news_index": 2,
+      "start_sec": 215.69,
+      "end_sec": 222.53
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "でも、ほかの会社は待ってくれないじゃん?",
+      "news_index": 2,
+      "start_sec": 222.68,
+      "end_sec": 225.26
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこが本題。アモデイさんは、最先端のAI企業に安全評価や監査を義務づけ、基準を満たさない学習や公開を法律で止められる仕組みを提案してるの。ただ、自分に都合のいいルール作りじゃないか、って批判も出てるわ。",
+      "news_index": 2,
+      "start_sec": 225.41,
+      "end_sec": 239.6
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "徒競走で自分が止まって、みんなも止まれって言ってる感じなのだ。",
+      "news_index": 2,
+      "start_sec": 239.75,
+      "end_sec": 244.59
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "私たちへの影響は、すぐには無いわ。クロードの次の大型版が出るのが、少し先になるかもってくらいね。",
+      "news_index": 2,
+      "start_sec": 244.74,
+      "end_sec": 251.56
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "今のクロードは、今日もちゃんと働いてくれるのだ。",
+      "news_index": 2,
+      "start_sec": 251.71,
+      "end_sec": 254.91
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目。ネットで、AIが暗号を破ったらしいって噂が広がったの。",
+      "news_index": 3,
+      "start_sec": 255.06,
+      "end_sec": 259.86
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ!? スマホの暗証番号も通販の買い物も、筒抜けになっちゃうのだ!?",
+      "news_index": 3,
+      "start_sec": 260.01,
+      "end_sec": 264.99
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "落ち着いて。先に結論を言うと、今使ってる暗号が破られたって話じゃないわ。",
+      "news_index": 3,
+      "start_sec": 265.14,
+      "end_sec": 270.32
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、何が起きたのだ?",
+      "news_index": 3,
+      "start_sec": 270.47,
+      "end_sec": 272.46
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アンソロピックが、クロードを使って、耐量子暗号の弱いところを探す研究をしたの。耐量子暗号は、未来の量子コンピューターにも破られないように作った、新しい暗号のことね。",
+      "news_index": 3,
+      "start_sec": 272.61,
+      "end_sec": 283.86
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "りょうし、こんぴゅーたー? すっごく速い、未来のパソコン?",
+      "news_index": 3,
+      "start_sec": 284.01,
+      "end_sec": 289.2
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "ざっくり言えばそう。特定の計算がケタ違いに速くなって今の暗号の一部が危なくなるから、そのために用意してる新しい錠前よ。",
+      "news_index": 3,
+      "start_sec": 289.35,
+      "end_sec": 298.12
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "その新しい錠前に、AIがピッキングの道を見つけちゃったのだ!?",
+      "news_index": 3,
+      "start_sec": 298.27,
+      "end_sec": 302.85
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "道は見つかったのよ。でも使うには、ものすごく大きな量子コンピューターが要って、暗号の専門家二十一人の集まりは、その規模を銀河級って表現してるわ。",
+      "news_index": 3,
+      "start_sec": 303.0,
+      "end_sec": 313.45
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "銀河級!? 宇宙サイズの合鍵なのだ!?",
+      "news_index": 3,
+      "start_sec": 313.6,
+      "end_sec": 316.57
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "現実には作れない合鍵ね。その専門家たちも、新しい暗号への切り替えはこのまま続けて、って言ってるの。",
+      "news_index": 3,
+      "start_sec": 316.72,
+      "end_sec": 323.78
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、なんでそんなに騒ぎになったのだ?",
+      "news_index": 3,
+      "start_sec": 323.93,
+      "end_sec": 326.89
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "有名な計算機科学者のスコット・アーロンソンさんが、AIの研究所が暗号で大きな成果を出しそうだって書いてたのよ。そこに専門家グループのサイトが急に出てきて、話が膨らんだって流れ。",
+      "news_index": 3,
+      "start_sec": 327.04,
+      "end_sec": 338.94
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "伝言ゲームで、話がどんどん大きくなったやつじゃん。",
+      "news_index": 3,
+      "start_sec": 339.09,
+      "end_sec": 343.11
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "要するに、今日の暮らしは何も変わらない。ただ、AIが暗号みたいなガチの専門分野で穴を探し始めたのは、本当の話ね。",
+      "news_index": 3,
+      "start_sec": 343.26,
+      "end_sec": 351.79
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "とりあえず、パスワードの使い回しはやめておくのだ。",
+      "news_index": 3,
+      "start_sec": 351.94,
+      "end_sec": 355.6
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目は重めだから手短に。日本のAIスタートアップのサカナ エーアイが、防衛専門の子会社、サカナ ディフェンスを作ったの。",
+      "news_index": 4,
+      "start_sec": 355.75,
+      "end_sec": 363.73
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "サカナ? お魚屋さんが、防衛を始めたのだ?",
+      "news_index": 4,
+      "start_sec": 363.88,
+      "end_sec": 367.45
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "お魚は売ってないわ。東京にある、AIの研究開発の会社よ。",
+      "news_index": 4,
+      "start_sec": 367.6,
+      "end_sec": 372.16
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "防衛の会社って、具体的に何をするのだ?",
+      "news_index": 4,
+      "start_sec": 372.31,
+      "end_sec": 375.77
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "防衛省の仕事を受けるための会社ね。三月に防衛装備庁から研究を任されて、七月には防衛省と、AIで情報を分析する調査の契約も結んでるの。",
+      "news_index": 4,
+      "start_sec": 375.92,
+      "end_sec": 386.74
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "親の会社のままじゃ、ダメだったのだ?",
+      "news_index": 4,
+      "start_sec": 386.89,
+      "end_sec": 389.65
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "秘密の情報を扱うからよ。外からの出入りを絞って、社員も日本国籍の人に限って、情報が外国に渡らないようにするんだって。",
+      "news_index": 4,
+      "start_sec": 389.8,
+      "end_sec": 398.79
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "会社まるごと、鍵付きの金庫みたいなのだ!",
+      "news_index": 4,
+      "start_sec": 398.94,
+      "end_sec": 401.99
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "社長は、共同創業者の伊藤錬さんが兼ねるわ。アメリカではAI企業と軍の接近はもう珍しくないけど、日本でも同じ流れが会社の形になったってこと。",
+      "news_index": 4,
+      "start_sec": 402.14,
+      "end_sec": 412.28
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクたちの暮らしにも、関係あるやつなのだ?",
+      "news_index": 4,
+      "start_sec": 412.43,
+      "end_sec": 415.65
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "直接はないわ。ただ、日本のAIの稼ぎ先に防衛が入ってきた、とは覚えておいて。民間向けの研究とどう線を引くかが、これからの見どころね。",
+      "news_index": 4,
+      "start_sec": 415.8,
+      "end_sec": 425.62
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "覚えておくのだ。最後は軽いの、お願いなのだ!",
+      "news_index": 4,
+      "start_sec": 425.77,
+      "end_sec": 429.22
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "ラスト五本目はガジェット。ガジェット通信が、透明なCDプレーヤーを紹介してたの。",
+      "news_index": 5,
+      "start_sec": 429.37,
+      "end_sec": 435.07
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "シーディー!? 今どき、あの円盤なのだ!?",
+      "news_index": 5,
+      "start_sec": 435.22,
+      "end_sec": 438.35
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう、あの円盤。ケイエムファイブっていうブランドの、インスタント ディスク オーディオ シーピーワンね。",
+      "news_index": 5,
+      "start_sec": 438.5,
+      "end_sec": 444.27
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "透明って、中が丸見えってこと?",
+      "news_index": 5,
+      "start_sec": 444.42,
+      "end_sec": 447.13
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ケースが透けてて、CDが回るところが見えるの。ジャケットも一緒に飾れて、部屋のインテリアになるって売り方よ。",
+      "news_index": 5,
+      "start_sec": 447.28,
+      "end_sec": 454.02
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "回るCDを眺めながら聴くの、ちょっとエモいじゃん!",
+      "news_index": 5,
+      "start_sec": 454.17,
+      "end_sec": 457.49
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ブルートゥース、ようは線なしでスピーカーやイヤホンにつなぐ仕組みにも対応してるわ。",
+      "news_index": 5,
+      "start_sec": 457.64,
+      "end_sec": 462.76
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "でも音楽って、スマホで聴き放題でしょ? なんでわざわざCDなのだ?",
+      "news_index": 5,
+      "start_sec": 462.91,
+      "end_sec": 467.8
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "手間が楽しいのよ。ケースを開けてディスクを置く、レコードの流行と同じで、触って聴く体験が見直されてるって話。",
+      "news_index": 5,
+      "start_sec": 467.95,
+      "end_sec": 475.44
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "押し入れのCD、引っ張り出したくなってきたのだ!",
+      "news_index": 5,
+      "start_sec": 475.59,
+      "end_sec": 479.25
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "つまり、聴き放題の時代でも、モノで聴く楽しみにはまだお金が動くってこと。セールの値段は変わるから、買うなら販売ページを確かめてね。",
+      "news_index": 5,
+      "start_sec": 479.4,
+      "end_sec": 487.96
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "押し入れのCDラック、あとで探してみるのだ。",
+      "news_index": 5,
+      "start_sec": 488.11,
+      "end_sec": 491.25
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は、名前が変わったカーソル、ブレーキを踏んだアンソロピック、暗号の噂の正体、サカナ ディフェンス、透明なCDプレーヤーの五本だったわ。",
+      "news_index": 0,
+      "start_sec": 491.4,
+      "end_sec": 500.45
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "表札の掛け替えと、寝かせるカレーと、銀河級の合鍵。今日の雑談で使うのだ!",
+      "news_index": 0,
+      "start_sec": 500.6,
+      "end_sec": 507.25
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "カレーは余計だけど、まあいいわ。聴いてくれてるかた、いってらっしゃい。",
+      "news_index": 0,
+      "start_sec": 507.4,
+      "end_sec": 511.6
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日の朝便で会うのだー!",
+      "news_index": 0,
+      "start_sec": 511.75,
+      "end_sec": 513.8
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 514.5,
+      "end_sec": 521.14
+    }
+  ],
+  "wall_time_sec": 15.53,
+  "audio_url": "/audio/ai/20261202_050518.mp3?v=1796162614"
+}
