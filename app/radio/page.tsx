@@ -1410,7 +1410,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 差し込みグラフ/表 (16:9 カード)。タイトル直下〜キャラの胸あたりに重ねる。
                   全 visual を常にマウントして opacity だけ切替 (= 先読み + クロスフェード) */}
               {(program.visuals || []).length > 0 && (
-                <div className={`absolute ${wideJacket ? 'left-[20%] right-[20%] top-[13%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
+                <div className={`absolute ${wideJacket ? 'left-[17%] right-[17%] top-[9%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
                   {(program.visuals || []).map((v) => (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -1442,10 +1442,15 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
 
               {/* 再生中: 背景全体を薄暗化＆軽いぼかし (字幕を前に出す)
                   字幕セグメント切替時のチカチカ防止のため、isPlaying のみを条件にする */}
+              {/* 2026-12-01: 表のある回 (縦長/横長) は暗くしない。字幕の後ろだけ下からの薄いグラデで読みやすくする */}
+              {hasVisuals ? (
+                wideJacket ? <div className="absolute inset-x-0 bottom-0 h-[30%] bg-gradient-to-t from-black/70 via-black/40 to-transparent pointer-events-none z-[19]" /> : null
+              ) : (
               <div className={[
-                `absolute inset-0 ${hasVisuals ? 'bg-black/50' : 'bg-black/30'} backdrop-blur-[1.5px] pointer-events-none transition-opacity duration-500`,
+                'absolute inset-0 bg-black/30 backdrop-blur-[1.5px] pointer-events-none transition-opacity duration-500',
                 isPlaying ? 'opacity-100' : 'opacity-0',
               ].join(' ')} />
+              )}
 
               {/* 字幕 (上詰め、キャラの頭より上の領域に配置)。テキスト自身に背景は付けず、全体オーバーレイに依存する */}
               {/* グラフ/表を出している間は字幕を下 (テレビのテロップ位置) に逃がす */}
