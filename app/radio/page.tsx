@@ -1425,7 +1425,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                         left: wideJacket ? '-9%' : '-16%',
                         bottom: tallJacket ? '-18%' : '-32%',
                         height: tallJacket ? '56%' : '100%',
-                        zIndex: zundaActive ? 5 : 4,
+                        zIndex: hasVisuals ? (zundaActive ? 31 : 30) : (zundaActive ? 5 : 4),
                         transform: 'scaleX(-1)',
                       }}
                     />
@@ -1435,7 +1435,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                         right: wideJacket ? `calc(${partner.right} * 0.5625)` : partner.right,
                         bottom: tallJacket ? '-18%' : '-32%',
                         height: tallJacket ? '56%' : '100%',
-                        zIndex: partner.active ? 5 : 4,
+                        zIndex: hasVisuals ? (partner.active ? 31 : 30) : (partner.active ? 5 : 4),
                       }}
                     />
                   </>
@@ -1489,7 +1489,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 字幕 (上詰め、キャラの頭より上の領域に配置)。テキスト自身に背景は付けず、全体オーバーレイに依存する */}
               {/* グラフ/表を出している間は字幕を下 (テレビのテロップ位置) に逃がす */}
               <div className={[
-                'absolute inset-x-0 flex justify-center px-5 pointer-events-none z-20',
+                // 表のある回はキャラ (z30) を表 (z25) より前に出すので、字幕はさらに前 (z35)
+                `absolute inset-x-0 flex justify-center px-5 pointer-events-none ${hasVisuals ? 'z-[35]' : 'z-20'}`,
                 // 表のある回 (縦長/横長) は字幕の帯を固定。表の有無で字幕が上下に跳ねない
                 tallJacket
                   ? 'top-[38%] h-[22%] items-center overflow-hidden'
@@ -1545,8 +1546,18 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 左下: ▶/⏸ インジケータ + 倍速切替ボタン (popup 式)。
                   ▶/⏸ は pointer-events-none でジャケットクリック (togglePlay) を素通り。
                   速度ボタンだけは pointer-events-auto + stopPropagation でジャケットクリックを抑止。 */}
+              {/* 2026-12-01: 表のある回は再生マークを画面中央に大きく (YouTube 風)。停止中だけ出す */}
+              {hasVisuals && (
+                <div className={`absolute inset-0 z-[38] flex items-center justify-center pointer-events-none transition-opacity duration-300 ${isPlaying ? 'opacity-0' : 'opacity-100'}`}>
+                  <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-black/60 ring-1 ring-white/30 flex items-center justify-center text-white shadow-2xl">
+                    <svg viewBox="0 0 24 24" className="w-10 h-10 md:w-12 md:h-12 ml-1" fill="currentColor">
+                      <path d="M8 5v14l11-7z" />
+                    </svg>
+                  </div>
+                </div>
+              )}
               <div className="absolute left-3 bottom-3 z-40 flex items-end gap-2">
-                <div className="w-12 h-12 rounded-full bg-black/65 ring-1 ring-white/25 flex items-center justify-center text-white shadow-lg pointer-events-none">
+                <div className={`w-12 h-12 rounded-full bg-black/65 ring-1 ring-white/25 items-center justify-center text-white shadow-lg pointer-events-none ${hasVisuals ? 'hidden' : 'flex'}`}>
                   {isPlaying ? (
                     <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor">
                       <rect x="6" y="5" width="4" height="14" rx="1" />
@@ -1631,6 +1642,24 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 )
               })()}
 
+              {/* 表のある回: YouTube のようにジャケットの一番下で赤いバーが伸びるだけのシークバー。
+                  触れる範囲は少し広め (透明)。ジャケットのクリック (再生/停止) には伝えない */}
+              {hasVisuals && (
+                <div
+                  className="absolute inset-x-0 bottom-0 h-3 z-[45] cursor-pointer select-none touch-none flex items-end"
+                  onClick={(e) => e.stopPropagation()}
+                  onPointerDown={(e) => { e.stopPropagation(); onWaveformPointerDown(e) }}
+                  onPointerMove={onWaveformPointerMove}
+                  onPointerUp={onWaveformPointerUp}
+                  onPointerCancel={onWaveformPointerUp}
+                  title="ドラッグでシーク"
+                >
+                  <div className="relative w-full h-1 bg-white/30">
+                    <div className="absolute inset-y-0 left-0 bg-red-600" style={{ width: `${progressFrac * 100}%` }} />
+                  </div>
+                </div>
+              )}
+
               {/* 右下: 全画面表示ボタン */}
               <button
                 type="button"
@@ -1655,23 +1684,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             {/* 表のある回: YouTube 風の細いシークバーをジャケットの真下にくっつける */}
             {hasVisuals ? (
             <>
-            <div
-              className="relative h-4 -mt-2 cursor-pointer select-none touch-none group/seek z-10"
-              onPointerDown={onWaveformPointerDown}
-              onPointerMove={onWaveformPointerMove}
-              onPointerUp={onWaveformPointerUp}
-              onPointerCancel={onWaveformPointerUp}
-              title="ドラッグでシーク"
-            >
-              <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-1 group-hover/seek:h-1.5 transition-all bg-white/25">
-                <div className="absolute inset-y-0 left-0 bg-red-600" style={{ width: `${progressFrac * 100}%` }} />
-                <div
-                  className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-600 shadow"
-                  style={{ left: `${progressFrac * 100}%` }}
-                />
-              </div>
-            </div>
-            <div className="flex justify-between text-xs text-zinc-400 mt-0.5 mb-3 px-1">
+            {/* シークバー本体はジャケットの中 (一番下) に描いている */}
+            <div className="flex justify-between text-xs text-zinc-400 mt-1 mb-3 px-1">
               <span>{fmt(currentTime)}</span>
               <span>{fmt(duration)}</span>
             </div>
