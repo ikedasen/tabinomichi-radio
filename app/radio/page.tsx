@@ -1160,7 +1160,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           MP3 を Blob として fetch して in-memory 再生するのでシーク可能 */}
       <audio ref={audioRef} src={blobUrl || undefined} preload="auto" hidden />
 
-      {/* エピソードナビ (画面下部中央、左右配置)。左=新しい / 右=古い */}
+      {/* エピソードナビ (画面下部中央、左右配置)。左=新しい / 右=古い
+          2026-12-01: 16:9 (YouTube 風) レイアウトでは右の一覧に置き換えるので出さない */}
+      {!wideJacket && (
       <div className="fixed left-1/2 -translate-x-1/2 bottom-4 md:bottom-6 z-50 flex items-center gap-3 md:gap-4 px-3 py-2 rounded-full bg-black/40 backdrop-blur-md ring-1 ring-white/10">
         <button
           onClick={goNewer}
@@ -1178,8 +1180,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           aria-label="古いエピソード"
         >›</button>
       </div>
+      )}
 
-      <div className="max-w-md md:max-w-5xl mx-auto px-4 pt-6 pb-10">
+      <div className={`max-w-md md:max-w-5xl ${wideJacket ? 'lg:max-w-[1440px]' : ''} mx-auto px-4 pt-6 pb-10`}>
         {/* 上部バー */}
         <div className="flex items-center justify-between mb-5">
           <Link href={homeHref(profile)} className="text-zinc-300 hover:text-white text-sm">← 戻る</Link>
@@ -1217,7 +1220,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
         )}
 
         {!loading && !error && program && audioUrl && (
-          <div className={wideJacket ? '' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
+          <div className={wideJacket ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-6 lg:items-start' : ''}>
+          <div className={wideJacket ? 'min-w-0' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
             <div className="min-w-0">
             {/* 全画面用の外枠。全画面中は黒背景で中央にジャケットを縦横比のまま最大化 */}
             <div
@@ -1828,6 +1832,54 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 </div>
               </aside>
             )}
+          </div>
+          {wideJacket && (
+            // 2026-12-01: YouTube 風の右サイドバー。前後の回ボタン + ほかのエピソード一覧
+            <aside className="mt-6 lg:mt-0 min-w-0">
+              <div className="flex items-center gap-2 mb-3">
+                <button
+                  onClick={goNewer}
+                  disabled={!hasNewer}
+                  className="flex-1 h-9 rounded-full bg-white/10 enabled:hover:bg-white/20 disabled:opacity-40 disabled:cursor-not-allowed text-sm text-zinc-100 transition-colors"
+                >‹ 新しい回</button>
+                <button
+                  onClick={goOlder}
+                  disabled={!hasOlder}
+                  className="flex-1 h-9 rounded-full bg-white/10 enabled:hover:bg-white/20 disabled:opacity-40 disabled:cursor-not-allowed text-sm text-zinc-100 transition-colors"
+                >古い回 ›</button>
+              </div>
+              <div className="text-sm font-bold text-zinc-200 mb-2">ほかのエピソード</div>
+              <ul className="flex flex-col gap-3">
+                {(() => {
+                  const list = allEpisodes as any[]
+                  const ci = Math.max(0, currentIndex)
+                  const start = Math.max(0, ci - 3)
+                  return list.slice(start, start + 16).map((e: any) => {
+                    const fg = e.featured_game || {}
+                    const thumb = fg.hero_rel || fg.image_rel || `/images/og/${e.episode_id}.jpg`
+                    const isCur = e.episode_id === (currentEpisode || list[0]?.episode_id)
+                    const date = (e.generated_at || '').slice(0, 10).replace(/-/g, '/')
+                    return (
+                      <li key={e.episode_id}>
+                        <button
+                          type="button"
+                          onClick={() => { if (!isCur) navigateTo(e.episode_id, isPlaying) }}
+                          className={`w-full flex gap-3 text-left rounded-xl p-1.5 transition-colors ${isCur ? 'bg-white/10 ring-1 ring-white/20' : 'hover:bg-white/5'}`}
+                        >
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={thumb} alt="" loading="lazy" className="w-40 shrink-0 aspect-video object-cover rounded-lg bg-zinc-800" />
+                          <div className="min-w-0 py-0.5">
+                            <div className="text-[13px] leading-snug text-zinc-100 line-clamp-3">{e.title}</div>
+                            <div className="text-[11px] text-zinc-400 mt-1">{isCur ? '再生中' : date}</div>
+                          </div>
+                        </button>
+                      </li>
+                    )
+                  })
+                })()}
+              </ul>
+            </aside>
+          )}
           </div>
         )}
 
