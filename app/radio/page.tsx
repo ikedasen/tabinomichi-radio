@@ -2026,7 +2026,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   const start = Math.max(0, ci - 3)
                   return list.slice(start, start + 16).map((e: any) => {
                     const fg = e.featured_game || {}
-                    const thumb = fg.hero_rel || fg.image_rel || `/images/og/${e.episode_id}.jpg`
+                    // ずんだもん・めたんが載ったキャラ入り画像 (*_chars.webp) を優先。無ければ OG 画像
+                    const thumb = (fg.image_rel && String(fg.image_rel).includes('_chars')) ? fg.image_rel : `/images/og/${e.episode_id}.jpg`
                     const isCur = e.episode_id === (currentEpisode || list[0]?.episode_id)
                     const date = (e.generated_at || '').slice(0, 10).replace(/-/g, '/')
                     return (
