@@ -1252,9 +1252,11 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
         )}
 
         {!loading && !error && program && audioUrl && (
-          <div className={wideJacket ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-6 lg:items-start' : ''}>
-          <div className={wideJacket ? 'min-w-0' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
-            <div className="min-w-0">
+          <div className={wideJacket ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-x-6 lg:gap-y-4 lg:items-start' : ''}>
+          {/* 16:9 (YouTube 風): 左 = プレイヤー、右上 = サムネ+説明、右下 = ほかのエピソード。
+              内側の枠を lg:contents にして、プレイヤー列と説明カードを外側の grid に直接並べる */}
+          <div className={wideJacket ? 'min-w-0 lg:contents' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
+            <div className={wideJacket ? 'min-w-0 lg:col-start-1 lg:row-start-1 lg:row-span-2' : 'min-w-0'}>
             {/* 全画面用の外枠。全画面中は黒背景で中央にジャケットを縦横比のまま最大化 */}
             <div
               ref={fsWrapRef}
@@ -1798,7 +1800,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
 
             {/* 右カラム (デスクトップのみ): Steam 横長 header (or fallback) + ゲーム概要 */}
             {program.featured_game && (program.featured_game.app_id || program.featured_game.image_rel) && (
-              <aside className="hidden md:block sticky top-6 self-start space-y-3">
+              <aside className={wideJacket ? 'hidden md:block mt-6 lg:mt-0 lg:col-start-2 lg:row-start-1 space-y-3 min-w-0' : 'hidden md:block sticky top-6 self-start space-y-3'}>
                 {/* 右カラム header は固定 (rotation せず)、cover 画像 1 枚を表示。
                     左メイン jacket の方が 30 秒周期で cover+screenshots を rotate */}
                 {(() => {
@@ -1915,7 +1917,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           </div>
           {wideJacket && (
             // 2026-12-01: YouTube 風の右サイドバー。前後の回ボタン + ほかのエピソード一覧
-            <aside className="mt-6 lg:mt-0 min-w-0">
+            <aside className="mt-6 lg:mt-0 lg:col-start-2 lg:row-start-2 min-w-0">
               <div className="flex items-center gap-2 mb-3">
                 <button
                   onClick={goNewer}
