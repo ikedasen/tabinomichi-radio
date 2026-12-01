@@ -1327,8 +1327,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                       src={zundaSrc}
                       style={{
                         left: wideJacket ? '-9%' : '-16%',
-                        bottom: tallJacket ? '-19.3%' : '-32%',
-                        height: tallJacket ? '60%' : '100%',
+                        bottom: tallJacket ? '-18%' : '-32%',
+                        height: tallJacket ? '56%' : '100%',
                         zIndex: zundaActive ? 5 : 4,
                         transform: 'scaleX(-1)',
                       }}
@@ -1337,8 +1337,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                       src={partner.src}
                       style={{
                         right: wideJacket ? `calc(${partner.right} * 0.5625)` : partner.right,
-                        bottom: tallJacket ? '-19.3%' : '-32%',
-                        height: tallJacket ? '60%' : '100%',
+                        bottom: tallJacket ? '-18%' : '-32%',
+                        height: tallJacket ? '56%' : '100%',
                         zIndex: partner.active ? 5 : 4,
                       }}
                     />
@@ -1389,20 +1389,27 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* グラフ/表を出している間は字幕を下 (テレビのテロップ位置) に逃がす */}
               <div className={[
                 'absolute inset-x-0 flex justify-center px-5 pointer-events-none z-20',
-                activeVisual
-                  ? (tallJacket
-                      ? 'top-[38%] h-[21%] items-start overflow-hidden'
-                      : wideJacket
-                      ? 'bottom-0 pb-[7%] max-h-[36%] items-end overflow-hidden px-[18%]'
-                      : 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden')
+                // 表のある回 (縦長/横長) は字幕の帯を固定。表の有無で字幕が上下に跳ねない
+                tallJacket
+                  ? 'top-[38%] h-[24%] items-center overflow-hidden'
+                  : wideJacket
+                  ? 'bottom-0 pb-[7%] max-h-[36%] items-end overflow-hidden px-[18%]'
+                  : activeVisual
+                  ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden'
                   : 'top-0 pt-16 md:pt-20',
               ].join(' ')}>
                 {currentSegment && currentSegment.type === 'speech' ? (
                   <p className={[
-                    activeVisual
-                      ? (wideJacket ? 'text-center text-base lg:text-lg leading-snug font-medium' : 'text-center text-sm md:text-base leading-snug font-medium')
+                    tallJacket
+                      ? 'text-center text-[15px] leading-snug font-medium'
+                      : wideJacket
+                      ? 'text-center text-base lg:text-lg leading-snug font-medium'
+                      : activeVisual
+                      ? 'text-center text-sm md:text-base leading-snug font-medium'
                       : 'text-center text-base md:text-lg leading-relaxed font-medium',
-                    activeVisual ? 'px-3 py-2 max-w-[96%] line-clamp-3' : 'px-4 py-4 max-w-[92%] max-h-[88%] overflow-hidden',
+                    tallJacket || wideJacket
+                      ? 'px-2 py-1 max-w-[98%]'
+                      : activeVisual ? 'px-3 py-2 max-w-[96%] line-clamp-3' : 'px-4 py-4 max-w-[92%] max-h-[88%] overflow-hidden',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
                     currentSegment.speaker === 'zunda'
                       ? 'text-emerald-200'
