@@ -1003,8 +1003,20 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
   // 差し込みグラフ/表:
   //   1) ranges (segment 区間指定) を持つ visual は、その区間の間だけ表示 (区間が重なれば後から始まった方)
   //   2) 該当が無ければ、ranges 無しで news_index が一致する visual (複数なら 15 秒ごとに切替)
-  const currentNewsIndex = currentSegment && 'news_index' in currentSegment ? currentSegment.news_index ?? null : null
-  const currentSegIndex = currentSegment ? currentSegment.index : null
+  // 2026-12-01: セリフとセリフの間には約 0.15 秒の無音があり、その間 currentSegment は
+  // undefined になる。そのまま使うと切替のたびに表が一瞬消えて出直す (チカチカ) ので、
+  // 表の判定には「直前に始まったセグメント」を使って無音区間でも表示を保つ。
+  const visualSegment = useMemo(() => {
+    if (currentSegment) return currentSegment
+    let last: Segment | undefined
+    for (const s of segments) {
+      if (s.start_sec <= currentTime) last = s
+      else break
+    }
+    return last
+  }, [currentSegment, segments, currentTime])
+  const currentNewsIndex = visualSegment && 'news_index' in visualSegment ? visualSegment.news_index ?? null : null
+  const currentSegIndex = visualSegment ? visualSegment.index : null
   const rangedVisual = useMemo(() => {
     const vs = program?.visuals || []
     if (currentSegIndex === null) return null
@@ -1033,6 +1045,23 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
     return () => clearInterval(id)
   }, [topicVisuals.length])
   const activeVisual = rangedVisual || (topicVisuals.length ? topicVisuals[visualIdx % topicVisuals.length] : null)
+  // 2026-12-01: 表のある回はジャケットの形を変える。
+  //   スマホ (<768px)      : 縦長 2:3。上 = 表、真ん中 = 字幕、下 = キャラで重ならない
+  //   タブレット/PC (>=768) : 16:9 を全幅で。中央 = 表、左右 = キャラ、下 = 字幕
+  const [isNarrow, setIsNarrow] = useState(
+    () => typeof window !== 'undefined' && !!window.matchMedia && window.matchMedia('(max-width: 767px)').matches
+  )
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.matchMedia) return
+    const mq = window.matchMedia('(max-width: 767px)')
+    const apply = () => setIsNarrow(mq.matches)
+    apply()
+    mq.addEventListener?.('change', apply)
+    return () => mq.removeEventListener?.('change', apply)
+  }, [])
+  const hasVisuals = (program?.visuals || []).length > 0
+  const tallJacket = isNarrow && hasVisuals
+  const wideJacket = !isNarrow && hasVisuals
 
   const handleSeek = (sec: number) => {
     const a = audioRef.current
@@ -1136,11 +1165,11 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
         )}
 
         {!loading && !error && program && audioUrl && (
-          <div className="md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start">
+          <div className={wideJacket ? '' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
             <div className="min-w-0">
             {/* ジャケット (画像 + タイトル + ▶/字幕 全部オーバーレイ) */}
             <div
-              className="relative aspect-square rounded-3xl overflow-hidden mb-4 ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group"
+              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} rounded-3xl overflow-hidden mb-4 ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
               onClick={togglePlay}
               role="button"
               aria-label={isPlaying ? '一時停止' : '再生'}
@@ -1297,9 +1326,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                     <SpriteImg
                       src={zundaSrc}
                       style={{
-                        left: '-16%',
-                        bottom: '-32%',
-                        height: '100%',
+                        left: wideJacket ? '-9%' : '-16%',
+                        bottom: tallJacket ? '-19.3%' : '-32%',
+                        height: tallJacket ? '60%' : '100%',
                         zIndex: zundaActive ? 5 : 4,
                         transform: 'scaleX(-1)',
                       }}
@@ -1307,9 +1336,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                     <SpriteImg
                       src={partner.src}
                       style={{
-                        right: partner.right,
-                        bottom: '-32%',
-                        height: '100%',
+                        right: wideJacket ? `calc(${partner.right} * 0.5625)` : partner.right,
+                        bottom: tallJacket ? '-19.3%' : '-32%',
+                        height: tallJacket ? '60%' : '100%',
                         zIndex: partner.active ? 5 : 4,
                       }}
                     />
@@ -1319,7 +1348,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 差し込みグラフ/表 (16:9 カード)。タイトル直下〜キャラの胸あたりに重ねる。
                   全 visual を常にマウントして opacity だけ切替 (= 先読み + クロスフェード) */}
               {(program.visuals || []).length > 0 && (
-                <div className="absolute left-[5%] right-[5%] top-[19%] aspect-[16/9] z-[15] pointer-events-none">
+                <div className={`absolute ${wideJacket ? 'left-[22%] right-[22%] top-[4%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
                   {(program.visuals || []).map((v) => (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -1338,7 +1367,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               )}
 
               {/* 上端: グラデ + 番組タイトル */}
-              <div className="absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent">
+              <div className={`absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent transition-opacity duration-500 ${activeVisual ? 'opacity-0' : 'opacity-100'}`}>
                 <h1 className="text-xl font-bold leading-tight drop-shadow-2xl text-white line-clamp-2">
                   {titleMain || '(無題)'}
                 </h1>
@@ -1360,12 +1389,18 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* グラフ/表を出している間は字幕を下 (テレビのテロップ位置) に逃がす */}
               <div className={[
                 'absolute inset-x-0 flex justify-center px-5 pointer-events-none z-20',
-                activeVisual ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden' : 'top-0 pt-16 md:pt-20',
+                activeVisual
+                  ? (tallJacket
+                      ? 'top-[38%] h-[21%] items-start overflow-hidden'
+                      : wideJacket
+                      ? 'bottom-0 pb-[7%] max-h-[36%] items-end overflow-hidden px-[18%]'
+                      : 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden')
+                  : 'top-0 pt-16 md:pt-20',
               ].join(' ')}>
                 {currentSegment && currentSegment.type === 'speech' ? (
                   <p className={[
                     activeVisual
-                      ? 'text-center text-sm md:text-base leading-snug font-medium'
+                      ? (wideJacket ? 'text-center text-base lg:text-lg leading-snug font-medium' : 'text-center text-sm md:text-base leading-snug font-medium')
                       : 'text-center text-base md:text-lg leading-relaxed font-medium',
                     activeVisual ? 'px-3 py-2 max-w-[96%] line-clamp-3' : 'px-4 py-4 max-w-[92%] max-h-[88%] overflow-hidden',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
