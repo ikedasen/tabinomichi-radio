@@ -1063,6 +1063,58 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
   const tallJacket = isNarrow && hasVisuals
   const wideJacket = !isNarrow && hasVisuals
 
+  // 2026-12-01: 全画面表示 (ジャケット右下のボタン)。Fullscreen API が使えればそれ、
+  // 使えない端末 (iPhone Safari など) は画面いっぱいに広げる疑似全画面にする。
+  const fsWrapRef = useRef<HTMLDivElement | null>(null)
+  const [fsMode, setFsMode] = useState<'none' | 'native' | 'pseudo'>('none')
+  useEffect(() => {
+    const onChange = () => {
+      const d = document as any
+      if (!(document.fullscreenElement || d.webkitFullscreenElement)) {
+        setFsMode((m) => (m === 'native' ? 'none' : m))
+      }
+    }
+    document.addEventListener('fullscreenchange', onChange)
+    document.addEventListener('webkitfullscreenchange', onChange as any)
+    return () => {
+      document.removeEventListener('fullscreenchange', onChange)
+      document.removeEventListener('webkitfullscreenchange', onChange as any)
+    }
+  }, [])
+  useEffect(() => {
+    if (fsMode !== 'pseudo') return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setFsMode('none') }
+    const prevOverflow = document.documentElement.style.overflow
+    document.documentElement.style.overflow = 'hidden'
+    window.addEventListener('keydown', onKey)
+    return () => { window.removeEventListener('keydown', onKey); document.documentElement.style.overflow = prevOverflow }
+  }, [fsMode])
+  const toggleFullscreen = async () => {
+    const d = document as any
+    if (fsMode === 'native') {
+      try { await (document.exitFullscreen ? document.exitFullscreen() : d.webkitExitFullscreen?.()) } catch {}
+      setFsMode('none')
+      return
+    }
+    if (fsMode === 'pseudo') { setFsMode('none'); return }
+    const el = fsWrapRef.current as any
+    const req = el && (el.requestFullscreen || el.webkitRequestFullscreen)
+    if (req) {
+      // 埋め込み表示などで要求が返ってこない/すぐ解除される環境もあるので、
+      // 0.8 秒以内に本当に全画面になったときだけ native、それ以外は疑似全画面
+      try {
+        await Promise.race([
+          Promise.resolve(req.call(el)),
+          new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 800)),
+        ])
+        if (document.fullscreenElement || d.webkitFullscreenElement) { setFsMode('native'); return }
+      } catch {}
+    }
+    setFsMode('pseudo')
+  }
+  const isFs = fsMode !== 'none'
+  const jacketRatio = tallJacket ? 2 / 3 : wideJacket ? 16 / 9 : 1
+
   const handleSeek = (sec: number) => {
     const a = audioRef.current
     if (!a) return
@@ -1167,9 +1219,15 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
         {!loading && !error && program && audioUrl && (
           <div className={wideJacket ? '' : 'md:grid md:grid-cols-[1fr_1fr] md:gap-6 md:items-start'}>
             <div className="min-w-0">
+            {/* 全画面用の外枠。全画面中は黒背景で中央にジャケットを縦横比のまま最大化 */}
+            <div
+              ref={fsWrapRef}
+              className={isFs ? 'fixed inset-0 z-[100] bg-black flex items-center justify-center' : ''}
+            >
             {/* ジャケット (画像 + タイトル + ▶/字幕 全部オーバーレイ) */}
             <div
-              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} rounded-3xl overflow-hidden mb-4 ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
+              style={isFs ? { width: `min(100vw, calc(100dvh * ${jacketRatio}))` } : undefined}
+              className={`relative ${tallJacket ? 'aspect-[2/3]' : wideJacket ? 'aspect-video' : 'aspect-square'} ${isFs ? '' : 'rounded-3xl mb-4'} overflow-clip ring-1 ring-white/10 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.7)] bg-zinc-800 cursor-pointer select-none group`}
               onClick={togglePlay}
               role="button"
               aria-label={isPlaying ? '一時停止' : '再生'}
@@ -1348,7 +1406,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 差し込みグラフ/表 (16:9 カード)。タイトル直下〜キャラの胸あたりに重ねる。
                   全 visual を常にマウントして opacity だけ切替 (= 先読み + クロスフェード) */}
               {(program.visuals || []).length > 0 && (
-                <div className={`absolute ${wideJacket ? 'left-[22%] right-[22%] top-[4%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
+                <div className={`absolute ${wideJacket ? 'left-[20%] right-[20%] top-[13%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
                   {(program.visuals || []).map((v) => (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -1367,7 +1425,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               )}
 
               {/* 上端: グラデ + 番組タイトル */}
-              <div className={`absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent transition-opacity duration-500 ${activeVisual ? 'opacity-0' : 'opacity-100'}`}>
+              <div className={`absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent transition-opacity duration-500 ${activeVisual && !wideJacket ? 'opacity-0' : 'opacity-100'}`}>
                 <h1 className="text-xl font-bold leading-tight drop-shadow-2xl text-white line-clamp-2">
                   {titleMain || '(無題)'}
                 </h1>
@@ -1381,7 +1439,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 再生中: 背景全体を薄暗化＆軽いぼかし (字幕を前に出す)
                   字幕セグメント切替時のチカチカ防止のため、isPlaying のみを条件にする */}
               <div className={[
-                'absolute inset-0 bg-black/30 backdrop-blur-[1.5px] pointer-events-none transition-opacity duration-500',
+                `absolute inset-0 ${hasVisuals ? 'bg-black/50' : 'bg-black/30'} backdrop-blur-[1.5px] pointer-events-none transition-opacity duration-500`,
                 isPlaying ? 'opacity-100' : 'opacity-0',
               ].join(' ')} />
 
@@ -1393,7 +1451,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 tallJacket
                   ? 'top-[38%] h-[24%] items-center overflow-hidden'
                   : wideJacket
-                  ? 'bottom-0 pb-[7%] max-h-[36%] items-end overflow-hidden px-[18%]'
+                  ? 'bottom-0 pb-[2.5%] max-h-[30%] items-end overflow-hidden px-[12%]'
                   : activeVisual
                   ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden'
                   : 'top-0 pt-16 md:pt-20',
@@ -1403,7 +1461,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                     tallJacket
                       ? 'text-center text-[15px] leading-snug font-medium'
                       : wideJacket
-                      ? 'text-center text-base lg:text-lg leading-snug font-medium'
+                      ? 'text-center text-xl lg:text-2xl leading-snug font-bold'
                       : activeVisual
                       ? 'text-center text-sm md:text-base leading-snug font-medium'
                       : 'text-center text-base md:text-lg leading-relaxed font-medium',
@@ -1505,13 +1563,35 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   displaySource = currentCover.source
                 }
                 if (!displayTitle) return null
+                // 16:9 (表のある回の PC/タブレット) は下端を字幕だけにする。タイトルは左上で足りる
+                if (wideJacket) return null
                 return (
-                  <div className="absolute inset-x-0 bottom-0 pt-12 pb-4 pl-20 pr-5 bg-gradient-to-t from-black/85 via-black/60 to-transparent text-right z-10">
+                  <div className="absolute inset-x-0 bottom-0 pt-12 pb-4 pl-20 pr-16 bg-gradient-to-t from-black/85 via-black/60 to-transparent text-right z-10">
                     <div className="text-sm text-zinc-100 line-clamp-1 [text-shadow:_0_2px_6px_rgb(0_0_0_/_0.95),_0_0_3px_rgb(0_0_0_/_1)]">{displayTitle}</div>
                     <div className="text-[10px] text-zinc-300 mt-0.5 [text-shadow:_0_2px_4px_rgb(0_0_0_/_0.9)]">{displaySource}</div>
                   </div>
                 )
               })()}
+
+              {/* 右下: 全画面表示ボタン */}
+              <button
+                type="button"
+                onClick={(e) => { e.stopPropagation(); toggleFullscreen() }}
+                aria-label={isFs ? '全画面を終了' : '全画面表示'}
+                title={isFs ? '全画面を終了' : '全画面表示'}
+                className="absolute right-3 bottom-3 z-40 w-10 h-10 rounded-full bg-black/65 ring-1 ring-white/25 flex items-center justify-center text-white shadow-lg hover:bg-black/85 active:scale-95 transition-all"
+              >
+                {isFs ? (
+                  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
+                  </svg>
+                ) : (
+                  <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+                  </svg>
+                )}
+              </button>
+            </div>
             </div>
 
             {/* 波形 (クリック/ドラッグでシーク) */}
