@@ -191,6 +191,16 @@ type ProgramMeta = {
   program_background: string | null
   featured_game: FeaturedGame | null
   program_description: string
+  // 2026-12-01: トピック別のグラフ/表 (radio_visuals.py)。news_index が一致する間ジャケットに差し込む
+  visuals: Visual[]
+}
+
+type Visual = {
+  news_index: number | null
+  image: string
+  title?: string
+  // [開始, 終了] segment index (両端含む)。あればこの区間だけ表示 (news_index より優先)
+  ranges?: [number, number][]
 }
 
 const PROFILES: Array<{ key: 'ai' | 'indie'; label: string; emoji?: string; icon?: string }> = [
@@ -555,6 +565,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           })(),
           featured_game: target.featured_game || null,
           program_description: target.program_description || '',
+          visuals: Array.isArray(target.visuals) ? target.visuals.filter((v: any) => v && v.image) : [],
         }
         setProgram(program)
       })
@@ -989,6 +1000,40 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
     return () => clearInterval(id)
   }, [bgImages.length])
 
+  // 差し込みグラフ/表:
+  //   1) ranges (segment 区間指定) を持つ visual は、その区間の間だけ表示 (区間が重なれば後から始まった方)
+  //   2) 該当が無ければ、ranges 無しで news_index が一致する visual (複数なら 15 秒ごとに切替)
+  const currentNewsIndex = currentSegment && 'news_index' in currentSegment ? currentSegment.news_index ?? null : null
+  const currentSegIndex = currentSegment ? currentSegment.index : null
+  const rangedVisual = useMemo(() => {
+    const vs = program?.visuals || []
+    if (currentSegIndex === null) return null
+    let best: Visual | null = null
+    let bestStart = -Infinity
+    for (const v of vs) {
+      for (const r of v.ranges || []) {
+        if (currentSegIndex >= r[0] && currentSegIndex <= r[1] && r[0] > bestStart) {
+          best = v
+          bestStart = r[0]
+        }
+      }
+    }
+    return best
+  }, [program, currentSegIndex])
+  const topicVisuals = useMemo(() => {
+    const vs = program?.visuals || []
+    if (currentNewsIndex === null || currentNewsIndex === undefined) return [] as Visual[]
+    return vs.filter((v) => !(v.ranges && v.ranges.length) && v.news_index === currentNewsIndex)
+  }, [program, currentNewsIndex])
+  const [visualIdx, setVisualIdx] = useState(0)
+  useEffect(() => { setVisualIdx(0) }, [currentNewsIndex, program?.episode_id])
+  useEffect(() => {
+    if (topicVisuals.length <= 1) return
+    const id = setInterval(() => setVisualIdx((i) => (i + 1) % topicVisuals.length), 15000)
+    return () => clearInterval(id)
+  }, [topicVisuals.length])
+  const activeVisual = rangedVisual || (topicVisuals.length ? topicVisuals[visualIdx % topicVisuals.length] : null)
+
   const handleSeek = (sec: number) => {
     const a = audioRef.current
     if (!a) return
@@ -1271,6 +1316,27 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   </>
                 )
               })()}
+              {/* 差し込みグラフ/表 (16:9 カード)。タイトル直下〜キャラの胸あたりに重ねる。
+                  全 visual を常にマウントして opacity だけ切替 (= 先読み + クロスフェード) */}
+              {(program.visuals || []).length > 0 && (
+                <div className="absolute left-[5%] right-[5%] top-[19%] aspect-[16/9] z-[15] pointer-events-none">
+                  {(program.visuals || []).map((v) => (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img
+                      key={v.image}
+                      src={v.image}
+                      alt={v.title || ''}
+                      className="absolute inset-0 w-full h-full object-contain rounded-xl shadow-[0_12px_40px_-8px_rgba(0,0,0,0.8)] transition-all duration-500"
+                      style={{
+                        opacity: activeVisual && activeVisual.image === v.image ? 1 : 0,
+                        transform: activeVisual && activeVisual.image === v.image ? 'scale(1)' : 'scale(0.96)',
+                      }}
+                      onError={(e) => { (e.currentTarget as HTMLImageElement).style.display = 'none' }}
+                    />
+                  ))}
+                </div>
+              )}
+
               {/* 上端: グラデ + 番組タイトル */}
               <div className="absolute inset-x-0 top-0 pt-5 pb-6 px-5 bg-gradient-to-b from-black/80 via-black/50 to-transparent">
                 <h1 className="text-xl font-bold leading-tight drop-shadow-2xl text-white line-clamp-2">
@@ -1291,11 +1357,17 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               ].join(' ')} />
 
               {/* 字幕 (上詰め、キャラの頭より上の領域に配置)。テキスト自身に背景は付けず、全体オーバーレイに依存する */}
-              <div className="absolute inset-x-0 top-0 pt-16 md:pt-20 flex justify-center px-5 pointer-events-none z-20">
+              {/* グラフ/表を出している間は字幕を下 (テレビのテロップ位置) に逃がす */}
+              <div className={[
+                'absolute inset-x-0 flex justify-center px-5 pointer-events-none z-20',
+                activeVisual ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden' : 'top-0 pt-16 md:pt-20',
+              ].join(' ')}>
                 {currentSegment && currentSegment.type === 'speech' ? (
                   <p className={[
-                    'text-center text-base md:text-lg leading-relaxed font-medium',
-                    'px-4 py-4 max-w-[92%] max-h-[88%] overflow-hidden',
+                    activeVisual
+                      ? 'text-center text-sm md:text-base leading-snug font-medium'
+                      : 'text-center text-base md:text-lg leading-relaxed font-medium',
+                    activeVisual ? 'px-3 py-2 max-w-[96%] line-clamp-3' : 'px-4 py-4 max-w-[92%] max-h-[88%] overflow-hidden',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
                     currentSegment.speaker === 'zunda'
                       ? 'text-emerald-200'
