@@ -1,0 +1,928 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-02T08:09:36.344091+00:00",
+  "title": "Amazonが1.1兆パラメータAIの学習済みの重みを配る 〜Ergo、入力100万トークン1ドルで中国勢に対抗〜",
+  "segments": [
+    {
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便、テック深掘り回。四国めたんよ。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだ! 今夜は一本、がっつり掘るのだ!",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役はアマゾン。総パラメータ1.1兆の大きなAI、エルゴの学習済みの重みを配り始めたの。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、アマゾンって、段ボールで届くあのお店なのだ? AIまで箱詰めで配るのだ?",
+      "news_index": 0
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "段ボールには入らないわ。AIの学習済みの重みを、ネットからそのままダウンロードできるようにしたのよ。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、なんで今夜わざわざ深掘りなのだ?",
+      "news_index": 0,
+      "reading": "でも、なんでこんやわざわざふかぼりなのだ?"
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "アメリカの大手クラウド企業が、この大きさのAIを丸ごと公開したのは大きな動きなの。中国のオープンなAIへの対抗馬、って見方も出てるわ。",
+      "news_index": 0
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ今夜は、箱の中身を全部開けてみるのだ!",
+      "news_index": 0,
+      "reading": "じゃあこんやは、はこのなかみをぜんぶあけてみるのだ!"
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。発表はアメリカ時間の十二月一日、アマゾンのクラウド部門が毎年開く、リインベントっていうイベントでよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "リインベント、前にも聞いたのだ! ラスベガスの大きい発表会なのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "よく覚えてたわね。作ったのはアマゾンの中の、フロンティア モデル リサーチっていう、最先端のAIを研究するチームよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でもアマゾンって、自分でAIを作ってたのだ? 他の会社のAIを並べて売ってるイメージなのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "両方なの。2024年の十二月からノヴァっていう自前のAIシリーズを出してて、2025年の十二月には二代目も出したわ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ今回は、ノヴァの三代目なのだ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そこが違うの。ノヴァは中身を配らない、アマゾンのお店の中だけで使うAI。エルゴは中身を配る、オープンウェイトっていう出し方なのよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "おーぷんうぇいと? 重さがオープン? 体重を公開しちゃうのだ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "半分正解。ウェイトはAIの頭の中にあるたくさんの数字で、料理で言えば秘伝のタレの配合表ね。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "秘伝のタレの配合表を、タダで配っちゃうのだ!?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。配合表があれば、自分の台所で同じタレを作れるし、味の調整もできる、それがオープンウェイトよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、アマゾンほどの会社が、なんで秘伝を手放すのだ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "一つは、自前のAIで出遅れてたこと。AI部門を率いるピーター・デサンティスさん自身、自社のモデルは最前線にはいなかった、って認めてたの。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "正直な人なのだ……。クラスの順位を、自分から言っちゃうタイプなのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "もう一つが中国勢よ。オープンウェイトの世界では中国のAIが強くて、代表がムーンショット エーアイのキミね。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "キミ! 前に、AIの教材の仕入れ先の話で出てきた会社なのだ!",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "よく覚えてたわね。しかもアマゾンは、自分のベッドロックっていうAIのお店に、キミの最新版も並べてるのよ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、自分のお店で、ライバルの商品を売ってたのだ?",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "クラウドの商売は、お客さんが欲しいAIを全部そろえるのが基本だから。でもアメリカの会社には、中国製は使いにくいって声もあるの。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "あ、そこにアメリカ製のオープンなAIを置けば、そっちを選ぶ人が出るのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。アマゾンのトップも、欧米発のオープンなモデルを欲しがる声は強い、って語ってたわ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "噂とかは無かったのだ? こういうのって、だいたい事前にバレるのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "大きな噂はなかったみたい。発表の日に、ベッドロックの説明書きにエルゴ ワンテンゼロって名前が先に載ってるのを、見つけた人がいたくらいね。",
+      "news_index": 1,
+      "reading": "おおきなうわさはなかったみたい。はっぴょうのひに、ベッドロックのせつめいがきにエルゴワンテンゼロってなまえがさきにのってるのを、みつけたひとがいたくらいね。"
+    },
+    {
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "つまり、出遅れたアマゾンが、中国勢の強い土俵に、アメリカ製の選択肢を持ち込んだってことなのだ。",
+      "news_index": 1
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ中身。総パラメータは1.1兆で、パラメータはさっきの配合表に書いてある数字の数のことよ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "1.1兆個!? ボクのお小遣い帳、一生書いても百行もいかないのだ!",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "でも、全部が毎回動くわけじゃないの。トークン一つを処理するときに動くのは、そのうち550億だけ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "え、残りは寝てるのだ? サボりなのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "サボりじゃなくて分業よ。ミクスチャー オブ エキスパーツ、略してエムオーイー、ようは専門家チームを集めた作りなの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "専門家チーム? どんなチームなのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "エルゴは一つの層ごとに、呼び出し候補の専門家が256人と、いつも働く共有の専門家が1人いて、トークン一つごとに候補から8人、共有の1人を合わせた9人が動くの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "大きな病院みたいなのだ! お腹が痛い人のところに、全部の科の先生は来ないのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。だから体は大きいわりに、動かす計算は軽くて済むのよ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "他には、何がすごいのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一度に読める量は、文章を細かく切った一切れ、トークンで数えて100万。分厚い本を何冊もまとめて読める量よ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "書く方も一回で最大12万8,000トークン。しかも、いつも考えてから答えるタイプなの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "いつも考える? それって、いいことじゃないのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "難しい問題ならね。でも簡単な質問にも考え込んで文字数を使うし、読めるのは文字だけで画像は見られない、ってアマゾン自身が注意書きしてるわ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "さて、一番気になる成績ね。エルゴは、プログラムを書いたり直したりするコーディングと、AIエージェント向けに作られたの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "エージェントって、頼んだ作業を自分で進めてくれるAIのことなのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "正解。まず、アマゾンが社内で作った、実務に近いプログラミングのテストで、エルゴは65.4点、オープンなAIの中では一番よ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "一番! 金メダルなのだ!",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "オープンの中ではね。同じテストで、アンソロピックのクロード オーパス ゴーテンゴは85.3点、オープンエーアイのジーピーティー ロク アストラは80.8点なの。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "二十点も差があるのだ……。町内の一番と、全国大会の一番は違うのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次に、外部で公開されている、長い工程のソフトウェア開発テスト。ここではエルゴが74.2%で、オーパス ゴーテンゴの71.3%、ジーピーティー ロク アストラの71.2%を上回ったわ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、今度は勝ったのだ!? 社内テストだと負けて、外のテストだと勝つのだ?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "テストごとに得意不得意が出るの。しかも同じテストで、中国のキミ ケースリー テンイチ プロは77.9%で、エルゴより上なのよ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "順位があっちこっちして、目が回るのだ……。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アマゾンが出した表だと、12のテストのうち、オープンなAIの中でエルゴが一番だったのは4つ。残りの8つは、キミが一番だったわ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、アメリカ製のオープンなAIの中だけなら?",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこではトップ、というのがアマゾンの主張ね。ただ、どれもアマゾン自身が測った数字が中心で、外の検証はこれからよ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "自分ちの体重計の数字ってことなのだ。ボク、ちゃんと覚えてるのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "成長したわね。それと、比べた相手はジーピーティー ロク アストラで、もう出てる新しいロクテンニじゃない点も覚えておいて。",
+      "news_index": 2
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ、最新版のロクテンニと比べた成績は、まだ分からないのだ。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、オープンな中ではトップ集団、中身を見せない最上位には、まだ届かない部分もあるって位置ね。",
+      "news_index": 2
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ここからが本題。これが私たちにどう関わるか、まずはお値段ね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "そこが一番気になるのだ!",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アマゾンのお店のベッドロックで使うと、100万トークンあたり入力が1ドル、出力が3ドル。円だと、入力160円、出力480円くらいね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、安いのだ? 高いのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前に話した、グーグルのジェミニ フォー ネオンは、入力3ドル、出力15ドルだったわ。比べると、入力は三分の一、出力は五分の一よ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "五分の一!? 同じお弁当が、五分の一の値段なのだ!?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "お弁当の中身は違うけどね。アマゾンの社内テストだと、プログラムの仕事一件あたり、平均14.3分、1.41ドル、二百二十円くらいで済むそうよ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも速いの。アマゾンの自前のチップ、トレイニアム スリーで動かして、一秒に400トークン以上出せるわ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "プログラマーの人には、どう効くのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "クロード コードやコーデックスみたいな、いつものプログラミングの道具からも使えるの。重くて量の多い作業を、安いエルゴに任せる使い分けができるわ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "難しい宿題はクロード先生、量の多い計算ドリルはエルゴ君、なのだ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "宿題は自分でやりなさい。でも、仕組みはまさにそれね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ配合表をもらったボクも、自分のパソコンで動かせるのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "無理ね。一番小さく縮めた版でも626ギガバイト、元の細かさのままだと2.22テラバイトもあるの。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ボクのパソコンのストレージ、丸ごと差し出しても入らないのだ!",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "動かすには、ジーピーユー、ようはAIの計算用チップを何枚も積んだサーバーが要るわ。個人じゃなく、会社や研究室向けね。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "会社だと、何がうれしいのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "自分のサーバーで動かせば、大事なデータを外に出さずに済むの。自分たちの仕事に合わせて、追加で学習させる調整もできるわ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "秘伝のタレを、自分ちの味に寄せられるのだ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただ、完全に自由ってわけでもないの。ライセンス、ようは使っていいルールには、いくつか条件があって、企業が特に気をつけたい条件があるのよ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "商用でもタダで使えるけど、AIを他の会社にAPIで貸す商売をしてて、関連会社込みの年商が2,000万ドル、だいたい32億円を超えると、アマゾンと別の契約が要るの。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっと、つまり大きい会社がエルゴを貸す商売をするときだけ、アマゾンに話を通すのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。会社の中で使うのや研究、自社製品の部品として組み込むのは、対象外よ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "レシピは配るけど、大手チェーンがそれでお店を出すなら挨拶に来て、ってことなのだ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "うまいわね。要するに、普通の会社や開発者には広く使えるけど、関連会社込みの総売上が2,000万ドルを超えるモデル貸し出し事業には別契約を求める二段構えよ。",
+      "news_index": 3
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、ボクたちの明日の生活は変わるのだ?",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "すぐには変わらないわ。ただ、アプリの裏で動くAIが安くなると、AI機能付きのサービスが増えたり安くなったりする方向には効くと思う。",
+      "news_index": 3
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "メモ帳、スタンバイ完了なのだ!",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は外の検証。今の成績はアマゾンが測った数字が中心だから、外の採点会社が測ったらどうなるかね。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "自分ちの体重計と、健康診断の答え合わせなのだ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目は安全の報告書。アマゾンは専門の会社と安全性を確かめたとしていて、詳しい報告書はこれから出すそうよ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "中身を配っちゃうと、悪い人も使えちゃうのだ?",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこがオープンウェイトの宿題ね。一度配ったら取り消せないから、報告書の中身は大事よ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "三つ目は何なのだ?",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ライバルの動き。エヌビディアも、ネモトロン フォー スーパーっていうオープンなAIを、2027年の初めに出す予定なの。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "チップの会社まで、AIを配る側に来るのだ! アメリカ製の配合表祭りなのだ!",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目は超高速版。アマゾンは一秒に最大2,200トークンを出す特別版を、限られた人向けに試してて、値段はまだ発表されてないわ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "早口言葉のチャンピオンなのだ! お値段が気になるのだ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "要するに、成績の答え合わせ、安全の報告書、ライバルの反撃、速さの値段、の四つを見ておけばいいわ。",
+      "news_index": 4
+    },
+    {
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今夜は、アマゾンが1.1兆パラメータのAI、エルゴの中身を配り始めた話だったのだ。",
+      "news_index": 5
+    },
+    {
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね、専門家チームの作りで大きいのに軽くて、値段は入力1ドル、出力3ドル。オープンな中ではトップ集団だけど最上位にはまだ届かず、成績の多くはアマゾンの自己申告よ。",
+      "news_index": 5
+    },
+    {
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "秘伝のタレの配合表と、大きな病院の分業と、大手チェーンへの挨拶。明日の雑談で言うのだ!",
+      "news_index": 5
+    },
+    {
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "チェーン店は余計だけど、まあいいわ。",
+      "news_index": 5
+    },
+    {
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "大きいニュースがあったら、また夜便で掘るのだ!",
+      "news_index": 5
+    },
+    {
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "聴いてくれてるかた、今夜もお疲れさま。気になる人は、アマゾンの発表や各社の報道をのぞいてみてね。",
+      "news_index": 5
+    },
+    {
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "おやすみなのだー!",
+      "news_index": 5
+    }
+  ],
+  "program_description": "アマゾンが、総パラメータ1.1兆のAI「エルゴ」の学習済みの重みを、ダウンロードできるオープンウェイトで公開した話をじっくり掘り下げた回。背景では、自前のノヴァで出遅れたアマゾンが、中国のキミが強いオープンの土俵にアメリカ製の選択肢を出した理由を整理。技術では、256の専門家から9人だけ呼ぶ分業の作りと、100万トークンを読む力、社内テストではクローズド最上位に約20点届かず、外のテストではオーパス ゴーテンゴを上回るという成績の読み方を解説。含意では、入力1ドル・出力3ドルの値段、一件1.41ドルの仕事、個人では動かせない626ギガバイトの重さ、年商2,000万ドルで線を引くライセンスを確認。展望では外部検証、安全性の報告書、エヌビディアの動きを挙げた。",
+  "visuals": [
+    {
+      "segment_indices": [
+        32
+      ],
+      "kind": "stat",
+      "title": "Ergoの総パラメータ",
+      "value": "1.1兆",
+      "caption": "1語ごとに動くのは550億(256の専門家から8+共通1)",
+      "source": "出典: Amazon (Hugging Face)",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v1.webp"
+    },
+    {
+      "segment_indices": [
+        42
+      ],
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "Ergoの基本スペック",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "総パラメータ",
+          "1.1兆"
+        ],
+        [
+          "1語ごとに動く量",
+          "550億"
+        ],
+        [
+          "一度に読める量",
+          "100万トークン"
+        ],
+        [
+          "一度に書ける量",
+          "12万8,000トークン"
+        ],
+        [
+          "入力",
+          "文字のみ(画像は不可)"
+        ],
+        [
+          "知識の区切り",
+          "2026年6月"
+        ]
+      ],
+      "source": "出典: Amazon (Hugging Face)",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v2.webp"
+    },
+    {
+      "segment_indices": [
+        48
+      ],
+      "hold_segments": 4,
+      "kind": "hbar",
+      "title": "社内コーディングテスト(AI SWE)",
+      "labels": [
+        "Claude Opus 5.5",
+        "GPT-6 Astra",
+        "Ergo",
+        "Kimi K3.1 Pro"
+      ],
+      "values": [
+        85.3,
+        80.8,
+        65.4,
+        58.6
+      ],
+      "unit": "点",
+      "source": "出典: Amazon発表 (Hugging Face / Interesting Engineering)",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v3.webp"
+    },
+    {
+      "segment_indices": [
+        52
+      ],
+      "hold_segments": 4,
+      "kind": "hbar",
+      "title": "不具合直しテスト(DeepSWE)",
+      "labels": [
+        "Kimi K3.1 Pro",
+        "Ergo",
+        "Claude Opus 5.5",
+        "GPT-6 Astra"
+      ],
+      "values": [
+        77.9,
+        74.2,
+        71.3,
+        71.2
+      ],
+      "unit": "%",
+      "source": "出典: Amazon発表 (Hugging Face / TechStartups)",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v4.webp"
+    },
+    {
+      "segment_indices": [
+        56
+      ],
+      "kind": "stat",
+      "title": "オープンモデル内の首位(12テスト)",
+      "value": "4 / 12",
+      "caption": "Ergoが首位。残り8つはKimi K3.1 Proが首位",
+      "source": "出典: Amazon (Hugging Face)",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v5.webp"
+    },
+    {
+      "segment_indices": [
+        65
+      ],
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "100万トークンあたりの値段",
+      "columns": [
+        "モデル",
+        "入力",
+        "出力"
+      ],
+      "rows": [
+        [
+          "Amazon Ergo",
+          "1ドル",
+          "3ドル"
+        ],
+        [
+          "Gemini 4 Neon",
+          "3ドル",
+          "15ドル"
+        ]
+      ],
+      "source": "出典: Amazon、Google発表",
+      "news_index": 3,
+      "image_rel": "/images/topics/ai_20261202_170936_v6.webp"
+    },
+    {
+      "segment_indices": [
+        69
+      ],
+      "kind": "stat",
+      "title": "仕事1件あたり(Amazon社内テスト)",
+      "value": "1.41ドル",
+      "caption": "平均14.3分で完了",
+      "source": "出典: Amazon発表",
+      "news_index": 3,
+      "image_rel": "/images/topics/ai_20261202_170936_v7.webp"
+    },
+    {
+      "segment_indices": [
+        76
+      ],
+      "kind": "bar",
+      "title": "Ergoの重みデータのサイズ",
+      "labels": [
+        "MXFP4",
+        "MXFP8",
+        "BF16"
+      ],
+      "values": [
+        626,
+        1170,
+        2220
+      ],
+      "unit": "GB",
+      "source": "出典: Amazon (Hugging Face)",
+      "news_index": 3,
+      "image_rel": "/images/topics/ai_20261202_170936_v8.webp"
+    },
+    {
+      "segment_indices": [
+        83
+      ],
+      "hold_segments": 5,
+      "kind": "table",
+      "title": "ライセンスの二段構え",
+      "columns": [
+        "使い方",
+        "条件"
+      ],
+      "rows": [
+        [
+          "社内利用・研究",
+          "無料"
+        ],
+        [
+          "自社製品に組み込む",
+          "無料"
+        ],
+        [
+          "APIで貸す(年商2,000万ドル以下)",
+          "無料"
+        ],
+        [
+          "APIで貸す(年商2,000万ドルを超える)",
+          "Amazonと別契約"
+        ]
+      ],
+      "source": "出典: Amazon Ergo Open-Weights License",
+      "news_index": 3,
+      "image_rel": "/images/topics/ai_20261202_170936_v9.webp"
+    },
+    {
+      "segment_indices": [
+        90
+      ],
+      "hold_segments": 13,
+      "kind": "table",
+      "title": "これからの注目点",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "外部の検証",
+          "第三者の採点はこれから"
+        ],
+        [
+          "安全性の報告書",
+          "近日公開予定"
+        ],
+        [
+          "NVIDIA Nemotron 4",
+          "2027年初めに公開予定"
+        ],
+        [
+          "超高速版",
+          "毎秒最大2,200トークン、試験提供"
+        ]
+      ],
+      "source": "出典: Amazon、NVIDIA発表",
+      "news_index": 4,
+      "image_rel": "/images/topics/ai_20261202_170936_v10.webp"
+    }
+  ],
+  "variant": "tech_deepdive",
+  "featured_game": {
+    "image_rel": "/images/topics/tech_20261202_170936_chars.webp",
+    "hero_rel": "/images/topics/tech_20261202_170936.webp",
+    "title": "Amazonが1.1兆パラメータAIの学習済みの重みを配る 〜Ergo、入力100万トークン1ドルで中国勢に対抗〜",
+    "companies": [
+      "Amazon",
+      "Claude",
+      "NVIDIA",
+      "Gemini",
+      "OpenAI"
+    ],
+    "thumbnail_ready": true
+  },
+  "summary_short": "アマゾンが1.1兆パラメータのAI「エルゴ」の重みを丸ごと公開！中国勢が強いオープンの土俵で、米国製は対抗馬になれるのか。成績の読み方から格安の料金、巨大すぎる重さ、ライセンスの線引きまで見極めます。"
+}

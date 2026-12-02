@@ -1,0 +1,1126 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-02T17:09:36+09:00",
+  "title": "Amazonが1.1兆パラメータAIの学習済みの重みを配る 〜Ergo、入力100万トークン1ドルで中国勢に対抗〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 702.71,
+  "script_hash": "sha256:6384c7caa9d2ab8802070a6905aa10cbb1eb31561669d56539302e7bb53f34a4",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 4.69
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 4.69,
+      "end_sec": 9.51
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだ! 今夜は一本、がっつり掘るのだ!",
+      "news_index": 0,
+      "start_sec": 9.66,
+      "end_sec": 13.69
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役はアマゾン。総パラメータ1.1兆の大きなAI、エルゴの学習済みの重みを配り始めたの。",
+      "news_index": 0,
+      "start_sec": 13.84,
+      "end_sec": 20.83
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、アマゾンって、段ボールで届くあのお店なのだ? AIまで箱詰めで配るのだ?",
+      "news_index": 0,
+      "start_sec": 20.98,
+      "end_sec": 26.94
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "段ボールには入らないわ。AIの学習済みの重みを、ネットからそのままダウンロードできるようにしたのよ。",
+      "news_index": 0,
+      "start_sec": 27.09,
+      "end_sec": 33.45
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、なんで今夜わざわざ深掘りなのだ?",
+      "news_index": 0,
+      "start_sec": 33.6,
+      "end_sec": 36.68
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "アメリカの大手クラウド企業が、この大きさのAIを丸ごと公開したのは大きな動きなの。中国のオープンなAIへの対抗馬、って見方も出てるわ。",
+      "news_index": 0,
+      "start_sec": 36.83,
+      "end_sec": 46.58
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ今夜は、箱の中身を全部開けてみるのだ!",
+      "news_index": 0,
+      "start_sec": 46.73,
+      "end_sec": 50.39
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。発表はアメリカ時間の十二月一日、アマゾンのクラウド部門が毎年開く、リインベントっていうイベントでよ。",
+      "news_index": 1,
+      "start_sec": 50.54,
+      "end_sec": 58.44
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "リインベント、前にも聞いたのだ! ラスベガスの大きい発表会なのだ。",
+      "news_index": 1,
+      "start_sec": 58.59,
+      "end_sec": 63.19
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "よく覚えてたわね。作ったのはアマゾンの中の、フロンティア モデル リサーチっていう、最先端のAIを研究するチームよ。",
+      "news_index": 1,
+      "start_sec": 63.34,
+      "end_sec": 70.87
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でもアマゾンって、自分でAIを作ってたのだ? 他の会社のAIを並べて売ってるイメージなのだ。",
+      "news_index": 1,
+      "start_sec": 71.02,
+      "end_sec": 77.75
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "両方なの。2024年の十二月からノヴァっていう自前のAIシリーズを出してて、2025年の十二月には二代目も出したわ。",
+      "news_index": 1,
+      "start_sec": 77.9,
+      "end_sec": 86.19
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ今回は、ノヴァの三代目なのだ?",
+      "news_index": 1,
+      "start_sec": 86.34,
+      "end_sec": 89.42
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そこが違うの。ノヴァは中身を配らない、アマゾンのお店の中だけで使うAI。エルゴは中身を配る、オープンウェイトっていう出し方なのよ。",
+      "news_index": 1,
+      "start_sec": 89.57,
+      "end_sec": 98.11
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "おーぷんうぇいと? 重さがオープン? 体重を公開しちゃうのだ?",
+      "news_index": 1,
+      "start_sec": 98.26,
+      "end_sec": 102.64
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "半分正解。ウェイトはAIの頭の中にあるたくさんの数字で、料理で言えば秘伝のタレの配合表ね。",
+      "news_index": 1,
+      "start_sec": 102.79,
+      "end_sec": 109.59
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "秘伝のタレの配合表を、タダで配っちゃうのだ!?",
+      "news_index": 1,
+      "start_sec": 109.74,
+      "end_sec": 113.06
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。配合表があれば、自分の台所で同じタレを作れるし、味の調整もできる、それがオープンウェイトよ。",
+      "news_index": 1,
+      "start_sec": 113.21,
+      "end_sec": 120.25
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、アマゾンほどの会社が、なんで秘伝を手放すのだ?",
+      "news_index": 1,
+      "start_sec": 120.4,
+      "end_sec": 124.44
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "一つは、自前のAIで出遅れてたこと。AI部門を率いるピーター・デサンティスさん自身、自社のモデルは最前線にはいなかった、って認めてたの。",
+      "news_index": 1,
+      "start_sec": 124.59,
+      "end_sec": 134.33
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "正直な人なのだ……。クラスの順位を、自分から言っちゃうタイプなのだ。",
+      "news_index": 1,
+      "start_sec": 134.48,
+      "end_sec": 140.55
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "もう一つが中国勢よ。オープンウェイトの世界では中国のAIが強くて、代表がムーンショット エーアイのキミね。",
+      "news_index": 1,
+      "start_sec": 140.7,
+      "end_sec": 147.76
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "キミ! 前に、AIの教材の仕入れ先の話で出てきた会社なのだ!",
+      "news_index": 1,
+      "start_sec": 147.91,
+      "end_sec": 152.79
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "よく覚えてたわね。しかもアマゾンは、自分のベッドロックっていうAIのお店に、キミの最新版も並べてるのよ。",
+      "news_index": 1,
+      "start_sec": 152.94,
+      "end_sec": 160.02
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、自分のお店で、ライバルの商品を売ってたのだ?",
+      "news_index": 1,
+      "start_sec": 160.17,
+      "end_sec": 164.02
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "クラウドの商売は、お客さんが欲しいAIを全部そろえるのが基本だから。でもアメリカの会社には、中国製は使いにくいって声もあるの。",
+      "news_index": 1,
+      "start_sec": 164.17,
+      "end_sec": 172.68
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "あ、そこにアメリカ製のオープンなAIを置けば、そっちを選ぶ人が出るのだ。",
+      "news_index": 1,
+      "start_sec": 172.83,
+      "end_sec": 178.11
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。アマゾンのトップも、欧米発のオープンなモデルを欲しがる声は強い、って語ってたわ。",
+      "news_index": 1,
+      "start_sec": 178.26,
+      "end_sec": 184.43
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "噂とかは無かったのだ? こういうのって、だいたい事前にバレるのだ。",
+      "news_index": 1,
+      "start_sec": 184.58,
+      "end_sec": 189.7
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "大きな噂はなかったみたい。発表の日に、ベッドロックの説明書きにエルゴ ワンテンゼロって名前が先に載ってるのを、見つけた人がいたくらいね。",
+      "news_index": 1,
+      "start_sec": 189.85,
+      "end_sec": 198.82
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "つまり、出遅れたアマゾンが、中国勢の強い土俵に、アメリカ製の選択肢を持ち込んだってことなのだ。",
+      "news_index": 1,
+      "start_sec": 198.97,
+      "end_sec": 205.66
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ中身。総パラメータは1.1兆で、パラメータはさっきの配合表に書いてある数字の数のことよ。",
+      "news_index": 2,
+      "start_sec": 205.81,
+      "end_sec": 212.24
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "1.1兆個!? ボクのお小遣い帳、一生書いても百行もいかないのだ!",
+      "news_index": 2,
+      "start_sec": 212.39,
+      "end_sec": 217.51
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "でも、全部が毎回動くわけじゃないの。トークン一つを処理するときに動くのは、そのうち550億だけ。",
+      "news_index": 2,
+      "start_sec": 217.66,
+      "end_sec": 224.35
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "え、残りは寝てるのだ? サボりなのだ?",
+      "news_index": 2,
+      "start_sec": 224.5,
+      "end_sec": 227.71
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "サボりじゃなくて分業よ。ミクスチャー オブ エキスパーツ、略してエムオーイー、ようは専門家チームを集めた作りなの。",
+      "news_index": 2,
+      "start_sec": 227.86,
+      "end_sec": 234.81
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "専門家チーム? どんなチームなのだ?",
+      "news_index": 2,
+      "start_sec": 234.96,
+      "end_sec": 237.69
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "エルゴは一つの層ごとに、呼び出し候補の専門家が256人と、いつも働く共有の専門家が1人いて、トークン一つごとに候補から8人、共有の1人を合わせた9人が動くの。",
+      "news_index": 2,
+      "start_sec": 237.84,
+      "end_sec": 249.81
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "大きな病院みたいなのだ! お腹が痛い人のところに、全部の科の先生は来ないのだ。",
+      "news_index": 2,
+      "start_sec": 249.96,
+      "end_sec": 255.86
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。だから体は大きいわりに、動かす計算は軽くて済むのよ。",
+      "news_index": 2,
+      "start_sec": 256.01,
+      "end_sec": 260.89
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "他には、何がすごいのだ?",
+      "news_index": 2,
+      "start_sec": 261.04,
+      "end_sec": 263.21
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一度に読める量は、文章を細かく切った一切れ、トークンで数えて100万。分厚い本を何冊もまとめて読める量よ。",
+      "news_index": 2,
+      "start_sec": 263.36,
+      "end_sec": 270.84
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "書く方も一回で最大12万8,000トークン。しかも、いつも考えてから答えるタイプなの。",
+      "news_index": 2,
+      "start_sec": 270.92,
+      "end_sec": 277.02
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "いつも考える? それって、いいことじゃないのだ?",
+      "news_index": 2,
+      "start_sec": 277.17,
+      "end_sec": 280.78
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "難しい問題ならね。でも簡単な質問にも考え込んで文字数を使うし、読めるのは文字だけで画像は見られない、ってアマゾン自身が注意書きしてるわ。",
+      "news_index": 2,
+      "start_sec": 280.93,
+      "end_sec": 290.48
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "さて、一番気になる成績ね。エルゴは、プログラムを書いたり直したりするコーディングと、AIエージェント向けに作られたの。",
+      "news_index": 2,
+      "start_sec": 290.56,
+      "end_sec": 298.25
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "エージェントって、頼んだ作業を自分で進めてくれるAIのことなのだ。",
+      "news_index": 2,
+      "start_sec": 298.4,
+      "end_sec": 302.94
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "正解。まず、アマゾンが社内で作った、実務に近いプログラミングのテストで、エルゴは65.4点、オープンなAIの中では一番よ。",
+      "news_index": 2,
+      "start_sec": 303.09,
+      "end_sec": 312.16
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "一番! 金メダルなのだ!",
+      "news_index": 2,
+      "start_sec": 312.31,
+      "end_sec": 314.46
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "オープンの中ではね。同じテストで、アンソロピックのクロード オーパス ゴーテンゴは85.3点、オープンエーアイのジーピーティー ロク アストラは80.8点なの。",
+      "news_index": 2,
+      "start_sec": 314.61,
+      "end_sec": 324.19
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "二十点も差があるのだ……。町内の一番と、全国大会の一番は違うのだ。",
+      "news_index": 2,
+      "start_sec": 324.34,
+      "end_sec": 330.18
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次に、外部で公開されている、長い工程のソフトウェア開発テスト。ここではエルゴが74.2%で、オーパス ゴーテンゴの71.3%、ジーピーティー ロク アストラの71.2%を上回ったわ。",
+      "news_index": 2,
+      "start_sec": 330.33,
+      "end_sec": 344.32
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、今度は勝ったのだ!? 社内テストだと負けて、外のテストだと勝つのだ?",
+      "news_index": 2,
+      "start_sec": 344.47,
+      "end_sec": 349.58
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "テストごとに得意不得意が出るの。しかも同じテストで、中国のキミ ケースリー テンイチ プロは77.9%で、エルゴより上なのよ。",
+      "news_index": 2,
+      "start_sec": 349.73,
+      "end_sec": 358.83
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "順位があっちこっちして、目が回るのだ……。",
+      "news_index": 2,
+      "start_sec": 358.98,
+      "end_sec": 362.28
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アマゾンが出した表だと、12のテストのうち、オープンなAIの中でエルゴが一番だったのは4つ。残りの8つは、キミが一番だったわ。",
+      "news_index": 2,
+      "start_sec": 362.43,
+      "end_sec": 370.9
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、アメリカ製のオープンなAIの中だけなら?",
+      "news_index": 2,
+      "start_sec": 371.05,
+      "end_sec": 374.71
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこではトップ、というのがアマゾンの主張ね。ただ、どれもアマゾン自身が測った数字が中心で、外の検証はこれからよ。",
+      "news_index": 2,
+      "start_sec": 374.86,
+      "end_sec": 382.58
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "自分ちの体重計の数字ってことなのだ。ボク、ちゃんと覚えてるのだ。",
+      "news_index": 2,
+      "start_sec": 382.73,
+      "end_sec": 387.15
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "成長したわね。それと、比べた相手はジーピーティー ロク アストラで、もう出てる新しいロクテンニじゃない点も覚えておいて。",
+      "news_index": 2,
+      "start_sec": 387.3,
+      "end_sec": 394.63
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ、最新版のロクテンニと比べた成績は、まだ分からないのだ。",
+      "news_index": 2,
+      "start_sec": 394.78,
+      "end_sec": 400.09
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、オープンな中ではトップ集団、中身を見せない最上位には、まだ届かない部分もあるって位置ね。",
+      "news_index": 2,
+      "start_sec": 400.24,
+      "end_sec": 406.73
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ここからが本題。これが私たちにどう関わるか、まずはお値段ね。",
+      "news_index": 3,
+      "start_sec": 406.81,
+      "end_sec": 411.27
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "そこが一番気になるのだ!",
+      "news_index": 3,
+      "start_sec": 411.42,
+      "end_sec": 413.27
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アマゾンのお店のベッドロックで使うと、100万トークンあたり入力が1ドル、出力が3ドル。円だと、入力160円、出力480円くらいね。",
+      "news_index": 3,
+      "start_sec": 413.42,
+      "end_sec": 423.75
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、安いのだ? 高いのだ?",
+      "news_index": 3,
+      "start_sec": 423.9,
+      "end_sec": 426.74
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前に話した、グーグルのジェミニ フォー ネオンは、入力3ドル、出力15ドルだったわ。比べると、入力は三分の一、出力は五分の一よ。",
+      "news_index": 3,
+      "start_sec": 426.89,
+      "end_sec": 436.14
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "五分の一!? 同じお弁当が、五分の一の値段なのだ!?",
+      "news_index": 3,
+      "start_sec": 436.29,
+      "end_sec": 440.43
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "お弁当の中身は違うけどね。アマゾンの社内テストだと、プログラムの仕事一件あたり、平均14.3分、1.41ドル、二百二十円くらいで済むそうよ。",
+      "news_index": 3,
+      "start_sec": 440.58,
+      "end_sec": 451.01
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも速いの。アマゾンの自前のチップ、トレイニアム スリーで動かして、一秒に400トークン以上出せるわ。",
+      "news_index": 3,
+      "start_sec": 451.09,
+      "end_sec": 457.75
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "プログラマーの人には、どう効くのだ?",
+      "news_index": 3,
+      "start_sec": 457.9,
+      "end_sec": 460.6
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "クロード コードやコーデックスみたいな、いつものプログラミングの道具からも使えるの。重くて量の多い作業を、安いエルゴに任せる使い分けができるわ。",
+      "news_index": 3,
+      "start_sec": 460.75,
+      "end_sec": 469.65
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "難しい宿題はクロード先生、量の多い計算ドリルはエルゴ君、なのだ。",
+      "news_index": 3,
+      "start_sec": 469.8,
+      "end_sec": 475.75
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "宿題は自分でやりなさい。でも、仕組みはまさにそれね。",
+      "news_index": 3,
+      "start_sec": 475.9,
+      "end_sec": 479.48
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ配合表をもらったボクも、自分のパソコンで動かせるのだ?",
+      "news_index": 3,
+      "start_sec": 479.63,
+      "end_sec": 484.13
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "無理ね。一番小さく縮めた版でも626ギガバイト、元の細かさのままだと2.22テラバイトもあるの。",
+      "news_index": 3,
+      "start_sec": 484.28,
+      "end_sec": 491.53
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ボクのパソコンのストレージ、丸ごと差し出しても入らないのだ!",
+      "news_index": 3,
+      "start_sec": 491.68,
+      "end_sec": 495.72
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "動かすには、ジーピーユー、ようはAIの計算用チップを何枚も積んだサーバーが要るわ。個人じゃなく、会社や研究室向けね。",
+      "news_index": 3,
+      "start_sec": 495.87,
+      "end_sec": 504.03
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "会社だと、何がうれしいのだ?",
+      "news_index": 3,
+      "start_sec": 504.18,
+      "end_sec": 506.64
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "自分のサーバーで動かせば、大事なデータを外に出さずに済むの。自分たちの仕事に合わせて、追加で学習させる調整もできるわ。",
+      "news_index": 3,
+      "start_sec": 506.79,
+      "end_sec": 514.84
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "秘伝のタレを、自分ちの味に寄せられるのだ。",
+      "news_index": 3,
+      "start_sec": 514.99,
+      "end_sec": 518.07
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただ、完全に自由ってわけでもないの。ライセンス、ようは使っていいルールには、いくつか条件があって、企業が特に気をつけたい条件があるのよ。",
+      "news_index": 3,
+      "start_sec": 518.22,
+      "end_sec": 527.63
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "商用でもタダで使えるけど、AIを他の会社にAPIで貸す商売をしてて、関連会社込みの年商が2,000万ドル、だいたい32億円を超えると、アマゾンと別の契約が要るの。",
+      "news_index": 3,
+      "start_sec": 527.71,
+      "end_sec": 539.52
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっと、つまり大きい会社がエルゴを貸す商売をするときだけ、アマゾンに話を通すのだ?",
+      "news_index": 3,
+      "start_sec": 539.67,
+      "end_sec": 545.83
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。会社の中で使うのや研究、自社製品の部品として組み込むのは、対象外よ。",
+      "news_index": 3,
+      "start_sec": 545.98,
+      "end_sec": 551.78
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "レシピは配るけど、大手チェーンがそれでお店を出すなら挨拶に来て、ってことなのだ。",
+      "news_index": 3,
+      "start_sec": 551.93,
+      "end_sec": 557.95
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "うまいわね。要するに、普通の会社や開発者には広く使えるけど、関連会社込みの総売上が2,000万ドルを超えるモデル貸し出し事業には別契約を求める二段構えよ。",
+      "news_index": 3,
+      "start_sec": 558.1,
+      "end_sec": 569.28
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、ボクたちの明日の生活は変わるのだ?",
+      "news_index": 3,
+      "start_sec": 569.43,
+      "end_sec": 572.77
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "すぐには変わらないわ。ただ、アプリの裏で動くAIが安くなると、AI機能付きのサービスが増えたり安くなったりする方向には効くと思う。",
+      "news_index": 3,
+      "start_sec": 572.92,
+      "end_sec": 581.65
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 581.73,
+      "end_sec": 585.3
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "メモ帳、スタンバイ完了なのだ!",
+      "news_index": 4,
+      "start_sec": 585.45,
+      "end_sec": 587.77
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は外の検証。今の成績はアマゾンが測った数字が中心だから、外の採点会社が測ったらどうなるかね。",
+      "news_index": 4,
+      "start_sec": 587.92,
+      "end_sec": 595.24
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "自分ちの体重計と、健康診断の答え合わせなのだ。",
+      "news_index": 4,
+      "start_sec": 595.39,
+      "end_sec": 599.26
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目は安全の報告書。アマゾンは専門の会社と安全性を確かめたとしていて、詳しい報告書はこれから出すそうよ。",
+      "news_index": 4,
+      "start_sec": 599.41,
+      "end_sec": 607.09
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "中身を配っちゃうと、悪い人も使えちゃうのだ?",
+      "news_index": 4,
+      "start_sec": 607.24,
+      "end_sec": 610.74
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこがオープンウェイトの宿題ね。一度配ったら取り消せないから、報告書の中身は大事よ。",
+      "news_index": 4,
+      "start_sec": 610.89,
+      "end_sec": 616.88
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "三つ目は何なのだ?",
+      "news_index": 4,
+      "start_sec": 617.03,
+      "end_sec": 618.6
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ライバルの動き。エヌビディアも、ネモトロン フォー スーパーっていうオープンなAIを、2027年の初めに出す予定なの。",
+      "news_index": 4,
+      "start_sec": 618.75,
+      "end_sec": 626.04
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "チップの会社まで、AIを配る側に来るのだ! アメリカ製の配合表祭りなのだ!",
+      "news_index": 4,
+      "start_sec": 626.19,
+      "end_sec": 631.82
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目は超高速版。アマゾンは一秒に最大2,200トークンを出す特別版を、限られた人向けに試してて、値段はまだ発表されてないわ。",
+      "news_index": 4,
+      "start_sec": 631.97,
+      "end_sec": 641.27
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "早口言葉のチャンピオンなのだ! お値段が気になるのだ。",
+      "news_index": 4,
+      "start_sec": 641.42,
+      "end_sec": 645.42
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "要するに、成績の答え合わせ、安全の報告書、ライバルの反撃、速さの値段、の四つを見ておけばいいわ。",
+      "news_index": 4,
+      "start_sec": 645.57,
+      "end_sec": 652.95
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今夜は、アマゾンが1.1兆パラメータのAI、エルゴの中身を配り始めた話だったのだ。",
+      "news_index": 5,
+      "start_sec": 653.1,
+      "end_sec": 659.48
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね、専門家チームの作りで大きいのに軽くて、値段は入力1ドル、出力3ドル。オープンな中ではトップ集団だけど最上位にはまだ届かず、成績の多くはアマゾンの自己申告よ。",
+      "news_index": 5,
+      "start_sec": 659.63,
+      "end_sec": 671.94
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "秘伝のタレの配合表と、大きな病院の分業と、大手チェーンへの挨拶。明日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 672.09,
+      "end_sec": 679.77
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "チェーン店は余計だけど、まあいいわ。",
+      "news_index": 5,
+      "start_sec": 679.92,
+      "end_sec": 682.34
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "大きいニュースがあったら、また夜便で掘るのだ!",
+      "news_index": 5,
+      "start_sec": 682.49,
+      "end_sec": 685.59
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "聴いてくれてるかた、今夜もお疲れさま。気になる人は、アマゾンの発表や各社の報道をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 685.74,
+      "end_sec": 692.33
+    },
+    {
+      "index": 109,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "おやすみなのだー!",
+      "news_index": 5,
+      "start_sec": 692.48,
+      "end_sec": 693.71
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 694.41,
+      "end_sec": 702.71
+    }
+  ],
+  "wall_time_sec": 19.56,
+  "audio_url": "/audio/ai/20261202_170936.mp3?v=1796200244"
+}
