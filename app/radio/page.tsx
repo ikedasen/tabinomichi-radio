@@ -23,33 +23,60 @@ import { VALID_TONES, NO_BLINK, type Tone } from './generated/valid-tones'
 type SpriteEntry = { img: HTMLImageElement; ready: boolean; waiters: Array<() => void> }
 const spriteCache = new Map<string, SpriteEntry>()
 
-// 2026-12-01: 字幕を短いかたまりに区切る (YouTube の解説動画のテロップ風)。
-// 句読点で切って、1 行 (lineChars 文字) に収まるまで前後をつなぐ。1 つの句が 2 行を
-// 超えるときは 2 行分で機械的に切る。表示は合成音声の進み具合を文字数で按分して切り替える。
+// 2026-12-02: 字幕は基本 2 段 (YouTube のテロップ風)。句読点で切った句を 1 画面 = 2 行分まで詰め、
+// 入りきらない分は次の画面に送る (次の画面は 1 行だけのことも 2 行のこともある)。
+// 2 行への折り返しは句読点の切れ目を優先し、無ければ 1 行の文字数で機械的に切る。
+// 英数字は和文の約 6 割の幅なので 0.62 文字として数える。表示は合成音声の進み具合を文字数で按分して切り替える。
+function capLen(t: string): number {
+  let n = 0
+  for (const ch of t) n += /[ -~]/.test(ch) ? 0.62 : 1
+  return n
+}
+function cutAt(t: string, maxLen: number): number {
+  // maxLen (幅) に収まる最大の文字位置
+  let n = 0
+  let i = 0
+  for (const ch of t) {
+    n += /[ -~]/.test(ch) ? 0.62 : 1
+    if (n > maxLen) break
+    i += ch.length
+  }
+  // 英単語の途中で切らない
+  const m = t.slice(0, i).match(/[A-Za-z0-9.]+$/)
+  if (m && i < t.length && /[A-Za-z0-9.]/.test(t[i]) && m.index && m.index > 0) return m.index
+  return Math.max(1, i)
+}
 function splitCaption(text: string, lineChars: number): string[] {
   const pieces = text.match(/[^、。！？!?…]+[、。！？!?…」』）)]*|[、。！？!?…]+/g) || [text]
-  const out: string[] = []
+  // 1) 句を 1 行 (lineChars) 単位の行に詰める。長い句は行幅で切る
+  const lines: string[] = []
   let cur = ''
   for (const raw of pieces) {
     let piece = raw
-    while (piece.length > lineChars * 2) {
-      if (cur) { out.push(cur); cur = '' }
-      out.push(piece.slice(0, lineChars * 2))
-      piece = piece.slice(lineChars * 2)
+    if (cur && capLen(cur + piece) <= lineChars) { cur += piece; continue }
+    if (cur) { lines.push(cur); cur = '' }
+    while (capLen(piece) > lineChars) {
+      const k = cutAt(piece, lineChars)
+      lines.push(piece.slice(0, k))
+      piece = piece.slice(k)
     }
-    if (!cur) { cur = piece; continue }
-    if ((cur + piece).length <= lineChars) cur += piece
-    else { out.push(cur); cur = piece }
+    cur = piece
   }
-  if (cur) out.push(cur)
+  if (cur) lines.push(cur)
+  // 2) 2 行ずつ 1 画面にする
+  const out: string[] = []
+  for (let i = 0; i < lines.length; i += 2) {
+    out.push(lines.slice(i, i + 2).join('\n'))
+  }
   return out.length ? out : [text]
 }
+
 function captionAt(text: string, lineChars: number, frac: number): string {
   const chunks = splitCaption(text, lineChars)
-  const total = chunks.reduce((n, c) => n + c.length, 0) || 1
+  const total = chunks.reduce((n, c) => n + c.replace(/\n/g, '').length, 0) || 1
   let acc = 0
   for (const c of chunks) {
-    acc += c.length
+    acc += c.replace(/\n/g, '').length
     if (frac < acc / total) return c
   }
   return chunks[chunks.length - 1]
@@ -1538,13 +1565,13 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                     tallJacket
                       ? 'text-center text-[23px] leading-snug font-bold px-2 max-w-[98%]'
                       : 'text-center text-[2.9vw] xl:text-[40px] leading-snug font-bold px-2 max-w-[98%]',
-                    '[font-family:var(--font-caption),sans-serif] font-black tracking-wide [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]',
+                    '[font-family:var(--font-caption),sans-serif] font-black tracking-normal whitespace-pre-line [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
                     visualSegment.speaker === 'zunda' ? 'text-emerald-200' : visualSegment.speaker === 'ankomon' ? 'text-rose-200' : 'text-zinc-50',
                   ].join(' ')}>
                     {captionAt(
                       visualSegment.text,
-                      tallJacket ? 12 : 20,
+                      tallJacket ? 12 : 22,
                       Math.min(1, Math.max(0, (currentTime - visualSegment.start_sec) / Math.max(0.1, visualSegment.end_sec - visualSegment.start_sec))),
                     )}
                   </p>
