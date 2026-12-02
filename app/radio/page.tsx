@@ -1150,6 +1150,29 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
     setFsMode('pseudo')
   }
   const isFs = fsMode !== 'none'
+  // 2026-12-02: 上スワイプで全画面、下スワイプで解除 (スマホの YouTube アプリ風)。
+  // スワイプした指を離したときの click (= 再生/一時停止) は 1 回だけ無視する。
+  const swipeRef = useRef<{ x: number; y: number; t: number } | null>(null)
+  const swipedRef = useRef(false)
+  const onFsTouchStart = (e: React.TouchEvent) => {
+    if (e.touches.length !== 1) { swipeRef.current = null; return }
+    const t = e.touches[0]
+    swipeRef.current = { x: t.clientX, y: t.clientY, t: Date.now() }
+  }
+  const onFsTouchEnd = (e: React.TouchEvent) => {
+    const st = swipeRef.current
+    swipeRef.current = null
+    if (!st || e.changedTouches.length !== 1) return
+    const t = e.changedTouches[0]
+    const dx = t.clientX - st.x
+    const dy = t.clientY - st.y
+    if (Date.now() - st.t > 700 || Math.abs(dy) < 60 || Math.abs(dy) < Math.abs(dx) * 1.5) return
+    if ((dy < 0 && !isFs) || (dy > 0 && isFs)) {
+      swipedRef.current = true
+      setTimeout(() => { swipedRef.current = false }, 500)
+      toggleFullscreen()
+    }
+  }
   const jacketRatio = tallJacket ? 2 / 3 : wideJacket ? 16 / 9 : 1
 
   const handleSeek = (sec: number) => {
@@ -1266,6 +1289,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             <div
               ref={fsWrapRef}
               className={isFs ? 'fixed inset-0 z-[100] bg-black flex items-center justify-center' : ''}
+              onTouchStart={onFsTouchStart}
+              onTouchEnd={onFsTouchEnd}
+              onClickCapture={(e) => { if (swipedRef.current) { swipedRef.current = false; e.stopPropagation(); e.preventDefault() } }}
             >
             {/* ジャケット (画像 + タイトル + ▶/字幕 全部オーバーレイ) */}
             <div
@@ -1512,6 +1538,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                     tallJacket
                       ? 'text-center text-[23px] leading-snug font-bold px-2 max-w-[98%]'
                       : 'text-center text-[2.9vw] xl:text-[40px] leading-snug font-bold px-2 max-w-[98%]',
+                    '[font-family:var(--font-caption),sans-serif] font-black tracking-wide [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
                     visualSegment.speaker === 'zunda' ? 'text-emerald-200' : visualSegment.speaker === 'ankomon' ? 'text-rose-200' : 'text-zinc-50',
                   ].join(' ')}>
@@ -1530,6 +1557,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                       : activeVisual
                       ? 'text-center text-sm md:text-base leading-snug font-medium'
                       : 'text-center text-base md:text-lg leading-relaxed font-medium',
+                    tallJacket || wideJacket ? '[font-family:var(--font-caption),sans-serif] font-black tracking-wide [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]' : '',
                     tallJacket || wideJacket
                       ? 'px-2 py-1 max-w-[98%]'
                       : activeVisual ? 'px-3 py-2 max-w-[96%] line-clamp-3' : 'px-4 py-4 max-w-[92%] max-h-[88%] overflow-hidden',

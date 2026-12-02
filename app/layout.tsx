@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter } from 'next/font/google'
+import { Inter, Noto_Sans_JP } from 'next/font/google'
 import './globals.css'
 import ServiceWorkerRegister from './sw-register'
 
 const inter = Inter({ subsets: ['latin'] })
+// 2026-12-02: 字幕 (テロップ) 用の極太フォント。Inter は和文を持たず OS の細いゴシックに落ちていた
+const captionFont = Noto_Sans_JP({ weight: ['900'], subsets: ['latin'], display: 'swap', preload: false, variable: '--font-caption' })
 
 const SITE_URL = 'https://news.tabinomichi.jp'
 
@@ -63,7 +65,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ja" className="dark">
-      <body className={inter.className}>
+      <body className={`${inter.className} ${captionFont.variable}`}>
         {children}
         <ServiceWorkerRegister />
       </body>
