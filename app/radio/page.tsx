@@ -32,38 +32,89 @@ function capLen(t: string): number {
   for (const ch of t) n += /[ -~]/.test(ch) ? 0.62 : 1
   return n
 }
-function cutAt(t: string, maxLen: number): number {
-  // maxLen (幅) に収まる最大の文字位置
-  let n = 0
-  let i = 0
-  for (const ch of t) {
-    n += /[ -~]/.test(ch) ? 0.62 : 1
-    if (n > maxLen) break
-    i += ch.length
-  }
-  // 英単語の途中で切らない
-  const m = t.slice(0, i).match(/[A-Za-z0-9.]+$/)
-  if (m && i < t.length && /[A-Za-z0-9.]/.test(t[i]) && m.index && m.index > 0) return m.index
-  return Math.max(1, i)
-}
-function splitCaption(text: string, lineChars: number): string[] {
-  const pieces = text.match(/[^、。！？!?…]+[、。！？!?…」』）)]*|[、。！？!?…]+/g) || [text]
-  // 1) 句を 1 行 (lineChars) 単位の行に詰める。長い句は行幅で切る
-  const lines: string[] = []
-  let cur = ''
+// 2026-12-02 (改): 改行は「区切りのいい文節」でだけ行う。文節は radio_caption_pass.py (LLM) が
+// 台本ごとに作った caption_phrases を使い、無い回は句読点で切った句で代用する。
+// 文節を何行に分けるかは「行数が最少」かつ「行の長さがなるべく揃う」ように DP で決める
+// (1 行目だけ長くて 2 行目が「す。」だけ、のような改行を作らない)。
+function splitCaption(text: string, lineChars: number, phrases?: string[] | null): string[] {
+  let pieces: string[] =
+    phrases && phrases.length && phrases.join('') === text
+      ? phrases
+      : (text.match(/[^、。！？!?…]+[、。！？!?…」』）)]*|[、。！？!?…]+/g) || [text])
+  // 1 行に入らない文節だけは切る (保険)。少しのはみ出し (8% まで) は切らずに許す。
+  // 切るときは等分に近い位置で、句読点・小さい仮名・長音の前や英単語の途中では切らない
+  // (「〜けどね / 。」のような 1 文字だけの行を作らない)。
+  const units: string[] = []
+  const noBreakBefore = /[、。！？!?…」』）)ーっゃゅょぁぃぅぇぉッャュョァィゥェォ]/
   for (const raw of pieces) {
-    let piece = raw
-    if (cur && capLen(cur + piece) <= lineChars) { cur += piece; continue }
-    if (cur) { lines.push(cur); cur = '' }
-    while (capLen(piece) > lineChars) {
-      const k = cutAt(piece, lineChars)
-      lines.push(piece.slice(0, k))
-      piece = piece.slice(k)
+    const pw = capLen(raw)
+    if (pw <= lineChars * 1.08) { units.push(raw); continue }
+    const parts = Math.ceil(pw / lineChars)
+    const chars = Array.from(raw)
+    let start = 0
+    for (let k = 1; k < parts; k++) {
+      const ideal = (pw * k) / parts
+      let best = -1, bestD = Infinity, acc = 0
+      for (let i = 0; i < chars.length; i++) {
+        acc += capLen(chars[i])
+        const pos = i + 1
+        if (pos <= start + 1 || pos >= chars.length - 1) continue
+        const nx = chars[pos]
+        const pv = chars[i]
+        if (noBreakBefore.test(nx)) continue
+        if (/[A-Za-z0-9.%]/.test(pv) && /[A-Za-z0-9.%]/.test(nx)) continue
+        // 切れ目の良さ: 助詞・句読点の後 (ひらがな→漢字/カタカナ/英字) は良い、熟語や英語の製品名の途中は悪い
+        const hira = (c: string) => /[ぁ-ゖ]/.test(c)
+        let d = Math.abs(acc - ideal)
+        if (/[、。！？!?]/.test(pv) || (hira(pv) && !hira(nx))) d -= 1.5
+        else if (/[A-Za-z0-9 ]/.test(pv) && /[A-Za-z0-9 ]/.test(nx)) d += 4
+        else d += 3
+        if (d < bestD) { bestD = d; best = pos }
+      }
+      if (best < 0) break
+      units.push(chars.slice(start, best).join(''))
+      start = best
     }
-    cur = piece
+    units.push(chars.slice(start).join(''))
   }
-  if (cur) lines.push(cur)
-  // 2) 2 行ずつ 1 画面にする
+  pieces = units
+  const n = pieces.length
+  const w = pieces.map(capLen)
+  const lineW = (a: number, b: number) => { let s = 0; for (let k = a; k < b; k++) s += w[k]; return s }
+  // 最少行数 (貪欲) を求め、その行数で一番揃う分け方を DP で探す
+  let minLines = 0
+  const cap = lineChars * 1.08
+  { let cur = 0; for (let k = 0; k < n; k++) { if (cur > 0 && cur + w[k] > cap) { minLines++; cur = 0 } cur += w[k] } if (cur > 0) minLines++ }
+  const L = Math.max(1, minLines)
+  const INF = 1e18
+  const target = lineW(0, n) / L
+  const cost = (a: number, b: number) => {
+    const lw = lineW(a, b)
+    if (lw > cap) return INF
+    let c = (lw - target) * (lw - target)
+    if (lw < Math.min(4, target * 0.5)) c += 1e6 // 「す。」だけの行を作らない
+    return c
+  }
+  const dp: number[][] = Array.from({ length: L + 1 }, () => Array(n + 1).fill(INF))
+  const from: number[][] = Array.from({ length: L + 1 }, () => Array(n + 1).fill(-1))
+  dp[0][0] = 0
+  for (let l = 1; l <= L; l++) {
+    for (let j = 1; j <= n; j++) {
+      for (let i = l - 1; i < j; i++) {
+        if (dp[l - 1][i] >= INF) continue
+        const c = dp[l - 1][i] + cost(i, j)
+        if (c < dp[l][j]) { dp[l][j] = c; from[l][j] = i }
+      }
+    }
+  }
+  const lines: string[] = []
+  if (dp[L][n] >= INF) {
+    lines.push(...pieces)
+  } else {
+    let j = n
+    for (let l = L; l >= 1; l--) { const i = from[l][j]; lines.unshift(pieces.slice(i, j).join('')); j = i }
+  }
+  // 2 行ずつ 1 画面にする (行数が奇数なら最後の画面は 1 行)
   const out: string[] = []
   for (let i = 0; i < lines.length; i += 2) {
     out.push(lines.slice(i, i + 2).join('\n'))
@@ -71,8 +122,8 @@ function splitCaption(text: string, lineChars: number): string[] {
   return out.length ? out : [text]
 }
 
-function captionAt(text: string, lineChars: number, frac: number): string {
-  const chunks = splitCaption(text, lineChars)
+function captionAt(text: string, lineChars: number, frac: number, phrases?: string[] | null): string {
+  const chunks = splitCaption(text, lineChars, phrases)
   const total = chunks.reduce((n, c) => n + c.replace(/\n/g, '').length, 0) || 1
   let acc = 0
   for (const c of chunks) {
@@ -1563,7 +1614,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   // 表のある回: 短く区切った 1〜2 行の大きいテロップ。無音のすき間も直前の行を残す
                   <p className={[
                     tallJacket
-                      ? 'text-center text-[23px] leading-snug font-bold px-2 max-w-[98%]'
+                      ? 'text-center text-[20px] leading-snug font-bold px-1 max-w-[100%]'
                       : 'text-center text-[2.9vw] xl:text-[40px] leading-snug font-bold px-2 max-w-[98%]',
                     '[font-family:var(--font-caption),sans-serif] font-black tracking-normal whitespace-pre-line [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
@@ -1571,8 +1622,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   ].join(' ')}>
                     {captionAt(
                       visualSegment.text,
-                      tallJacket ? 12 : 22,
+                      tallJacket ? 13 : 18,
                       Math.min(1, Math.max(0, (currentTime - visualSegment.start_sec) / Math.max(0.1, visualSegment.end_sec - visualSegment.start_sec))),
+                      (visualSegment as any).caption_phrases,
                     )}
                   </p>
                 ) : currentSegment && currentSegment.type === 'speech' ? (
