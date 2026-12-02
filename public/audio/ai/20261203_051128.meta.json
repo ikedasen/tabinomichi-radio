@@ -1,0 +1,1385 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-03T05:11:28+09:00",
+  "title": "手首と練習場の朝 〜時計で話すクロードと、12戦全勝のAI〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 512.61,
+  "script_hash": "sha256:dc9eac22426a87e3352025d79c0fe3b9f60ae697588f0015ca732e6ba875b873",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 8.19
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "おはようございます、旅の道ラジオ朝便、テックの話題をサクッとまとめる回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 8.19,
+      "end_sec": 14.57,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックの話題を",
+        "サクッとまとめる回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだ! 今朝もテックの話、眠い頭でついていくのだー!",
+      "news_index": 0,
+      "start_sec": 14.72,
+      "end_sec": 19.75,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだ! ",
+        "今朝もテックの話、",
+        "眠い頭で",
+        "ついていくのだー!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今朝は五本。手首でしゃべるAI、アマゾンの事務用アプリ、演習を全部解いちゃったAI、学校のAIをめぐる裁判、それとエヌビディアの新しいAIね。",
+      "news_index": 0,
+      "start_sec": 19.9,
+      "end_sec": 30.21,
+      "caption_phrases": [
+        "今朝は五本。",
+        "手首でしゃべるAI、",
+        "アマゾンの事務用アプリ、",
+        "演習を",
+        "全部解いちゃったAI、",
+        "学校のAIをめぐる裁判、",
+        "それとエヌビディアの",
+        "新しいAIね。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "五本も!? 駅に着く前に、頭がパンクしちゃうのだ!",
+      "news_index": 0,
+      "start_sec": 30.36,
+      "end_sec": 34.03,
+      "caption_phrases": [
+        "五本も!? ",
+        "駅に着く前に、",
+        "頭がパンクしちゃうのだ!"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "大丈夫、一本ずつ軽くいくわ。まずは明るい話からね。",
+      "news_index": 0,
+      "start_sec": 34.18,
+      "end_sec": 38.26,
+      "caption_phrases": [
+        "大丈夫、",
+        "一本ずつ軽くいくわ。",
+        "まずは明るい話からね。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。アンソロピックが十二月一日に、アップルウォッチ用のクロードのアプリを出したの。",
+      "news_index": 1,
+      "start_sec": 38.34,
+      "end_sec": 43.98,
+      "display": "一本目。Anthropicが12月1日に、Apple Watch用のClaudeのアプリを出したの。",
+      "caption_phrases": [
+        "一本目。",
+        "Anthropicが",
+        "12月1日に、",
+        "Apple Watch用の",
+        "Claudeのアプリを",
+        "出したの。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "アップルウォッチって、腕につける小さいスマホみたいなやつだっけ?",
+      "news_index": 1,
+      "start_sec": 44.13,
+      "end_sec": 48.65,
+      "display": "Apple Watchって、腕につける小さいスマホみたいなやつだっけ?",
+      "caption_phrases": [
+        "Apple Watchって、",
+        "腕につける",
+        "小さいスマホみたいな",
+        "やつだっけ?"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、腕時計型の端末ね。今回のアプリは声が主役で、開くとすぐ話しかけられるのよ。",
+      "news_index": 1,
+      "start_sec": 48.8,
+      "end_sec": 54.85,
+      "caption_phrases": [
+        "そう、腕時計型の端末ね。",
+        "今回のアプリは",
+        "声が主役で、",
+        "開くとすぐ",
+        "話しかけられるのよ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、手首に向かってしゃべるやつ! スパイ映画の通信機なのだ!",
+      "news_index": 1,
+      "start_sec": 55.0,
+      "end_sec": 59.3,
+      "caption_phrases": [
+        "あ、手首に向かって",
+        "しゃべるやつ! ",
+        "スパイ映画の通信機なのだ!"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "気分はまさにそれね。しかも無料プランも含めて、全部のプランで使えるわ。",
+      "news_index": 1,
+      "start_sec": 59.45,
+      "end_sec": 64.32,
+      "caption_phrases": [
+        "気分はまさにそれね。",
+        "しかも無料プランも含めて、",
+        "全部のプランで使えるわ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "タダでスパイになれるのだ! ボクのお小遣いに優しいのだ。",
+      "news_index": 1,
+      "start_sec": 64.47,
+      "end_sec": 68.43,
+      "caption_phrases": [
+        "タダでスパイになれるのだ! ",
+        "ボクのお小遣いに",
+        "優しいのだ。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "条件はあるわよ。ウォッチオーエス 26以降の時計と、最新のクロードのアプリを入れたアイフォーンが必要なの。",
+      "news_index": 1,
+      "start_sec": 68.58,
+      "end_sec": 75.85,
+      "display": "条件はあるわよ。watchOS 26以降の時計と、最新のClaudeのアプリを入れたiPhoneが必要なの。",
+      "caption_phrases": [
+        "条件はあるわよ。",
+        "watchOS 26以降の時計と、",
+        "最新のClaudeのアプリを",
+        "入れたiPhoneが",
+        "必要なの。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、時計だけ買っても使えないってこと?",
+      "news_index": 1,
+      "start_sec": 76.0,
+      "end_sec": 79.14,
+      "caption_phrases": [
+        "じゃあ、時計だけ買っても",
+        "使えないってこと?"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最初のログインはアイフォーン経由ね。一度つながれば、ワイファイや携帯の電波で、スマホが近くになくても動くそうよ。",
+      "news_index": 1,
+      "start_sec": 79.29,
+      "end_sec": 86.58,
+      "display": "最初のログインはiPhone経由ね。一度つながれば、Wi-Fiや携帯の電波で、スマホが近くになくても動くそうよ。",
+      "caption_phrases": [
+        "最初のログインは",
+        "iPhone経由ね。",
+        "一度つながれば、",
+        "Wi-Fiや携帯の電波で、",
+        "スマホが近くになくても",
+        "動くそうよ。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、時計だけで出かけてもしゃべれるのだ!?",
+      "news_index": 1,
+      "start_sec": 86.73,
+      "end_sec": 89.63,
+      "caption_phrases": [
+        "えっ、時計だけで",
+        "出かけても",
+        "しゃべれるのだ!?"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ、なんでも任せられるわけじゃないの。予定やリマインダーは読めるけど、時計からは作ったり書き換えたりできないわ。",
+      "news_index": 1,
+      "start_sec": 89.78,
+      "end_sec": 96.65,
+      "caption_phrases": [
+        "ただ、なんでも",
+        "任せられるわけじゃないの。",
+        "予定やリマインダーは",
+        "読めるけど、",
+        "時計からは作ったり",
+        "書き換えたりできないわ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "見るだけの係なのだ。カンニングはできても、答案は書けないのだ。",
+      "news_index": 1,
+      "start_sec": 96.8,
+      "end_sec": 101.74,
+      "caption_phrases": [
+        "見るだけの係なのだ。",
+        "カンニングはできても、",
+        "答案は書けないのだ。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "例えは悪いけど、だいたい合ってるわ。要するに、スマホを出さずにAIへ聞ける入口が手首にできた、って話ね。",
+      "news_index": 1,
+      "start_sec": 101.89,
+      "end_sec": 109.31,
+      "caption_phrases": [
+        "例えは悪いけど、",
+        "だいたい合ってるわ。",
+        "要するに、",
+        "スマホを出さずに",
+        "AIへ聞ける入口が",
+        "手首にできた、って話ね。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "料理中とか、満員電車でスマホが出せない時に便利そうなのだ。",
+      "news_index": 1,
+      "start_sec": 109.46,
+      "end_sec": 113.86,
+      "caption_phrases": [
+        "料理中とか、",
+        "満員電車で",
+        "スマホが出せない時に",
+        "便利そうなのだ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そうね。シリの持ち場に、よその会社のAIが入ってきたっていうのも面白いところよ。次いきましょ。",
+      "news_index": 1,
+      "start_sec": 114.01,
+      "end_sec": 120.57,
+      "display": "そうね。Siriの持ち場に、よその会社のAIが入ってきたっていうのも面白いところよ。次いきましょ。",
+      "caption_phrases": [
+        "そうね。Siriの持ち場に、",
+        "よその会社のAIが",
+        "入ってきたっていうのも",
+        "面白いところよ。",
+        "次いきましょ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目。アマゾンのクラウド部門、エーダブリューエスが、ラスベガスのリインベントで事務用のアプリを三つ発表したの。",
+      "news_index": 2,
+      "start_sec": 120.65,
+      "end_sec": 127.5,
+      "display": "二本目。Amazonのクラウド部門、AWSが、ラスベガスのre:Inventで事務用のアプリを三つ発表したの。",
+      "caption_phrases": [
+        "二本目。Amazonの",
+        "クラウド部門、AWSが、",
+        "ラスベガスのre:Inventで",
+        "事務用のアプリを",
+        "三つ発表したの。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "事務用のアプリ? 何と何と何なのだ?",
+      "news_index": 2,
+      "start_sec": 127.65,
+      "end_sec": 130.79,
+      "caption_phrases": [
+        "事務用のアプリ? ",
+        "何と何と何なのだ?"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "文書のクイック ドックス、表計算のクイック シーツ、スライドのクイック スライズ。ワードとエクセルとパワーポイントの、アマゾン版ね。",
+      "news_index": 2,
+      "start_sec": 130.94,
+      "end_sec": 138.68,
+      "display": "文書のQuick Docs、表計算のQuick Sheets、スライドのQuick Slides。WordとExcelとPowerPointの、Amazon版ね。",
+      "caption_phrases": [
+        "文書のQuick Docs、",
+        "表計算のQuick Sheets、",
+        "スライドのQuick Slides。",
+        "WordとExcelと",
+        "PowerPointの、",
+        "Amazon版ね。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "アマゾンって、段ボールで物を届ける会社じゃなかったっけ?",
+      "news_index": 2,
+      "start_sec": 138.83,
+      "end_sec": 142.75,
+      "display": "Amazonって、段ボールで物を届ける会社じゃなかったっけ?",
+      "caption_phrases": [
+        "Amazonって、",
+        "段ボールで物を届ける",
+        "会社じゃなかったっけ?"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "それは一面だけ。クラウド、ようはネットの向こうでサーバーを貸す商売では、世界最大手なのよ。",
+      "news_index": 2,
+      "start_sec": 142.9,
+      "end_sec": 148.96,
+      "caption_phrases": [
+        "それは一面だけ。",
+        "クラウド、ようは",
+        "ネットの向こうで",
+        "サーバーを貸す商売では、",
+        "世界最大手なのよ。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、ワードと何が違うのだ?",
+      "news_index": 2,
+      "start_sec": 149.11,
+      "end_sec": 151.53,
+      "display": "で、Wordと何が違うのだ?",
+      "caption_phrases": [
+        "で、Wordと",
+        "何が違うのだ?"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "最初からAIと一緒に作る前提なの。表を人とAIが同時に編集できて、AIのカーソルまで画面に見えるのよ。",
+      "news_index": 2,
+      "start_sec": 151.68,
+      "end_sec": 159.73,
+      "caption_phrases": [
+        "最初からAIと",
+        "一緒に作る前提なの。",
+        "表を人とAIが",
+        "同時に編集できて、",
+        "AIのカーソルまで",
+        "画面に見えるのよ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "画面の中で、AIの矢印がうろうろしてるのだ!? ちょっとホラーなのだ!",
+      "news_index": 2,
+      "start_sec": 159.88,
+      "end_sec": 164.64,
+      "caption_phrases": [
+        "画面の中で、",
+        "AIの矢印が",
+        "うろうろしてるのだ!? ",
+        "ちょっとホラーなのだ!"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "見えるから安心なのよ。どこを触ってるか分からない方が怖いでしょ。",
+      "news_index": 2,
+      "start_sec": 164.79,
+      "end_sec": 169.01,
+      "caption_phrases": [
+        "見えるから安心なのよ。",
+        "どこを触ってるか",
+        "分からない方が怖いでしょ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "たしかに、黙って宿題を書き換えられる方が怖いのだ。",
+      "news_index": 2,
+      "start_sec": 169.16,
+      "end_sec": 172.85,
+      "caption_phrases": [
+        "たしかに、黙って宿題を",
+        "書き換えられる方が",
+        "怖いのだ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "出る時期は、ドックスが十二月中、シーツとスライズが2027年の一月で、どれもお試しのプレビュー版ね。ワードやエクセルの形式で読み書きもできるそうよ。",
+      "news_index": 2,
+      "start_sec": 173.0,
+      "end_sec": 183.0,
+      "display": "出る時期は、Docsが12月中、SheetsとSlidesが2027年の1月で、どれもお試しのプレビュー版ね。WordやExcelの形式で読み書きもできるそうよ。",
+      "caption_phrases": [
+        "出る時期は、",
+        "Docsが12月中、",
+        "SheetsとSlidesが",
+        "2027年の1月で、",
+        "どれもお試しの",
+        "プレビュー版ね。",
+        "WordやExcelの形式で",
+        "読み書きもできるそうよ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ボクも使えるのだ?",
+      "news_index": 2,
+      "start_sec": 183.15,
+      "end_sec": 184.66
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "エーダブリューエス クイックってサービスの一部なの。個人向けには無料プランもあって、チーム向けの有料プランは年払いなら一人月20ドルからよ。",
+      "news_index": 2,
+      "start_sec": 184.81,
+      "end_sec": 193.79,
+      "display": "AWS Quickってサービスの一部なの。個人向けには無料プランもあって、チーム向けの有料プランは年払いなら一人月20ドルからよ。",
+      "caption_phrases": [
+        "AWS Quickって",
+        "サービスの一部なの。",
+        "個人向けには",
+        "無料プランもあって、",
+        "チーム向けの有料プランは",
+        "年払いなら",
+        "一人月20ドルからよ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "マイクロソフトとグーグルの縄張りに、段ボールの会社が殴り込みなのだ。",
+      "news_index": 2,
+      "start_sec": 193.94,
+      "end_sec": 199.23,
+      "display": "Microsoftとグーグルの縄張りに、段ボールの会社が殴り込みなのだ。",
+      "caption_phrases": [
+        "Microsoftと",
+        "グーグルの縄張りに、",
+        "段ボールの会社が",
+        "殴り込みなのだ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "段ボールは余計だけど、要するにそういうこと。職場の資料作りで、AIと同じ画面を触るのが普通になる日が近づいてるってことね。",
+      "news_index": 2,
+      "start_sec": 199.38,
+      "end_sec": 208.23,
+      "caption_phrases": [
+        "段ボールは余計だけど、",
+        "要するにそういうこと。",
+        "職場の資料作りで、",
+        "AIと同じ画面を触るのが",
+        "普通になる日が",
+        "近づいてるってことね。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "ボクの会議資料も、AIに半分持ってほしいのだ。",
+      "news_index": 2,
+      "start_sec": 208.38,
+      "end_sec": 212.01,
+      "caption_phrases": [
+        "ボクの会議資料も、",
+        "AIに半分持ってほしいのだ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "三本目は、ちょっとヒヤッとする話だから手短にね。",
+      "news_index": 3,
+      "start_sec": 212.16,
+      "end_sec": 215.68,
+      "caption_phrases": [
+        "三本目は、",
+        "ちょっとヒヤッとする",
+        "話だから手短にね。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "心の準備をするのだ……。",
+      "news_index": 3,
+      "start_sec": 215.83,
+      "end_sec": 217.92
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "イギリス政府のAIセキュリティ研究所が、十二月一日に結果を出したの。オープンエーアイのジーピーティー ロクテンニ アストラが、いちばん難しい攻撃演習を全部クリアしたって。",
+      "news_index": 3,
+      "start_sec": 218.07,
+      "end_sec": 228.81,
+      "display": "イギリス政府のAIセキュリティ研究所が、12月1日に結果を出したの。OpenAIのGPT-6.2 Astraが、いちばん難しい攻撃演習を全部クリアしたって。",
+      "caption_phrases": [
+        "イギリス政府の",
+        "AIセキュリティ研究所が、",
+        "12月1日に結果を出したの。",
+        "OpenAIの",
+        "GPT-6.2 Astraが、",
+        "いちばん難しい攻撃演習を",
+        "全部クリアしたって。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "攻撃演習? AIが、どこかに攻め込んだのだ?",
+      "news_index": 3,
+      "start_sec": 228.96,
+      "end_sec": 232.92,
+      "caption_phrases": [
+        "攻撃演習? ",
+        "AIが、どこかに",
+        "攻め込んだのだ?"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "本物じゃないわ。架空の会社のネットワークを丸ごと作った練習場で、ログイン情報を持たないAIが管理者の鍵を取れるかを試すの。",
+      "news_index": 3,
+      "start_sec": 233.07,
+      "end_sec": 241.41,
+      "caption_phrases": [
+        "本物じゃないわ。",
+        "架空の会社のネットワークを",
+        "丸ごと作った練習場で、",
+        "ログイン情報を",
+        "持たないAIが",
+        "管理者の鍵を取れるかを",
+        "試すの。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "泥棒の練習用に、本物そっくりの銀行を建てたってことなのだ!",
+      "news_index": 3,
+      "start_sec": 241.56,
+      "end_sec": 246.01,
+      "caption_phrases": [
+        "泥棒の練習用に、",
+        "本物そっくりの銀行を",
+        "建てたってことなのだ!"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そういうこと。で、12回挑んで12回とも成功、前のジーピーティー ゴーテンロク ソルは一度も解けなかったのよ。",
+      "news_index": 3,
+      "start_sec": 246.16,
+      "end_sec": 253.65,
+      "display": "そういうこと。で、12回挑んで12回とも成功、前のGPT-5.6 Solは一度も解けなかったのよ。",
+      "caption_phrases": [
+        "そういうこと。",
+        "で、12回挑んで",
+        "12回とも成功、",
+        "前のGPT-5.6 Solは",
+        "一度も解けなかったのよ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "全勝!? ボクのテストなんて、毎回どこか赤ペンなのだ!",
+      "news_index": 3,
+      "start_sec": 253.8,
+      "end_sec": 257.74,
+      "caption_phrases": [
+        "全勝!? ボクのテストなんて、",
+        "毎回どこか赤ペンなのだ!"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "一番速い回は5時間18分で、使ったAIの料金はおよそ50ドル。研究所は、2026年に出るAIにはまだ無理だと予想してたの。",
+      "news_index": 3,
+      "start_sec": 257.89,
+      "end_sec": 268.02,
+      "caption_phrases": [
+        "一番速い回は5時間18分で、",
+        "使ったAIの料金は",
+        "およそ50ドル。",
+        "研究所は、",
+        "2026年に出るAIには",
+        "まだ無理だと予想してたの。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "50ドル!? 練習場の一回とはいえ、焼肉一回分くらいのAI料金で成功したのだ!?",
+      "news_index": 3,
+      "start_sec": 268.17,
+      "end_sec": 274.72,
+      "caption_phrases": [
+        "50ドル!? ",
+        "練習場の一回とはいえ、",
+        "焼肉一回分くらいの",
+        "AI料金で成功したのだ!?"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "落ち着いて。今回は攻撃に使わせないための安全の制限を外した状態で試してて、普段のチャットジーピーティーで同じことができるって話じゃないわ。",
+      "news_index": 3,
+      "start_sec": 274.87,
+      "end_sec": 284.03,
+      "display": "落ち着いて。今回は攻撃に使わせないための安全の制限を外した状態で試してて、普段のChatGPTで同じことができるって話じゃないわ。",
+      "caption_phrases": [
+        "落ち着いて。",
+        "今回は攻撃に使わせないための",
+        "安全の制限を",
+        "外した状態で試してて、",
+        "普段のChatGPTで",
+        "同じことができるって",
+        "話じゃないわ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、ボクたちには関係ないのだ?",
+      "news_index": 3,
+      "start_sec": 284.18,
+      "end_sec": 286.93,
+      "caption_phrases": [
+        "じゃあ、ボクたちには",
+        "関係ないのだ?"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "練習場はクラウドや実際の利用者がいない小さめの作りで、監視して反撃する人もいなかったの。しかも設定ミスで、AIは最初から社内側へアクセスできる状態だったわ。それでも、攻撃のお値段が下がってるのは確かね。",
+      "news_index": 3,
+      "start_sec": 287.08,
+      "end_sec": 301.86,
+      "caption_phrases": [
+        "練習場はクラウドや",
+        "実際の利用者がいない",
+        "小さめの作りで、",
+        "監視して反撃する人も",
+        "いなかったの。",
+        "しかも設定ミスで、",
+        "AIは最初から社内側へ",
+        "アクセスできる状態だったわ。",
+        "それでも、攻撃のお値段が",
+        "下がってるのは確かね。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "泥棒の道具が安くなったら、家の鍵を替えるしかないのだ!",
+      "news_index": 3,
+      "start_sec": 302.01,
+      "end_sec": 306.01,
+      "caption_phrases": [
+        "泥棒の道具が安くなったら、",
+        "家の鍵を",
+        "替えるしかないのだ!"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "今の一言が正解。私たちにできるのは、スマホやパソコンの更新を後回しにしないことね。",
+      "news_index": 3,
+      "start_sec": 306.16,
+      "end_sec": 312.44,
+      "caption_phrases": [
+        "今の一言が正解。",
+        "私たちにできるのは、",
+        "スマホやパソコンの更新を",
+        "後回しにしないことね。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目も手短に。アメリカで十二月一日、親たち8人が、グーグルを相手に集団訴訟を起こしたの。",
+      "news_index": 4,
+      "start_sec": 312.52,
+      "end_sec": 319.46,
+      "caption_phrases": [
+        "四本目も手短に。",
+        "アメリカで十二月一日、",
+        "親たち8人が、",
+        "グーグルを相手に",
+        "集団訴訟を起こしたの。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "集団訴訟って、みんなでまとめて訴えるやつだっけ?",
+      "news_index": 4,
+      "start_sec": 319.61,
+      "end_sec": 323.5,
+      "caption_phrases": [
+        "集団訴訟って、",
+        "みんなでまとめて",
+        "訴えるやつだっけ?"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、同じ立場の人をまとめて代表して訴える仕組みね。求めてるのは、学校向けの製品からジェミニを外すこと。",
+      "news_index": 4,
+      "start_sec": 323.65,
+      "end_sec": 330.97,
+      "display": "そう、同じ立場の人をまとめて代表して訴える仕組みね。求めてるのは、学校向けの製品からGeminiを外すこと。",
+      "caption_phrases": [
+        "そう、同じ立場の人を",
+        "まとめて代表して",
+        "訴える仕組みね。",
+        "求めてるのは、",
+        "学校向けの製品から",
+        "Geminiを外すこと。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、学校からAIを追い出すのだ!?",
+      "news_index": 4,
+      "start_sec": 331.12,
+      "end_sec": 333.97,
+      "caption_phrases": [
+        "えっ、学校から",
+        "AIを追い出すのだ!?"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "外すか、せめて最初は切っておいて、親の同意があったら使える形にしてほしいって中身よ。お金は求めてないの。",
+      "news_index": 4,
+      "start_sec": 334.12,
+      "end_sec": 341.65,
+      "caption_phrases": [
+        "外すか、せめて",
+        "最初は切っておいて、",
+        "親の同意があったら",
+        "使える形にしてほしいって",
+        "中身よ。",
+        "お金は求めてないの。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "お金いらないのだ? 裁判って、だいたいお金の話じゃないのだ?",
+      "news_index": 4,
+      "start_sec": 341.8,
+      "end_sec": 346.45,
+      "caption_phrases": [
+        "お金いらないのだ? ",
+        "裁判って、だいたい",
+        "お金の話じゃないのだ?"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そこが珍しいところね。原告は、アメリカの教室の約80%でクロームブックが使われていて、AIへの頼りすぎで子どもの考える力が落ちてるって主張してるわ。",
+      "news_index": 4,
+      "start_sec": 346.6,
+      "end_sec": 357.54,
+      "display": "そこが珍しいところね。原告は、アメリカの教室の約80%でChromebookが使われていて、AIへの頼りすぎで子どもの考える力が落ちてるって主張してるわ。",
+      "caption_phrases": [
+        "そこが珍しいところね。",
+        "原告は、アメリカの教室の",
+        "約80%でChromebookが",
+        "使われていて、",
+        "AIへの頼りすぎで",
+        "子どもの考える力が",
+        "落ちてるって主張してるわ。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "クロームブックって、学校で配られるノートパソコンのことなのだ?",
+      "news_index": 4,
+      "start_sec": 357.69,
+      "end_sec": 362.16,
+      "display": "Chromebookって、学校で配られるノートパソコンのことなのだ?",
+      "caption_phrases": [
+        "Chromebookって、",
+        "学校で配られる",
+        "ノートパソコンのことなのだ?"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "正解、グーグルの仕組みで動くノートね。ただ80%も考える力の話も訴えた側の言い分で、裁判で確かめるのはこれからよ。",
+      "news_index": 4,
+      "start_sec": 362.31,
+      "end_sec": 371.25,
+      "caption_phrases": [
+        "正解、グーグルの仕組みで",
+        "動くノートね。",
+        "ただ80%も考える力の話も",
+        "訴えた側の言い分で、",
+        "裁判で確かめるのは",
+        "これからよ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "宿題をAIに丸投げしてるボク、耳が痛いのだ……。",
+      "news_index": 4,
+      "start_sec": 371.4,
+      "end_sec": 375.88,
+      "caption_phrases": [
+        "宿題をAIに",
+        "丸投げしてるボク、",
+        "耳が痛いのだ……。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "グーグルは、学校や先生が管理できるって反論しているのよ。それと2027年の初めから、小中高の生徒のアカウントではジェミニを最初は切っておく方針も出てるわ。",
+      "news_index": 4,
+      "start_sec": 376.03,
+      "end_sec": 387.14,
+      "display": "グーグルは、学校や先生が管理できるって反論しているのよ。それと2027年の初めから、小中高の生徒のアカウントではGeminiを最初は切っておく方針も出てるわ。",
+      "caption_phrases": [
+        "グーグルは、",
+        "学校や先生が管理できるって",
+        "反論しているのよ。",
+        "それと2027年の初めから、",
+        "小中高の生徒のアカウントでは",
+        "Geminiを",
+        "最初は切っておく方針も",
+        "出てるわ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "じゃあ、話はもう半分進んでるのだ。",
+      "news_index": 4,
+      "start_sec": 387.29,
+      "end_sec": 390.18,
+      "caption_phrases": [
+        "じゃあ、話はもう",
+        "半分進んでるのだ。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "要するに、子どもにAIをいつから、どこまで使わせるかを、誰が決めるかって話。家でも、そろそろ話し合っておく時期かもね。",
+      "news_index": 4,
+      "start_sec": 390.33,
+      "end_sec": 398.73,
+      "caption_phrases": [
+        "要するに、子どもにAIを",
+        "いつから、",
+        "どこまで使わせるかを、",
+        "誰が決めるかって話。",
+        "家でも、そろそろ",
+        "話し合っておく時期かもね。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラスト五本目は、半導体の王様の話。エヌビディアがワシントンのイベントで、ネモトロン ヨンっていうAIの新しいシリーズを発表したの。",
+      "news_index": 5,
+      "start_sec": 398.81,
+      "end_sec": 407.33,
+      "display": "ラスト五本目は、半導体の王様の話。NVIDIAがワシントンのイベントで、Nemotron 4っていうAIの新しいシリーズを発表したの。",
+      "caption_phrases": [
+        "ラスト五本目は、",
+        "半導体の王様の話。",
+        "NVIDIAが",
+        "ワシントンのイベントで、",
+        "Nemotron 4っていう",
+        "AIの新しいシリーズを",
+        "発表したの。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "エヌビディアって、AIのチップを作ってる会社だっけ? AIまで作るのだ?",
+      "news_index": 5,
+      "start_sec": 407.48,
+      "end_sec": 413.07,
+      "display": "NVIDIAって、AIのチップを作ってる会社だっけ? AIまで作るのだ?",
+      "caption_phrases": [
+        "NVIDIAって、",
+        "AIのチップを",
+        "作ってる会社だっけ? ",
+        "AIまで作るのだ?"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、ジーピーユー、ようはAIの計算を爆速でこなすチップの最大手。そこが、AIそのものも作ってるのよ。",
+      "news_index": 5,
+      "start_sec": 413.22,
+      "end_sec": 420.52,
+      "display": "そう、GPU、ようはAIの計算を爆速でこなすチップの最大手。そこが、AIそのものも作ってるのよ。",
+      "caption_phrases": [
+        "そう、GPU、ようは",
+        "AIの計算を",
+        "爆速でこなすチップの最大手。",
+        "そこが、AIそのものも",
+        "作ってるのよ。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "フライパン屋さんが、料理まで出し始めたってことなのだ!",
+      "news_index": 5,
+      "start_sec": 420.67,
+      "end_sec": 424.19,
+      "caption_phrases": [
+        "フライパン屋さんが、",
+        "料理まで",
+        "出し始めたってことなのだ!"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。しかも中身の重み、ようはAIの頭脳のデータを配るオープンな作りで、自分のサーバーでも動かせるわ。",
+      "news_index": 5,
+      "start_sec": 424.34,
+      "end_sec": 431.78,
+      "caption_phrases": [
+        "いい例えね。",
+        "しかも中身の重み、",
+        "ようはAIの頭脳のデータを",
+        "配るオープンな作りで、",
+        "自分のサーバーでも",
+        "動かせるわ。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "いつ使えるのだ?",
+      "news_index": 5,
+      "start_sec": 431.93,
+      "end_sec": 433.29
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "第一弾のスーパーが2027年の初め。そのあとにウルトラとライトニングが続く予定よ。",
+      "news_index": 5,
+      "start_sec": 433.44,
+      "end_sec": 439.25,
+      "display": "第一弾のSuperが2027年の初め。そのあとにUltraとLightningが続く予定よ。",
+      "caption_phrases": [
+        "第一弾のSuperが",
+        "2027年の初め。",
+        "そのあとに",
+        "UltraとLightningが",
+        "続く予定よ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "スーパー、ウルトラ、ライトニング!? 必殺技の名前みたいなのだ!",
+      "news_index": 5,
+      "start_sec": 439.4,
+      "end_sec": 443.97,
+      "display": "Super、Ultra、Lightning!? 必殺技の名前みたいなのだ!",
+      "caption_phrases": [
+        "Super、Ultra、Lightning!? ",
+        "必殺技の名前みたいなのだ!"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "名前は強そうだけど、まだ誰も触れてないの。速さ最大5倍って言ってるけど、何と比べたかは書いてないわ。",
+      "news_index": 5,
+      "start_sec": 444.12,
+      "end_sec": 450.78,
+      "caption_phrases": [
+        "名前は強そうだけど、",
+        "まだ誰も触れてないの。",
+        "速さ最大5倍って",
+        "言ってるけど、",
+        "何と比べたかは",
+        "書いてないわ。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "自分で測った五十メートル走のタイムなのだ。",
+      "news_index": 5,
+      "start_sec": 450.93,
+      "end_sec": 454.27,
+      "display": "自分で測った50メートル走のタイムなのだ。",
+      "caption_phrases": [
+        "自分で測った",
+        "50メートル走の",
+        "タイムなのだ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そういうこと。ほかにも、AIの危なさを点検する道具も一緒に出してるわ。",
+      "news_index": 5,
+      "start_sec": 454.42,
+      "end_sec": 459.47,
+      "caption_phrases": [
+        "そういうこと。ほかにも、",
+        "AIの危なさを点検する道具も",
+        "一緒に出してるわ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、なんでチップの会社がAIまで配るのだ?",
+      "news_index": 5,
+      "start_sec": 459.62,
+      "end_sec": 463.13,
+      "caption_phrases": [
+        "でも、なんでチップの会社が",
+        "AIまで配るのだ?"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "開発者が自分のデータで調整して、好きな環境で動かせるようにするためね。私たちにとっては、自前の環境で使えるAIの選択肢が増える方向の話よ。",
+      "news_index": 5,
+      "start_sec": 463.28,
+      "end_sec": 474.07,
+      "caption_phrases": [
+        "開発者が",
+        "自分のデータで調整して、",
+        "好きな環境で",
+        "動かせるようにするためね。",
+        "私たちにとっては、",
+        "自前の環境で使える",
+        "AIの選択肢が",
+        "増える方向の話よ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "自分で選べるAIが増えるのは大歓迎なのだ!",
+      "news_index": 5,
+      "start_sec": 474.22,
+      "end_sec": 477.86,
+      "caption_phrases": [
+        "自分で選べるAIが",
+        "増えるのは大歓迎なのだ!"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は五本。手首のクロード、アマゾンの事務アプリ、演習を全勝したAI、学校のAI裁判、エヌビディアのネモトロンだったわね。",
+      "news_index": 0,
+      "start_sec": 478.01,
+      "end_sec": 486.61,
+      "display": "今朝は五本。手首のClaude、Amazonの事務アプリ、演習を全勝したAI、学校のAI裁判、NVIDIAのNemotronだったわね。",
+      "caption_phrases": [
+        "今朝は五本。",
+        "手首のClaude、",
+        "Amazonの事務アプリ、",
+        "演習を全勝したAI、",
+        "学校のAI裁判、",
+        "NVIDIAの",
+        "Nemotronだったわね。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "スパイの通信機と、うろうろする矢印と、焼肉一回分の泥棒。今日の雑談で言うのだ!",
+      "news_index": 0,
+      "start_sec": 486.76,
+      "end_sec": 492.95,
+      "caption_phrases": [
+        "スパイの通信機と、",
+        "うろうろする矢印と、",
+        "焼肉一回分の泥棒。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "泥棒は余計だけど、まあいいわ。聴いてくれてるかた、気になったのがあったら各社の発表をのぞいてみてね。",
+      "news_index": 0,
+      "start_sec": 493.1,
+      "end_sec": 499.57,
+      "caption_phrases": [
+        "泥棒は余計だけど、",
+        "まあいいわ。",
+        "聴いてくれてるかた、",
+        "気になったのがあったら",
+        "各社の発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日のテック朝便で会おうなのだ! いってらっしゃいなのだー!",
+      "news_index": 0,
+      "start_sec": 499.72,
+      "end_sec": 503.61,
+      "caption_phrases": [
+        "また明日のテック朝便で",
+        "会おうなのだ! ",
+        "いってらっしゃいなのだー!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 504.31,
+      "end_sec": 512.61
+    }
+  ],
+  "wall_time_sec": 13.1,
+  "audio_url": "/audio/ai/20261203_051128.mp3?v=1796249021"
+}

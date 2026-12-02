@@ -1,0 +1,1903 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-03T05:07:51+09:00",
+  "title": "Googleの声のAIが返事まで0.39秒に 〜Gemini 4 Live、3倍速でも電話番テストは4番手〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 716.96,
+  "script_hash": "sha256:f815e8f83d2a559191e9cf0e5eae7e5de73c9e29046e9154fc5ac734b8a5a67b",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 4.69
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "おはようございます、旅の道ラジオ朝便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 4.69,
+      "end_sec": 9.89,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テック深掘り回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 今朝は 1 本がっつりいくのだ!",
+      "news_index": 0,
+      "start_sec": 10.04,
+      "end_sec": 13.77,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "今朝は 1 本",
+        "がっつりいくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝の主役はグーグル。話しかけると声で返事をするAI、ジェミニ ヨン ライブを、十二月二日に出したの。",
+      "news_index": 0,
+      "start_sec": 13.92,
+      "end_sec": 20.69,
+      "display": "今朝の主役はグーグル。話しかけると声で返事をするAI、Gemini 4 Liveを、12月2日に出したの。",
+      "caption_phrases": [
+        "今朝の主役はグーグル。",
+        "話しかけると",
+        "声で返事をするAI、",
+        "Gemini 4 Liveを、",
+        "12月2日に出したの。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "声で返事? スマホに話しかけると、しゃべって返してくれるやつなのだ?",
+      "news_index": 0,
+      "start_sec": 20.84,
+      "end_sec": 26.04,
+      "caption_phrases": [
+        "声で返事? ",
+        "スマホに話しかけると、",
+        "しゃべって返してくれる",
+        "やつなのだ?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう。しかも最初の一言が出るまで0.39秒、前の版の3倍以上の速さよ。翻訳専用の版も一緒に出たわ。",
+      "news_index": 0,
+      "start_sec": 26.19,
+      "end_sec": 34.13,
+      "caption_phrases": [
+        "そう。しかも",
+        "最初の一言が出るまで",
+        "0.39秒、",
+        "前の版の",
+        "3倍以上の速さよ。",
+        "翻訳専用の版も",
+        "一緒に出たわ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "0.39秒!? ボクが、えーっと、って言うより速いのだ!",
+      "news_index": 0,
+      "start_sec": 34.28,
+      "end_sec": 38.63,
+      "caption_phrases": [
+        "0.39秒!? ボクが、",
+        "えーっと、って言うより",
+        "速いのだ!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "速さだけじゃなくて、どこで勝ってどこで負けてるか、私たちの生活がどう変わるかまで、今朝はじっくり見ていくわよ。",
+      "news_index": 0,
+      "start_sec": 38.78,
+      "end_sec": 45.61,
+      "caption_phrases": [
+        "速さだけじゃなくて、",
+        "どこで勝って",
+        "どこで負けてるか、",
+        "私たちの生活が",
+        "どう変わるかまで、",
+        "今朝はじっくり",
+        "見ていくわよ。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "まず背景から。ライブっていうのは、ジェミニと声でリアルタイムに会話する機能の名前なの。",
+      "news_index": 1,
+      "start_sec": 45.69,
+      "end_sec": 51.34,
+      "caption_phrases": [
+        "まず背景から。",
+        "ライブっていうのは、",
+        "ジェミニと声で",
+        "リアルタイムに",
+        "会話する機能の",
+        "名前なの。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "普通のチャットと何が違うのだ? 文字を打つか、しゃべるかだけなのだ?",
+      "news_index": 1,
+      "start_sec": 51.49,
+      "end_sec": 56.04,
+      "caption_phrases": [
+        "普通のチャットと",
+        "何が違うのだ? ",
+        "文字を打つか、",
+        "しゃべるかだけなのだ?"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "大きいのは、途中で割り込めるところ。電話みたいに、相手がしゃべってる最中に話しかけても、会話が続くのよ。",
+      "news_index": 1,
+      "start_sec": 56.19,
+      "end_sec": 63.13,
+      "caption_phrases": [
+        "大きいのは、",
+        "途中で割り込めるところ。",
+        "電話みたいに、",
+        "相手がしゃべってる",
+        "最中に話しかけても、",
+        "会話が続くのよ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "トランシーバーじゃなくて、電話なのだ! いちいち、どうぞ、って言わなくていいのだ。",
+      "news_index": 1,
+      "start_sec": 63.28,
+      "end_sec": 68.54,
+      "caption_phrases": [
+        "トランシーバーじゃなくて、",
+        "電話なのだ! ",
+        "いちいち、どうぞ、って",
+        "言わなくていいのだ。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "うまいわね。そのライブの頭脳が、九月十五日に出たジェミニ サンテンハチ ライブから、今回のヨンに替わったの。",
+      "news_index": 1,
+      "start_sec": 68.69,
+      "end_sec": 75.38,
+      "display": "うまいわね。そのライブの頭脳が、9月15日に出たGemini 3.8 Liveから、今回の4に替わったの。",
+      "caption_phrases": [
+        "うまいわね。",
+        "そのライブの頭脳が、",
+        "9月15日に出た",
+        "Gemini 3.8 Liveから、",
+        "今回の4に替わったの。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "九月から十二月って、まだ二か月半なのだ! 買ったばかりの上履きが、まだ新品なのだ。",
+      "news_index": 1,
+      "start_sec": 75.53,
+      "end_sec": 81.56,
+      "display": "9月から12月って、まだ二か月半なのだ! 買ったばかりの上履きが、まだ新品なのだ。",
+      "caption_phrases": [
+        "9月から12月って、",
+        "まだ二か月半なのだ! ",
+        "買ったばかりの上履きが、",
+        "まだ新品なのだ。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "間隔はかなり短いわ。しかも番号は、小数点の先じゃなくて、頭の数字がサンからヨンに上がったの。",
+      "news_index": 1,
+      "start_sec": 81.71,
+      "end_sec": 88.31,
+      "display": "間隔はかなり短いわ。しかも番号は、小数点の先じゃなくて、頭の数字が3から4に上がったの。",
+      "caption_phrases": [
+        "間隔はかなり短いわ。",
+        "しかも番号は、",
+        "小数点の先じゃなくて、",
+        "頭の数字が",
+        "3から4に上がったの。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "頭の数字が上がると、何かえらいのだ?",
+      "news_index": 1,
+      "start_sec": 88.46,
+      "end_sec": 91.59,
+      "caption_phrases": [
+        "頭の数字が上がると、",
+        "何かえらいのだ?"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ヨンは、グーグルにとって次の世代の看板よ。そのヨンの系列に、声のAIも加わったのが今回のポイントね。",
+      "news_index": 1,
+      "start_sec": 91.74,
+      "end_sec": 98.93,
+      "display": "4は、グーグルにとって次の世代の看板よ。その4の系列に、声のAIも加わったのが今回のポイントね。",
+      "caption_phrases": [
+        "4は、グーグルにとって",
+        "次の世代の看板よ。",
+        "その4の系列に、",
+        "声のAIも加わったのが",
+        "今回のポイントね。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "なるほど。じゃあ、なんでこのタイミングで声のヨンを出したのだ?",
+      "news_index": 1,
+      "start_sec": 99.08,
+      "end_sec": 103.55,
+      "display": "なるほど。じゃあ、なんでこのタイミングで声の4を出したのだ?",
+      "caption_phrases": [
+        "なるほど。じゃあ、",
+        "なんでこのタイミングで",
+        "声の4を出したのだ?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "グーグルは理由をはっきり言ってないわ。ただ十二月十日に、声で話すAIグラスがお店に並ぶから、そこに合わせたと見るのが自然だと思うわ。",
+      "news_index": 1,
+      "start_sec": 103.7,
+      "end_sec": 112.93,
+      "display": "グーグルは理由をはっきり言ってないわ。ただ12月10日に、声で話すAIグラスがお店に並ぶから、そこに合わせたと見るのが自然だと思うわ。",
+      "caption_phrases": [
+        "グーグルは理由を",
+        "はっきり言ってないわ。",
+        "ただ12月10日に、",
+        "声で話すAIグラスが",
+        "お店に並ぶから、",
+        "そこに合わせたと見るのが",
+        "自然だと思うわ。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "AIグラス? メガネがしゃべるのだ?",
+      "news_index": 1,
+      "start_sec": 113.08,
+      "end_sec": 115.77,
+      "caption_phrases": [
+        "AIグラス? ",
+        "メガネがしゃべるのだ?"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、サムスンと組んだ、カメラとマイク付きのメガネよ。アメリカで十一月十二日に予約が始まって、ワービー パーカーのフレームなら395ドルから。",
+      "news_index": 1,
+      "start_sec": 115.92,
+      "end_sec": 125.68,
+      "display": "そう、サムスンと組んだ、カメラとマイク付きのメガネよ。アメリカで11月12日に予約が始まって、Warby Parkerのフレームなら395ドルから。",
+      "caption_phrases": [
+        "そう、サムスンと組んだ、",
+        "カメラとマイク付きの",
+        "メガネよ。アメリカで",
+        "11月12日に",
+        "予約が始まって、",
+        "Warby Parkerの",
+        "フレームなら",
+        "395ドルから。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "395ドルって、6万円くらいなのだ!? ボクのお年玉、三年分を前借りしても届かないのだ!",
+      "news_index": 1,
+      "start_sec": 125.83,
+      "end_sec": 132.89,
+      "caption_phrases": [
+        "395ドルって、",
+        "6万円くらいなのだ!? ",
+        "ボクのお年玉、",
+        "三年分を前借りしても",
+        "届かないのだ!"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "前借りはやめなさい。でも、メタの最新のレイバン メタ第三世代より、54ドル安い値付けよ。",
+      "news_index": 1,
+      "start_sec": 133.04,
+      "end_sec": 139.29,
+      "display": "前借りはやめなさい。でも、メタの最新のRay-Ban Meta第3世代より、54ドル安い値付けよ。",
+      "caption_phrases": [
+        "前借りはやめなさい。",
+        "でも、メタの最新の",
+        "Ray-Ban Meta第3世代より、",
+        "54ドル安い値付けよ。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "で、メガネにはキーボードが無いでしょ。",
+      "news_index": 1,
+      "start_sec": 139.37,
+      "end_sec": 141.85,
+      "caption_phrases": [
+        "で、メガネには",
+        "キーボードが無いでしょ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、だから声が命なのだ! 返事が遅いメガネ、話しかけるたびに気まずいのだ。",
+      "news_index": 1,
+      "start_sec": 142.0,
+      "end_sec": 147.56,
+      "caption_phrases": [
+        "あ、だから声が命なのだ! ",
+        "返事が遅いメガネ、",
+        "話しかけるたびに",
+        "気まずいのだ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。それに声のAIは競争が激しくて、オープンエーアイやエックスエーアイ、声の専門の会社も、次々に新しいのを出してるの。",
+      "news_index": 1,
+      "start_sec": 147.71,
+      "end_sec": 156.62,
+      "display": "そういうこと。それに声のAIは競争が激しくて、OpenAIやxAI、声の専門の会社も、次々に新しいのを出してるの。",
+      "caption_phrases": [
+        "そういうこと。",
+        "それに声のAIは",
+        "競争が激しくて、",
+        "OpenAIやxAI、",
+        "声の専門の会社も、",
+        "次々に新しいのを",
+        "出してるの。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "声の運動会なのだ。グーグルは、何位を走ってたのだ?",
+      "news_index": 1,
+      "start_sec": 156.77,
+      "end_sec": 160.92,
+      "caption_phrases": [
+        "声の運動会なのだ。",
+        "グーグルは、",
+        "何位を走ってたのだ?"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前のサンテンハチでも、深く考える版は、外の採点会社の会話の質のランキングで一位だったわ。ただ返事には、1秒ちょっとかかってたの。",
+      "news_index": 1,
+      "start_sec": 161.07,
+      "end_sec": 169.88,
+      "display": "前の3.8でも、深く考える版は、外の採点会社の会話の質のランキングで1位だったわ。ただ返事には、1秒ちょっとかかってたの。",
+      "caption_phrases": [
+        "前の3.8でも、",
+        "深く考える版は、",
+        "外の採点会社の",
+        "会話の質のランキングで",
+        "1位だったわ。",
+        "ただ返事には、",
+        "1秒ちょっと",
+        "かかってたの。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "賢いけど、ちょっとのんびり屋さんだったのだ。",
+      "news_index": 1,
+      "start_sec": 170.03,
+      "end_sec": 173.01,
+      "caption_phrases": [
+        "賢いけど、ちょっと",
+        "のんびり屋さんだったのだ。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "要するに、賢さはもう上位で、残る宿題は速さと、メガネで使える形にすること。そこに答えたのが今回のヨンって話よ。",
+      "news_index": 1,
+      "start_sec": 173.16,
+      "end_sec": 181.63,
+      "display": "要するに、賢さはもう上位で、残る宿題は速さと、メガネで使える形にすること。そこに答えたのが今回の4って話よ。",
+      "caption_phrases": [
+        "要するに、",
+        "賢さはもう上位で、",
+        "残る宿題は速さと、",
+        "メガネで使える形にすること。",
+        "そこに答えたのが",
+        "今回の4って話よ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ中身、まずは速さね。話し終わってから最初の音が出るまで0.39秒で、前のサンテンハチの1.18秒から、3倍以上速くなったの。",
+      "news_index": 2,
+      "start_sec": 181.71,
+      "end_sec": 191.19,
+      "display": "じゃあ中身、まずは速さね。話し終わってから最初の音が出るまで0.39秒で、前の3.8の1.18秒から、3倍以上速くなったの。",
+      "caption_phrases": [
+        "じゃあ中身、まずは速さね。",
+        "話し終わってから",
+        "最初の音が出るまで",
+        "0.39秒で、",
+        "前の3.8の1.18秒から、",
+        "3倍以上速くなったの。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "0.39秒って、どのくらいなのだ? まばたき何回分なのだ?",
+      "news_index": 2,
+      "start_sec": 191.34,
+      "end_sec": 196.2,
+      "caption_phrases": [
+        "0.39秒って、",
+        "どのくらいなのだ? ",
+        "まばたき何回分なのだ?"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まばたき一回が、だいたい0.1秒から0.4秒くらい。だから、ほぼ一回分ね。",
+      "news_index": 2,
+      "start_sec": 196.35,
+      "end_sec": 201.83,
+      "caption_phrases": [
+        "まばたき一回が、",
+        "だいたい0.1秒から",
+        "0.4秒くらい。",
+        "だから、ほぼ一回分ね。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "まばたきの間に返事なのだ! もう、間が持たなくて天気の話をしなくていいのだ。",
+      "news_index": 2,
+      "start_sec": 201.98,
+      "end_sec": 208.04,
+      "caption_phrases": [
+        "まばたきの間に",
+        "返事なのだ! ",
+        "もう、間が持たなくて",
+        "天気の話を",
+        "しなくていいのだ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "もう一つが、考える深さを一回ごとに変えられること。簡単な相づちはすぐ返して、難しい質問のときだけ深く考える仕組みよ。",
+      "news_index": 2,
+      "start_sec": 208.19,
+      "end_sec": 216.64,
+      "caption_phrases": [
+        "もう一つが、考える深さを",
+        "一回ごとに変えられること。",
+        "簡単な相づちはすぐ返して、",
+        "難しい質問のときだけ",
+        "深く考える仕組みよ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "簡単な問題は即答して、難しいのは後回しにする、テストのボクと同じなのだ。",
+      "news_index": 2,
+      "start_sec": 216.79,
+      "end_sec": 223.35,
+      "caption_phrases": [
+        "簡単な問題は即答して、",
+        "難しいのは後回しにする、",
+        "テストのボクと同じなのだ。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "後回しじゃなくて、その場で考えるの。道具を使って調べてる間も、ちょっと待ってね、って返事しながら並行で進めるのよ。",
+      "news_index": 2,
+      "start_sec": 223.5,
+      "end_sec": 231.37,
+      "caption_phrases": [
+        "後回しじゃなくて、",
+        "その場で考えるの。",
+        "道具を使って調べてる間も、",
+        "ちょっと待ってね、って",
+        "返事しながら",
+        "並行で進めるのよ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "黙りこまないのは、えらいのだ。で、賢さはどうやって測るのだ?",
+      "news_index": 2,
+      "start_sec": 231.52,
+      "end_sec": 236.16,
+      "caption_phrases": [
+        "黙りこまないのは、",
+        "えらいのだ。で、",
+        "賢さはどうやって測るのだ?"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "タウ ボイス ツーっていうテストよ。声で頼まれた用事を、最後までこなせるかを測るの。",
+      "news_index": 2,
+      "start_sec": 236.31,
+      "end_sec": 241.44,
+      "display": "τ-Voice 2っていうテストよ。声で頼まれた用事を、最後までこなせるかを測るの。",
+      "caption_phrases": [
+        "τ-Voice 2っていう",
+        "テストよ。",
+        "声で頼まれた用事を、",
+        "最後までこなせるかを",
+        "測るの。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "用事って、どんなのだ?",
+      "news_index": 2,
+      "start_sec": 241.59,
+      "end_sec": 243.44
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "お店の窓口役のAIが、電話で予約の変更や問い合わせを、ちゃんとさばけるか、みたいな試験ね。",
+      "news_index": 2,
+      "start_sec": 243.59,
+      "end_sec": 250.05,
+      "caption_phrases": [
+        "お店の窓口役のAIが、",
+        "電話で予約の変更や",
+        "問い合わせを、",
+        "ちゃんとさばけるか、",
+        "みたいな試験ね。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "AIの電話番テストなのだ! 結果はどうだったのだ?",
+      "news_index": 2,
+      "start_sec": 250.2,
+      "end_sec": 253.86,
+      "caption_phrases": [
+        "AIの電話番テストなのだ! ",
+        "結果はどうだったのだ?"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一番深く考える設定で79.6%。前のサンテンハチの65.1%から、14.5ポイント上がったわ。",
+      "news_index": 2,
+      "start_sec": 254.01,
+      "end_sec": 262.66,
+      "display": "一番深く考える設定で79.6%。前の3.8の65.1%から、14.5ポイント上がったわ。",
+      "caption_phrases": [
+        "一番深く考える設定で",
+        "79.6%。",
+        "前の3.8の65.1%から、",
+        "14.5ポイント上がったわ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "電話番の合格率が、ぐーんと上がったのだ! じゃあ一位なのだ?",
+      "news_index": 2,
+      "start_sec": 262.81,
+      "end_sec": 267.82,
+      "display": "電話番の合格率が、ぐーんと上がったのだ! じゃあ1位なのだ?",
+      "caption_phrases": [
+        "電話番の合格率が、",
+        "ぐーんと上がったのだ! ",
+        "じゃあ1位なのだ?"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それが違うの。同じ評価表に載ったほかのモデルと並べると、四番手よ。",
+      "news_index": 2,
+      "start_sec": 267.97,
+      "end_sec": 272.92,
+      "display": "それが違うの。同じ評価表に載ったほかのモデルと並べると、4番手よ。",
+      "caption_phrases": [
+        "それが違うの。",
+        "同じ評価表に載った",
+        "ほかのモデルと並べると、",
+        "4番手よ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、メダルにも届かないのだ!?",
+      "news_index": 2,
+      "start_sec": 273.07,
+      "end_sec": 275.44,
+      "caption_phrases": [
+        "えっ、メダルにも",
+        "届かないのだ!?"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "上には、フォニック ワンテンワンが87.1%、フォニック ワンが85.6%。オープンエーアイのジーピーティー ライブ ワン アストラが80.4%で、ジェミニとはほぼ横並びね。",
+      "news_index": 2,
+      "start_sec": 275.59,
+      "end_sec": 287.8,
+      "display": "上には、Phonic 1.1が87.1%、Phonic 1が85.6%。OpenAIのGPT-Live-1 Astraが80.4%で、Geminiとはほぼ横並びね。",
+      "caption_phrases": [
+        "上には、Phonic 1.1が",
+        "87.1%、",
+        "Phonic 1が85.6%。",
+        "OpenAIの",
+        "GPT-Live-1 Astraが",
+        "80.4%で、Geminiとは",
+        "ほぼ横並びね。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "エックスエーアイのグロックは、どうなのだ?",
+      "news_index": 2,
+      "start_sec": 287.95,
+      "end_sec": 290.81,
+      "display": "xAIのGrokは、どうなのだ?",
+      "caption_phrases": [
+        "xAIのGrokは、",
+        "どうなのだ?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グロック ボイス スリーは66.9%で、ジェミニより下。つまり、速さは大きく前進、賢さは上位だけど首位じゃない、って位置よ。",
+      "news_index": 2,
+      "start_sec": 290.96,
+      "end_sec": 300.03,
+      "display": "Grok Voice 3は66.9%で、Geminiより下。つまり、速さは大きく前進、賢さは上位だけど首位じゃない、って位置よ。",
+      "caption_phrases": [
+        "Grok Voice 3は",
+        "66.9%で、",
+        "Geminiより下。",
+        "つまり、速さは大きく前進、",
+        "賢さは上位だけど",
+        "首位じゃない、って位置よ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "足は比べた中で二番目だけど、テストは四番の子なのだ。それでも、十分すごいのだ。",
+      "news_index": 2,
+      "start_sec": 300.18,
+      "end_sec": 306.1,
+      "display": "足は比べた中で2番目だけど、テストは4番の子なのだ。それでも、十分すごいのだ。",
+      "caption_phrases": [
+        "足は比べた中で2番目だけど、",
+        "テストは4番の子なのだ。",
+        "それでも、",
+        "十分すごいのだ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "で、ここからが新しいところ。カメラや画面の様子が変わったら、AIの方から話しかけてくるの。",
+      "news_index": 2,
+      "start_sec": 306.25,
+      "end_sec": 312.52,
+      "caption_phrases": [
+        "で、ここからが",
+        "新しいところ。",
+        "カメラや画面の様子が",
+        "変わったら、AIの方から",
+        "話しかけてくるの。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ!? 聞いてないのに、勝手にしゃべるのだ!?",
+      "news_index": 2,
+      "start_sec": 312.67,
+      "end_sec": 315.74,
+      "caption_phrases": [
+        "えっ!? 聞いてないのに、",
+        "勝手にしゃべるのだ!?"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ずっと映像を見ていて、変化に気づいたら口を開くの。料理中に、お鍋が吹きこぼれそうよ、って教えてくれるイメージね。",
+      "news_index": 2,
+      "start_sec": 315.89,
+      "end_sec": 323.51,
+      "caption_phrases": [
+        "ずっと映像を見ていて、",
+        "変化に気づいたら",
+        "口を開くの。料理中に、",
+        "お鍋が吹きこぼれそうよ、",
+        "って教えてくれる",
+        "イメージね。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "台所のおばあちゃんみたいなのだ! 背中から、そっと見守られてるのだ。",
+      "news_index": 2,
+      "start_sec": 323.66,
+      "end_sec": 328.72,
+      "caption_phrases": [
+        "台所のおばあちゃん",
+        "みたいなのだ! ",
+        "背中から、そっと",
+        "見守られてるのだ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "目の不自由な人を手伝うサービスの会社も、試作品で試してるらしいわ。ただ今は、開発者向けの試験場でスイッチを入れて使う段階よ。",
+      "news_index": 2,
+      "start_sec": 328.87,
+      "end_sec": 337.46,
+      "caption_phrases": [
+        "目の不自由な人を手伝う",
+        "サービスの会社も、",
+        "試作品で試してるらしいわ。",
+        "ただ今は、",
+        "開発者向けの試験場で",
+        "スイッチを入れて",
+        "使う段階よ。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "まだお試しなのだ。メガネに来たら、道案内とかしてくれそうなのだ。",
+      "news_index": 2,
+      "start_sec": 337.61,
+      "end_sec": 342.25,
+      "caption_phrases": [
+        "まだお試しなのだ。",
+        "メガネに来たら、",
+        "道案内とか",
+        "してくれそうなのだ。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次は翻訳版の、ジェミニ ヨン ライブ トランスレート。70を超える言語で、話した声をそのまま別の言葉の声にするの。",
+      "news_index": 2,
+      "start_sec": 342.4,
+      "end_sec": 350.0,
+      "display": "次は翻訳版の、Gemini 4 Live Translate。70を超える言語で、話した声をそのまま別の言葉の声にするの。",
+      "caption_phrases": [
+        "次は翻訳版の、",
+        "Gemini 4 Live Translate。",
+        "70を超える言語で、",
+        "話した声をそのまま",
+        "別の言葉の声にするの。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "通訳さんのAIなのだ! こっちも速くなったのだ?",
+      "news_index": 2,
+      "start_sec": 350.15,
+      "end_sec": 353.69,
+      "caption_phrases": [
+        "通訳さんのAIなのだ! ",
+        "こっちも速くなったのだ?"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "訳し始めるまでが、前の翻訳版の3.2秒から1.83秒、ほぼ半分よ。比べた中では、一番早く訳し始めるそうなの。",
+      "news_index": 2,
+      "start_sec": 353.84,
+      "end_sec": 362.55,
+      "caption_phrases": [
+        "訳し始めるまでが、",
+        "前の翻訳版の3.2秒から",
+        "1.83秒、ほぼ半分よ。",
+        "比べた中では、",
+        "一番早く訳し始める",
+        "そうなの。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "じゃあ翻訳も、全部一位なのだ!",
+      "news_index": 2,
+      "start_sec": 362.7,
+      "end_sec": 365.35,
+      "display": "じゃあ翻訳も、全部1位なのだ!",
+      "caption_phrases": [
+        "じゃあ翻訳も、",
+        "全部1位なのだ!"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ここは正直に言うと、負けてる項目もあるの。訳の正確さは、アリババのクウェンの翻訳モデルがわずかに上よ。",
+      "news_index": 2,
+      "start_sec": 365.5,
+      "end_sec": 372.93,
+      "display": "ここは正直に言うと、負けてる項目もあるの。訳の正確さは、アリババのQwenの翻訳モデルがわずかに上よ。",
+      "caption_phrases": [
+        "ここは正直に言うと、",
+        "負けてる項目もあるの。",
+        "訳の正確さは、",
+        "アリババの",
+        "Qwenの翻訳モデルが",
+        "わずかに上よ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "中国の大きな会社のAIなのだ。どのくらいの差なのだ?",
+      "news_index": 2,
+      "start_sec": 373.08,
+      "end_sec": 377.05,
+      "caption_phrases": [
+        "中国の大きな会社の",
+        "AIなのだ。",
+        "どのくらいの差なのだ?"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "品質の点数で、クウェンが0.66、ジェミニが0.64。それと話の途中の訳の遅れは、オープンエーアイの翻訳モデルが4.43秒で、ジェミニの4.81秒より短いの。",
+      "news_index": 2,
+      "start_sec": 377.2,
+      "end_sec": 389.38,
+      "display": "品質の点数で、Qwenが0.66、Geminiが0.64。それと話の途中の訳の遅れは、OpenAIの翻訳モデルが4.43秒で、Geminiの4.81秒より短いの。",
+      "caption_phrases": [
+        "品質の点数で、",
+        "Qwenが0.66、",
+        "Geminiが0.64。",
+        "それと話の途中の",
+        "訳の遅れは、",
+        "OpenAIの翻訳モデルが",
+        "4.43秒で、",
+        "Geminiの4.81秒より",
+        "短いの。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "走り出しは一番なのに、途中でちょっと置いていかれるのだ。",
+      "news_index": 2,
+      "start_sec": 389.53,
+      "end_sec": 393.52,
+      "caption_phrases": [
+        "走り出しは一番なのに、",
+        "途中でちょっと",
+        "置いていかれるのだ。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。要するに出だしの速さで勝って、正確さと途中の遅れではあと一歩。全部一位じゃないことは覚えておいてね。",
+      "news_index": 2,
+      "start_sec": 393.67,
+      "end_sec": 401.54,
+      "display": "いい例えね。要するに出だしの速さで勝って、正確さと途中の遅れではあと一歩。全部1位じゃないことは覚えておいてね。",
+      "caption_phrases": [
+        "いい例えね。要するに",
+        "出だしの速さで勝って、",
+        "正確さと途中の遅れでは",
+        "あと一歩。",
+        "全部1位じゃないことは",
+        "覚えておいてね。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、まずはすぐ変わる話から。",
+      "news_index": 3,
+      "start_sec": 401.62,
+      "end_sec": 406.35,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "まずはすぐ変わる話から。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "今日から、ボクのスマホも速くなるのだ?",
+      "news_index": 3,
+      "start_sec": 406.5,
+      "end_sec": 409.44,
+      "caption_phrases": [
+        "今日から、ボクのスマホも",
+        "速くなるのだ?"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ジェミニのアプリでは、もう配り始めてるわ。順番に届くから、まだの人もいると思うわ。",
+      "news_index": 3,
+      "start_sec": 409.59,
+      "end_sec": 415.01,
+      "display": "Geminiのアプリでは、もう配り始めてるわ。順番に届くから、まだの人もいると思うわ。",
+      "caption_phrases": [
+        "Geminiのアプリでは、",
+        "もう配り始めてるわ。",
+        "順番に届くから、",
+        "まだの人もいると思うわ。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グーグル検索で声で聞く、サーチ ライブにも、数週間かけて世界に広がるそうよ。",
+      "news_index": 3,
+      "start_sec": 415.09,
+      "end_sec": 420.28,
+      "display": "グーグル検索で声で聞く、Search Liveにも、数週間かけて世界に広がるそうよ。",
+      "caption_phrases": [
+        "グーグル検索で声で聞く、",
+        "Search Liveにも、",
+        "数週間かけて",
+        "世界に広がるそうよ。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ボクも、乗り換えの駅を声で聞いてみるのだ!",
+      "news_index": 3,
+      "start_sec": 420.43,
+      "end_sec": 423.36,
+      "caption_phrases": [
+        "ボクも、乗り換えの駅を",
+        "声で聞いてみるのだ!"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "翻訳版はグーグル翻訳のアプリに入って、どのイヤホンでも使えるの。グーグル ミートでも、対象の有料プランの人から使えるわ。",
+      "news_index": 3,
+      "start_sec": 423.51,
+      "end_sec": 431.64,
+      "display": "翻訳版はグーグル翻訳のアプリに入って、どのイヤホンでも使えるの。Google Meetでも、対象の有料プランの人から使えるわ。",
+      "caption_phrases": [
+        "翻訳版は",
+        "グーグル翻訳のアプリに",
+        "入って、",
+        "どのイヤホンでも使えるの。",
+        "Google Meetでも、",
+        "対象の有料プランの",
+        "人から使えるわ。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "イヤホンが、通訳さんになるのだ! ボク、外国でたこ焼きの屋台を出せるのだ。",
+      "news_index": 3,
+      "start_sec": 431.79,
+      "end_sec": 437.66,
+      "caption_phrases": [
+        "イヤホンが、",
+        "通訳さんになるのだ! ",
+        "ボク、外国で",
+        "たこ焼きの屋台を",
+        "出せるのだ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "屋台は出さなくていいわ。でも旅先の道案内や買い物は、だいぶ心強くなると思う。",
+      "news_index": 3,
+      "start_sec": 437.81,
+      "end_sec": 443.3,
+      "caption_phrases": [
+        "屋台は出さなくていいわ。",
+        "でも旅先の道案内や",
+        "買い物は、",
+        "だいぶ心強くなると思う。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、途中で4.8秒くらい遅れるんだったのだ?",
+      "news_index": 3,
+      "start_sec": 443.45,
+      "end_sec": 447.34,
+      "caption_phrases": [
+        "でも、途中で4.8秒くらい",
+        "遅れるんだったのだ?"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、長い話を一気にすると、訳が少し後ろからついてくる感じね。大事な交渉より、旅行や会話の手助け向き、って考えるのがいいわ。",
+      "news_index": 3,
+      "start_sec": 447.49,
+      "end_sec": 456.92,
+      "caption_phrases": [
+        "そう、長い話を",
+        "一気にすると、",
+        "訳が少し後ろから",
+        "ついてくる感じね。",
+        "大事な交渉より、",
+        "旅行や会話の手助け向き、",
+        "って考えるのがいいわ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "次はメガネなのだ! メガネだと、何が変わるのだ?",
+      "news_index": 3,
+      "start_sec": 457.07,
+      "end_sec": 460.62,
+      "caption_phrases": [
+        "次はメガネなのだ! ",
+        "メガネだと、",
+        "何が変わるのだ?"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "メガネでは、見てるものについて声で聞けるの。翻訳版は、まずアメリカと韓国から使えるようになるわ。",
+      "news_index": 3,
+      "start_sec": 460.77,
+      "end_sec": 467.09,
+      "caption_phrases": [
+        "メガネでは、",
+        "見てるものについて",
+        "声で聞けるの。翻訳版は、",
+        "まずアメリカと韓国から",
+        "使えるようになるわ。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "日本はまだなのだ? ボク、度の入ってないメガネをかけて待ってるのだ。",
+      "news_index": 3,
+      "start_sec": 467.24,
+      "end_sec": 473.23,
+      "caption_phrases": [
+        "日本はまだなのだ? ",
+        "ボク、度の入ってない",
+        "メガネをかけて",
+        "待ってるのだ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今回の発表では、日本での発売の話は出てないわ。だから日本だと、まずスマホのアプリの話ね。",
+      "news_index": 3,
+      "start_sec": 473.38,
+      "end_sec": 479.88,
+      "caption_phrases": [
+        "今回の発表では、",
+        "日本での発売の話は",
+        "出てないわ。だから日本だと、",
+        "まずスマホのアプリの話ね。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、カメラ付きのメガネがずっと見てるって、ちょっとドキドキするのだ。",
+      "news_index": 3,
+      "start_sec": 480.03,
+      "end_sec": 484.56,
+      "caption_phrases": [
+        "でも、カメラ付きの",
+        "メガネがずっと見てるって、",
+        "ちょっとドキドキするのだ。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこが大事な論点よ。グーグルは、メガネのカメラでジェミニに送った映像は履歴に残さず、AIの学習や広告にも使わないと説明してるの。",
+      "news_index": 3,
+      "start_sec": 484.71,
+      "end_sec": 494.44,
+      "display": "そこが大事な論点よ。グーグルは、メガネのカメラでGeminiに送った映像は履歴に残さず、AIの学習や広告にも使わないと説明してるの。",
+      "caption_phrases": [
+        "そこが大事な論点よ。",
+        "グーグルは、",
+        "メガネのカメラで",
+        "Geminiに送った映像は",
+        "履歴に残さず、",
+        "AIの学習や広告にも",
+        "使わないと説明してるの。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "周りの人はどうなのだ? 知らない人の顔も、映っちゃうのだ。",
+      "news_index": 3,
+      "start_sec": 494.59,
+      "end_sec": 498.98,
+      "caption_phrases": [
+        "周りの人はどうなのだ? ",
+        "知らない人の顔も、",
+        "映っちゃうのだ。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "映った周りの人の顔は、ジェミニが処理する前にぼかすそうよ。ただ自分から話しかける機能がメガネに来たら、いつも見て聞いてる状態になるから、どこまで任せるかは考えどころね。",
+      "news_index": 3,
+      "start_sec": 499.13,
+      "end_sec": 509.96,
+      "display": "映った周りの人の顔は、Geminiが処理する前にぼかすそうよ。ただ自分から話しかける機能がメガネに来たら、いつも見て聞いてる状態になるから、どこまで任せるかは考えどころね。",
+      "caption_phrases": [
+        "映った周りの人の顔は、",
+        "Geminiが処理する前に",
+        "ぼかすそうよ。ただ",
+        "自分から話しかける機能が",
+        "メガネに来たら、",
+        "いつも見て聞いてる",
+        "状態になるから、",
+        "どこまで任せるかは",
+        "考えどころね。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "hisohiso",
+      "text": "見守りと見張りの、境目なのだ……。",
+      "news_index": 3,
+      "start_sec": 510.11,
+      "end_sec": 512.72,
+      "caption_phrases": [
+        "見守りと見張りの、",
+        "境目なのだ……。"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい言い方ね。それと、声のなりすましも心配でしょ。グーグルは出した声に、聞いても分からない電子の透かしを入れてるの。",
+      "news_index": 3,
+      "start_sec": 512.87,
+      "end_sec": 520.29,
+      "caption_phrases": [
+        "いい言い方ね。それと、",
+        "声のなりすましも",
+        "心配でしょ。",
+        "グーグルは出した声に、",
+        "聞いても分からない",
+        "電子の透かしを",
+        "入れてるの。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "声に、透かしの模様なのだ? お札みたいなのだ。",
+      "news_index": 3,
+      "start_sec": 520.44,
+      "end_sec": 524.04,
+      "caption_phrases": [
+        "声に、透かしの模様なのだ? ",
+        "お札みたいなのだ。"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まさにそれ。人の声をまねて作る機能も、条件を満たした開発者だけに絞って、本人が声で同意したか確かめる仕組みを付けてるわ。",
+      "news_index": 3,
+      "start_sec": 524.19,
+      "end_sec": 532.46,
+      "caption_phrases": [
+        "まさにそれ。",
+        "人の声をまねて作る機能も、",
+        "条件を満たした",
+        "開発者だけに絞って、",
+        "本人が声で同意したか",
+        "確かめる仕組みを",
+        "付けてるわ。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、アプリを作る人には、どう変わるのだ?",
+      "news_index": 3,
+      "start_sec": 532.61,
+      "end_sec": 535.93,
+      "caption_phrases": [
+        "じゃあ、アプリを作る人には、",
+        "どう変わるのだ?"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一番大きいのは値段。音声の入力が100万トークンあたり3ドル、出力が12ドルで、前の世代と同じ値段のまま性能が上がったの。",
+      "news_index": 3,
+      "start_sec": 536.08,
+      "end_sec": 544.89,
+      "caption_phrases": [
+        "一番大きいのは値段。",
+        "音声の入力が",
+        "100万トークンあたり",
+        "3ドル、出力が12ドルで、",
+        "前の世代と同じ値段のまま",
+        "性能が上がったの。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "トークンって、AIが数える文字のかたまりなのだ? 分で言うと、どのくらいなのだ?",
+      "news_index": 3,
+      "start_sec": 545.04,
+      "end_sec": 551.07,
+      "caption_phrases": [
+        "トークンって、AIが数える",
+        "文字のかたまりなのだ? ",
+        "分で言うと、",
+        "どのくらいなのだ?"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "料金表では、音声の入力は1分あたり約0.005ドル、出力は約0.018ドル。入力と出力をそれぞれ1分ずつ使うと、合わせて0.023ドル、日本円で4円くらいね。",
+      "news_index": 3,
+      "start_sec": 551.22,
+      "end_sec": 564.13,
+      "caption_phrases": [
+        "料金表では、音声の入力は",
+        "1分あたり約0.005ドル、",
+        "出力は約0.018ドル。",
+        "入力と出力を",
+        "それぞれ1分ずつ使うと、",
+        "合わせて0.023ドル、",
+        "日本円で4円くらいね。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "入力と出力をそれぞれ1時間分で、200円ちょっとなのだ!? ボクの長電話の相手、AIの方が安上がりなのだ!",
+      "news_index": 3,
+      "start_sec": 564.28,
+      "end_sec": 572.31,
+      "caption_phrases": [
+        "入力と出力を",
+        "それぞれ1時間分で、",
+        "200円ちょっとなのだ!? ",
+        "ボクの長電話の相手、",
+        "AIの方が",
+        "安上がりなのだ!"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "報道では、声の専門会社のイレブンラボやグロックの声は1分0.08ドルくらいで、ざっと3倍以上。オープンエーアイの一番上の声のモデルとも、3倍前後の差があるそうよ。",
+      "news_index": 3,
+      "start_sec": 572.46,
+      "end_sec": 583.88,
+      "display": "報道では、声の専門会社のElevenLabsやGrokの声は1分0.08ドルくらいで、ざっと3倍以上。OpenAIの一番上の声のモデルとも、3倍前後の差があるそうよ。",
+      "caption_phrases": [
+        "報道では、声の専門会社の",
+        "ElevenLabsやGrokの声は",
+        "1分0.08ドルくらいで、",
+        "ざっと3倍以上。",
+        "OpenAIの",
+        "一番上の声のモデルとも、",
+        "3倍前後の差があるそうよ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "安くて速いなら、お店の電話窓口が、みんなこれに替わっちゃうのだ?",
+      "news_index": 3,
+      "start_sec": 584.03,
+      "end_sec": 589.05,
+      "caption_phrases": [
+        "安くて速いなら、",
+        "お店の電話窓口が、",
+        "みんなこれに",
+        "替わっちゃうのだ?"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "その流れは強まると思うわ。ただ電話番テストでは上に三つあったから、速さと値段を取るか、正確さを取るか、作る側が選ぶ時代ね。",
+      "news_index": 3,
+      "start_sec": 589.2,
+      "end_sec": 598.43,
+      "display": "その流れは強まると思うわ。ただ電話番テストでは上に3つあったから、速さと値段を取るか、正確さを取るか、作る側が選ぶ時代ね。",
+      "caption_phrases": [
+        "その流れは強まると思うわ。",
+        "ただ電話番テストでは",
+        "上に3つあったから、",
+        "速さと値段を取るか、",
+        "正確さを取るか、",
+        "作る側が選ぶ時代ね。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "足の速い子と、テストの点が高い子、どっちをリレーに出すか問題なのだ。",
+      "news_index": 3,
+      "start_sec": 598.58,
+      "end_sec": 603.58,
+      "caption_phrases": [
+        "足の速い子と、",
+        "テストの点が高い子、",
+        "どっちをリレーに",
+        "出すか問題なのだ。"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "要するに、使う人には速くて自然な会話と旅の通訳、作る人には安くて速い部品。ただ日本で今すぐ全部使えるわけじゃない、って話よ。",
+      "news_index": 3,
+      "start_sec": 603.73,
+      "end_sec": 613.47,
+      "caption_phrases": [
+        "要するに、使う人には",
+        "速くて自然な会話と",
+        "旅の通訳、",
+        "作る人には安くて速い部品。",
+        "ただ日本で今すぐ",
+        "全部使えるわけじゃない、",
+        "って話よ。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 613.55,
+      "end_sec": 616.98,
+      "display": "最後に、これから何を見ておけばいいか。4つあるわ。",
+      "caption_phrases": [
+        "最後に、これから何を",
+        "見ておけばいいか。",
+        "4つあるわ。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "メモ帳、スタンバイ完了なのだ!",
+      "news_index": 4,
+      "start_sec": 617.13,
+      "end_sec": 619.46,
+      "caption_phrases": [
+        "メモ帳、",
+        "スタンバイ完了なのだ!"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は検証の積み重ね。電話番の79.6%は外部のアーティフィシャル アナリシスが報告した評価で、翻訳はグーグルが千五百の音声区間で測った自動テストなの。",
+      "news_index": 4,
+      "start_sec": 619.61,
+      "end_sec": 630.47,
+      "display": "一つ目は検証の積み重ね。電話番の79.6%は外部のArtificial Analysisが報告した評価で、翻訳はグーグルが1500の音声区間で測った自動テストなの。",
+      "caption_phrases": [
+        "一つ目は検証の積み重ね。",
+        "電話番の79.6%は",
+        "外部のArtificial Analysisが",
+        "報告した評価で、",
+        "翻訳はグーグルが",
+        "1500の音声区間で測った",
+        "自動テストなの。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "外のテストも自分のテストも、実際のお店や街中で確かめるのだ。",
+      "news_index": 4,
+      "start_sec": 630.62,
+      "end_sec": 635.41,
+      "caption_phrases": [
+        "外のテストも",
+        "自分のテストも、",
+        "実際のお店や街中で",
+        "確かめるのだ。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目は、十二月十日に発売されるメガネの評判。にぎやかな街中でも、0.39秒の速さがそのまま出るかしらね。",
+      "news_index": 4,
+      "start_sec": 635.56,
+      "end_sec": 643.51,
+      "display": "二つ目は、12月10日に発売されるメガネの評判。にぎやかな街中でも、0.39秒の速さがそのまま出るかしらね。",
+      "caption_phrases": [
+        "二つ目は、12月10日に",
+        "発売されるメガネの評判。",
+        "にぎやかな街中でも、",
+        "0.39秒の速さが",
+        "そのまま出るかしらね。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "駅のホームのうるさい所でも、ちゃんと聞き取ってほしいのだ。",
+      "news_index": 4,
+      "start_sec": 643.66,
+      "end_sec": 648.58,
+      "caption_phrases": [
+        "駅のホームの",
+        "うるさい所でも、",
+        "ちゃんと聞き取って",
+        "ほしいのだ。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三つ目は、自分から話しかける機能が、いつ、どんな設定で、ふつうの人のアプリに来るか。話しかけない設定を選べるかも大事よ。",
+      "news_index": 4,
+      "start_sec": 648.73,
+      "end_sec": 656.98,
+      "caption_phrases": [
+        "三つ目は、",
+        "自分から話しかける機能が、",
+        "いつ、どんな設定で、",
+        "ふつうの人のアプリに来るか。",
+        "話しかけない設定を",
+        "選べるかも大事よ。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "四つ目は、何なのだ?",
+      "news_index": 4,
+      "start_sec": 657.13,
+      "end_sec": 659.07
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "ライバルの反撃ね。オープンエーアイやエックスエーアイ、声の専門の会社が、値段や速さでどう返してくるか。",
+      "news_index": 4,
+      "start_sec": 659.22,
+      "end_sec": 666.09,
+      "display": "ライバルの反撃ね。OpenAIやxAI、声の専門の会社が、値段や速さでどう返してくるか。",
+      "caption_phrases": [
+        "ライバルの反撃ね。",
+        "OpenAIやxAI、",
+        "声の専門の会社が、",
+        "値段や速さで",
+        "どう返してくるか。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "声の運動会、第二レースなのだ!",
+      "news_index": 4,
+      "start_sec": 666.24,
+      "end_sec": 669.04,
+      "caption_phrases": [
+        "声の運動会、",
+        "第二レースなのだ!"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それと、会社向けの提供もまもなくって言われてるから、電話窓口に広がる速さも見ておきたいわね。",
+      "news_index": 4,
+      "start_sec": 669.19,
+      "end_sec": 675.44,
+      "caption_phrases": [
+        "それと、会社向けの提供も",
+        "まもなくって言われてるから、",
+        "電話窓口に広がる速さも",
+        "見ておきたいわね。"
+      ]
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今朝は、グーグルが返事まで0.39秒の声のAI、ジェミニ ヨン ライブを出した話だったのだ。",
+      "news_index": 5,
+      "start_sec": 675.59,
+      "end_sec": 682.07,
+      "display": "今朝は、グーグルが返事まで0.39秒の声のAI、Gemini 4 Liveを出した話だったのだ。",
+      "caption_phrases": [
+        "今朝は、グーグルが",
+        "返事まで0.39秒の",
+        "声のAI、",
+        "Gemini 4 Liveを",
+        "出した話だったのだ。"
+      ]
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね。速さは3倍以上、電話番テストは79.6%で四番手、翻訳は出だし最速で正確さはあと一歩、値段は前と同じよ。",
+      "news_index": 5,
+      "start_sec": 682.22,
+      "end_sec": 692.2,
+      "display": "まとめるわね。速さは3倍以上、電話番テストは79.6%で4番手、翻訳は出だし最速で正確さはあと一歩、値段は前と同じよ。",
+      "caption_phrases": [
+        "まとめるわね。",
+        "速さは3倍以上、",
+        "電話番テストは",
+        "79.6%で4番手、",
+        "翻訳は出だし最速で",
+        "正確さはあと一歩、",
+        "値段は前と同じよ。"
+      ]
+    },
+    {
+      "index": 109,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "まばたきと、台所のおばあちゃんと、足の速い四番の子。今日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 692.35,
+      "end_sec": 698.71,
+      "display": "まばたきと、台所のおばあちゃんと、足の速い4番の子。今日の雑談で言うのだ!",
+      "caption_phrases": [
+        "まばたきと、",
+        "台所のおばあちゃんと、",
+        "足の速い4番の子。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 110,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "おばあちゃんは余計だけど、まあいいわ。聴いてくれてるかた、いってらっしゃい、気になる人はグーグルの発表をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 698.86,
+      "end_sec": 706.3,
+      "caption_phrases": [
+        "おばあちゃんは余計だけど、",
+        "まあいいわ。",
+        "聴いてくれてるかた、",
+        "いってらっしゃい、",
+        "気になる人は",
+        "グーグルの発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 111,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "いってらっしゃいなのだー!",
+      "news_index": 5,
+      "start_sec": 706.45,
+      "end_sec": 707.96
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 708.66,
+      "end_sec": 716.96
+    }
+  ],
+  "wall_time_sec": 17.51,
+  "audio_url": "/audio/ai/20261203_050751.mp3?v=1796249029"
+}
