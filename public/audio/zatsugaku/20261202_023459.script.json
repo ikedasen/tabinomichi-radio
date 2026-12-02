@@ -793,5 +793,738 @@
     "image_rel": "/images/topics/zatsugaku_20261202_023459_chars.webp",
     "hero_rel": "/images/topics/zatsugaku_20261202_023459.webp",
     "thumbnail_ready": true
+  },
+  "visuals": [
+    {
+      "anchor": "南極の氷の上に立ってる",
+      "hold_segments": 7,
+      "kind": "table",
+      "title": "今日のお題",
+      "columns": [
+        "項目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "主役",
+          "ペンギンの足"
+        ],
+        [
+          "場所",
+          "真冬の南極の氷の上"
+        ],
+        [
+          "なぞ",
+          "なぜ凍りつかない？"
+        ],
+        [
+          "手がかり",
+          "足の先はむき出し"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        2
+      ],
+      "auto_fill": true,
+      "news_index": 0,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v1.webp"
+    },
+    {
+      "anchor": "温かい血をどんどん",
+      "hold_segments": 9,
+      "kind": "table",
+      "title": "温める？止める？",
+      "columns": [
+        "案",
+        "起きること"
+      ],
+      "rows": [
+        [
+          "温める",
+          "氷に熱が逃げ続ける"
+        ],
+        [
+          "血を止める",
+          "足が凍る・傷む"
+        ],
+        [
+          "理想",
+          "血は送り熱は少し"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        11
+      ],
+      "auto_fill": true,
+      "news_index": 1,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v2.webp"
+    },
+    {
+      "anchor": "氷の上のカモやカモメ",
+      "hold_segments": 6,
+      "kind": "compare",
+      "title": "体と足の温度差",
+      "labels": [
+        "体の中",
+        "足の先"
+      ],
+      "value_labels": [
+        "約40度",
+        "ほぼ0度"
+      ],
+      "note": "同じ1羽の中で約40度の差",
+      "source": "出典: 鳥の本の説明",
+      "segment_indices": [
+        22
+      ],
+      "auto_fill": true,
+      "news_index": 1,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v3.webp"
+    },
+    {
+      "anchor": "凍る手前で止まるように",
+      "hold_segments": 7,
+      "kind": "table",
+      "title": "わざと冷たい足",
+      "columns": [
+        "点",
+        "内容"
+      ],
+      "rows": [
+        [
+          "熱の量",
+          "凍る手前で止まる分"
+        ],
+        [
+          "例",
+          "セグロカモメの足裏"
+        ],
+        [
+          "足裏",
+          "0度近くでも凍らず"
+        ],
+        [
+          "利点",
+          "氷へ逃げる熱が減る"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        28
+      ],
+      "auto_fill": true,
+      "news_index": 1,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v4.webp"
+    },
+    {
+      "anchor": "心臓から体の先へ",
+      "hold_segments": 5,
+      "kind": "table",
+      "title": "行きと帰りの血管",
+      "columns": [
+        "血管",
+        "流れ",
+        "中の血"
+      ],
+      "rows": [
+        [
+          "動脈",
+          "心臓→体の先",
+          "体の温かい血"
+        ],
+        [
+          "静脈",
+          "体の先→心臓",
+          "氷で冷えた血"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        37
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v5.webp"
+    },
+    {
+      "anchor": "行きの血は足に着く前に",
+      "hold_segments": 3,
+      "kind": "table",
+      "title": "熱の受け渡し",
+      "columns": [
+        "血",
+        "途中で",
+        "その結果"
+      ],
+      "rows": [
+        [
+          "行き",
+          "熱を渡す",
+          "冷えて足へ"
+        ],
+        [
+          "帰り",
+          "熱を受け取る",
+          "温まって体へ"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        42
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v6.webp"
+    },
+    {
+      "anchor": "対向流熱交換",
+      "hold_segments": 6,
+      "kind": "table",
+      "title": "対向流熱交換とは",
+      "columns": [
+        "言葉",
+        "意味"
+      ],
+      "rows": [
+        [
+          "対向流",
+          "向かい合って流れる"
+        ],
+        [
+          "熱交換",
+          "2本の間で熱を渡す"
+        ],
+        [
+          "たとえ",
+          "リレーのバトン"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        44
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v7.webp"
+    },
+    {
+      "anchor": "血そのものは足まで",
+      "hold_segments": 6,
+      "kind": "table",
+      "title": "血と熱の行き先",
+      "columns": [
+        "もの",
+        "行き先"
+      ],
+      "rows": [
+        [
+          "血",
+          "足まで届く"
+        ],
+        [
+          "酸素・栄養",
+          "足まで運ばれる"
+        ],
+        [
+          "熱",
+          "ほとんど体へ戻る"
+        ],
+        [
+          "足",
+          "冷たいまま"
+        ],
+        [
+          "体",
+          "温かいまま"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        50
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v8.webp"
+    },
+    {
+      "anchor": "同じ向きに流すと",
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "同じ向きだと",
+      "columns": [
+        "段階",
+        "2本の血の温度"
+      ],
+      "rows": [
+        [
+          "最初",
+          "40度と0度"
+        ],
+        [
+          "途中",
+          "両方20度くらい"
+        ],
+        [
+          "その先",
+          "熱が移らない"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        58
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v9.webp"
+    },
+    {
+      "anchor": "逆向きなら話が変わる",
+      "hold_segments": 9,
+      "kind": "table",
+      "title": "逆向きだと",
+      "columns": [
+        "場所",
+        "行きの血",
+        "帰りの血"
+      ],
+      "rows": [
+        [
+          "足の近く",
+          "冷えかけ",
+          "冷えきった"
+        ],
+        [
+          "体の近く",
+          "温かい",
+          "温まってきた"
+        ],
+        [
+          "どこでも",
+          "少し温度差",
+          "熱を渡し続く"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        62
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v10.webp"
+    },
+    {
+      "anchor": "足に行く血の量を",
+      "hold_segments": 8,
+      "kind": "table",
+      "title": "血の量の調整",
+      "columns": [
+        "場面",
+        "足への血",
+        "ねらい"
+      ],
+      "rows": [
+        [
+          "寒い時",
+          "途中まで減らす",
+          "熱の節約"
+        ],
+        [
+          "凍る手前",
+          "逆に増やす",
+          "足を守る"
+        ],
+        [
+          "代わりに",
+          "―",
+          "体の熱は逃げる"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        72
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v11.webp"
+    },
+    {
+      "anchor": "片足で立つことがある",
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "姿勢で熱を節約",
+      "columns": [
+        "姿勢",
+        "効果"
+      ],
+      "rows": [
+        [
+          "片足立ち",
+          "むき出しの脚が半分"
+        ],
+        [
+          "座りこむ",
+          "両脚とも隠せる"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        80
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v12.webp"
+    },
+    {
+      "anchor": "マガモだと、足から",
+      "hold_segments": 3,
+      "kind": "stat",
+      "title": "マガモの足の熱",
+      "value": "約5%",
+      "caption": "体全体の熱のうち、足から逃げる分",
+      "source": "",
+      "segment_indices": [
+        84
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v13.webp"
+    },
+    {
+      "anchor": "鳥の脚の大きな筋肉",
+      "hold_segments": 7,
+      "kind": "table",
+      "title": "鳥の脚のつくり",
+      "columns": [
+        "部分",
+        "中身"
+      ],
+      "rows": [
+        [
+          "腰・太もも",
+          "大きな筋肉が集まる"
+        ],
+        [
+          "足の先",
+          "骨と腱が多い"
+        ],
+        [
+          "腱",
+          "筋肉と骨をつなぐ"
+        ],
+        [
+          "指の動き",
+          "腱が引かれて動く"
+        ],
+        [
+          "タカ・ワシ",
+          "指に筋肉なしとも"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        88
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v14.webp"
+    },
+    {
+      "anchor": "三段構えで足を守って",
+      "hold_segments": 3,
+      "kind": "table",
+      "title": "足を守る三段構え",
+      "columns": [
+        "工夫",
+        "内容"
+      ],
+      "rows": [
+        [
+          "血管",
+          "熱を体へ返す"
+        ],
+        [
+          "血の量",
+          "寒さに合わせ調整"
+        ],
+        [
+          "姿勢",
+          "熱を節約する"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        95
+      ],
+      "auto_fill": true,
+      "news_index": 2,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v15.webp"
+    },
+    {
+      "anchor": "ヒレの付け根では",
+      "hold_segments": 3,
+      "kind": "table",
+      "title": "ヒレの熱交換",
+      "columns": [
+        "項目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "場所",
+          "ヒレの付け根"
+        ],
+        [
+          "動脈",
+          "何本にも分かれ束に"
+        ],
+        [
+          "静脈",
+          "各動脈にくっつく"
+        ],
+        [
+          "コガタ",
+          "動脈3本の各々に"
+        ],
+        [
+          "静脈の数",
+          "2本以上ずつ"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        99
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v16.webp"
+    },
+    {
+      "anchor": "化石を調べた研究",
+      "hold_segments": 5,
+      "kind": "table",
+      "title": "仕組みができた頃",
+      "columns": [
+        "項目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "時期",
+          "約4900万年前には"
+        ],
+        [
+          "地球",
+          "今よりずっと温暖"
+        ],
+        [
+          "南極",
+          "大きな氷は無い想定"
+        ],
+        [
+          "目的",
+          "冷たい海で餌探し"
+        ],
+        [
+          "理由",
+          "水は熱を早く奪う"
+        ]
+      ],
+      "source": "出典: 化石の研究",
+      "segment_indices": [
+        101
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v17.webp"
+    },
+    {
+      "anchor": "1,955年の研究",
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "イルカの血管",
+      "columns": [
+        "項目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "報告",
+          "1955年の研究"
+        ],
+        [
+          "場所",
+          "ヒレや尾びれ"
+        ],
+        [
+          "つくり",
+          "静脈が動脈を囲む"
+        ],
+        [
+          "効き目",
+          "今も研究中"
+        ]
+      ],
+      "source": "出典: 1955年の研究",
+      "segment_indices": [
+        107
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v18.webp"
+    },
+    {
+      "anchor": "泳ぐ筋肉で出た熱",
+      "hold_segments": 3,
+      "kind": "table",
+      "title": "鳥の足とマグロ",
+      "columns": [
+        "生き物",
+        "仕組み",
+        "ねらい"
+      ],
+      "rows": [
+        [
+          "鳥",
+          "対向流熱交換",
+          "熱を足へ送らぬ"
+        ],
+        [
+          "マグロ",
+          "奇網(血管の網)",
+          "熱を外へ逃さぬ"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        113
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v19.webp"
+    },
+    {
+      "anchor": "メバチの計算モデル",
+      "hold_segments": 3,
+      "kind": "hbar",
+      "title": "メバチが残せる熱",
+      "labels": [
+        "赤い筋肉",
+        "白い筋肉"
+      ],
+      "values": [
+        99,
+        96
+      ],
+      "unit": "%",
+      "source": "出典: メバチの計算モデル",
+      "segment_indices": [
+        115
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v20.webp"
+    },
+    {
+      "anchor": "犬の肉球もそうだもん",
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "犬の肉球",
+      "columns": [
+        "項目",
+        "内容"
+      ],
+      "rows": [
+        [
+          "報告",
+          "2011年 日本の研究"
+        ],
+        [
+          "つくり",
+          "動脈の周りに細静脈"
+        ],
+        [
+          "働き",
+          "熱を体に戻す"
+        ],
+        [
+          "注意",
+          "しもやけは起きうる"
+        ]
+      ],
+      "source": "出典: 日本の研究チーム",
+      "segment_indices": [
+        117
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v21.webp"
+    },
+    {
+      "anchor": "人間の腕にもある",
+      "hold_segments": 4,
+      "kind": "table",
+      "title": "人間の腕の血の道",
+      "columns": [
+        "時",
+        "戻る道",
+        "熱"
+      ],
+      "rows": [
+        [
+          "寒い時",
+          "深い所の静脈",
+          "受け取って帰る"
+        ],
+        [
+          "暑い時",
+          "皮ふ近くの静脈",
+          "外へ捨てる"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        121
+      ],
+      "auto_fill": true,
+      "news_index": 3,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v22.webp"
+    },
+    {
+      "anchor": "今日のまとめだもん",
+      "hold_segments": 3,
+      "kind": "table",
+      "title": "今日のまとめ",
+      "columns": [
+        "点",
+        "内容"
+      ],
+      "rows": [
+        [
+          "ふだん",
+          "熱を手前で体に返す"
+        ],
+        [
+          "足",
+          "冷たく保つ"
+        ],
+        [
+          "危ない時",
+          "血を増やして守る"
+        ]
+      ],
+      "source": "",
+      "segment_indices": [
+        125
+      ],
+      "auto_fill": true,
+      "news_index": 0,
+      "image_rel": "/images/topics/zatsugaku_20261202_023459_v23.webp"
+    }
+  ],
+  "display_texts": {
+    "107": "イルカだもん。1955年の研究で、イルカのヒレや尾びれの動脈が、静脈にぐるっと囲まれてるのが報告されたもん。",
+    "117": "身近なところだと、犬の肉球もそうだもん。2011年に日本の研究チームが、肉球の動脈のまわりに細い静脈が集まって、熱を体に戻す作りになってると報告したもん。"
   }
 }

@@ -671,6 +671,163 @@
   "visuals": [
     {
       "segment_indices": [
+        2
+      ],
+      "hold_segments": 6,
+      "anchor": "今夜の主役はアマゾン",
+      "kind": "table",
+      "title": "今夜のニュース",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "誰が",
+          "Amazon"
+        ],
+        [
+          "何を",
+          "1.1兆パラメータのAI「Ergo」"
+        ],
+        [
+          "どう出した",
+          "学習済みの重みを配布(オープンウェイト)"
+        ],
+        [
+          "見られ方",
+          "中国勢のオープンなAIへの対抗馬"
+        ]
+      ],
+      "source": "出典: Amazon (Hugging Face / 公式発表)",
+      "news_index": 0,
+      "image_rel": "/images/topics/ai_20261202_170936_v1.webp"
+    },
+    {
+      "segment_indices": [
+        8
+      ],
+      "hold_segments": 4,
+      "anchor": "リインベント",
+      "kind": "table",
+      "title": "発表の概要",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "発表日",
+          "2026年12月1日(米国時間)"
+        ],
+        [
+          "場所",
+          "AWS re:Invent(ラスベガス)"
+        ],
+        [
+          "作ったチーム",
+          "Amazon Frontier Model Research"
+        ]
+      ],
+      "source": "出典: Amazon (Hugging Face / 公式発表)",
+      "news_index": 1,
+      "image_rel": "/images/topics/ai_20261202_170936_v2.webp"
+    },
+    {
+      "segment_indices": [
+        12
+      ],
+      "hold_segments": 2,
+      "anchor": "ノヴァ",
+      "kind": "table",
+      "title": "AmazonのAIの歩み",
+      "columns": [
+        "時期",
+        "モデル",
+        "重み"
+      ],
+      "rows": [
+        [
+          "2024年12月",
+          "Nova(初代)",
+          "非公開"
+        ],
+        [
+          "2025年12月",
+          "Nova 2",
+          "非公開"
+        ],
+        [
+          "2026年12月",
+          "Ergo",
+          "公開"
+        ]
+      ],
+      "source": "出典: Amazon",
+      "news_index": 1,
+      "image_rel": "/images/topics/ai_20261202_170936_v3.webp"
+    },
+    {
+      "segment_indices": [
+        14
+      ],
+      "hold_segments": 6,
+      "anchor": "オープンウェイト",
+      "kind": "table",
+      "title": "NovaとErgoの違い",
+      "columns": [
+        "項目",
+        "Nova",
+        "Ergo"
+      ],
+      "rows": [
+        [
+          "学習済みの重み",
+          "配らない",
+          "配る"
+        ],
+        [
+          "動かせる場所",
+          "Amazonのサービス内",
+          "自分のサーバーでも"
+        ]
+      ],
+      "source": "出典: Amazon",
+      "news_index": 1,
+      "image_rel": "/images/topics/ai_20261202_170936_v4.webp"
+    },
+    {
+      "segment_indices": [
+        20
+      ],
+      "hold_segments": 9,
+      "anchor": "出遅れ",
+      "kind": "table",
+      "title": "Amazonが重みを配る理由",
+      "columns": [
+        "理由",
+        "中身"
+      ],
+      "rows": [
+        [
+          "自前AIの出遅れ",
+          "責任者も「最前線にいない」と認めた"
+        ],
+        [
+          "中国勢が強い",
+          "代表はMoonshot AIのKimi"
+        ],
+        [
+          "米国企業の需要",
+          "欧米発のオープンなAIを求める声"
+        ]
+      ],
+      "source": "出典: Amazon幹部の発言 (各社報道)",
+      "news_index": 1,
+      "image_rel": "/images/topics/ai_20261202_170936_v5.webp"
+    },
+    {
+      "segment_indices": [
         32
       ],
       "kind": "stat",
@@ -679,7 +836,41 @@
       "caption": "1語ごとに動くのは550億(256の専門家から8+共通1)",
       "source": "出典: Amazon (Hugging Face)",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261202_170936_v1.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v6.webp"
+    },
+    {
+      "segment_indices": [
+        36
+      ],
+      "hold_segments": 5,
+      "anchor": "ミクスチャー",
+      "kind": "table",
+      "title": "専門家チーム(MoE)の作り",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "候補の専門家",
+          "1層ごとに256人"
+        ],
+        [
+          "いつも働く専門家",
+          "1人(共有)"
+        ],
+        [
+          "1トークンで動く",
+          "候補8人+共有1人=9人"
+        ],
+        [
+          "動くパラメータ",
+          "550億(全体1.1兆の約5%)"
+        ]
+      ],
+      "source": "出典: Amazon (Hugging Face)",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v7.webp"
     },
     {
       "segment_indices": [
@@ -720,7 +911,7 @@
       ],
       "source": "出典: Amazon (Hugging Face)",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261202_170936_v2.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v8.webp"
     },
     {
       "segment_indices": [
@@ -744,7 +935,7 @@
       "unit": "点",
       "source": "出典: Amazon発表 (Hugging Face / Interesting Engineering)",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261202_170936_v3.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v9.webp"
     },
     {
       "segment_indices": [
@@ -768,7 +959,7 @@
       "unit": "%",
       "source": "出典: Amazon発表 (Hugging Face / TechStartups)",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261202_170936_v4.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v10.webp"
     },
     {
       "segment_indices": [
@@ -780,7 +971,37 @@
       "caption": "Ergoが首位。残り8つはKimi K3.1 Proが首位",
       "source": "出典: Amazon (Hugging Face)",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261202_170936_v5.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v11.webp"
+    },
+    {
+      "segment_indices": [
+        59
+      ],
+      "hold_segments": 4,
+      "anchor": "体重計",
+      "kind": "table",
+      "title": "成績を見るときの注意",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "測った人",
+          "主にAmazon自身"
+        ],
+        [
+          "比べた相手",
+          "GPT-6 Astra(最新の6.2ではない)"
+        ],
+        [
+          "位置づけ",
+          "オープンではトップ集団、最上位には未達"
+        ]
+      ],
+      "source": "出典: Amazon公式比較表",
+      "news_index": 2,
+      "image_rel": "/images/topics/ai_20261202_170936_v12.webp"
     },
     {
       "segment_indices": [
@@ -808,7 +1029,7 @@
       ],
       "source": "出典: Amazon、Google発表",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261202_170936_v6.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v13.webp"
     },
     {
       "segment_indices": [
@@ -820,7 +1041,37 @@
       "caption": "平均14.3分で完了",
       "source": "出典: Amazon発表",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261202_170936_v7.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v14.webp"
+    },
+    {
+      "segment_indices": [
+        72
+      ],
+      "hold_segments": 3,
+      "anchor": "使い分け",
+      "kind": "table",
+      "title": "使い分けのイメージ",
+      "columns": [
+        "作業",
+        "任せる先"
+      ],
+      "rows": [
+        [
+          "難しい・大事な作業",
+          "最上位のAI(Claudeなど)"
+        ],
+        [
+          "重くて量の多い作業",
+          "安いErgo"
+        ],
+        [
+          "使える道具",
+          "Claude Code、Codexなど"
+        ]
+      ],
+      "source": "出典: Amazon",
+      "news_index": 3,
+      "image_rel": "/images/topics/ai_20261202_170936_v15.webp"
     },
     {
       "segment_indices": [
@@ -841,7 +1092,37 @@
       "unit": "GB",
       "source": "出典: Amazon (Hugging Face)",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261202_170936_v8.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v16.webp"
+    },
+    {
+      "segment_indices": [
+        79
+      ],
+      "hold_segments": 4,
+      "anchor": "会社だと",
+      "kind": "table",
+      "title": "自社サーバーで動かす利点",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "データ",
+          "外に出さずに済む"
+        ],
+        [
+          "調整",
+          "自社の仕事に合わせて追加学習"
+        ],
+        [
+          "必要なもの",
+          "GPUを何枚も積んだサーバー"
+        ]
+      ],
+      "source": "出典: Amazon (Hugging Face)",
+      "news_index": 3,
+      "image_rel": "/images/topics/ai_20261202_170936_v17.webp"
     },
     {
       "segment_indices": [
@@ -874,7 +1155,7 @@
       ],
       "source": "出典: Amazon Ergo Open-Weights License",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261202_170936_v9.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v18.webp"
     },
     {
       "segment_indices": [
@@ -907,7 +1188,41 @@
       ],
       "source": "出典: Amazon、NVIDIA発表",
       "news_index": 4,
-      "image_rel": "/images/topics/ai_20261202_170936_v10.webp"
+      "image_rel": "/images/topics/ai_20261202_170936_v19.webp"
+    },
+    {
+      "segment_indices": [
+        103
+      ],
+      "hold_segments": 5,
+      "anchor": "今夜は、アマゾン",
+      "kind": "table",
+      "title": "今夜のまとめ",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "作り",
+          "1.1兆パラメータ、動くのは550億"
+        ],
+        [
+          "値段",
+          "入力1ドル・出力3ドル(100万トークン)"
+        ],
+        [
+          "成績",
+          "オープンではトップ集団、最上位には未達"
+        ],
+        [
+          "注意",
+          "成績の多くはAmazonの自己申告"
+        ]
+      ],
+      "source": "出典: Amazon (Hugging Face / 公式発表)",
+      "news_index": 5,
+      "image_rel": "/images/topics/ai_20261202_170936_v20.webp"
     }
   ],
   "variant": "tech_deepdive",
@@ -924,5 +1239,40 @@
     ],
     "thumbnail_ready": true
   },
-  "summary_short": "アマゾンが1.1兆パラメータのAI「エルゴ」の重みを丸ごと公開！中国勢が強いオープンの土俵で、米国製は対抗馬になれるのか。成績の読み方から格安の料金、巨大すぎる重さ、ライセンスの線引きまで見極めます。"
+  "summary_short": "アマゾンが1.1兆パラメータのAI「エルゴ」の重みを丸ごと公開！中国勢が強いオープンの土俵で、米国製は対抗馬になれるのか。成績の読み方から格安の料金、巨大すぎる重さ、ライセンスの線引きまで見極めます。",
+  "display_texts": {
+    "2": "今夜の主役はアマゾン。総パラメータ1.1兆の大きなAI、Ergoの学習済みの重みを配り始めたの。",
+    "8": "まず背景から。発表はアメリカ時間の12月1日、アマゾンのクラウド部門が毎年開く、re:Inventっていうイベントでよ。",
+    "9": "re:Invent、前にも聞いたのだ! ラスベガスの大きい発表会なのだ。",
+    "10": "よく覚えてたわね。作ったのはアマゾンの中の、Frontier Model Researchっていう、最先端のAIを研究するチームよ。",
+    "12": "両方なの。2024年の12月からNovaっていう自前のAIシリーズを出してて、2025年の12月には二代目も出したわ。",
+    "13": "じゃあ今回は、Novaの三代目なのだ?",
+    "14": "そこが違うの。Novaは中身を配らない、アマゾンのお店の中だけで使うAI。Ergoは中身を配る、オープンウェイトっていう出し方なのよ。",
+    "22": "もう一つが中国勢よ。オープンウェイトの世界では中国のAIが強くて、代表がMoonshot AIのKimiね。",
+    "23": "Kimi! 前に、AIの教材の仕入れ先の話で出てきた会社なのだ!",
+    "24": "よく覚えてたわね。しかもアマゾンは、自分のBedrockっていうAIのお店に、Kimiの最新版も並べてるのよ。",
+    "30": "大きな噂はなかったみたい。発表の日に、Bedrockの説明書きにErgo 1.0って名前が先に載ってるのを、見つけた人がいたくらいね。",
+    "36": "サボりじゃなくて分業よ。Mixture of Experts、略してMoE、ようは専門家チームを集めた作りなの。",
+    "38": "Ergoは一つの層ごとに、呼び出し候補の専門家が256人と、いつも働く共有の専門家が1人いて、トークン一つごとに候補から8人、共有の1人を合わせた9人が動くの。",
+    "46": "さて、一番気になる成績ね。Ergoは、プログラムを書いたり直したりするコーディングと、AIエージェント向けに作られたの。",
+    "48": "正解。まず、アマゾンが社内で作った、実務に近いプログラミングのテストで、Ergoは65.4点、オープンなAIの中では一番よ。",
+    "50": "オープンの中ではね。同じテストで、AnthropicのClaude Opus 5.5は85.3点、OpenAIのGPT-6 Astraは80.8点なの。",
+    "51": "20点も差があるのだ……。町内の一番と、全国大会の一番は違うのだ。",
+    "52": "次に、外部で公開されている、長い工程のソフトウェア開発テスト。ここではErgoが74.2%で、Opus 5.5の71.3%、GPT-6 Astraの71.2%を上回ったわ。",
+    "54": "テストごとに得意不得意が出るの。しかも同じテストで、中国のKimi K3.1 Proは77.9%で、Ergoより上なのよ。",
+    "56": "アマゾンが出した表だと、12のテストのうち、オープンなAIの中でErgoが一番だったのは4つ。残りの8つは、Kimiが一番だったわ。",
+    "60": "成長したわね。それと、比べた相手はGPT-6 Astraで、もう出てる新しい6.2じゃない点も覚えておいて。",
+    "61": "じゃあ、最新版の6.2と比べた成績は、まだ分からないのだ。",
+    "65": "アマゾンのお店のBedrockで使うと、100万トークンあたり入力が1ドル、出力が3ドル。円だと、入力160円、出力480円くらいね。",
+    "67": "前に話した、グーグルのGemini 4 Neonは、入力3ドル、出力15ドルだったわ。比べると、入力は三分の一、出力は五分の一よ。",
+    "69": "お弁当の中身は違うけどね。アマゾンの社内テストだと、プログラムの仕事一件あたり、平均14.3分、1.41ドル、220円くらいで済むそうよ。",
+    "70": "しかも速いの。アマゾンの自前のチップ、Trainium 3で動かして、一秒に400トークン以上出せるわ。",
+    "72": "Claude CodeやCodexみたいな、いつものプログラミングの道具からも使えるの。重くて量の多い作業を、安いErgoに任せる使い分けができるわ。",
+    "73": "難しい宿題はClaude先生、量の多い計算ドリルはErgo君、なのだ。",
+    "76": "無理ね。一番小さく縮めた版でも626GB、元の細かさのままだと2.22TBもあるの。",
+    "78": "動かすには、GPU、ようはAIの計算用チップを何枚も積んだサーバーが要るわ。個人じゃなく、会社や研究室向けね。",
+    "84": "えっと、つまり大きい会社がErgoを貸す商売をするときだけ、アマゾンに話を通すのだ?",
+    "98": "ライバルの動き。NVIDIAも、Nemotron 4 SuperっていうオープンなAIを、2027年の初めに出す予定なの。",
+    "103": "今夜は、アマゾンが1.1兆パラメータのAI、Ergoの中身を配り始めた話だったのだ。"
+  }
 }

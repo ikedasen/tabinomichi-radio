@@ -582,7 +582,9 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
           audio_meta: meta ? {
             audio_path: target.audio_url,
             duration_sec: meta.duration_sec || target.duration_sec || 0,
-            segments: meta.segments || [],
+            // 2026-12-02: display (字幕用の本来表記。GPT-6 Astra / 6.2 など) があれば字幕・書き起こしはそちらを使う。
+            // text は読み上げ用のカナ表記 (ジーピーティー ロク アストラ) のことがあるため。
+            segments: (meta.segments || []).map((s: any) => (s && typeof s.display === 'string' && s.display.trim()) ? { ...s, text: s.display } : s),
             title: target.title,
           } : null,
           script_segments: [],
@@ -1447,7 +1449,8 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
               {/* 差し込みグラフ/表 (16:9 カード)。タイトル直下〜キャラの胸あたりに重ねる。
                   全 visual を常にマウントして opacity だけ切替 (= 先読み + クロスフェード) */}
               {(program.visuals || []).length > 0 && (
-                <div className={`absolute ${wideJacket ? 'left-[11%] right-[11%] top-[2.5%]' : 'left-[3%] right-[3%] top-[2%]'} aspect-[16/9] z-[25] pointer-events-none`}>
+                // 2026-12-02: カードを 4:3 にして左右を詰めた (PC でずんだもん・めたんの頭に掛からない。高さは 16:9 時代とほぼ同じ)
+                <div className={`absolute ${wideJacket ? 'left-[21.5%] right-[21.5%] top-[2.5%]' : 'left-[8%] right-[8%] top-[2%]'} aspect-[4/3] z-[25] pointer-events-none`}>
                   {(program.visuals || []).map((v) => (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
@@ -1481,7 +1484,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   字幕セグメント切替時のチカチカ防止のため、isPlaying のみを条件にする */}
               {/* 2026-12-01: 表のある回 (縦長/横長) は暗くしない。字幕の後ろだけ下からの薄いグラデで読みやすくする */}
               {yt ? (
-                wideJacket ? <div className="absolute inset-x-0 bottom-0 h-[22%] bg-gradient-to-t from-black/75 via-black/50 to-transparent pointer-events-none z-[19]" /> : null
+                wideJacket ? <div className="absolute inset-x-0 bottom-0 h-[27%] bg-gradient-to-t from-black/75 via-black/50 to-transparent pointer-events-none z-[19]" /> : null
               ) : (
               <div className={[
                 'absolute inset-0 bg-black/30 backdrop-blur-[1.5px] pointer-events-none transition-opacity duration-500',
@@ -1498,7 +1501,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 tallJacket
                   ? 'top-[38%] h-[22%] items-center overflow-hidden'
                   : wideJacket
-                  ? 'bottom-0 h-[18%] pb-[1.5%] items-center overflow-hidden px-[10%]'
+                  ? 'bottom-0 h-[23%] pb-[1.5%] items-center overflow-hidden px-[8%]'
                   : activeVisual
                   ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden'
                   : 'top-0 pt-16 md:pt-20',
@@ -1507,23 +1510,23 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   // 表のある回: 短く区切った 1〜2 行の大きいテロップ。無音のすき間も直前の行を残す
                   <p className={[
                     tallJacket
-                      ? 'text-center text-[19px] leading-snug font-bold px-2 max-w-[98%]'
-                      : 'text-center text-[2.4vw] xl:text-[32px] leading-snug font-bold px-2 max-w-[98%]',
+                      ? 'text-center text-[23px] leading-snug font-bold px-2 max-w-[98%]'
+                      : 'text-center text-[2.9vw] xl:text-[40px] leading-snug font-bold px-2 max-w-[98%]',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
                     visualSegment.speaker === 'zunda' ? 'text-emerald-200' : visualSegment.speaker === 'ankomon' ? 'text-rose-200' : 'text-zinc-50',
                   ].join(' ')}>
                     {captionAt(
                       visualSegment.text,
-                      tallJacket ? 14 : 24,
+                      tallJacket ? 12 : 20,
                       Math.min(1, Math.max(0, (currentTime - visualSegment.start_sec) / Math.max(0.1, visualSegment.end_sec - visualSegment.start_sec))),
                     )}
                   </p>
                 ) : currentSegment && currentSegment.type === 'speech' ? (
                   <p className={[
                     tallJacket
-                      ? 'text-center text-[15px] leading-snug font-medium'
+                      ? 'text-center text-[18px] leading-snug font-bold'
                       : wideJacket
-                      ? 'text-center text-xl lg:text-2xl leading-snug font-bold'
+                      ? 'text-center text-2xl lg:text-3xl leading-snug font-bold'
                       : activeVisual
                       ? 'text-center text-sm md:text-base leading-snug font-medium'
                       : 'text-center text-base md:text-lg leading-relaxed font-medium',
