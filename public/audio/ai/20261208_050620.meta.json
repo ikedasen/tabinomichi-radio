@@ -1,0 +1,1361 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-08T05:06:20+09:00",
+  "title": "連絡帳と定食の朝 〜持ち運べるAIの手順と、予算の半分を食べるグラボ〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 502.46,
+  "script_hash": "sha256:4ec1bee5c01ae1e2261d6daa8f722ea8b799d66993b0f8bb4790e258f52439a5",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 8.19
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "welcome",
+      "text": "おはようございます、旅の道ラジオ朝便、テックニュースの回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 8.19,
+      "end_sec": 13.66,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックニュースの回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 今朝もテックの話、サクッといくのだ!",
+      "news_index": 0,
+      "start_sec": 13.81,
+      "end_sec": 18.2,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "今朝もテックの話、",
+        "サクッといくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は五本。AIの引き継ぎの約束に、文字起こしのAI、グラボ不足、合鍵の置き忘れ、それからAIの速度制限の話ね。",
+      "news_index": 0,
+      "start_sec": 18.35,
+      "end_sec": 27.09,
+      "caption_phrases": [
+        "今朝は五本。",
+        "AIの引き継ぎの約束に、",
+        "文字起こしのAI、",
+        "グラボ不足、",
+        "合鍵の置き忘れ、",
+        "それからAIの",
+        "速度制限の話ね。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "引き継ぎに合鍵に速度制限って、不動産屋さんと交通安全の話みたいじゃん?",
+      "news_index": 0,
+      "start_sec": 27.24,
+      "end_sec": 33.21,
+      "caption_phrases": [
+        "引き継ぎに合鍵に",
+        "速度制限って、",
+        "不動産屋さんと",
+        "交通安全の話みたいじゃん?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "全部テックの話よ。通勤のお供に、一本ずつ軽くいくわ。",
+      "news_index": 0,
+      "start_sec": 33.36,
+      "end_sec": 37.66,
+      "caption_phrases": [
+        "全部テックの話よ。",
+        "通勤のお供に、",
+        "一本ずつ軽くいくわ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "了解なのだ! 一本目、どうぞなのだ!",
+      "news_index": 0,
+      "start_sec": 37.81,
+      "end_sec": 40.61,
+      "caption_phrases": [
+        "了解なのだ! ",
+        "一本目、どうぞなのだ!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。エヌビディア、マイクロソフト、オープンエーアイ、それにノーションが十二月七日に、AIエージェント同士をつなぐ共通の約束づくりを呼びかけたの。",
+      "news_index": 1,
+      "start_sec": 40.76,
+      "end_sec": 50.71,
+      "display": "一本目。NVIDIA、マイクロソフト、OpenAI、それにNotionが12月7日に、AIエージェント同士をつなぐ共通の約束づくりを呼びかけたの。",
+      "caption_phrases": [
+        "一本目。NVIDIA、",
+        "マイクロソフト、",
+        "OpenAI、",
+        "それにNotionが",
+        "12月7日に、",
+        "AIエージェント同士をつなぐ",
+        "共通の約束づくりを",
+        "呼びかけたの。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "エージェントって、前にも出てきた、用事を自分で進めてくれるAIだっけ?",
+      "news_index": 1,
+      "start_sec": 50.86,
+      "end_sec": 56.11,
+      "caption_phrases": [
+        "エージェントって、",
+        "前にも出てきた、",
+        "用事を自分で",
+        "進めてくれるAIだっけ?"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そう、よく覚えてたわね。名前はインターオペラブル コンテキストで、メモアプリのノーションも参加してるわ。",
+      "news_index": 1,
+      "start_sec": 56.26,
+      "end_sec": 62.89,
+      "display": "そう、よく覚えてたわね。名前はInteroperable Contextで、メモアプリのNotionも参加してるわ。",
+      "caption_phrases": [
+        "そう、よく覚えてたわね。",
+        "名前はInteroperable Contextで、",
+        "メモアプリのNotionも",
+        "参加してるわ。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、ライバル同士が手を組むのだ!? 運動会で赤組と白組が合体する感じじゃん!",
+      "news_index": 1,
+      "start_sec": 63.04,
+      "end_sec": 68.86,
+      "caption_phrases": [
+        "えっ、ライバル同士が",
+        "手を組むのだ!? ",
+        "運動会で赤組と白組が",
+        "合体する感じじゃん!"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "合体ってほどじゃないわ。今は、AIに教えた手順や指示書が、サービスごとに閉じ込められてるのが問題なのよ。",
+      "news_index": 1,
+      "start_sec": 69.01,
+      "end_sec": 76.31,
+      "caption_phrases": [
+        "合体ってほどじゃないわ。",
+        "今は、AIに教えた",
+        "手順や指示書が、",
+        "サービスごとに",
+        "閉じ込められてるのが",
+        "問題なのよ。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "閉じ込められてるって、どういうこと?",
+      "news_index": 1,
+      "start_sec": 76.46,
+      "end_sec": 79.04,
+      "caption_phrases": [
+        "閉じ込められてるって、",
+        "どういうこと?"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ある会社のAIに覚えさせた仕事のやり方を、別の会社のAIに移すと、一から教え直しになるの。",
+      "news_index": 1,
+      "start_sec": 79.19,
+      "end_sec": 85.86,
+      "caption_phrases": [
+        "ある会社のAIに",
+        "覚えさせた仕事のやり方を、",
+        "別の会社のAIに移すと、",
+        "一から教え直しになるの。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "転校するたびに、給食当番のルールを最初から覚え直す感じなのだ……。",
+      "news_index": 1,
+      "start_sec": 86.01,
+      "end_sec": 93.13,
+      "caption_phrases": [
+        "転校するたびに、",
+        "給食当番のルールを",
+        "最初から覚え直す感じなのだ……。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。その引き継ぎ用の連絡帳を、どの学校でも通じる形にしよう、って話。",
+      "news_index": 1,
+      "start_sec": 93.28,
+      "end_sec": 99.22,
+      "caption_phrases": [
+        "いい例えね。",
+        "その引き継ぎ用の連絡帳を、",
+        "どの学校でも",
+        "通じる形にしよう、って話。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、それなら転校した次の日から、給食当番ができるのだ!",
+      "news_index": 1,
+      "start_sec": 99.37,
+      "end_sec": 103.76,
+      "caption_phrases": [
+        "あ、それなら",
+        "転校した次の日から、",
+        "給食当番ができるのだ!"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "土台には、エムシーピーっていう、AIと道具をつなぐ今ある規格なんかを使うそうよ。足りない部分だけ新しく作る方針ね。",
+      "news_index": 1,
+      "start_sec": 103.91,
+      "end_sec": 111.77,
+      "display": "土台には、MCPっていう、AIと道具をつなぐ今ある規格なんかを使うそうよ。足りない部分だけ新しく作る方針ね。",
+      "caption_phrases": [
+        "土台には、MCPっていう、",
+        "AIと道具をつなぐ",
+        "今ある規格なんかを",
+        "使うそうよ。",
+        "足りない部分だけ",
+        "新しく作る方針ね。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、もう使えるのだ?",
+      "news_index": 1,
+      "start_sec": 111.92,
+      "end_sec": 113.84
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "まだよ。今は仲間を募ってる段階で、始まる時期も技術の中身も、まだ出てないの。",
+      "news_index": 1,
+      "start_sec": 113.99,
+      "end_sec": 119.4,
+      "caption_phrases": [
+        "まだよ。今は",
+        "仲間を募ってる段階で、",
+        "始まる時期も",
+        "技術の中身も、",
+        "まだ出てないの。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIとの思い出も、一緒にお引っ越しできるのだ?",
+      "news_index": 1,
+      "start_sec": 119.55,
+      "end_sec": 123.16,
+      "caption_phrases": [
+        "AIとの思い出も、",
+        "一緒にお引っ越しできるのだ?"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこが一番の注目点ね。会話の履歴や個人の記憶は、各サービスの中に残るかもって見方もあるわ。",
+      "news_index": 1,
+      "start_sec": 123.31,
+      "end_sec": 130.36,
+      "caption_phrases": [
+        "そこが一番の注目点ね。",
+        "会話の履歴や個人の記憶は、",
+        "各サービスの中に",
+        "残るかもって見方もあるわ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "ボクたちの生活だと、どうなるのだ?",
+      "news_index": 1,
+      "start_sec": 130.51,
+      "end_sec": 133.17,
+      "caption_phrases": [
+        "ボクたちの生活だと、",
+        "どうなるのだ?"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "要するに、AIを乗り換えても教え直しが減るかも、って話。うまくいけば、一つの会社に縛られにくくなるのよ。",
+      "news_index": 1,
+      "start_sec": 133.32,
+      "end_sec": 141.13,
+      "caption_phrases": [
+        "要するに、",
+        "AIを乗り換えても",
+        "教え直しが減るかも、って話。",
+        "うまくいけば、",
+        "一つの会社に",
+        "縛られにくくなるのよ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ボクの口癖を毎回教え直す手間、なくなってほしいのだ。次いくのだ!",
+      "news_index": 1,
+      "start_sec": 141.28,
+      "end_sec": 146.75,
+      "caption_phrases": [
+        "ボクの口癖を",
+        "毎回教え直す手間、",
+        "なくなってほしいのだ。",
+        "次いくのだ!"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目は耳の話。カナダのAI企業コーヒアが、音声を文字にするAI、トランスクライブ ツーを出したの。",
+      "news_index": 2,
+      "start_sec": 146.9,
+      "end_sec": 153.77,
+      "display": "二本目は耳の話。カナダのAI企業Cohereが、音声を文字にするAI、Transcribe 2を出したの。",
+      "caption_phrases": [
+        "二本目は耳の話。",
+        "カナダのAI企業Cohereが、",
+        "音声を文字にするAI、",
+        "Transcribe 2を出したの。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "音声を文字に? 会議の録音を、勝手に議事録にしてくれるやつ?",
+      "news_index": 2,
+      "start_sec": 153.92,
+      "end_sec": 158.86,
+      "caption_phrases": [
+        "音声を文字に? ",
+        "会議の録音を、",
+        "勝手に議事録に",
+        "してくれるやつ?"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、それが文字起こしね。本体のほかに、小さくて軽いナノって版もあるわ。",
+      "news_index": 2,
+      "start_sec": 159.01,
+      "end_sec": 163.93,
+      "caption_phrases": [
+        "そう、それが文字起こしね。",
+        "本体のほかに、",
+        "小さくて軽い",
+        "ナノって版もあるわ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ナノ! お菓子の小袋サイズなのだ!",
+      "news_index": 2,
+      "start_sec": 164.08,
+      "end_sec": 166.46,
+      "caption_phrases": [
+        "ナノ! ",
+        "お菓子の小袋サイズなのだ!"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まあそんなところ。本体は20億パラメータ、ナノは4億5,000万パラメータで、パラメータはAIの頭の中の調整つまみの数のことよ。",
+      "news_index": 2,
+      "start_sec": 166.61,
+      "end_sec": 175.66,
+      "caption_phrases": [
+        "まあそんなところ。",
+        "本体は20億パラメータ、",
+        "ナノは",
+        "4億5,000万パラメータで、",
+        "パラメータはAIの頭の中の",
+        "調整つまみの数のことよ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "20億個もつまみ!? ボク、ラジカセのつまみ三つでも迷うのだ!",
+      "news_index": 2,
+      "start_sec": 175.81,
+      "end_sec": 180.24,
+      "display": "20億個もつまみ!? ボク、ラジカセのつまみ3つでも迷うのだ!",
+      "caption_phrases": [
+        "20億個もつまみ!? ",
+        "ボク、ラジカセの",
+        "つまみ3つでも迷うのだ!"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そこは機械に任せなさい。英語だと、100語のうち間違いが4つか5つくらいの精度ね。",
+      "news_index": 2,
+      "start_sec": 180.39,
+      "end_sec": 186.26,
+      "caption_phrases": [
+        "そこは機械に任せなさい。",
+        "英語だと、100語のうち",
+        "間違いが4つか5つくらいの",
+        "精度ね。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "それって、すごいのだ?",
+      "news_index": 2,
+      "start_sec": 186.41,
+      "end_sec": 188.16
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "誰でも中身を使えるオープンなAIの中では、ハギング フェイスの成績表で一位だって。ただ、この精度の数字は会社自身が測ったものよ。",
+      "news_index": 2,
+      "start_sec": 188.31,
+      "end_sec": 197.18,
+      "display": "誰でも中身を使えるオープンなAIの中では、Hugging Faceの成績表で1位だって。ただ、この精度の数字は会社自身が測ったものよ。",
+      "caption_phrases": [
+        "誰でも中身を使える",
+        "オープンなAIの中では、",
+        "Hugging Faceの",
+        "成績表で1位だって。",
+        "ただ、この精度の数字は",
+        "会社自身が測ったものよ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "一位なのに中身を配っちゃうの、太っ腹すぎるじゃん!",
+      "news_index": 2,
+      "start_sec": 197.33,
+      "end_sec": 201.22,
+      "display": "1位なのに中身を配っちゃうの、太っ腹すぎるじゃん!",
+      "caption_phrases": [
+        "1位なのに",
+        "中身を配っちゃうの、",
+        "太っ腹すぎるじゃん!"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "商売にも使いやすい、ゆるいルールで公開してるの。対応してる言語は14個ね。",
+      "news_index": 2,
+      "start_sec": 201.37,
+      "end_sec": 207.11,
+      "caption_phrases": [
+        "商売にも使いやすい、",
+        "ゆるいルールで公開してるの。",
+        "対応してる言語は14個ね。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "で、ボクの生活では何が変わるのだ?",
+      "news_index": 2,
+      "start_sec": 207.26,
+      "end_sec": 210.12,
+      "caption_phrases": [
+        "で、ボクの生活では",
+        "何が変わるのだ?"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "軽い版なら、スマホやパソコンの中だけで文字起こしできる道が広がるわ。録音をよそに送らずに済むアプリが増えるかもね。",
+      "news_index": 2,
+      "start_sec": 210.27,
+      "end_sec": 217.75,
+      "caption_phrases": [
+        "軽い版なら、",
+        "スマホやパソコンの中だけで",
+        "文字起こしできる道が",
+        "広がるわ。",
+        "録音をよそに送らずに済む",
+        "アプリが増えるかもね。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "授業の録音も、手元でこっそりノートにできるのだ! 次なのだ!",
+      "news_index": 2,
+      "start_sec": 217.9,
+      "end_sec": 222.2,
+      "caption_phrases": [
+        "授業の録音も、",
+        "手元でこっそり",
+        "ノートにできるのだ! ",
+        "次なのだ!"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "三本目はお財布の話。アイティメディアによると、秋葉原でそれなりにハイスペックなゲーミングパソコンを組むと、予算の半分以上がグラボに充てられることが多いらしいの。",
+      "news_index": 3,
+      "start_sec": 222.35,
+      "end_sec": 232.5,
+      "display": "三本目はお財布の話。ITmediaによると、秋葉原でそれなりにハイスペックなゲーミングパソコンを組むと、予算の半分以上がグラボに充てられることが多いらしいの。",
+      "caption_phrases": [
+        "三本目はお財布の話。",
+        "ITmediaによると、",
+        "秋葉原でそれなりに",
+        "ハイスペックな",
+        "ゲーミングパソコンを組むと、",
+        "予算の半分以上が",
+        "グラボに充てられることが",
+        "多いらしいの。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "グラボって、パソコンの中のどこの部品だっけ?",
+      "news_index": 3,
+      "start_sec": 232.65,
+      "end_sec": 236.06,
+      "caption_phrases": [
+        "グラボって、",
+        "パソコンの中の",
+        "どこの部品だっけ?"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グラフィックスカード、ようはゲームの映像やAIの計算を受け持つ部品ね。ジーピーユーっていう、計算の速いチップが載ってるの。",
+      "news_index": 3,
+      "start_sec": 236.21,
+      "end_sec": 244.26,
+      "display": "グラフィックスカード、ようはゲームの映像やAIの計算を受け持つ部品ね。GPUっていう、計算の速いチップが載ってるの。",
+      "caption_phrases": [
+        "グラフィックスカード、",
+        "ようはゲームの映像や",
+        "AIの計算を",
+        "受け持つ部品ね。",
+        "GPUっていう、",
+        "計算の速いチップが",
+        "載ってるの。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、その一個で予算の半分以上!? ラーメン頼んだら、チャーシューだけでお代の半分なのだ!",
+      "news_index": 3,
+      "start_sec": 244.41,
+      "end_sec": 250.66,
+      "caption_phrases": [
+        "えっ、その一個で",
+        "予算の半分以上!? ",
+        "ラーメン頼んだら、",
+        "チャーシューだけで",
+        "お代の半分なのだ!"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "例えが胃もたれするわ。しかもアールティーエックス ゴーゼロナナゼロ ティーアイ以上の上位モデルは、品薄で値上がり中なのよ。",
+      "news_index": 3,
+      "start_sec": 250.81,
+      "end_sec": 257.91,
+      "display": "例えが胃もたれするわ。しかもRTX 5070 Ti以上の上位モデルは、品薄で値上がり中なのよ。",
+      "caption_phrases": [
+        "例えが胃もたれするわ。",
+        "しかもRTX 5070 Ti以上の",
+        "上位モデルは、",
+        "品薄で値上がり中なのよ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "品薄って、お店の棚に並んでないってこと?",
+      "news_index": 3,
+      "start_sec": 258.06,
+      "end_sec": 261.4,
+      "caption_phrases": [
+        "品薄って、",
+        "お店の棚に",
+        "並んでないってこと?"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "上位グラボを買う人は、単品の載せ替えじゃなく、ほかの部品も合わせてパソコン一式を組むことがほとんどらしいわ。",
+      "news_index": 3,
+      "start_sec": 261.55,
+      "end_sec": 268.26,
+      "caption_phrases": [
+        "上位グラボを買う人は、",
+        "単品の載せ替えじゃなく、",
+        "ほかの部品も合わせて",
+        "パソコン一式を組むことが",
+        "ほとんどらしいわ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "チャーシューが高すぎて、もう定食ごと作り直す感じじゃん!",
+      "news_index": 3,
+      "start_sec": 268.41,
+      "end_sec": 272.09,
+      "caption_phrases": [
+        "チャーシューが高すぎて、",
+        "もう定食ごと",
+        "作り直す感じじゃん!"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今度はうまいこと言ったわね。それだけグラボの価格が高くなりすぎて、ほかの部品との予算の比重が変わってきたみたい。",
+      "news_index": 3,
+      "start_sec": 272.24,
+      "end_sec": 279.28,
+      "caption_phrases": [
+        "今度はうまいこと言ったわね。",
+        "それだけグラボの価格が",
+        "高くなりすぎて、",
+        "ほかの部品との",
+        "予算の比重が",
+        "変わってきたみたい。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、待てば安くなるのだ?",
+      "news_index": 3,
+      "start_sec": 279.43,
+      "end_sec": 281.66,
+      "caption_phrases": [
+        "じゃあ、",
+        "待てば安くなるのだ?"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "お店からは、2027年以降はさらに数が絞られるってウワサもある、という声が出てるの。",
+      "news_index": 3,
+      "start_sec": 281.81,
+      "end_sec": 287.89,
+      "caption_phrases": [
+        "お店からは、",
+        "2027年以降は",
+        "さらに数が絞られる",
+        "ってウワサもある、",
+        "という声が出てるの。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "ボクの誕生日まで待つ作戦、崩れたのだ……。",
+      "news_index": 3,
+      "start_sec": 288.04,
+      "end_sec": 292.0,
+      "caption_phrases": [
+        "ボクの誕生日まで",
+        "待つ作戦、崩れたのだ……。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "要するに、上位グラボは単品在庫が薄く、一式で組む流れが強まってるって話。買い替えるなら、まずグラボを決めて、残りの予算で給電や排熱を整える感じね。",
+      "news_index": 3,
+      "start_sec": 292.15,
+      "end_sec": 303.46,
+      "caption_phrases": [
+        "要するに、上位グラボは",
+        "単品在庫が薄く、",
+        "一式で組む流れが",
+        "強まってるって話。",
+        "買い替えるなら、",
+        "まずグラボを決めて、",
+        "残りの予算で",
+        "給電や排熱を整える感じね。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "貯金箱、グラボ専用にするのだ! 次いくのだ!",
+      "news_index": 3,
+      "start_sec": 303.61,
+      "end_sec": 307.04,
+      "caption_phrases": [
+        "貯金箱、",
+        "グラボ専用にするのだ! ",
+        "次いくのだ!"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目は、ちょっとヒヤッとする話を手短に。プログラミングを手伝うAIの道具、クロード コードで、合鍵の置き忘れが見つかったの。",
+      "news_index": 4,
+      "start_sec": 307.19,
+      "end_sec": 315.61,
+      "display": "四本目は、ちょっとヒヤッとする話を手短に。プログラミングを手伝うAIの道具、Claude Codeで、合鍵の置き忘れが見つかったの。",
+      "caption_phrases": [
+        "四本目は、",
+        "ちょっとヒヤッとする話を",
+        "手短に。",
+        "プログラミングを手伝う",
+        "AIの道具、",
+        "Claude Codeで、",
+        "合鍵の置き忘れが",
+        "見つかったの。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、クロードが鍵をなくしたのだ!?",
+      "news_index": 4,
+      "start_sec": 315.76,
+      "end_sec": 318.27,
+      "display": "えっ、Claudeが鍵をなくしたのだ!?",
+      "caption_phrases": [
+        "えっ、Claudeが",
+        "鍵をなくしたのだ!?"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "置き忘れたのは使う人の側よ。今後確認しない、を選ぶと、そのコマンドがまるごと設定ファイルに保存されるの。",
+      "news_index": 4,
+      "start_sec": 318.42,
+      "end_sec": 325.47,
+      "caption_phrases": [
+        "置き忘れたのは",
+        "使う人の側よ。",
+        "今後確認しない、を選ぶと、",
+        "そのコマンドがまるごと",
+        "設定ファイルに保存されるの。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "コマンドって、AIへのお願いの文章みたいなものなのだ?",
+      "news_index": 4,
+      "start_sec": 325.62,
+      "end_sec": 329.77,
+      "caption_phrases": [
+        "コマンドって、",
+        "AIへのお願いの文章",
+        "みたいなものなのだ?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "パソコンに打ち込む命令ね。そこにパスワードやエーピーアイキー、ようはサービスに入る合鍵を直接書いてたら、それも一緒に残っちゃうの。",
+      "news_index": 4,
+      "start_sec": 329.92,
+      "end_sec": 338.27,
+      "display": "パソコンに打ち込む命令ね。そこにパスワードやAPIキー、ようはサービスに入る合鍵を直接書いてたら、それも一緒に残っちゃうの。",
+      "caption_phrases": [
+        "パソコンに打ち込む命令ね。",
+        "そこにパスワードやAPIキー、",
+        "ようはサービスに入る合鍵を",
+        "直接書いてたら、",
+        "それも一緒に残っちゃうの。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "合鍵をメモに書いて、玄関に貼ってある状態なのだ!?",
+      "news_index": 4,
+      "start_sec": 338.42,
+      "end_sec": 343.28,
+      "caption_phrases": [
+        "合鍵をメモに書いて、",
+        "玄関に貼ってある状態なのだ!?"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "公開されたその設定ファイルのうち、合鍵が入っていたものが1,122件あったって。セキュリティ会社の調査よ。",
+      "news_index": 4,
+      "start_sec": 343.43,
+      "end_sec": 350.61,
+      "caption_phrases": [
+        "公開された",
+        "その設定ファイルのうち、",
+        "合鍵が入っていたものが",
+        "1,122件あったって。",
+        "セキュリティ会社の調査よ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "1,122件!? 玄関に合鍵ポスターだらけの街じゃん!",
+      "news_index": 4,
+      "start_sec": 350.76,
+      "end_sec": 355.02,
+      "caption_phrases": [
+        "1,122件!? ",
+        "玄関に合鍵ポスターだらけの",
+        "街じゃん!"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "その1,122ファイルに含まれた認証情報は1,379件。過去の履歴やチーム共有の設定、AIとのやり取りの記録などまで含めた調査全体では、2,539件だったの。",
+      "news_index": 4,
+      "start_sec": 355.17,
+      "end_sec": 368.59,
+      "caption_phrases": [
+        "その1,122ファイルに",
+        "含まれた認証情報は",
+        "1,379件。",
+        "過去の履歴や",
+        "チーム共有の設定、",
+        "AIとのやり取りの",
+        "記録などまで含めた",
+        "調査全体では、",
+        "2,539件だったの。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "プログラムを書かないボクにも、関係あるのだ?",
+      "news_index": 4,
+      "start_sec": 368.74,
+      "end_sec": 372.05,
+      "caption_phrases": [
+        "プログラムを書かない",
+        "ボクにも、関係あるのだ?"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "直接は関係ないわ。でも、AIの便利ボタンを押すとき何が保存されるか気にする習慣は、誰にでも役立つのよ。",
+      "news_index": 4,
+      "start_sec": 372.2,
+      "end_sec": 379.95,
+      "caption_phrases": [
+        "直接は関係ないわ。",
+        "でも、AIの便利ボタンを",
+        "押すとき何が保存されるか",
+        "気にする習慣は、",
+        "誰にでも役立つのよ。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "合鍵は、命令の文章に直接書かない! メモしたのだ!",
+      "news_index": 4,
+      "start_sec": 380.1,
+      "end_sec": 384.12,
+      "caption_phrases": [
+        "合鍵は、命令の文章に",
+        "直接書かない! ",
+        "メモしたのだ!"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "満点。もう書いちゃった人は、その合鍵を作り直すのが先ね。",
+      "news_index": 4,
+      "start_sec": 384.27,
+      "end_sec": 388.34,
+      "caption_phrases": [
+        "満点。",
+        "もう書いちゃった人は、",
+        "その合鍵を",
+        "作り直すのが先ね。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラストは少しまじめな話。オープンエーアイの主任科学者、ヤクブ・パホツキさんが、AI開発に業界共通の速度制限を作ろう、って訴えてるの。",
+      "news_index": 5,
+      "start_sec": 388.42,
+      "end_sec": 398.23,
+      "display": "ラストは少しまじめな話。OpenAIの主任科学者、ヤクブ・パホツキさんが、AI開発に業界共通の速度制限を作ろう、って訴えてるの。",
+      "caption_phrases": [
+        "ラストは少しまじめな話。",
+        "OpenAIの主任科学者、",
+        "ヤクブ・パホツキさんが、",
+        "AI開発に業界共通の",
+        "速度制限を作ろう、",
+        "って訴えてるの。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "速度制限!? AIに、スピード違反の取り締まりカメラを付けるのだ!?",
+      "news_index": 5,
+      "start_sec": 398.38,
+      "end_sec": 403.39,
+      "caption_phrases": [
+        "速度制限!? ",
+        "AIに、スピード違反の",
+        "取り締まりカメラを",
+        "付けるのだ!?"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "発想は近いわ。メーター代わりに使おうとしてるのが、パープレキシティっていう数字よ。",
+      "news_index": 5,
+      "start_sec": 403.54,
+      "end_sec": 408.81,
+      "display": "発想は近いわ。メーター代わりに使おうとしてるのが、Perplexityっていう数字よ。",
+      "caption_phrases": [
+        "発想は近いわ。",
+        "メーター代わりに",
+        "使おうとしてるのが、",
+        "Perplexityっていう数字よ。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ぱーぷれ……舌がもつれるのだ。それ、何を測るのだ?",
+      "news_index": 5,
+      "start_sec": 408.96,
+      "end_sec": 413.95,
+      "caption_phrases": [
+        "ぱーぷれ……",
+        "舌がもつれるのだ。",
+        "それ、何を測るのだ?"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIが、次に来る言葉をどれだけうまく当てられるかの成績ね。文章の続きを当てるテストだと思って。",
+      "news_index": 5,
+      "start_sec": 414.1,
+      "end_sec": 420.49,
+      "caption_phrases": [
+        "AIが、次に来る言葉を",
+        "どれだけうまく",
+        "当てられるかの成績ね。",
+        "文章の続きを当てる",
+        "テストだと思って。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "その成績を、どう使うのだ?",
+      "news_index": 5,
+      "start_sec": 420.64,
+      "end_sec": 423.03,
+      "caption_phrases": [
+        "その成績を、",
+        "どう使うのだ?"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "各社が社内の数字を公開して、ここまで来たら一回止まる、って線をみんなで先に決めておくの。オープンエーアイは自分の数字を出して、アンソロピックも自社の数字を公表したわ。",
+      "news_index": 5,
+      "start_sec": 423.18,
+      "end_sec": 434.6,
+      "display": "各社が社内の数字を公開して、ここまで来たら一回止まる、って線をみんなで先に決めておくの。OpenAIは自分の数字を出して、Anthropicも自社の数字を公表したわ。",
+      "caption_phrases": [
+        "各社が社内の数字を公開して、",
+        "ここまで来たら一回止まる、",
+        "って線をみんなで",
+        "先に決めておくの。",
+        "OpenAIは",
+        "自分の数字を出して、",
+        "Anthropicも",
+        "自社の数字を公表したわ。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "みんなで同じスピードメーターを見る作戦なのだ!",
+      "news_index": 5,
+      "start_sec": 434.75,
+      "end_sec": 437.88,
+      "caption_phrases": [
+        "みんなで同じ",
+        "スピードメーターを見る",
+        "作戦なのだ!"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。ただ、この数字は実力とのつながりが弱いとか、操作されやすいっていう弱点も指摘されてるのよ。",
+      "news_index": 5,
+      "start_sec": 438.03,
+      "end_sec": 444.62,
+      "caption_phrases": [
+        "そう。ただ、この数字は",
+        "実力とのつながりが弱いとか、",
+        "操作されやすいっていう",
+        "弱点も指摘されてるのよ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "メーターがあっても、針をいじれたら意味ないのだ……。",
+      "news_index": 5,
+      "start_sec": 444.77,
+      "end_sec": 449.24,
+      "caption_phrases": [
+        "メーターがあっても、",
+        "針をいじれたら",
+        "意味ないのだ……。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "要するに、止まる線を決めるにも、まず共通の物差しを作るのが難しいって話。今日の生活は変わらないけど、AIの進み方を業界でどう測るか、具体的な議論が始まったサインね。",
+      "news_index": 5,
+      "start_sec": 449.39,
+      "end_sec": 462.06,
+      "caption_phrases": [
+        "要するに、",
+        "止まる線を決めるにも、",
+        "まず共通の物差しを作るのが",
+        "難しいって話。",
+        "今日の生活は変わらないけど、",
+        "AIの進み方を",
+        "業界でどう測るか、",
+        "具体的な議論が",
+        "始まったサインね。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "安全運転のAIなら、ボクも安心して乗っていられるのだ。",
+      "news_index": 5,
+      "start_sec": 462.21,
+      "end_sec": 466.26,
+      "caption_phrases": [
+        "安全運転のAIなら、",
+        "ボクも安心して",
+        "乗っていられるのだ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は、AIの引き継ぎの連絡帳、20億つまみの文字起こし、グラボの定食売り、合鍵ポスター、AIの速度制限の話だったわ。",
+      "news_index": 0,
+      "start_sec": 466.41,
+      "end_sec": 475.4,
+      "caption_phrases": [
+        "今朝は、",
+        "AIの引き継ぎの連絡帳、",
+        "20億つまみの文字起こし、",
+        "グラボの定食売り、",
+        "合鍵ポスター、",
+        "AIの速度制限の話だったわ。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "一番びっくりしたのは、グラボが予算の半分以上ってところなのだ!",
+      "news_index": 0,
+      "start_sec": 475.55,
+      "end_sec": 479.85,
+      "caption_phrases": [
+        "一番びっくりしたのは、",
+        "グラボが予算の半分以上って",
+        "ところなのだ!"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そこはお財布直撃だものね。気になった話があったら、各社の発表や記事をのぞいてみてね。",
+      "news_index": 0,
+      "start_sec": 480.0,
+      "end_sec": 485.84,
+      "caption_phrases": [
+        "そこは",
+        "お財布直撃だものね。",
+        "気になった話があったら、",
+        "各社の発表や記事を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "聴いてくれてるかた、いってらっしゃいなのだ! また明日のテック朝便で会おうなのだー!",
+      "news_index": 0,
+      "start_sec": 485.99,
+      "end_sec": 491.0,
+      "caption_phrases": [
+        "聴いてくれてるかた、",
+        "いってらっしゃいなのだ! ",
+        "また明日のテック朝便で",
+        "会おうなのだー!"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "いってらっしゃい。今日も気をつけてね。",
+      "news_index": 0,
+      "start_sec": 491.15,
+      "end_sec": 493.46,
+      "caption_phrases": [
+        "いってらっしゃい。",
+        "今日も気をつけてね。"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 494.16,
+      "end_sec": 502.46
+    }
+  ],
+  "wall_time_sec": 13.3,
+  "audio_url": "/audio/ai/20261208_050620.mp3?v=1796680973"
+}
