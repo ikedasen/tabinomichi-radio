@@ -539,7 +539,7 @@
         6
       ],
       "anchor": "ドッツっていうエージェント",
-      "hold_segments": 6,
+      "hold_segments": 2,
       "kind": "table",
       "title": "OpenAIのdots",
       "columns": [
@@ -553,27 +553,101 @@
         ],
         [
           "いつ",
-          "12月2日から順次"
+          "12月2日からPlusにも"
         ],
         [
-          "対象",
-          "Plus・Pro・Business"
+          "月額",
+          "Plusなら20ドル"
         ],
         [
-          "条件",
-          "18歳以上"
+          "作業場所",
+          "専用のクラウドPC"
         ]
       ],
-      "source": "出典: OpenAI",
+      "source": "出典: OpenAI・TechCrunch",
       "news_index": 1,
       "image_rel": "/images/topics/ai_20261207_050503_v2.webp"
+    },
+    {
+      "segment_indices": [
+        8
+      ],
+      "anchor": "段取りして進めてくれる",
+      "hold_segments": 3,
+      "news_index": 1,
+      "kind": "table",
+      "title": "普通のチャットとdotsの違い",
+      "columns": [
+        "項目",
+        "普通のチャット",
+        "dots"
+      ],
+      "rows": [
+        [
+          "動くとき",
+          "聞かれた時だけ",
+          "会話の合間も動く"
+        ],
+        [
+          "作業場所",
+          "会話の画面の中",
+          "専用クラウドPC"
+        ],
+        [
+          "記憶",
+          "その会話の中だけ",
+          "過去の会話も覚える"
+        ],
+        [
+          "続き",
+          "毎回頼み直す",
+          "自分で中断・再開"
+        ]
+      ],
+      "source": "出典: OpenAI・TechCrunch",
+      "image_rel": "/images/topics/ai_20261207_050503_v3.webp"
+    },
+    {
+      "segment_indices": [
+        11
+      ],
+      "anchor": "時間のかかる用事",
+      "hold_segments": 2,
+      "news_index": 1,
+      "kind": "flow",
+      "title": "dotsの仕事の流れ",
+      "steps": [
+        [
+          "頼む",
+          "「値下がりしたら教えて」など"
+        ],
+        [
+          "段取りを組む",
+          "用事を小分けにして計画"
+        ],
+        [
+          "クラウドPCで作業",
+          "ブラウザで調べ物や手続き"
+        ],
+        [
+          "大事な所は確認",
+          "メール送信や支払いの前に聞く"
+        ],
+        [
+          "結果を報告",
+          "会話の合間に知らせてくれる"
+        ]
+      ],
+      "highlight": 3,
+      "source": "出典: OpenAI・TechCrunch",
+      "image_rel": "/images/topics/ai_20261207_050503_v4.webp"
     },
     {
       "segment_indices": [
         13
       ],
       "anchor": "登場は九月で",
-      "hold_segments": 5,
+      "hold_segments": 2,
       "kind": "compare",
       "title": "dotsが使える最安プラン",
       "labels": [
@@ -586,7 +660,113 @@
       ],
       "note": "入口は5分の1に",
       "news_index": 1,
-      "image_rel": "/images/topics/ai_20261207_050503_v3.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v5.webp"
+    },
+    {
+      "segment_indices": [
+        15
+      ],
+      "anchor": "十八歳以上",
+      "hold_segments": 1,
+      "news_index": 1,
+      "kind": "table",
+      "title": "dotsを使える人",
+      "columns": [
+        "項目",
+        "中身"
+      ],
+      "rows": [
+        [
+          "プラン",
+          "Plus・Pro・Business"
+        ],
+        [
+          "年齢",
+          "18歳以上"
+        ],
+        [
+          "地域",
+          "欧州・英国・スイスも追加"
+        ],
+        [
+          "配布",
+          "順番に(まだの人もいる)"
+        ]
+      ],
+      "source": "出典: OpenAI・TechCrunch",
+      "image_rel": "/images/topics/ai_20261207_050503_v6.webp"
+    },
+    {
+      "segment_indices": [
+        16
+      ],
+      "anchor": "お財布が空っぽ",
+      "hold_segments": 3,
+      "news_index": 1,
+      "kind": "table",
+      "title": "勝手に暴走させない歯止め",
+      "columns": [
+        "仕組み",
+        "中身"
+      ],
+      "rows": [
+        [
+          "確認",
+          "メール送信など大事な操作の前に聞く"
+        ],
+        [
+          "買い物",
+          "1回ごとに本人が承認(米国)"
+        ],
+        [
+          "見える化",
+          "作業一覧を見て止められる"
+        ],
+        [
+          "交代",
+          "途中で自分が操作を代われる"
+        ]
+      ],
+      "source": "出典: OpenAI・TechCrunch",
+      "image_rel": "/images/topics/ai_20261207_050503_v7.webp"
+    },
+    {
+      "segment_indices": [
+        19
+      ],
+      "anchor": "線引きが大事",
+      "hold_segments": 2,
+      "news_index": 1,
+      "kind": "table",
+      "title": "dotsに任せられる用事の例",
+      "columns": [
+        "用事",
+        "例"
+      ],
+      "rows": [
+        [
+          "予約",
+          "レストランの席(OpenTable)"
+        ],
+        [
+          "買い物",
+          "食料品の注文(Instacart)"
+        ],
+        [
+          "メール",
+          "下書きづくり"
+        ],
+        [
+          "見張り",
+          "値下がり・ページ更新を通知"
+        ],
+        [
+          "連携先",
+          "1万以上(Gmail、Slackなど)"
+        ]
+      ],
+      "source": "出典: OpenAI・TechCrunch",
+      "image_rel": "/images/topics/ai_20261207_050503_v8.webp"
     },
     {
       "segment_indices": [
@@ -620,7 +800,7 @@
       ],
       "source": "出典: Bloomberg(Gurman氏)",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261207_050503_v4.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v9.webp"
     },
     {
       "segment_indices": [
@@ -650,7 +830,7 @@
       ],
       "source": "出典: Bloomberg報道",
       "news_index": 2,
-      "image_rel": "/images/topics/ai_20261207_050503_v5.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v10.webp"
     },
     {
       "segment_indices": [
@@ -684,7 +864,7 @@
       ],
       "source": "出典: 各社報道",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261207_050503_v6.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v11.webp"
     },
     {
       "segment_indices": [
@@ -698,7 +878,7 @@
       "caption": "約40兆円を超える規模",
       "source": "出典: TSMC・各社報道",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261207_050503_v7.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v12.webp"
     },
     {
       "segment_indices": [
@@ -728,7 +908,7 @@
       ],
       "source": "出典: 番組まとめ",
       "news_index": 3,
-      "image_rel": "/images/topics/ai_20261207_050503_v8.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v13.webp"
     },
     {
       "segment_indices": [
@@ -762,7 +942,7 @@
       ],
       "source": "出典: 各社報道",
       "news_index": 4,
-      "image_rel": "/images/topics/ai_20261207_050503_v9.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v14.webp"
     },
     {
       "segment_indices": [
@@ -796,7 +976,7 @@
       ],
       "source": "出典: ITmedia・各社報道",
       "news_index": 4,
-      "image_rel": "/images/topics/ai_20261207_050503_v10.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v15.webp"
     },
     {
       "segment_indices": [
@@ -830,7 +1010,7 @@
       ],
       "source": "出典: 各社報道",
       "news_index": 5,
-      "image_rel": "/images/topics/ai_20261207_050503_v11.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v16.webp"
     },
     {
       "segment_indices": [
@@ -864,7 +1044,7 @@
       ],
       "source": "出典: クレイ数学研究所・報道",
       "news_index": 5,
-      "image_rel": "/images/topics/ai_20261207_050503_v12.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v17.webp"
     },
     {
       "segment_indices": [
@@ -902,7 +1082,7 @@
       ],
       "source": "出典: 番組まとめ",
       "news_index": 0,
-      "image_rel": "/images/topics/ai_20261207_050503_v13.webp"
+      "image_rel": "/images/topics/ai_20261207_050503_v18.webp"
     }
   ],
   "featured_game": {
