@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 07:03:06 +0900</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 07:01:46 +0900</pubDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:27:42 +0900</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 17:06:27 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>AnthropicとOpenAIのトップがAIの減速を訴える 〜6週間の学習延期と、止まる地点を測る物差し〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261208_170627</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261208_170627</guid>
+      <pubDate>Tue, 08 Dec 2026 17:06:27 +0900</pubDate>
+      <description>アンソロピックのダリオ・アモデイさんと、オープンエーアイ主任科学者のヤクブ・パホツキさんが相次いで語った、AI開発の減速と「止まる地点」の話をじっくり掘り下げた回。背景では、中国も含めた検証できる世界一斉停止なら賛成だが一社だけの停止には反対というアモデイさんの条件、次の大型学習を六週間以上延ばした経緯、AIがAI作りを手伝う循環へのパホツキさんの警戒を整理。技術面では物差し候補のパープレキシティの意味と、カプランさんが挙げた三つの弱点、チップ輸出規制と蒸留の取り締まり、待ち時間の案を噛み砕いた。含意では利用者と開発者への影響、SB 1047をめぐる投資家の脅しの告白、ロビー活動や流出した法案下書きへの批判を紹介。展望では一月の判断、各社や中国が乗るかを挙げた。</description>
+      <content:encoded><![CDATA[アンソロピックのダリオ・アモデイさんと、オープンエーアイ主任科学者のヤクブ・パホツキさんが相次いで語った、AI開発の減速と「止まる地点」の話をじっくり掘り下げた回。背景では、中国も含めた検証できる世界一斉停止なら賛成だが一社だけの停止には反対というアモデイさんの条件、次の大型学習を六週間以上延ばした経緯、AIがAI作りを手伝う循環へのパホツキさんの警戒を整理。技術面では物差し候補のパープレキシティの意味と、カプランさんが挙げた三つの弱点、チップ輸出規制と蒸留の取り締まり、待ち時間の案を噛み砕いた。含意では利用者と開発者への影響、SB 1047をめぐる投資家の脅しの告白、ロビー活動や流出した法案下書きへの批判を紹介。展望では一月の判断、各社や中国が乗るかを挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261208_170627.mp3?v=1796718456" length="12333182" type="audio/mpeg"/>
+      <itunes:title>AnthropicとOpenAIのトップがAIの減速を訴える 〜6週間の学習延期と、止まる地点を測る物差し〜</itunes:title>
+      <itunes:summary>アンソロピックのダリオ・アモデイさんと、オープンエーアイ主任科学者のヤクブ・パホツキさんが相次いで語った、AI開発の減速と「止まる地点」の話をじっくり掘り下げた回。背景では、中国も含めた検証できる世界一斉停止なら賛成だが一社だけの停止には反対というアモデイさんの条件、次の大型学習を六週間以上延ばした経緯、AIがAI作りを手伝う循環へのパホツキさんの警戒を整理。技術面では物差し候補のパープレキシティの意味と、カプランさんが挙げた三つの弱点、チップ輸出規制と蒸留の取り締まり、待ち時間の案を噛み砕いた。含意では利用者と開発者への影響、SB 1047をめぐる投資家の脅しの告白、ロビー活動や流出した法案下書きへの批判を紹介。展望では一月の判断、各社や中国が乗るかを挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261208_170627.jpg"/>
+      <itunes:duration>12:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>連絡帳と定食の朝 〜持ち運べるAIの手順と、予算の半分を食べるグラボ〜</title>
       <link>https://news.tabinomichi.jp/radio/20261208_050620</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>騎士のナイトのケーは、なぜ書くのに読まないのか。「外国から借りた言葉だから」というずんだもんの答えを、あんこもんが否定して始まる回。【問い】では、ナイトが古英語から続く生粋の英語で、昔はケーも発音していたと確認し、変わったのはつづりではなく音だと明かす。【解説】では、ケーやジー・エイチの音が消えた経緯、長い母音が玉突きで動いた大母音推移、1476年のカクストンの印刷所でつづりが固まり始めた時期、ゴーストのエイチの有力説、デットのビーやアイランドのエスのように後から足された文字を掘り下げる。【広がり】では、ジョンソンとウェブスターの辞書が生んだ英米のつづりの違いと、日本語の歴史的仮名遣いや助詞の「は」という化石を紹介する。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261016_210610.jpg"/>
       <itunes:duration>10:31</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>手元に降りてくる頭脳 〜机の上のメタと、勝手に住みつく見張り番〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261016_050415</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261016_050415</guid>
-      <pubDate>Fri, 16 Oct 2026 07:01:36 +0900</pubDate>
-      <description>旅の道ラジオ朝便のテック雑談回。一本目は、メタが公開した巨大なオープンウェイトAI、ミューズ スパーク オープン。アップルと組んで、マック スタジオ二台で動かせるようにしたという、ライバル同士の意外な握手の話。二本目は、ドイツのブラック フォレスト ラボが出した画像AI、フラックス スリー イメージ クライン。グラボのメモリが8GBの普通のゲーミングPCでも絵が描けるという身近な話題。三本目は、オープンエーアイのプログラミング道具、コーデックス シーエルアイの一部のバージョンで、常駐型のバックグラウンド機能が自動で起動したという報告。四本目は、エヌビディアのジェンスン・フアンさんがパリで表明した、ヨーロッパへの20億ドル投資。AIが雲の上から手元へ降りてくる流れを、サクッとまとめる回です。</description>
-      <content:encoded><![CDATA[旅の道ラジオ朝便のテック雑談回。一本目は、メタが公開した巨大なオープンウェイトAI、ミューズ スパーク オープン。アップルと組んで、マック スタジオ二台で動かせるようにしたという、ライバル同士の意外な握手の話。二本目は、ドイツのブラック フォレスト ラボが出した画像AI、フラックス スリー イメージ クライン。グラボのメモリが8GBの普通のゲーミングPCでも絵が描けるという身近な話題。三本目は、オープンエーアイのプログラミング道具、コーデックス シーエルアイの一部のバージョンで、常駐型のバックグラウンド機能が自動で起動したという報告。四本目は、エヌビディアのジェンスン・フアンさんがパリで表明した、ヨーロッパへの20億ドル投資。AIが雲の上から手元へ降りてくる流れを、サクッとまとめる回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261016_050415.mp3?v=1792101762" length="7410459" type="audio/mpeg"/>
-      <itunes:title>手元に降りてくる頭脳 〜机の上のメタと、勝手に住みつく見張り番〜</itunes:title>
-      <itunes:summary>旅の道ラジオ朝便のテック雑談回。一本目は、メタが公開した巨大なオープンウェイトAI、ミューズ スパーク オープン。アップルと組んで、マック スタジオ二台で動かせるようにしたという、ライバル同士の意外な握手の話。二本目は、ドイツのブラック フォレスト ラボが出した画像AI、フラックス スリー イメージ クライン。グラボのメモリが8GBの普通のゲーミングPCでも絵が描けるという身近な話題。三本目は、オープンエーアイのプログラミング道具、コーデックス シーエルアイの一部のバージョンで、常駐型のバックグラウンド機能が自動で起動したという報告。四本目は、エヌビディアのジェンスン・フアンさんがパリで表明した、ヨーロッパへの20億ドル投資。AIが雲の上から手元へ降りてくる流れを、サクッとまとめる回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261016_050415.jpg"/>
-      <itunes:duration>7:43</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
