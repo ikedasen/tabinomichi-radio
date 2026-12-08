@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 17:27:42 +0900</lastBuildDate>
-    <pubDate>Tue, 08 Dec 2026 17:06:27 +0900</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:42:25 +0900</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 02:37:13 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>やかんが一番うるさいのは沸騰の前 〜あのシャーッは泡が水の中でつぶれる音〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261209_023713</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261209_023713</guid>
+      <pubDate>Wed, 09 Dec 2026 02:37:13 +0900</pubDate>
+      <description>お湯を沸かすやかんは、ボコボコ沸いた時が一番うるさい……と思いきや、スロバキアの研究者が電気ケトルの音をマイク10本で測ると、一番うるさいのは水温60〜70度のころで、スイッチが切れる直前の約95度より10デシベル以上大きかった。【問い】ではこの逆転と、音の正体が水面ではじける泡ではないことを確かめる。【解説】では、底で生まれた水蒸気の泡が上のまだ冷たい水で冷やされ、水に戻って一気につぶれるときの圧力の波が音になること、沸騰が近づくと泡がつぶれずに水面まで届くので静かになること、水の量を変えても音の大きさはほぼ変わらないことを話す。【広がり】では、茶道の「釜の六音」と沸騰音をAIで聞き分ける研究、注ぎ口のピーッが渦の音であること、テッポウエビのバチンや船のスクリューも泡がつぶれる音であること、電子レンジの突沸までつなげる。</description>
+      <content:encoded><![CDATA[お湯を沸かすやかんは、ボコボコ沸いた時が一番うるさい……と思いきや、スロバキアの研究者が電気ケトルの音をマイク10本で測ると、一番うるさいのは水温60〜70度のころで、スイッチが切れる直前の約95度より10デシベル以上大きかった。【問い】ではこの逆転と、音の正体が水面ではじける泡ではないことを確かめる。【解説】では、底で生まれた水蒸気の泡が上のまだ冷たい水で冷やされ、水に戻って一気につぶれるときの圧力の波が音になること、沸騰が近づくと泡がつぶれずに水面まで届くので静かになること、水の量を変えても音の大きさはほぼ変わらないことを話す。【広がり】では、茶道の「釜の六音」と沸騰音をAIで聞き分ける研究、注ぎ口のピーッが渦の音であること、テッポウエビのバチンや船のスクリューも泡がつぶれる音であること、電子レンジの突沸までつなげる。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261209_023713.mp3?v=1796751744" length="11875517" type="audio/mpeg"/>
+      <itunes:title>やかんが一番うるさいのは沸騰の前 〜あのシャーッは泡が水の中でつぶれる音〜</itunes:title>
+      <itunes:summary>お湯を沸かすやかんは、ボコボコ沸いた時が一番うるさい……と思いきや、スロバキアの研究者が電気ケトルの音をマイク10本で測ると、一番うるさいのは水温60〜70度のころで、スイッチが切れる直前の約95度より10デシベル以上大きかった。【問い】ではこの逆転と、音の正体が水面ではじける泡ではないことを確かめる。【解説】では、底で生まれた水蒸気の泡が上のまだ冷たい水で冷やされ、水に戻って一気につぶれるときの圧力の波が音になること、沸騰が近づくと泡がつぶれずに水面まで届くので静かになること、水の量を変えても音の大きさはほぼ変わらないことを話す。【広がり】では、茶道の「釜の六音」と沸騰音をAIで聞き分ける研究、注ぎ口のピーッが渦の音であること、テッポウエビのバチンや船のスクリューも泡がつぶれる音であること、電子レンジの突沸までつなげる。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261209_023713.jpg"/>
+      <itunes:duration>12:22</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>AnthropicとOpenAIのトップがAIの減速を訴える 〜6週間の学習延期と、止まる地点を測る物差し〜</title>
       <link>https://news.tabinomichi.jp/radio/20261208_170627</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>テック朝便の雑談回。チャットジーピーティーのクローム拡張が大きく更新され、開いたタブを読んで操作までできるようになった話から、AIデータセンターの買い占めで一年でほぼ4倍になったSSDの大口価格、物理学者が作った未発表の研究問題を五十問中四十九問解き、模範解答のミスまで見つけたジーピーティー シックス アストラの話題へ。後半は、宣伝に使う企業のサイトをAI学習に使えると読めるメタの新しい企業向け規約と、中国が出したAI技術二十三項目の輸出規制案を手短に。便利さの裏で、合鍵と金庫の鍵をどう分けるかを考える回。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261017_050503.jpg"/>
       <itunes:duration>9:34</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>英語のつづりがデタラメなのは外国語だけのせいではない 〜音だけが先に引っ越した話〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261016_210610</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261016_210610</guid>
-      <pubDate>Fri, 16 Oct 2026 21:06:10 +0900</pubDate>
-      <description>騎士のナイトのケーは、なぜ書くのに読まないのか。「外国から借りた言葉だから」というずんだもんの答えを、あんこもんが否定して始まる回。【問い】では、ナイトが古英語から続く生粋の英語で、昔はケーも発音していたと確認し、変わったのはつづりではなく音だと明かす。【解説】では、ケーやジー・エイチの音が消えた経緯、長い母音が玉突きで動いた大母音推移、1476年のカクストンの印刷所でつづりが固まり始めた時期、ゴーストのエイチの有力説、デットのビーやアイランドのエスのように後から足された文字を掘り下げる。【広がり】では、ジョンソンとウェブスターの辞書が生んだ英米のつづりの違いと、日本語の歴史的仮名遣いや助詞の「は」という化石を紹介する。</description>
-      <content:encoded><![CDATA[騎士のナイトのケーは、なぜ書くのに読まないのか。「外国から借りた言葉だから」というずんだもんの答えを、あんこもんが否定して始まる回。【問い】では、ナイトが古英語から続く生粋の英語で、昔はケーも発音していたと確認し、変わったのはつづりではなく音だと明かす。【解説】では、ケーやジー・エイチの音が消えた経緯、長い母音が玉突きで動いた大母音推移、1476年のカクストンの印刷所でつづりが固まり始めた時期、ゴーストのエイチの有力説、デットのビーやアイランドのエスのように後から足された文字を掘り下げる。【広がり】では、ジョンソンとウェブスターの辞書が生んだ英米のつづりの違いと、日本語の歴史的仮名遣いや助詞の「は」という化石を紹介する。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261016_210610.mp3?v=1792152771" length="10111311" type="audio/mpeg"/>
-      <itunes:title>英語のつづりがデタラメなのは外国語だけのせいではない 〜音だけが先に引っ越した話〜</itunes:title>
-      <itunes:summary>騎士のナイトのケーは、なぜ書くのに読まないのか。「外国から借りた言葉だから」というずんだもんの答えを、あんこもんが否定して始まる回。【問い】では、ナイトが古英語から続く生粋の英語で、昔はケーも発音していたと確認し、変わったのはつづりではなく音だと明かす。【解説】では、ケーやジー・エイチの音が消えた経緯、長い母音が玉突きで動いた大母音推移、1476年のカクストンの印刷所でつづりが固まり始めた時期、ゴーストのエイチの有力説、デットのビーやアイランドのエスのように後から足された文字を掘り下げる。【広がり】では、ジョンソンとウェブスターの辞書が生んだ英米のつづりの違いと、日本語の歴史的仮名遣いや助詞の「は」という化石を紹介する。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261016_210610.jpg"/>
-      <itunes:duration>10:31</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
