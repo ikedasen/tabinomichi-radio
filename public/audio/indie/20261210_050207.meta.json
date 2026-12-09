@@ -1,0 +1,1090 @@
+{
+  "profile": "indie",
+  "generated_at": "2026-12-10T05:02:07+09:00",
+  "title": "置いた土地から物語が芽吹く 〜聖剣伝説 Legend of Mana、自分で作る世界地図〜",
+  "audio_path": "indie_latest.wav",
+  "duration_sec": 349.45,
+  "script_hash": "sha256:ba17143041b79992ee4e0da9286bb631488ca939fba07219ce7e2fb81eea5f3e",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 8.19
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "旅の道ラジオへようこそなのだ！パーソナリティのずんだもんなのだー！",
+      "news_index": 0,
+      "start_sec": 8.19,
+      "end_sec": 12.33,
+      "caption_phrases": [
+        "旅の道ラジオへ",
+        "ようこそなのだ！",
+        "パーソナリティの",
+        "ずんだもんなのだー！"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今回はレトロゲーム回なのだ！",
+      "news_index": 0,
+      "start_sec": 12.41,
+      "end_sec": 14.55,
+      "caption_phrases": [
+        "今回は",
+        "レトロゲーム回なのだ！"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "またまた、あーしが担当するっすよー！今回のテーマは『聖剣伝説 LEGEND OF MANA』っす！",
+      "news_index": 0,
+      "start_sec": 14.7,
+      "end_sec": 20.08,
+      "caption_phrases": [
+        "またまた、",
+        "あーしが担当するっすよー！",
+        "今回のテーマは",
+        "『聖剣伝説 LEGEND OF MANA』っす！"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "聖剣って、ついに伝説の剣を抜く回なのだ？ボク、筋トレしてきたのだ。",
+      "news_index": 0,
+      "start_sec": 20.23,
+      "end_sec": 26.1,
+      "caption_phrases": [
+        "聖剣って、",
+        "ついに伝説の剣を",
+        "抜く回なのだ？",
+        "ボク、筋トレ",
+        "してきたのだ。"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsuntsun",
+      "text": "先輩、腕力の話じゃないっす。自分で世界地図を作っていくRPGで、剣より土地と人の話がメインっすよ。",
+      "news_index": 0,
+      "start_sec": 26.25,
+      "end_sec": 33.78,
+      "caption_phrases": [
+        "先輩、",
+        "腕力の話じゃないっす。",
+        "自分で世界地図を",
+        "作っていくRPGで、",
+        "剣より土地と",
+        "人の話がメインっすよ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "発売は1999年7月15日、プレイステーションっす。聖剣伝説シリーズの1本っす。",
+      "news_index": 1,
+      "start_sec": 33.86,
+      "end_sec": 40.66,
+      "caption_phrases": [
+        "発売は",
+        "1999年7月15日、",
+        "プレイステーションっす。",
+        "聖剣伝説シリーズの",
+        "1本っす。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "1999年って、ボクの枝豆がまだ種ですらなかった時代なのだ。",
+      "news_index": 1,
+      "start_sec": 40.81,
+      "end_sec": 45.91,
+      "caption_phrases": [
+        "1999年って、",
+        "ボクの枝豆が",
+        "まだ種ですら",
+        "なかった時代なのだ。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsukuriwarai",
+      "text": "先輩の時間軸、全部豆基準なのやめてほしいっす w 要するに、世紀末のプレステ黄金期に出たスクウェアのRPGってことっす。",
+      "news_index": 1,
+      "start_sec": 46.06,
+      "end_sec": 54.97,
+      "caption_phrases": [
+        "先輩の時間軸、",
+        "全部豆基準なの",
+        "やめてほしいっす w ",
+        "要するに、",
+        "世紀末のプレステ",
+        "黄金期に出た",
+        "スクウェアのRPG",
+        "ってことっす。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "で、ここからが本題っす！このゲーム、最初はほぼ真っ白な地図から始まるんすよ！",
+      "news_index": 1,
+      "start_sec": 55.05,
+      "end_sec": 60.37,
+      "caption_phrases": [
+        "で、ここからが",
+        "本題っす！",
+        "このゲーム、",
+        "最初はほぼ",
+        "真っ白な地図から",
+        "始まるんすよ！"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "真っ白な地図…つまり、印刷ミスで出荷されたのだ？",
+      "news_index": 1,
+      "start_sec": 60.52,
+      "end_sec": 64.53,
+      "caption_phrases": [
+        "真っ白な地図…",
+        "つまり、",
+        "印刷ミスで",
+        "出荷されたのだ？"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsuntsun",
+      "text": "ミスじゃないっす、仕様っす！『アーティファクト』っていうアイテムを地図に置くと、そこに町やダンジョンが生えてくるんすよ。",
+      "news_index": 1,
+      "start_sec": 64.68,
+      "end_sec": 71.08,
+      "caption_phrases": [
+        "ミスじゃないっす、",
+        "仕様っす！",
+        "『アーティファクト』",
+        "っていうアイテムを",
+        "地図に置くと、",
+        "そこに",
+        "町やダンジョンが",
+        "生えてくるんすよ。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "生えてくるって、球根みたいなのだ！じゃあこれ、ガーデニングゲームなのだ？",
+      "news_index": 1,
+      "start_sec": 71.23,
+      "end_sec": 76.78,
+      "caption_phrases": [
+        "生えてくるって、",
+        "球根みたいなのだ！",
+        "じゃあこれ、",
+        "ガーデニングゲームなのだ？"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "ガーデニングというより、神様目線で大陸を並べるノリっすね。これが『ランドメイクシステム』っす。",
+      "news_index": 1,
+      "start_sec": 76.93,
+      "end_sec": 82.66,
+      "caption_phrases": [
+        "ガーデニング",
+        "というより、",
+        "神様目線で",
+        "大陸を並べる",
+        "ノリっすね。",
+        "これが",
+        "『ランドメイクシステム』っす。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "kamera",
+      "text": "つまり、地図の形も冒険の順番もプレイヤーごとに違うRPGってことっす。",
+      "news_index": 1,
+      "start_sec": 82.74,
+      "end_sec": 87.8,
+      "caption_phrases": [
+        "つまり、",
+        "地図の形も",
+        "冒険の順番も",
+        "プレイヤーごとに",
+        "違うRPGってことっす。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "それ、ボクだけの世界地図ってことなのだ！友達と見せ合ったら全然違うやつなのだ！",
+      "news_index": 1,
+      "start_sec": 87.95,
+      "end_sec": 93.29,
+      "caption_phrases": [
+        "それ、",
+        "ボクだけの世界地図",
+        "ってことなのだ！",
+        "友達と見せ合ったら",
+        "全然違うやつなのだ！"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "それなっす！あーし、中古屋で見つけた実機版、何周しても置き方の正解が決まらなくて沼ったっす。",
+      "news_index": 1,
+      "start_sec": 93.44,
+      "end_sec": 99.97,
+      "caption_phrases": [
+        "それなっす！",
+        "あーし、",
+        "中古屋で見つけた",
+        "実機版、",
+        "何周しても",
+        "置き方の正解が",
+        "決まらなくて",
+        "沼ったっす。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "つむぎ、それ一緒に遊ぶ友達がいなくて、ひとりで何周もしてただけじゃないのだ？",
+      "news_index": 1,
+      "start_sec": 100.12,
+      "end_sec": 106.2,
+      "caption_phrases": [
+        "つむぎ、",
+        "それ一緒に遊ぶ",
+        "友達がいなくて、",
+        "ひとりで何周も",
+        "してただけじゃないのだ？"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "shirake",
+      "text": "…先輩。",
+      "news_index": 1,
+      "start_sec": 106.35,
+      "end_sec": 107.17
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "な、なんでもないのだ…ごめんなさいなのだ…",
+      "news_index": 1,
+      "start_sec": 107.32,
+      "end_sec": 111.25,
+      "caption_phrases": [
+        "な、なんでもないのだ…",
+        "ごめんなさいなのだ…"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "コホン。話を戻して、物語のほうも変わってて、小さいイベントがオムニバスみたいにたくさん並んでるんすよ。",
+      "news_index": 1,
+      "start_sec": 111.4,
+      "end_sec": 118.2,
+      "caption_phrases": [
+        "コホン。",
+        "話を戻して、",
+        "物語のほうも",
+        "変わってて、",
+        "小さいイベントが",
+        "オムニバスみたいに",
+        "たくさん並んでるんすよ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "オムニバスって、乗り合いバスのことなのだ？",
+      "news_index": 1,
+      "start_sec": 118.35,
+      "end_sec": 121.12,
+      "caption_phrases": [
+        "オムニバスって、",
+        "乗り合いバスのことなのだ？"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsukuriwarai",
+      "text": "惜しいけど違うっす w 短編集みたいに、いろんな住人の話を一個ずつ見ていく作りってことっす。",
+      "news_index": 1,
+      "start_sec": 121.27,
+      "end_sec": 127.62,
+      "caption_phrases": [
+        "惜しいけど",
+        "違うっす w ",
+        "短編集みたいに、",
+        "いろんな住人の話を",
+        "一個ずつ見ていく",
+        "作りってことっす。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "その中に大きな物語が三つあって、『宝石泥棒編』『エスカデ編』『ドラゴンキラー編』っす。",
+      "news_index": 1,
+      "start_sec": 127.7,
+      "end_sec": 133.59,
+      "caption_phrases": [
+        "その中に",
+        "大きな物語が",
+        "三つあって、",
+        "『宝石泥棒編』",
+        "『エスカデ編』",
+        "『ドラゴンキラー編』っす。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "泥棒と、エスカデさんと、ドラゴン退治…ジャンルが渋滞してるのだ…",
+      "news_index": 1,
+      "start_sec": 133.74,
+      "end_sec": 139.9,
+      "caption_phrases": [
+        "泥棒と、",
+        "エスカデさんと、",
+        "ドラゴン退治…",
+        "ジャンルが",
+        "渋滞してるのだ…"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "そこが味なんすよ。要するに、短編集の中に長編が三本混ざってる本みたいなもんっす。",
+      "news_index": 1,
+      "start_sec": 140.05,
+      "end_sec": 145.83,
+      "display": "そこが味なんすよ。要するに、短編集の中に長編が3本混ざってる本みたいなもんっす。",
+      "caption_phrases": [
+        "そこが味なんすよ。",
+        "要するに、",
+        "短編集の中に",
+        "長編が3本",
+        "混ざってる",
+        "本みたいなもんっす。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "中身はネタバレになるんで、ここでは言わないっすよ。",
+      "news_index": 1,
+      "start_sec": 145.91,
+      "end_sec": 148.96,
+      "caption_phrases": [
+        "中身は",
+        "ネタバレになるんで、",
+        "ここでは",
+        "言わないっすよ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "作った人たちも気になるのだ。誰が地図の神様なのだ？",
+      "news_index": 1,
+      "start_sec": 149.11,
+      "end_sec": 152.97,
+      "caption_phrases": [
+        "作った人たちも",
+        "気になるのだ。",
+        "誰が地図の",
+        "神様なのだ？"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "ディレクターは石井浩一さん、プロデューサーは河津秋敏さんっす。",
+      "news_index": 1,
+      "start_sec": 153.12,
+      "end_sec": 157.07,
+      "caption_phrases": [
+        "ディレクターは",
+        "石井浩一さん、",
+        "プロデューサーは",
+        "河津秋敏さんっす。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "監督とプロデューサー、ダブル神様なのだ。きっと地図の取り合いでケンカしてたのだ。",
+      "news_index": 1,
+      "start_sec": 157.22,
+      "end_sec": 163.21,
+      "caption_phrases": [
+        "監督とプロデューサー、",
+        "ダブル神様なのだ。",
+        "きっと地図の",
+        "取り合いで",
+        "ケンカしてたのだ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsuntsun",
+      "text": "勝手に揉めさせないでほしいっす w 役割が違うってだけっすよ。",
+      "news_index": 1,
+      "start_sec": 163.36,
+      "end_sec": 167.18,
+      "caption_phrases": [
+        "勝手に",
+        "揉めさせないで",
+        "ほしいっす w ",
+        "役割が違うって",
+        "だけっすよ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "あと、キャラクターイラストが亀岡慎一さんっす！絵本みたいな柔らかい絵柄が、ガチでこの世界に合ってるんすよ！",
+      "news_index": 1,
+      "start_sec": 167.26,
+      "end_sec": 174.26,
+      "caption_phrases": [
+        "あと、",
+        "キャラクターイラストが",
+        "亀岡慎一さんっす！",
+        "絵本みたいな",
+        "柔らかい絵柄が、",
+        "ガチでこの世界に",
+        "合ってるんすよ！"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "絵本ってことは、ボクの地図にも読み聞かせ付きなのだ？",
+      "news_index": 1,
+      "start_sec": 174.41,
+      "end_sec": 177.85,
+      "caption_phrases": [
+        "絵本ってことは、",
+        "ボクの地図にも",
+        "読み聞かせ付きなのだ？"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "kamera",
+      "text": "読み聞かせはないっす。で、音楽は下村陽子さんっす。",
+      "news_index": 1,
+      "start_sec": 178.0,
+      "end_sec": 181.86,
+      "caption_phrases": [
+        "読み聞かせはないっす。",
+        "で、音楽は",
+        "下村陽子さんっす。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "下村さん、きっと町が一個増えるたびに一曲書いてたのだ。",
+      "news_index": 1,
+      "start_sec": 182.01,
+      "end_sec": 185.98,
+      "caption_phrases": [
+        "下村さん、",
+        "きっと町が",
+        "一個増えるたびに",
+        "一曲書いてたのだ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsukuriwarai",
+      "text": "その作曲ペース、想像したら倒れそうっす w ただ、場所ごとの曲があーしの脳にガチで焼き付いてるのはほんとっす。",
+      "news_index": 1,
+      "start_sec": 186.13,
+      "end_sec": 193.64,
+      "caption_phrases": [
+        "その作曲ペース、",
+        "想像したら",
+        "倒れそうっす w ",
+        "ただ、場所ごとの曲が",
+        "あーしの脳に",
+        "ガチで",
+        "焼き付いてるのは",
+        "ほんとっす。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "要するに、絵と音で世界の空気を作り切ってるタイプの作品ってことっす。曲名は検索して聴いてみてほしいっす。",
+      "news_index": 1,
+      "start_sec": 193.72,
+      "end_sec": 200.66,
+      "caption_phrases": [
+        "要するに、",
+        "絵と音で",
+        "世界の空気を",
+        "作り切ってる",
+        "タイプの作品",
+        "ってことっす。",
+        "曲名は検索して",
+        "聴いてみてほしいっす。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "絵と音ときたら、あとは何で沼らせるのだ？",
+      "news_index": 1,
+      "start_sec": 200.81,
+      "end_sec": 203.8,
+      "caption_phrases": [
+        "絵と音ときたら、",
+        "あとは何で",
+        "沼らせるのだ？"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "それとっすね、武器作りがヤバいんすよ！素材を組み合わせて鍛えていくだけで、延々遊べちゃうっす！",
+      "news_index": 1,
+      "start_sec": 203.95,
+      "end_sec": 210.11,
+      "caption_phrases": [
+        "それとっすね、",
+        "武器作りが",
+        "ヤバいんすよ！",
+        "素材を組み合わせて",
+        "鍛えていくだけで、",
+        "延々遊べちゃうっす！"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "延々って、ボクがずんだ餅こねるのと同じくらいなのだ？",
+      "news_index": 1,
+      "start_sec": 210.26,
+      "end_sec": 214.06,
+      "caption_phrases": [
+        "延々って、",
+        "ボクがずんだ餅",
+        "こねるのと",
+        "同じくらいなのだ？"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "それ以上っす。本編そっちのけで、気づいたら工房に住んでるノリっすね。",
+      "news_index": 1,
+      "start_sec": 214.21,
+      "end_sec": 218.86,
+      "caption_phrases": [
+        "それ以上っす。",
+        "本編そっちのけで、",
+        "気づいたら",
+        "工房に住んでる",
+        "ノリっすね。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "工房に住むなら、家賃はずんだ餅で払えるのだ？",
+      "news_index": 1,
+      "start_sec": 219.01,
+      "end_sec": 222.51,
+      "caption_phrases": [
+        "工房に住むなら、",
+        "家賃は",
+        "ずんだ餅で払えるのだ？"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "kangae",
+      "text": "家賃の前に本編を進めてほしいっす。でも正直に言うと、この自由さが合わない人もいるんすよ。",
+      "news_index": 1,
+      "start_sec": 222.66,
+      "end_sec": 229.06,
+      "caption_phrases": [
+        "家賃の前に",
+        "本編を進めて",
+        "ほしいっす。",
+        "でも正直に言うと、",
+        "この自由さが",
+        "合わない人も",
+        "いるんすよ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "自由なのに合わないって、どういうことなのだ？",
+      "news_index": 1,
+      "start_sec": 229.21,
+      "end_sec": 232.31,
+      "caption_phrases": [
+        "自由なのに",
+        "合わないって、",
+        "どういうことなのだ？"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "イベントがあちこちに散らばってるんで、次にどこへ行けばいいか見失いやすいって声もあるっす。",
+      "news_index": 1,
+      "start_sec": 232.46,
+      "end_sec": 237.72,
+      "caption_phrases": [
+        "イベントが",
+        "あちこちに",
+        "散らばってるんで、",
+        "次にどこへ",
+        "行けばいいか",
+        "見失いやすいって",
+        "声もあるっす。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "分かったのだ。自分で作った地図で、自分が迷子になるやつなのだ。",
+      "news_index": 1,
+      "start_sec": 237.87,
+      "end_sec": 242.87,
+      "caption_phrases": [
+        "分かったのだ。",
+        "自分で作った地図で、",
+        "自分が迷子に",
+        "なるやつなのだ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "kamera",
+      "text": "今の一言が正解っす。名作って呼ぶ人も多いけど、ハマる人とさまよう人に分かれる作品ってことっす。",
+      "news_index": 1,
+      "start_sec": 243.02,
+      "end_sec": 249.52,
+      "caption_phrases": [
+        "今の一言が",
+        "正解っす。",
+        "名作って",
+        "呼ぶ人も多いけど、",
+        "ハマる人と",
+        "さまよう人に",
+        "分かれる作品",
+        "ってことっす。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "hisohiso",
+      "text": "ちなみにあーしは、迷子になる時間ごと好きな派っす。オタクくんも分かってくれるっすよね。",
+      "news_index": 1,
+      "start_sec": 249.6,
+      "end_sec": 255.36,
+      "caption_phrases": [
+        "ちなみにあーしは、",
+        "迷子になる時間ごと",
+        "好きな派っす。",
+        "オタクくんも",
+        "分かってくれるっすよね。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "でも1999年のゲームだと、今から遊ぶのは大変そうなのだ。",
+      "news_index": 1,
+      "start_sec": 255.51,
+      "end_sec": 260.6,
+      "caption_phrases": [
+        "でも1999年の",
+        "ゲームだと、",
+        "今から遊ぶのは",
+        "大変そうなのだ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "そこは安心っす！2021年6月24日に、HDリマスター版がPS4とスイッチとスチームで出てるっす！",
+      "news_index": 1,
+      "start_sec": 260.75,
+      "end_sec": 268.26,
+      "display": "そこは安心っす！2021年6月24日に、HDリマスター版がPS4とSwitchとSteamで出てるっす！",
+      "caption_phrases": [
+        "そこは安心っす！",
+        "2021年6月24日に、",
+        "HDリマスター版が",
+        "PS4とSwitchと",
+        "Steamで出てるっす！"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "リマスターって、地図が全部印刷済みで届くやつなのだ？",
+      "news_index": 1,
+      "start_sec": 268.41,
+      "end_sec": 272.19,
+      "caption_phrases": [
+        "リマスターって、",
+        "地図が全部",
+        "印刷済みで届く",
+        "やつなのだ？"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "tsuntsun",
+      "text": "先輩、また印刷の話に戻ってるっす w 地図は相変わらず自分で作るっすよ。",
+      "news_index": 1,
+      "start_sec": 272.34,
+      "end_sec": 277.45,
+      "caption_phrases": [
+        "先輩、",
+        "また印刷の話に",
+        "戻ってるっす w ",
+        "地図は相変わらず",
+        "自分で作るっすよ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "その代わり、絵が高解像度になって、敵とのエンカウントをオンオフできたり、オートセーブが付いたりしてるっす。",
+      "news_index": 1,
+      "start_sec": 277.53,
+      "end_sec": 284.01,
+      "caption_phrases": [
+        "その代わり、",
+        "絵が高解像度になって、",
+        "敵とのエンカウントを",
+        "オンオフできたり、",
+        "オートセーブが",
+        "付いたりしてるっす。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "迷子になっても、セーブが勝手に守ってくれるのだ！ボクみたいな人にも優しいのだ。",
+      "news_index": 1,
+      "start_sec": 284.16,
+      "end_sec": 290.15,
+      "caption_phrases": [
+        "迷子になっても、",
+        "セーブが勝手に",
+        "守ってくれるのだ！",
+        "ボクみたいな人にも",
+        "優しいのだ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "要するに、中身はそのまま、遊びやすさだけ今風に直した版ってことっす。",
+      "news_index": 1,
+      "start_sec": 290.3,
+      "end_sec": 295.09,
+      "caption_phrases": [
+        "要するに、",
+        "中身はそのまま、",
+        "遊びやすさだけ",
+        "今風に直した版",
+        "ってことっす。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "あと2022年には、宝石泥棒編をもとにしたTVアニメも放送されてたっす！音楽はこっちも下村陽子さんっす！",
+      "news_index": 1,
+      "start_sec": 295.17,
+      "end_sec": 302.84,
+      "caption_phrases": [
+        "あと2022年には、",
+        "宝石泥棒編をもとにした",
+        "TVアニメも",
+        "放送されてたっす！",
+        "音楽はこっちも",
+        "下村陽子さんっす！"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、アニメまで出てたのだ！20年以上たっても続きが芽吹いてるのだ。",
+      "news_index": 1,
+      "start_sec": 302.99,
+      "end_sec": 307.79,
+      "caption_phrases": [
+        "えっ、アニメまで",
+        "出てたのだ！",
+        "20年以上たっても",
+        "続きが芽吹いてるのだ。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "kamera",
+      "text": "それっす。置いた種があとから育つ、まさにこのゲームそのものみたいな話っす。",
+      "news_index": 1,
+      "start_sec": 307.94,
+      "end_sec": 312.82,
+      "caption_phrases": [
+        "それっす。",
+        "置いた種が",
+        "あとから育つ、",
+        "まさにこのゲーム",
+        "そのものみたいな話っす。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ボクも遊んでみたくなったのだ。最初の地図、どこに何を置けばいいのだ？",
+      "news_index": 1,
+      "start_sec": 312.97,
+      "end_sec": 317.65,
+      "caption_phrases": [
+        "ボクも遊んでみたく",
+        "なったのだ。",
+        "最初の地図、",
+        "どこに何を",
+        "置けばいいのだ？"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "それを決めるのが一番楽しいとこなんで、あーしは言わないっす！自分だけの置き方で迷ってほしいっす！",
+      "news_index": 1,
+      "start_sec": 317.8,
+      "end_sec": 323.9,
+      "caption_phrases": [
+        "それを決めるのが",
+        "一番楽しいとこなんで、",
+        "あーしは言わないっす！",
+        "自分だけの置き方で",
+        "迷ってほしいっす！"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "リスナーの皆も、自分の地図を作ってみてほしいのだ！迷子になっても大丈夫なのだ！",
+      "news_index": 1,
+      "start_sec": 324.05,
+      "end_sec": 329.59,
+      "caption_phrases": [
+        "リスナーの皆も、",
+        "自分の地図を",
+        "作ってみてほしいのだ！",
+        "迷子になっても",
+        "大丈夫なのだ！"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "normal",
+      "text": "オタクくん、もし遊んだら、どんな地図になったか教えてほしいっす。",
+      "news_index": 1,
+      "start_sec": 329.74,
+      "end_sec": 333.76,
+      "caption_phrases": [
+        "オタクくん、",
+        "もし遊んだら、",
+        "どんな地図になったか",
+        "教えてほしいっす。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ということで、今回はここまでなのだ！また旅の道ラジオで会いましょうなのだー！",
+      "news_index": 1,
+      "start_sec": 333.91,
+      "end_sec": 338.91,
+      "caption_phrases": [
+        "ということで、",
+        "今回はここまでなのだ！",
+        "また旅の道ラジオで",
+        "会いましょうなのだー！"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "tsumugi",
+      "tone": "amaama",
+      "text": "またっす！あーしもまた来るっすよー！",
+      "news_index": 1,
+      "start_sec": 339.06,
+      "end_sec": 341.29,
+      "caption_phrases": [
+        "またっす！",
+        "あーしもまた来るっすよー！"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 341.99,
+      "end_sec": 349.45
+    }
+  ],
+  "wall_time_sec": 14.37,
+  "audio_url": "/audio/indie/20261210_050207.mp3?v=1796853836"
+}
