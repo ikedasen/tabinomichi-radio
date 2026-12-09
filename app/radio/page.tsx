@@ -1603,20 +1603,26 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                 `absolute inset-x-0 flex justify-center px-5 pointer-events-none ${yt ? 'z-[35]' : 'z-20'}`,
                 // 表のある回 (縦長/横長) は字幕の帯を固定。表の有無で字幕が上下に跳ねない
                 tallJacket
-                  ? 'top-[38%] h-[22%] items-center overflow-hidden'
+                  ? 'top-[38%] h-[22%] items-center overflow-hidden [container-type:inline-size]'
                   : wideJacket
-                  ? 'bottom-0 h-[23%] pb-[1.5%] items-center overflow-hidden px-[8%]'
+                  ? 'bottom-0 h-[23%] pb-[1.5%] items-center overflow-hidden px-[8%] [container-type:inline-size]'
                   : activeVisual
                   ? 'bottom-0 pb-14 md:pb-16 max-h-[31%] items-end overflow-hidden'
                   : 'top-0 pt-16 md:pt-20',
               ].join(' ')}>
                 {(tallJacket || wideJacket) && visualSegment && visualSegment.type === 'speech' ? (
                   // 表のある回: 短く区切った 1〜2 行の大きいテロップ。無音のすき間も直前の行を残す
-                  <p className={[
+                  // 2026-12-09: 文字サイズは画面幅 (vw/px 固定) ではなく字幕の枠の幅 (cqw) から決める。
+                  // 広い PC 画面で 40px 固定だと 1 段が枠からはみ出して勝手に 3 段に折り返し、
+                  // 上の段が表カードの裏に隠れていた。1 段 = lineChars 文字 (+はみ出し許容 8%) が必ず枠に収まる大きさにし、
+                  // ブラウザ側の折り返しは止める (改行は splitCaption の文節改行だけ)。
+                  <p
+                    style={{ fontSize: tallJacket ? 'min(20px, calc(100cqw / 15.5))' : 'min(44px, calc(100cqw / 21))' }}
+                    className={[
                     tallJacket
-                      ? 'text-center text-[20px] leading-snug font-bold px-1 max-w-[100%]'
-                      : 'text-center text-[2.9vw] xl:text-[40px] leading-snug font-bold px-2 max-w-[98%]',
-                    '[font-family:var(--font-caption),sans-serif] font-black tracking-normal whitespace-pre-line [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]',
+                      ? 'text-center leading-snug font-bold px-1 max-w-[100%]'
+                      : 'text-center leading-snug font-bold px-2 max-w-[100%]',
+                    '[font-family:var(--font-caption),sans-serif] font-black tracking-normal whitespace-pre [paint-order:stroke_fill] [-webkit-text-stroke:0.17em_rgba(0,0,0,0.92)]',
                     '[text-shadow:_0_0_6px_rgb(0_0_0_/_0.95),_0_2px_4px_rgb(0_0_0_/_0.9),_0_0_2px_rgb(0_0_0_/_1)]',
                     visualSegment.speaker === 'zunda' ? 'text-emerald-200' : visualSegment.speaker === 'ankomon' ? 'text-rose-200' : 'text-zinc-50',
                   ].join(' ')}>
