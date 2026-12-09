@@ -1,0 +1,1724 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-09T17:08:34+09:00",
+  "title": "Googleの画像AIが「描く」から「直す」へ 〜Nano Banana 3、1枚の絵を背景＋前景レイヤーに分解〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 619.05,
+  "script_hash": "sha256:150607d51f790dc0d7fb81e6060474c126912586bce87c67b31699b6066517b0",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.56
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便。今夜もテックのニュースを一本、じっくり掘り下げるわ、四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 5.56,
+      "end_sec": 12.38,
+      "caption_phrases": [
+        "こんばんは、",
+        "旅の道ラジオ夜便。",
+        "今夜もテックのニュースを",
+        "一本、じっくり掘り下げるわ、",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだ! 今夜のお題は何なのだ?",
+      "news_index": 0,
+      "start_sec": 12.53,
+      "end_sec": 16.05
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役は、グーグルが十二月八日に出した画像のAI、ナノ バナナ スリーよ。",
+      "news_index": 0,
+      "start_sec": 16.2,
+      "end_sec": 21.69,
+      "display": "今夜の主役は、Googleが12月8日に出した画像のAI、Nano Banana 3よ。",
+      "caption_phrases": [
+        "今夜の主役は、",
+        "Googleが12月8日に出した",
+        "画像のAI、",
+        "Nano Banana 3よ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "今朝もちょっと聞いたやつなのだ! 層に分かれる絵の話なのだ?",
+      "news_index": 0,
+      "start_sec": 21.84,
+      "end_sec": 25.77
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう。朝はさわりだけだったから、今夜は中身と値段、弱点、それに私たちへの影響まで踏み込むわ。",
+      "news_index": 0,
+      "start_sec": 25.92,
+      "end_sec": 32.7,
+      "caption_phrases": [
+        "そう。",
+        "朝はさわりだけだったから、",
+        "今夜は中身と値段、",
+        "弱点、",
+        "それに私たちへの影響まで",
+        "踏み込むわ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ちっちゃいバナナで一晩しゃべるのだ? 皮をむくところから始まりそうなのだ。",
+      "news_index": 0,
+      "start_sec": 32.85,
+      "end_sec": 37.76
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "むかないわよ。一言でいうと、AIのお絵かきが、描く道具から直す道具に変わろうとしてる、って話ね。",
+      "news_index": 0,
+      "start_sec": 37.91,
+      "end_sec": 44.61,
+      "caption_phrases": [
+        "むかないわよ。",
+        "一言でいうと、",
+        "AIのお絵かきが、",
+        "描く道具から",
+        "直す道具に変わろうとしてる、",
+        "って話ね。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。ナノ バナナは、文字で頼むと絵を描いたり写真を直したりしてくれる、グーグルの画像AIのあだ名よ。",
+      "news_index": 1,
+      "start_sec": 44.69,
+      "end_sec": 51.8,
+      "display": "まず背景から。Nano Bananaは、文字で頼むと絵を描いたり写真を直したりしてくれる、Googleの画像AIのあだ名よ。",
+      "caption_phrases": [
+        "まず背景から。",
+        "Nano Bananaは、",
+        "文字で頼むと絵を描いたり",
+        "写真を直したりしてくれる、",
+        "Googleの画像AIのあだ名よ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "あだ名なのだ? 本当の名前は別にあるのだ?",
+      "news_index": 1,
+      "start_sec": 51.95,
+      "end_sec": 55.34
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "初代の正式名はジェミニ2.5フラッシュ・イメージで、今のナノ バナナ スリーはそれ自体が正式な名前よ。初代が出たのは、2025年の八月ね。",
+      "news_index": 1,
+      "start_sec": 55.49,
+      "end_sec": 65.4,
+      "display": "初代の正式名はGemini 2.5 Flash Imageで、今のNano Banana 3はそれ自体が正式な名前よ。初代が出たのは、2025年の8月ね。",
+      "caption_phrases": [
+        "初代の正式名は",
+        "Gemini 2.5 Flash Imageで、",
+        "今のNano Banana 3は",
+        "それ自体が正式な名前よ。",
+        "初代が出たのは、",
+        "2025年の8月ね。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "去年の夏なのだ。そこから、どうなったのだ?",
+      "news_index": 1,
+      "start_sec": 65.55,
+      "end_sec": 69.08,
+      "caption_phrases": [
+        "去年の夏なのだ。",
+        "そこから、どうなったのだ?"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そのあと上位版のナノ バナナ プロ、2026年の二月にナノ バナナ ツー、十月六日にツーテンイチと続いたの。",
+      "news_index": 1,
+      "start_sec": 69.23,
+      "end_sec": 76.7,
+      "display": "そのあと上位版のNano Banana Pro、2026年の2月にNano Banana 2、10月6日に2.1と続いたの。",
+      "caption_phrases": [
+        "そのあと上位版の",
+        "Nano Banana Pro、",
+        "2026年の2月に",
+        "Nano Banana 2、",
+        "10月6日に2.1と",
+        "続いたの。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、十月に出たばっかりなのに、もう次なのだ!? 二か月くらいしか経ってないのだ!",
+      "news_index": 1,
+      "start_sec": 76.85,
+      "end_sec": 82.39,
+      "display": "えっ、10月に出たばっかりなのに、もう次なのだ!? 2か月くらいしか経ってないのだ!"
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そうなの。新作を次々出して、ライバルに追いつかせない作戦に見えるわね。",
+      "news_index": 1,
+      "start_sec": 82.54,
+      "end_sec": 87.36,
+      "caption_phrases": [
+        "そうなの。",
+        "新作を次々出して、",
+        "ライバルに追いつかせない",
+        "作戦に見えるわね。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "実際、グーグルによると、ナノ バナナの仲間で作られた画像は、合計で五百億枚を超えたって。",
+      "news_index": 1,
+      "start_sec": 87.44,
+      "end_sec": 93.78,
+      "display": "実際、Googleによると、Nano Bananaの仲間で作られた画像は、合計で500億枚を超えたって。",
+      "caption_phrases": [
+        "実際、Googleによると、",
+        "Nano Bananaの仲間で",
+        "作られた画像は、",
+        "合計で500億枚を",
+        "超えたって。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "五百億枚!? 世界中の人が一人六枚ずつ描いても、まだ足りないのだ!",
+      "news_index": 1,
+      "start_sec": 93.93,
+      "end_sec": 100.4,
+      "display": "500億枚!? 世界中の人が一人6枚ずつ描いても、まだ足りないのだ!"
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "計算は合ってるけど、描いたのはAIよ。それだけ、たくさんの画像が作られてきたってこと。",
+      "news_index": 1,
+      "start_sec": 100.55,
+      "end_sec": 106.35,
+      "caption_phrases": [
+        "計算は合ってるけど、",
+        "描いたのはAIよ。",
+        "それだけ、",
+        "たくさんの画像が",
+        "作られてきたってこと。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、なんで今回は、描くより直すなのだ?",
+      "news_index": 1,
+      "start_sec": 106.5,
+      "end_sec": 109.79,
+      "caption_phrases": [
+        "で、なんで今回は、",
+        "描くより直すなのだ?"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "画像AIの一番の不満が、ちょい直しができないことだったの。看板の文字が一文字違うだけで、頼み直すと絵全体が変わっちゃうのよ。",
+      "news_index": 1,
+      "start_sec": 109.94,
+      "end_sec": 118.87,
+      "caption_phrases": [
+        "画像AIの一番の不満が、",
+        "ちょい直しが",
+        "できないことだったの。",
+        "看板の文字が",
+        "一文字違うだけで、",
+        "頼み直すと",
+        "絵全体が変わっちゃうのよ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "あるあるなのだ! 犬の首輪の色だけ変えてって言ったら、犬が猫になったことあるのだ!",
+      "news_index": 1,
+      "start_sec": 119.02,
+      "end_sec": 126.17
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "大げさだけど、方向は合ってるわ。これまでの画像AIは、ちょい直しを頼んでも関係ない部分まで変わりやすくて、プロの修正作業では扱いにくい場面があったのよ。",
+      "news_index": 1,
+      "start_sec": 126.32,
+      "end_sec": 136.7,
+      "caption_phrases": [
+        "大げさだけど、",
+        "方向は合ってるわ。",
+        "これまでの画像AIは、",
+        "ちょい直しを頼んでも",
+        "関係ない部分まで",
+        "変わりやすくて、",
+        "プロの修正作業では",
+        "扱いにくい場面が",
+        "あったのよ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "直すのって、普通は何で直すのだ?",
+      "news_index": 1,
+      "start_sec": 136.85,
+      "end_sec": 139.61,
+      "caption_phrases": [
+        "直すのって、",
+        "普通は何で直すのだ?"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "アドビのフォトショップみたいな、画像編集のソフトね。プロの定番だわ。",
+      "news_index": 1,
+      "start_sec": 139.76,
+      "end_sec": 144.28,
+      "display": "AdobeのPhotoshopみたいな、画像編集のソフトね。プロの定番だわ。",
+      "caption_phrases": [
+        "AdobeのPhotoshopみたいな、",
+        "画像編集のソフトね。",
+        "プロの定番だわ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "じゃあグーグルが、その老舗のお店の前に屋台を出したってことなのだ?",
+      "news_index": 1,
+      "start_sec": 144.43,
+      "end_sec": 148.87,
+      "display": "じゃあGoogleが、その老舗のお店の前に屋台を出したってことなのだ?",
+      "caption_phrases": [
+        "じゃあGoogleが、",
+        "その老舗のお店の前に",
+        "屋台を出したってことなのだ?"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "近いわね、発表はアドビが三か月ごとの成績発表を出す前の日だったの。アドビの株価は年初から約四割下がってると報じられてて、AIに客を取られる心配が出てるのよ。",
+      "news_index": 1,
+      "start_sec": 149.02,
+      "end_sec": 160.69,
+      "display": "近いわね、発表はAdobeが3か月ごとの成績発表を出す前の日だったの。Adobeの株価は年初から約4割下がってると報じられてて、AIに客を取られる心配が出てるのよ。",
+      "caption_phrases": [
+        "近いわね、",
+        "発表はAdobeが",
+        "3か月ごとの成績発表を",
+        "出す前の日だったの。",
+        "Adobeの株価は",
+        "年初から約4割下がってると",
+        "報じられてて、",
+        "AIに客を取られる心配が",
+        "出てるのよ。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。目玉は三つ、層に分ける、狙って直す、そのまま使える形で出す、よ。",
+      "news_index": 2,
+      "start_sec": 160.77,
+      "end_sec": 167.16,
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "目玉は三つ、",
+        "層に分ける、",
+        "狙って直す、",
+        "そのまま使える形で出す、",
+        "よ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "三つ、ボクが指で数えるのだ!",
+      "news_index": 2,
+      "start_sec": 167.31,
+      "end_sec": 169.66,
+      "caption_phrases": [
+        "三つ、",
+        "ボクが指で数えるのだ!"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は層。エーピーアイやグーグル フローでは、一枚の絵を、背景一枚と三枚から六枚ほどの前景の層に分けて出せるの。",
+      "news_index": 2,
+      "start_sec": 169.81,
+      "end_sec": 177.82,
+      "display": "一つ目は層。APIやGoogle Flowでは、1枚の絵を、背景1枚と3枚から6枚ほどの前景の層に分けて出せるの。",
+      "caption_phrases": [
+        "一つ目は層。",
+        "APIやGoogle Flowでは、",
+        "1枚の絵を、",
+        "背景1枚と",
+        "3枚から6枚ほどの",
+        "前景の層に分けて出せるの。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "層って、ミルフィーユみたいなやつなのだ?",
+      "news_index": 2,
+      "start_sec": 177.97,
+      "end_sec": 180.84,
+      "caption_phrases": [
+        "層って、",
+        "ミルフィーユみたいな",
+        "やつなのだ?"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "食べ物から離れなさい。透明なシートを重ねて一枚の絵に見せる、アニメのセル画みたいなものね。",
+      "news_index": 2,
+      "start_sec": 180.99,
+      "end_sec": 187.06,
+      "caption_phrases": [
+        "食べ物から離れなさい。",
+        "透明なシートを重ねて",
+        "一枚の絵に見せる、",
+        "アニメのセル画みたいな",
+        "ものね。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "あ、セル画なら、背景と人物が別の紙なのだ!",
+      "news_index": 2,
+      "start_sec": 187.21,
+      "end_sec": 190.96,
+      "caption_phrases": [
+        "あ、セル画なら、",
+        "背景と人物が",
+        "別の紙なのだ!"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう。すごいのは、物の裏に隠れてた背景まで、AIが描き足してくれるところよ。",
+      "news_index": 2,
+      "start_sec": 191.11,
+      "end_sec": 196.92,
+      "caption_phrases": [
+        "そう。",
+        "すごいのは、",
+        "物の裏に隠れてた背景まで、",
+        "AIが描き足してくれる",
+        "ところよ。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、見えてない所まで描くのだ!? 写真に写ってない、ボクの部屋の床まで想像するのだ?",
+      "news_index": 2,
+      "start_sec": 197.07,
+      "end_sec": 203.51
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "想像して描き足すのよ。だから人を動かしても、そこに穴が空かないの。",
+      "news_index": 2,
+      "start_sec": 203.66,
+      "end_sec": 208.21,
+      "caption_phrases": [
+        "想像して描き足すのよ。",
+        "だから人を動かしても、",
+        "そこに穴が空かないの。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "集合写真で、端っこの人を真ん中に動かしても、元の場所がスカスカにならないのだ!",
+      "news_index": 2,
+      "start_sec": 208.36,
+      "end_sec": 214.89,
+      "caption_phrases": [
+        "集合写真で、",
+        "端っこの人を",
+        "真ん中に動かしても、",
+        "元の場所が",
+        "スカスカにならないのだ!"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、一枚の絵を、後から並べ替えられる部品の箱にしてくれる、って話ね。",
+      "news_index": 2,
+      "start_sec": 215.04,
+      "end_sec": 220.38,
+      "display": "要するに、1枚の絵を、後から並べ替えられる部品の箱にしてくれる、って話ね。",
+      "caption_phrases": [
+        "要するに、",
+        "1枚の絵を、",
+        "後から並べ替えられる",
+        "部品の箱にしてくれる、",
+        "って話ね。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "二つ目は、狙って直す。絵の中の物をタップするか、丸で囲むか、文章で指定すると、そこだけ変えられるの。",
+      "news_index": 2,
+      "start_sec": 220.46,
+      "end_sec": 227.95,
+      "caption_phrases": [
+        "二つ目は、狙って直す。",
+        "絵の中の物をタップするか、",
+        "丸で囲むか、",
+        "文章で指定すると、",
+        "そこだけ変えられるの。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "他の部分は、崩れないのだ?",
+      "news_index": 2,
+      "start_sec": 228.1,
+      "end_sec": 230.49,
+      "caption_phrases": [
+        "他の部分は、",
+        "崩れないのだ?"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そこが売りよ。影や映り込みが場面に合わせて動くのは、エスブイジー形式の機能として案内されてるわ。",
+      "news_index": 2,
+      "start_sec": 230.64,
+      "end_sec": 237.37,
+      "display": "そこが売りよ。影や映り込みが場面に合わせて動くのは、SVG形式の機能として案内されてるわ。",
+      "caption_phrases": [
+        "そこが売りよ。",
+        "影や映り込みが",
+        "場面に合わせて動くのは、",
+        "SVG形式の機能として",
+        "案内されてるわ。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "影まで!? コップを赤くしたら、机に映る色も赤くなるのだ!?",
+      "news_index": 2,
+      "start_sec": 237.52,
+      "end_sec": 241.91
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "色はカラーコード、ようは色の背番号で指定できて、文字はフォントの名前で指定できるの。会社のロゴの青を、毎回ぴったり同じ青にできるわけ。",
+      "news_index": 2,
+      "start_sec": 242.06,
+      "end_sec": 250.97,
+      "caption_phrases": [
+        "色はカラーコード、",
+        "ようは色の背番号で",
+        "指定できて、",
+        "文字はフォントの名前で",
+        "指定できるの。",
+        "会社のロゴの青を、",
+        "毎回ぴったり",
+        "同じ青にできるわけ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "なんとなく青っぽい、じゃ社長に怒られるのだ。",
+      "news_index": 2,
+      "start_sec": 251.12,
+      "end_sec": 254.61,
+      "caption_phrases": [
+        "なんとなく青っぽい、",
+        "じゃ社長に",
+        "怒られるのだ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そういうこと。三つ目は出す形で、背景が透明な画像を作れて、エーピーアイやグーグル フローなら、あとから編集できる形式でも出せるの。",
+      "news_index": 2,
+      "start_sec": 254.76,
+      "end_sec": 263.44,
+      "display": "そういうこと。三つ目は出す形で、背景が透明な画像を作れて、APIやGoogle Flowなら、あとから編集できる形式でも出せるの。",
+      "caption_phrases": [
+        "そういうこと。",
+        "三つ目は出す形で、",
+        "背景が透明な画像を作れて、",
+        "APIやGoogle Flowなら、",
+        "あとから編集できる形式でも",
+        "出せるの。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "透明って、どういうことなのだ? 見えない絵なのだ?",
+      "news_index": 2,
+      "start_sec": 263.59,
+      "end_sec": 267.32
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "背景だけが透明なのよ。キャラだけ切り抜いた状態だから、スタンプやアイコンにそのまま使えるの。",
+      "news_index": 2,
+      "start_sec": 267.47,
+      "end_sec": 273.4,
+      "caption_phrases": [
+        "背景だけが透明なのよ。",
+        "キャラだけ切り抜いた状態だから、",
+        "スタンプやアイコンに",
+        "そのまま使えるの。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクのシール、作り放題なのだ!",
+      "news_index": 2,
+      "start_sec": 273.55,
+      "end_sec": 276.16,
+      "caption_phrases": [
+        "ボクのシール、",
+        "作り放題なのだ!"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "もう一つがエスブイジーって形式で、点の集まりじゃなく、線や形の情報で絵を持つの。だから拡大しても、ギザギザにならないわ。",
+      "news_index": 2,
+      "start_sec": 276.31,
+      "end_sec": 284.98,
+      "display": "もう一つがSVGって形式で、点の集まりじゃなく、線や形の情報で絵を持つの。だから拡大しても、ギザギザにならないわ。",
+      "caption_phrases": [
+        "もう一つがSVGって形式で、",
+        "点の集まりじゃなく、",
+        "線や形の情報で",
+        "絵を持つの。",
+        "だから拡大しても、",
+        "ギザギザにならないわ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "しかも中の文字を、あとから打ち直せるのだ?",
+      "news_index": 2,
+      "start_sec": 285.13,
+      "end_sec": 288.16,
+      "caption_phrases": [
+        "しかも中の文字を、",
+        "あとから打ち直せるのだ?"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、文字が文字のまま残るの。普通の画像だと、文字も絵の一部に溶けちゃうからね。",
+      "news_index": 2,
+      "start_sec": 288.31,
+      "end_sec": 293.52,
+      "caption_phrases": [
+        "そう、",
+        "文字が文字のまま残るの。",
+        "普通の画像だと、",
+        "文字も絵の一部に",
+        "溶けちゃうからね。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "文字が絵に溶けるって、ケーキにチョコで書いた字みたいなものなのだ?",
+      "news_index": 2,
+      "start_sec": 293.67,
+      "end_sec": 297.8,
+      "caption_phrases": [
+        "文字が絵に溶けるって、",
+        "ケーキにチョコで書いた字",
+        "みたいなものなのだ?"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。ケーキの字は書き直せないけど、こっちは上に乗せたメッセージカードってわけ。",
+      "news_index": 2,
+      "start_sec": 297.95,
+      "end_sec": 303.51,
+      "caption_phrases": [
+        "いい例えね。",
+        "ケーキの字は書き直せないけど、",
+        "こっちは上に乗せた",
+        "メッセージカードってわけ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "絵の大きさは、どのくらいまでいけるのだ?",
+      "news_index": 2,
+      "start_sec": 303.66,
+      "end_sec": 306.51,
+      "caption_phrases": [
+        "絵の大きさは、",
+        "どのくらいまで",
+        "いけるのだ?"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "標準は横千ピクセルくらいで、そのまま二千ピクセル級でも作れるの。拡大ならハチケー、ようは横八千ピクセル近くまでいけるわ。",
+      "news_index": 2,
+      "start_sec": 306.66,
+      "end_sec": 315.07,
+      "display": "標準は横1000ピクセルくらいで、そのまま2000ピクセル級でも作れるの。拡大なら8K、ようは横8000ピクセル近くまでいけるわ。",
+      "caption_phrases": [
+        "標準は横1000ピクセルくらいで、",
+        "そのまま2000ピクセル級でも",
+        "作れるの。",
+        "拡大なら8K、",
+        "ようは横8000ピクセル近くまで",
+        "いけるわ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ポスターに印刷できるような大きさね。で、肝心の成績なんだけど、グーグル自身が出した比べっこがあるの。",
+      "news_index": 2,
+      "start_sec": 315.15,
+      "end_sec": 322.4,
+      "display": "ポスターに印刷できるような大きさね。で、肝心の成績なんだけど、Google自身が出した比べっこがあるの。",
+      "caption_phrases": [
+        "ポスターに印刷できるような",
+        "大きさね。",
+        "で、肝心の成績なんだけど、",
+        "Google自身が出した",
+        "比べっこがあるの。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "誰と比べたのだ?",
+      "news_index": 2,
+      "start_sec": 322.55,
+      "end_sec": 324.04
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オープンエーアイのジーピーティー・イメージ2.5サンバーストとよ。ただし、新しい2.6ではなく一世代前のモデルとの比べっこね。",
+      "news_index": 2,
+      "start_sec": 324.19,
+      "end_sec": 332.27,
+      "display": "OpenAIのGPT Image 2.5 Sunburstとよ。ただし、新しい2.6ではなく一世代前のモデルとの比べっこね。",
+      "caption_phrases": [
+        "OpenAIの",
+        "GPT Image 2.5 Sunburstとよ。",
+        "ただし、新しい2.6ではなく",
+        "一世代前のモデルとの",
+        "比べっこね。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ジャンケンの勝ち数で、強さを決めるみたいなやつなのだ?",
+      "news_index": 2,
+      "start_sec": 332.42,
+      "end_sec": 336.35,
+      "caption_phrases": [
+        "ジャンケンの勝ち数で、",
+        "強さを決めるみたいな",
+        "やつなのだ?"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "近いわ。層に分ける勝負は1,109点対997点、編集できる形式の勝負は1,093点対994点で、グーグルの勝ちよ。",
+      "news_index": 2,
+      "start_sec": 336.5,
+      "end_sec": 346.87,
+      "display": "近いわ。層に分ける勝負は1,109点対997点、編集できる形式の勝負は1,093点対994点で、Googleの勝ちよ。",
+      "caption_phrases": [
+        "近いわ。",
+        "層に分ける勝負は",
+        "1,109点対997点、",
+        "編集できる形式の勝負は",
+        "1,093点対994点で、",
+        "Googleの勝ちよ。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "圧勝なのだ! バナナの大勝利なのだ!",
+      "news_index": 2,
+      "start_sec": 347.02,
+      "end_sec": 349.66
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "全部じゃないわ。色の指定どおりに描く勝負は、1,146点対1,033点で、オープンエーアイの方が上だったの。",
+      "news_index": 2,
+      "start_sec": 349.81,
+      "end_sec": 357.61,
+      "display": "全部じゃないわ。色の指定どおりに描く勝負は、1,146点対1,033点で、OpenAIの方が上だったの。",
+      "caption_phrases": [
+        "全部じゃないわ。",
+        "色の指定どおりに描く勝負は、",
+        "1,146点対1,033点で、",
+        "OpenAIの方が",
+        "上だったの。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "得意と苦手が、はっきりしてるのだ。",
+      "news_index": 2,
+      "start_sec": 357.76,
+      "end_sec": 360.29,
+      "caption_phrases": [
+        "得意と苦手が、",
+        "はっきりしてるのだ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それに、これはグーグルの自己申告。外の採点は、これからよ。",
+      "news_index": 2,
+      "start_sec": 360.44,
+      "end_sec": 364.64,
+      "display": "それに、これはGoogleの自己申告。外の採点は、これからよ。",
+      "caption_phrases": [
+        "それに、",
+        "これはGoogleの自己申告。",
+        "外の採点は、これからよ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "弱点も、あるのだ?",
+      "news_index": 2,
+      "start_sec": 364.79,
+      "end_sec": 367.05
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "海外メディアのザ デコーダーによると、小さい文字がぼやけるのと、左と右の取り違えが残ってるって。",
+      "news_index": 2,
+      "start_sec": 367.2,
+      "end_sec": 373.79,
+      "display": "海外メディアのThe Decoderによると、小さい文字がぼやけるのと、左と右の取り違えが残ってるって。",
+      "caption_phrases": [
+        "海外メディアの",
+        "The Decoderによると、",
+        "小さい文字がぼやけるのと、",
+        "左と右の取り違えが",
+        "残ってるって。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "右手を挙げてって頼んだら、左手を挙げちゃうのだ!?",
+      "news_index": 2,
+      "start_sec": 373.94,
+      "end_sec": 377.33,
+      "caption_phrases": [
+        "右手を挙げてって頼んだら、",
+        "左手を挙げちゃうのだ!?"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そういうこと。要するに、直すのは上手になったけど、細かい所の最後の確認は、まだ人の仕事ってことね。",
+      "news_index": 2,
+      "start_sec": 377.48,
+      "end_sec": 384.43,
+      "caption_phrases": [
+        "そういうこと。",
+        "要するに、",
+        "直すのは上手になったけど、",
+        "細かい所の最後の確認は、",
+        "まだ人の仕事ってことね。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、まずは誰が使えるかね。",
+      "news_index": 3,
+      "start_sec": 384.51,
+      "end_sec": 389.18,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "まずは誰が使えるかね。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "お金持ちだけなのだ?",
+      "news_index": 3,
+      "start_sec": 389.33,
+      "end_sec": 391.01
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "違うわ、ジェミニのアプリなら、十八歳以上なら無料の人も使えるの。回数の上限は、プランで変わるけどね。",
+      "news_index": 3,
+      "start_sec": 391.16,
+      "end_sec": 398.39,
+      "display": "違うわ、Geminiのアプリなら、18歳以上なら無料の人も使えるの。回数の上限は、プランで変わるけどね。",
+      "caption_phrases": [
+        "違うわ、",
+        "Geminiのアプリなら、",
+        "18歳以上なら",
+        "無料の人も使えるの。",
+        "回数の上限は、",
+        "プランで変わるけどね。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "無料なのだ!? ボクのお小遣いゼロ円でも、プロの道具が使えるのだ!",
+      "news_index": 3,
+      "start_sec": 398.54,
+      "end_sec": 403.14
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ほかにもグーグル検索や、動画を作るフロー、それに有料プランならドキュメントやスライドでも使えるようになるわ。",
+      "news_index": 3,
+      "start_sec": 403.29,
+      "end_sec": 409.98,
+      "display": "ほかにもGoogle検索や、動画を作るフロー、それに有料プランならドキュメントやスライドでも使えるようになるわ。",
+      "caption_phrases": [
+        "ほかにもGoogle検索や、",
+        "動画を作るフロー、",
+        "それに有料プランなら",
+        "ドキュメントやスライドでも",
+        "使えるようになるわ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "会社の発表のスライドに、そのまま絵を入れられるのだ?",
+      "news_index": 3,
+      "start_sec": 410.13,
+      "end_sec": 414.01,
+      "caption_phrases": [
+        "会社の発表のスライドに、",
+        "そのまま絵を",
+        "入れられるのだ?"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そうなるわね。次は値段、アプリを作る人が使う、エーピーアイっていう窓口の話よ。",
+      "news_index": 3,
+      "start_sec": 414.16,
+      "end_sec": 419.85,
+      "display": "そうなるわね。次は値段、アプリを作る人が使う、APIっていう窓口の話よ。",
+      "caption_phrases": [
+        "そうなるわね。",
+        "次は値段、",
+        "アプリを作る人が使う、",
+        "APIっていう窓口の話よ。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "えーぴーあい? 何をする窓口なのだ?",
+      "news_index": 3,
+      "start_sec": 420.0,
+      "end_sec": 423.01
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "自分のアプリやサービスから、グーグルのAIを呼び出すための窓口ね。使った分だけお金を払う仕組みよ。",
+      "news_index": 3,
+      "start_sec": 423.16,
+      "end_sec": 429.75,
+      "display": "自分のアプリやサービスから、GoogleのAIを呼び出すための窓口ね。使った分だけお金を払う仕組みよ。",
+      "caption_phrases": [
+        "自分のアプリやサービスから、",
+        "GoogleのAIを",
+        "呼び出すための窓口ね。",
+        "使った分だけお金を払う",
+        "仕組みよ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "一枚いくらなのだ?",
+      "news_index": 3,
+      "start_sec": 429.9,
+      "end_sec": 431.44
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "グーグルの案内だと、標準の大きさで一枚0.034ドル、円だとだいたい5円ね。ハチケーでも0.3402ドルで、50円くらいよ。",
+      "news_index": 3,
+      "start_sec": 431.59,
+      "end_sec": 441.35,
+      "display": "Googleの案内だと、標準の大きさで一枚0.034ドル、円だとだいたい5円ね。8Kでも0.3402ドルで、50円くらいよ。",
+      "caption_phrases": [
+        "Googleの案内だと、",
+        "標準の大きさで",
+        "一枚0.034ドル、",
+        "円だとだいたい5円ね。",
+        "8Kでも0.3402ドルで、",
+        "50円くらいよ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "5円!? 駄菓子のきなこ棒一本より安いのだ!",
+      "news_index": 3,
+      "start_sec": 441.5,
+      "end_sec": 444.88
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "しかも、標準からフォーケーまでは前のツーテンイチと同じ値段。ハチケーは今回増えた新しい料金枠よ。",
+      "news_index": 3,
+      "start_sec": 445.03,
+      "end_sec": 451.93,
+      "display": "しかも、標準から4Kまでは前の2.1と同じ値段。8Kは今回増えた新しい料金枠よ。",
+      "caption_phrases": [
+        "しかも、",
+        "標準から4Kまでは",
+        "前の2.1と同じ値段。",
+        "8Kは今回増えた",
+        "新しい料金枠よ。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ誰が得するか、分けて考えましょう。まずは、お店のチラシやエスエヌエスの画像を作る、小さなお店や個人ね。",
+      "news_index": 3,
+      "start_sec": 452.01,
+      "end_sec": 459.39,
+      "display": "じゃあ誰が得するか、分けて考えましょう。まずは、お店のチラシやSNSの画像を作る、小さなお店や個人ね。",
+      "caption_phrases": [
+        "じゃあ誰が得するか、",
+        "分けて考えましょう。",
+        "まずは、お店のチラシや",
+        "SNSの画像を作る、",
+        "小さなお店や個人ね。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "パン屋さんが、値札の数字だけ直したい、みたいなやつなのだ?",
+      "news_index": 3,
+      "start_sec": 459.54,
+      "end_sec": 463.99,
+      "caption_phrases": [
+        "パン屋さんが、",
+        "値札の数字だけ",
+        "直したい、",
+        "みたいなやつなのだ?"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まさにそれ。今まではデザイナーに頼むか、自分でソフトと格闘してたのが、チャットで頼めるのよ。",
+      "news_index": 3,
+      "start_sec": 464.14,
+      "end_sec": 470.17,
+      "caption_phrases": [
+        "まさにそれ。",
+        "今まではデザイナーに頼むか、",
+        "自分でソフトと",
+        "格闘してたのが、",
+        "チャットで頼めるのよ。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "プロのデザイナーさんは、仕事がなくなっちゃうのだ?",
+      "news_index": 3,
+      "start_sec": 470.32,
+      "end_sec": 473.58,
+      "caption_phrases": [
+        "プロのデザイナーさんは、",
+        "仕事がなくなっちゃうのだ?"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "すぐなくなる、とは思わないわ。むしろアドビやフィグマ、それにアンリアル エンジンが、自分の道具に組み込む予定なのよ。",
+      "news_index": 3,
+      "start_sec": 473.73,
+      "end_sec": 481.16,
+      "display": "すぐなくなる、とは思わないわ。むしろAdobeやFigma、それにUnreal Engineが、自分の道具に組み込む予定なのよ。",
+      "caption_phrases": [
+        "すぐなくなる、",
+        "とは思わないわ。",
+        "むしろAdobeやFigma、",
+        "それにUnreal Engineが、",
+        "自分の道具に",
+        "組み込む予定なのよ。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ライバルなのに、仲間にもなるのだ?",
+      "news_index": 3,
+      "start_sec": 481.31,
+      "end_sec": 483.93,
+      "caption_phrases": [
+        "ライバルなのに、",
+        "仲間にもなるのだ?"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。プロは使い慣れたソフトの中で、下ごしらえをAIに任せる、って形になりそうね。",
+      "news_index": 3,
+      "start_sec": 484.08,
+      "end_sec": 490.04,
+      "caption_phrases": [
+        "そう。",
+        "プロは使い慣れたソフトの中で、",
+        "下ごしらえをAIに",
+        "任せる、",
+        "って形になりそうね。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "料理人が、野菜を切るのだけロボットに頼む感じなのだ!",
+      "news_index": 3,
+      "start_sec": 490.19,
+      "end_sec": 494.51,
+      "caption_phrases": [
+        "料理人が、",
+        "野菜を切るのだけ",
+        "ロボットに頼む感じなのだ!"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい例えね。ゲームを作る人なら、背景と物が分かれた素材がすぐ手に入るのも大きいわ。",
+      "news_index": 3,
+      "start_sec": 494.66,
+      "end_sec": 500.41,
+      "caption_phrases": [
+        "いい例えね。",
+        "ゲームを作る人なら、",
+        "背景と物が分かれた素材が",
+        "すぐ手に入るのも",
+        "大きいわ。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ゲームの背景素材が、AIで量産されるのだ!?",
+      "news_index": 3,
+      "start_sec": 500.56,
+      "end_sec": 504.18,
+      "caption_phrases": [
+        "ゲームの背景素材が、",
+        "AIで量産されるのだ!?"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "量産より、試作が速くなるって方が近いわね。ただ、気をつけたい点もあるの。",
+      "news_index": 3,
+      "start_sec": 504.33,
+      "end_sec": 509.43,
+      "caption_phrases": [
+        "量産より、",
+        "試作が速くなるって方が",
+        "近いわね。",
+        "ただ、気をつけたい点も",
+        "あるの。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "写真の一部をこっそり変えるのが、簡単になるってこと。だから全部の画像に、AIで作ったって印が埋め込まれるの。",
+      "news_index": 3,
+      "start_sec": 509.51,
+      "end_sec": 516.85,
+      "caption_phrases": [
+        "写真の一部を",
+        "こっそり変えるのが、",
+        "簡単になるってこと。",
+        "だから全部の画像に、",
+        "AIで作ったって印が",
+        "埋め込まれるの。"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "hisohiso",
+      "text": "それって、見えない印なのだ?",
+      "news_index": 3,
+      "start_sec": 517.0,
+      "end_sec": 519.38,
+      "caption_phrases": [
+        "それって、",
+        "見えない印なのだ?"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "シンス アイディーっていう、目に見えない透かしね。ジェミニのアプリや検索で、あとから確かめられるわ。",
+      "news_index": 3,
+      "start_sec": 519.53,
+      "end_sec": 525.43,
+      "display": "SynthIDっていう、目に見えない透かしね。Geminiのアプリや検索で、あとから確かめられるわ。",
+      "caption_phrases": [
+        "SynthIDっていう、",
+        "目に見えない透かしね。",
+        "Geminiのアプリや検索で、",
+        "あとから確かめられるわ。"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "お札のすかしの、デジタル版なのだ!",
+      "news_index": 3,
+      "start_sec": 525.58,
+      "end_sec": 528.43,
+      "caption_phrases": [
+        "お札のすかしの、",
+        "デジタル版なのだ!"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。要するに、すぐ変わるのは小さな画像仕事の手間、長い目で変わるのは画像ソフトの勢力図って話ね。",
+      "news_index": 3,
+      "start_sec": 528.58,
+      "end_sec": 535.96,
+      "caption_phrases": [
+        "そういうこと。",
+        "要するに、",
+        "すぐ変わるのは",
+        "小さな画像仕事の手間、",
+        "長い目で変わるのは",
+        "画像ソフトの勢力図って話ね。"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 536.04,
+      "end_sec": 539.62,
+      "caption_phrases": [
+        "最後に、",
+        "これから何を",
+        "見ておけばいいか。",
+        "四つあるわ。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "メモ帳、スタンバイ完了なのだ!",
+      "news_index": 4,
+      "start_sec": 539.77,
+      "end_sec": 542.09,
+      "caption_phrases": [
+        "メモ帳、",
+        "スタンバイ完了なのだ!"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は外の採点。グーグルの自己申告の点数が、外の比べっこでも通用するかね。",
+      "news_index": 4,
+      "start_sec": 542.24,
+      "end_sec": 547.82,
+      "display": "一つ目は外の採点。Googleの自己申告の点数が、外の比べっこでも通用するかね。",
+      "caption_phrases": [
+        "一つ目は外の採点。",
+        "Googleの自己申告の点数が、",
+        "外の比べっこでも",
+        "通用するかね。"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "自分で付けた通知表じゃなくて、先生の通知表なのだ。",
+      "news_index": 4,
+      "start_sec": 547.97,
+      "end_sec": 551.99,
+      "caption_phrases": [
+        "自分で付けた通知表じゃなくて、",
+        "先生の通知表なのだ。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目はアドビ。決算でAIの影響をどう語るか、それにグーグルとどう組むかよ。",
+      "news_index": 4,
+      "start_sec": 552.14,
+      "end_sec": 557.44,
+      "display": "二つ目はAdobe。決算でAIの影響をどう語るか、それにGoogleとどう組むかよ。",
+      "caption_phrases": [
+        "二つ目はAdobe。",
+        "決算でAIの影響を",
+        "どう語るか、",
+        "それにGoogleと",
+        "どう組むかよ。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "三つ目は何なのだ?",
+      "news_index": 4,
+      "start_sec": 557.59,
+      "end_sec": 559.26
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ライバルの反撃。オープンエーアイは色の指定では勝ってるから、層の機能で追いかけてくるかもね。",
+      "news_index": 4,
+      "start_sec": 559.41,
+      "end_sec": 565.38,
+      "display": "ライバルの反撃。OpenAIは色の指定では勝ってるから、層の機能で追いかけてくるかもね。",
+      "caption_phrases": [
+        "ライバルの反撃。",
+        "OpenAIは色の指定では",
+        "勝ってるから、",
+        "層の機能で",
+        "追いかけてくるかもね。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "リレーで抜かれたら、すぐ抜き返すやつなのだ!",
+      "news_index": 4,
+      "start_sec": 565.53,
+      "end_sec": 568.89,
+      "caption_phrases": [
+        "リレーで抜かれたら、",
+        "すぐ抜き返すやつなのだ!"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目は弱点の修正。小さい文字と左右の取り違えが、次の版でどこまで直るかね。",
+      "news_index": 4,
+      "start_sec": 569.04,
+      "end_sec": 574.79,
+      "caption_phrases": [
+        "四つ目は弱点の修正。",
+        "小さい文字と",
+        "左右の取り違えが、",
+        "次の版でどこまで",
+        "直るかね。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今夜は、グーグルの画像AI、ナノ バナナ スリーが、描くから直すに変わろうとしてる話だったのだ。",
+      "news_index": 5,
+      "start_sec": 574.94,
+      "end_sec": 581.56,
+      "display": "今夜は、Googleの画像AI、Nano Banana 3が、描くから直すに変わろうとしてる話だったのだ。",
+      "caption_phrases": [
+        "今夜は、Googleの画像AI、",
+        "Nano Banana 3が、",
+        "描くから直すに",
+        "変わろうとしてる話だったのだ。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "まとめるわね。狙った所だけ直す機能は無料でも使えて、エーピーアイやグーグル フローなら、背景一枚と三枚から六枚ほどの前景の層にも分けられる。でも、細かい文字と左右の弱点は残ってるわ。",
+      "news_index": 5,
+      "start_sec": 581.71,
+      "end_sec": 594.99,
+      "display": "まとめるわね。狙った所だけ直す機能は無料でも使えて、APIやGoogle Flowなら、背景1枚と3枚から6枚ほどの前景の層にも分けられる。でも、細かい文字と左右の弱点は残ってるわ。",
+      "caption_phrases": [
+        "まとめるわね。",
+        "狙った所だけ直す機能は",
+        "無料でも使えて、",
+        "APIやGoogle Flowなら、",
+        "背景1枚と",
+        "3枚から6枚ほどの",
+        "前景の層にも分けられる。",
+        "でも、",
+        "細かい文字と左右の弱点は",
+        "残ってるわ。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "セル画と、ケーキのメッセージカードと、きなこ棒。明日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 595.14,
+      "end_sec": 600.86,
+      "caption_phrases": [
+        "セル画と、",
+        "ケーキのメッセージカードと、",
+        "きなこ棒。",
+        "明日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "きなこ棒は余計だけど、まあいいわ。聴いてくれてるかた、今夜もお疲れさま、気になる人はジェミニのアプリで試してみてね。",
+      "news_index": 5,
+      "start_sec": 601.01,
+      "end_sec": 608.65,
+      "display": "きなこ棒は余計だけど、まあいいわ。聴いてくれてるかた、今夜もお疲れさま、気になる人はGeminiのアプリで試してみてね。",
+      "caption_phrases": [
+        "きなこ棒は余計だけど、",
+        "まあいいわ。",
+        "聴いてくれてるかた、",
+        "今夜もお疲れさま、",
+        "気になる人は",
+        "Geminiのアプリで",
+        "試してみてね。"
+      ]
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "おやすみなのだ!",
+      "news_index": 5,
+      "start_sec": 608.8,
+      "end_sec": 610.05
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 610.75,
+      "end_sec": 619.05
+    }
+  ],
+  "wall_time_sec": 17.12,
+  "audio_url": "/audio/ai/20261209_170834.mp3?v=1796804746"
+}
