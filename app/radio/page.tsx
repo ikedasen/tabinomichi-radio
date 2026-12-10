@@ -1199,10 +1199,22 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
   useEffect(() => {
     if (fsMode !== 'pseudo') return
     const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setFsMode('none') }
-    const prevOverflow = document.documentElement.style.overflow
-    document.documentElement.style.overflow = 'hidden'
+    // 疑似全画面中は後ろのページが動かないよう html と body の両方のスクロールを止める
+    const html = document.documentElement
+    const body = document.body
+    const prev = { ho: html.style.overflow, bo: body.style.overflow, hb: html.style.overscrollBehavior, bb: body.style.overscrollBehavior }
+    html.style.overflow = 'hidden'
+    body.style.overflow = 'hidden'
+    html.style.overscrollBehavior = 'none'
+    body.style.overscrollBehavior = 'none'
     window.addEventListener('keydown', onKey)
-    return () => { window.removeEventListener('keydown', onKey); document.documentElement.style.overflow = prevOverflow }
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      html.style.overflow = prev.ho
+      body.style.overflow = prev.bo
+      html.style.overscrollBehavior = prev.hb
+      body.style.overscrollBehavior = prev.bb
+    }
   }, [fsMode])
   const toggleFullscreen = async () => {
     const d = document as any
@@ -1230,13 +1242,47 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
   const isFs = fsMode !== 'none'
   // 2026-12-02: 上スワイプで全画面、下スワイプで解除 (スマホの YouTube アプリ風)。
   // スワイプした指を離したときの click (= 再生/一時停止) は 1 回だけ無視する。
-  const swipeRef = useRef<{ x: number; y: number; t: number } | null>(null)
+  // 2026-12-10: スワイプ中にページまでスクロールしてしまう問題の修正。
+  // React の onTouchMove は passive 登録で preventDefault が効かないので、touchmove は
+  // useEffect で { passive: false } で直接登録する。最初の touchmove で「全画面の切り替えに
+  // なる向きの縦スワイプ」(通常時=上、全画面中=下) と判定したら、その指が離れるまで
+  // preventDefault してページのスクロールを止める (lock)。それ以外 (通常時の下スワイプ・横) は
+  // 今までどおりページをスクロールさせる。全画面中は向きに関係なく常に止める。
+  // シークバー等 data-noswipe の中から始まった操作はスワイプとして扱わない。
+  const swipeRef = useRef<{ x: number; y: number; t: number; lock: boolean | null } | null>(null)
   const swipedRef = useRef(false)
+  const isFsRef = useRef(false)
+  isFsRef.current = isFs
   const onFsTouchStart = (e: React.TouchEvent) => {
     if (e.touches.length !== 1) { swipeRef.current = null; return }
+    const target = e.target as Element | null
+    if (target && typeof target.closest === 'function' && target.closest('[data-noswipe]')) { swipeRef.current = null; return }
     const t = e.touches[0]
-    swipeRef.current = { x: t.clientX, y: t.clientY, t: Date.now() }
+    swipeRef.current = { x: t.clientX, y: t.clientY, t: Date.now(), lock: null }
   }
+  useEffect(() => {
+    const el = fsWrapRef.current
+    if (!el) return
+    const onMove = (e: TouchEvent) => {
+      const st = swipeRef.current
+      if (isFsRef.current) {
+        // 全画面中: 枠の中の指の動きでは後ろのページを絶対に動かさない
+        if (e.cancelable) e.preventDefault()
+        return
+      }
+      if (!st || e.touches.length !== 1) return
+      if (st.lock === null) {
+        const t = e.touches[0]
+        const dx = t.clientX - st.x
+        const dy = t.clientY - st.y
+        if (Math.abs(dx) < 4 && Math.abs(dy) < 4) return // まだ向きが決まらない
+        st.lock = dy < 0 && Math.abs(dy) >= Math.abs(dx)
+      }
+      if (st.lock && e.cancelable) e.preventDefault()
+    }
+    el.addEventListener('touchmove', onMove, { passive: false })
+    return () => el.removeEventListener('touchmove', onMove)
+  }, [program, audioUrl, loading, error])
   const onFsTouchEnd = (e: React.TouchEvent) => {
     const st = swipeRef.current
     swipeRef.current = null
@@ -1244,7 +1290,10 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
     const t = e.changedTouches[0]
     const dx = t.clientX - st.x
     const dy = t.clientY - st.y
-    if (Date.now() - st.t > 700 || Math.abs(dy) < 60 || Math.abs(dy) < Math.abs(dx) * 1.5) return
+    // ページのスクロールを止めた (lock した) スワイプは、ゆっくり動かしても切り替える
+    // (止めたうえで何も起きないと画面が固まったように見えるため)
+    const slow = !st.lock && !isFs && Date.now() - st.t > 700
+    if (slow || Math.abs(dy) < 60 || Math.abs(dy) < Math.abs(dx) * 1.5) return
     if ((dy < 0 && !isFs) || (dy > 0 && isFs)) {
       swipedRef.current = true
       setTimeout(() => { swipedRef.current = false }, 500)
@@ -1366,7 +1415,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
             {/* 全画面用の外枠。全画面中は黒背景で中央にジャケットを縦横比のまま最大化 */}
             <div
               ref={fsWrapRef}
-              className={isFs ? 'fixed inset-0 z-[100] bg-black flex items-center justify-center' : ''}
+              className={isFs ? 'fixed inset-0 z-[100] bg-black flex items-center justify-center touch-none overscroll-contain' : ''}
               onTouchStart={onFsTouchStart}
               onTouchEnd={onFsTouchEnd}
               onClickCapture={(e) => { if (swipedRef.current) { swipedRef.current = false; e.stopPropagation(); e.preventDefault() } }}
@@ -1765,6 +1814,7 @@ export function RadioPageInner({ initialEpisode }: { initialEpisode?: string } =
                   触れる範囲は少し広め (透明)。ジャケットのクリック (再生/停止) には伝えない */}
               {yt && (
                 <div
+                  data-noswipe
                   className="absolute inset-x-0 bottom-0 h-3 z-[45] cursor-pointer select-none touch-none flex items-end"
                   onClick={(e) => e.stopPropagation()}
                   onPointerDown={(e) => { e.stopPropagation(); onWaveformPointerDown(e) }}
