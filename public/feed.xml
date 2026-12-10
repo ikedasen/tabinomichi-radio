@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 07:03:59 +0900</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 07:02:43 +0900</pubDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:35:23 +0900</lastBuildDate>
+    <pubDate>Thu, 10 Dec 2026 17:09:46 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>NVIDIAの報告書で警告が3件から11件に 〜内部統制の不備と1,180億ドルの保証〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261210_170946</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261210_170946</guid>
+      <pubDate>Thu, 10 Dec 2026 17:09:46 +0900</pubDate>
+      <description>エヌビディアが締め切りを延ばして十二月九日に出した四半期報告書を深掘り。背景では、報告書の役割と、トップのフアン氏の辞任と復帰、社内調査で提出が遅れた経緯を整理。中身では、内部統制の重大な不備を自ら認めつつ過去の決算は直さないとした点、ネオクラウドの売れ残りを買い取る約1,180億ドルの保証、中国向けH200の売上24億ドルと4億ドルの評価損、輸出の罰金の可能性、約129億ドルのHugging Face買収に及ぶ規制リスクを噛み砕いた。含意では、投資信託や新NISA、AI計算の料金、無料のAIの道具への影響と、AIバブル論との関係を話し、展望では議会、統制の立て直し、ネオクラウドの工事、罰金と買収審査を注目点に挙げた。</description>
+      <content:encoded><![CDATA[エヌビディアが締め切りを延ばして十二月九日に出した四半期報告書を深掘り。背景では、報告書の役割と、トップのフアン氏の辞任と復帰、社内調査で提出が遅れた経緯を整理。中身では、内部統制の重大な不備を自ら認めつつ過去の決算は直さないとした点、ネオクラウドの売れ残りを買い取る約1,180億ドルの保証、中国向けH200の売上24億ドルと4億ドルの評価損、輸出の罰金の可能性、約129億ドルのHugging Face買収に及ぶ規制リスクを噛み砕いた。含意では、投資信託や新NISA、AI計算の料金、無料のAIの道具への影響と、AIバブル論との関係を話し、展望では議会、統制の立て直し、ネオクラウドの工事、罰金と買収審査を注目点に挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261210_170946.mp3?v=1796891718" length="12214064" type="audio/mpeg"/>
+      <itunes:title>NVIDIAの報告書で警告が3件から11件に 〜内部統制の不備と1,180億ドルの保証〜</itunes:title>
+      <itunes:summary>エヌビディアが締め切りを延ばして十二月九日に出した四半期報告書を深掘り。背景では、報告書の役割と、トップのフアン氏の辞任と復帰、社内調査で提出が遅れた経緯を整理。中身では、内部統制の重大な不備を自ら認めつつ過去の決算は直さないとした点、ネオクラウドの売れ残りを買い取る約1,180億ドルの保証、中国向けH200の売上24億ドルと4億ドルの評価損、輸出の罰金の可能性、約129億ドルのHugging Face買収に及ぶ規制リスクを噛み砕いた。含意では、投資信託や新NISA、AI計算の料金、無料のAIの道具への影響と、AIバブル論との関係を話し、展望では議会、統制の立て直し、ネオクラウドの工事、罰金と買収審査を注目点に挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261210_170946.jpg"/>
+      <itunes:duration>12:43</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>合鍵と炊飯器の朝 〜AIが見つけたウィンドウズの穴と、AIにも車検を〜</title>
       <link>https://news.tabinomichi.jp/radio/20261210_050524</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>旅の道ラジオ朝便のテックニュース雑談回。一本目は、メタのAIエージェント、ミューズで、共有した会話のリンクがおよそ6,800件も外から見つかった話。二本目は、グーグルがAI開発の定番道具パイトーチを自社チップで動かすトーチ ティーピーユーを公開し、アマゾンとともにエヌビディアの囲い込みに挑む話。三本目は、イレブンラボの会話用AIが、相づちと話の終わりを聞き分けるようになった話。四本目は、AIのデータセンター需要でハードディスクが半年で値上がりした話。ラストは、GPUを貸し出すコアウィーブの借金が業界の心配の種になっている話。通勤・通学の合間に、今のテック業界をサクッとつかめる回です。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261021_050514.jpg"/>
       <itunes:duration>9:02</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>カードがスマホに引っ越す朝 〜止まった本棚と、百万円を超えたグラボ〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261020_050450</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261020_050450</guid>
-      <pubDate>Tue, 20 Oct 2026 07:02:05 +0900</pubDate>
-      <description>今朝のテック朝便は五本をサクッと。十月二十日に始まったアンドロイドのマイナンバーカードは、グーグルウォレットに入れて使える一方、新しい属性証明が使えるのは一部の機種だけ。電子書籍のレンタが不正アクセスの可能性で止まり、コミックシーモアでも同様の公表があった件では、怪しいメールに注意という話に。三十秒の動画を一度に作れる動画AIのクリング よんてんぜろ、国内最安値が百九万円台まで上がった最上位グラボの値段、そしてアンソロピックが株の五パーセントを公益ファンドに出す発表まで、ずんだもんのボケとめたんのツッコミで流していく回です。</description>
-      <content:encoded><![CDATA[今朝のテック朝便は五本をサクッと。十月二十日に始まったアンドロイドのマイナンバーカードは、グーグルウォレットに入れて使える一方、新しい属性証明が使えるのは一部の機種だけ。電子書籍のレンタが不正アクセスの可能性で止まり、コミックシーモアでも同様の公表があった件では、怪しいメールに注意という話に。三十秒の動画を一度に作れる動画AIのクリング よんてんぜろ、国内最安値が百九万円台まで上がった最上位グラボの値段、そしてアンソロピックが株の五パーセントを公益ファンドに出す発表まで、ずんだもんのボケとめたんのツッコミで流していく回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261020_050450.mp3?v=1792447391" length="6887174" type="audio/mpeg"/>
-      <itunes:title>カードがスマホに引っ越す朝 〜止まった本棚と、百万円を超えたグラボ〜</itunes:title>
-      <itunes:summary>今朝のテック朝便は五本をサクッと。十月二十日に始まったアンドロイドのマイナンバーカードは、グーグルウォレットに入れて使える一方、新しい属性証明が使えるのは一部の機種だけ。電子書籍のレンタが不正アクセスの可能性で止まり、コミックシーモアでも同様の公表があった件では、怪しいメールに注意という話に。三十秒の動画を一度に作れる動画AIのクリング よんてんぜろ、国内最安値が百九万円台まで上がった最上位グラボの値段、そしてアンソロピックが株の五パーセントを公益ファンドに出す発表まで、ずんだもんのボケとめたんのツッコミで流していく回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261020_050450.jpg"/>
-      <itunes:duration>7:10</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
