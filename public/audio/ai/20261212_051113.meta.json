@@ -1,0 +1,1280 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-12T05:11:13+09:00",
+  "title": "呪文の看板と攻略ノートの朝 〜文字が描ける絵筆と、練習で伸びるAI〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 434.12,
+  "script_hash": "sha256:4b22798825a143c6f21056f3d14d10b938c20f96876858c8b2e95009838df11f",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 4.69
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "おはようございます、旅の道ラジオ朝便、テックニュースの回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 4.69,
+      "end_sec": 10.15,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックニュースの回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 寒い朝でも、テックの話でぽかぽかにするのだ!",
+      "news_index": 0,
+      "start_sec": 10.3,
+      "end_sec": 15.36,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー!",
+        " 寒い朝でも、",
+        "テックの話で",
+        "ぽかぽかにするのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今朝は四本。絵を描くAIの新作、資料を読むAIの答え合わせ、ボードゲームで練習するAI、最後にスパイ機関の話ね。",
+      "news_index": 0,
+      "start_sec": 15.51,
+      "end_sec": 24.21,
+      "caption_phrases": [
+        "今朝は四本。",
+        "絵を描くAIの新作、",
+        "資料を読むAIの",
+        "答え合わせ、",
+        "ボードゲームで",
+        "練習するAI、",
+        "最後に",
+        "スパイ機関の話ね。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "スパイ!? 朝から映画みたいな並びなのだ!",
+      "news_index": 0,
+      "start_sec": 24.36,
+      "end_sec": 27.27,
+      "caption_phrases": [
+        "スパイ!? 朝から",
+        "映画みたいな",
+        "並びなのだ!"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "映画ほど派手じゃないわよ。順番にサクッといくわ。",
+      "news_index": 0,
+      "start_sec": 27.42,
+      "end_sec": 30.54,
+      "caption_phrases": [
+        "映画ほど派手じゃないわよ。",
+        "順番にサクッといくわ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "了解なのだ! 一本目、カモンなのだ!",
+      "news_index": 0,
+      "start_sec": 30.69,
+      "end_sec": 33.51,
+      "caption_phrases": [
+        "了解なのだ! 一本目、",
+        "カモンなのだ!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。画像を作るAIのミッドジャーニーが、十二月九日に新しい版、ブイナインを出したの。",
+      "news_index": 1,
+      "start_sec": 33.66,
+      "end_sec": 40.15,
+      "display": "一本目。画像を作るAIのMidjourneyが、12月9日に新しい版、V9を出したの。",
+      "caption_phrases": [
+        "一本目。画像を作るAIの",
+        "Midjourneyが、",
+        "12月9日に",
+        "新しい版、",
+        "V9を出したの。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ミッドジャーニー? 真夜中の旅行プランを考えてくれるAIなのだ?",
+      "news_index": 1,
+      "start_sec": 40.3,
+      "end_sec": 45.08,
+      "display": "Midjourney? 真夜中の旅行プランを考えてくれるAIなのだ?",
+      "caption_phrases": [
+        "Midjourney? 真夜中の",
+        "旅行プランを",
+        "考えてくれるAIなのだ?"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "旅行会社じゃないわよ。文字で頼むと絵を描いてくれる、画像AIの老舗の名前。",
+      "news_index": 1,
+      "start_sec": 45.23,
+      "end_sec": 50.45,
+      "caption_phrases": [
+        "旅行会社じゃないわよ。",
+        "文字で頼むと",
+        "絵を描いてくれる、",
+        "画像AIの老舗の名前。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "あ、前に出てきたナノ バナナの仲間なのだ。で、ブイナインは何が新しいのだ?",
+      "news_index": 1,
+      "start_sec": 50.6,
+      "end_sec": 56.27,
+      "display": "あ、前に出てきたNano Bananaの仲間なのだ。で、V9は何が新しいのだ?",
+      "caption_phrases": [
+        "あ、前に出てきた",
+        "Nano Bananaの",
+        "仲間なのだ。",
+        "で、V9は",
+        "何が新しいのだ?"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "目玉の一つは、絵の中の文字。看板やポスターの文字を、前よりちゃんと描けるようになったって。",
+      "news_index": 1,
+      "start_sec": 56.42,
+      "end_sec": 62.34,
+      "caption_phrases": [
+        "目玉の一つは、",
+        "絵の中の文字。",
+        "看板やポスターの",
+        "文字を、",
+        "前よりちゃんと",
+        "描けるように",
+        "なったって。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、今まで描けなかったのだ!?",
+      "news_index": 1,
+      "start_sec": 62.49,
+      "end_sec": 64.99,
+      "caption_phrases": [
+        "えっ、今まで",
+        "描けなかったのだ!?"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "画像AIは文字が苦手で、ぐにゃぐにゃの謎の字になりがちだったのよ。読めない呪文の看板ね。",
+      "news_index": 1,
+      "start_sec": 65.14,
+      "end_sec": 71.16,
+      "caption_phrases": [
+        "画像AIは文字が苦手で、",
+        "ぐにゃぐにゃの謎の字に",
+        "なりがちだったのよ。",
+        "読めない呪文の看板ね。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "異世界のお店の看板じゃん。ボクは逆に、あれ好きだったのだ。",
+      "news_index": 1,
+      "start_sec": 71.31,
+      "end_sec": 76.14,
+      "caption_phrases": [
+        "異世界のお店の看板じゃん。",
+        "ボクは逆に、",
+        "あれ好きだったのだ。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "もう一つは、シンキングモード。注文が長くて複雑なときに、じっくり考えてから描くモードよ。",
+      "news_index": 1,
+      "start_sec": 76.29,
+      "end_sec": 82.82,
+      "caption_phrases": [
+        "もう一つは、",
+        "シンキングモード。",
+        "注文が長くて",
+        "複雑なときに、",
+        "じっくり考えてから",
+        "描くモードよ。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "考える絵描きさん? 筆を持ったまま、腕組みしてるってこと?",
+      "news_index": 1,
+      "start_sec": 82.97,
+      "end_sec": 87.36,
+      "caption_phrases": [
+        "考える絵描きさん? ",
+        "筆を持ったまま、",
+        "腕組みしてるってこと?"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そんな感じ。物が多い配置の指定や、読ませたい文字がある時向けね。",
+      "news_index": 1,
+      "start_sec": 87.51,
+      "end_sec": 92.06,
+      "caption_phrases": [
+        "そんな感じ。",
+        "物が多い配置の指定や、",
+        "読ませたい文字が",
+        "ある時向けね。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "慎重派の絵描きさんなのだ! 絶対、上手く描けるやつなのだ!",
+      "news_index": 1,
+      "start_sec": 92.21,
+      "end_sec": 96.44,
+      "caption_phrases": [
+        "慎重派の",
+        "絵描きさんなのだ! ",
+        "絶対、上手く",
+        "描けるやつなのだ!"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "それが、見た目の美しさは少し下がることがある、って話もあるの。要するに、うまい絵より、注文どおりの絵を取りにきたモードね。",
+      "news_index": 1,
+      "start_sec": 96.59,
+      "end_sec": 104.85,
+      "caption_phrases": [
+        "それが、見た目の美しさは",
+        "少し下がることがある、",
+        "って話もあるの。",
+        "要するに、",
+        "うまい絵より、",
+        "注文どおりの絵を",
+        "取りにきたモードね。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "真面目な優等生タイプなのだ。ほかには何かあるのだ?",
+      "news_index": 1,
+      "start_sec": 105.0,
+      "end_sec": 108.75,
+      "caption_phrases": [
+        "真面目な優等生タイプなのだ。",
+        "ほかには",
+        "何かあるのだ?"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "仕上げの拡大は4Kまで。文字を打ってる途中で、下書きが見える機能も入ったわ。",
+      "news_index": 1,
+      "start_sec": 108.9,
+      "end_sec": 114.28,
+      "caption_phrases": [
+        "仕上げの拡大は4Kまで。",
+        "文字を打ってる途中で、",
+        "下書きが見える",
+        "機能も入ったわ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "打ってる途中から絵が浮かんでくるの、魔法のスケッチブックじゃん!",
+      "news_index": 1,
+      "start_sec": 114.43,
+      "end_sec": 118.93,
+      "caption_phrases": [
+        "打ってる途中から",
+        "絵が浮かんでくるの、",
+        "魔法のスケッチブックじゃん!"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "で、私たちへの影響だけど、チラシやバナーみたいな文字入りの絵を、AIで下書きする人には使いやすくなるわ。",
+      "news_index": 1,
+      "start_sec": 119.08,
+      "end_sec": 126.38,
+      "caption_phrases": [
+        "で、私たちへの影響だけど、",
+        "チラシやバナーみたいな",
+        "文字入りの絵を、",
+        "AIで下書きする人には",
+        "使いやすくなるわ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクの町内会のお知らせも、作ってもらえるのだ?",
+      "news_index": 1,
+      "start_sec": 126.53,
+      "end_sec": 130.08,
+      "caption_phrases": [
+        "ボクの町内会の",
+        "お知らせも、",
+        "作ってもらえるのだ?"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "下書きならね。小さい文字は崩れることもあるから、最後は自分の目で確かめることね。",
+      "news_index": 1,
+      "start_sec": 130.23,
+      "end_sec": 135.9,
+      "caption_phrases": [
+        "下書きならね。",
+        "小さい文字は",
+        "崩れることもあるから、",
+        "最後は自分の目で",
+        "確かめることね。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "誤字チェックは人間の係なのだ。次いくのだー!",
+      "news_index": 1,
+      "start_sec": 136.05,
+      "end_sec": 139.4,
+      "caption_phrases": [
+        "誤字チェックは",
+        "人間の係なのだ。",
+        "次いくのだー!"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目。グーグルの、ジェミニ ノートブックって道具の話。前の名前は、ノートブック エルエムね。",
+      "news_index": 2,
+      "start_sec": 139.55,
+      "end_sec": 145.44,
+      "display": "二本目。Googleの、Gemini NotebookLMって道具の話。前の名前は、NotebookLMね。",
+      "caption_phrases": [
+        "二本目。Googleの、",
+        "Gemini NotebookLMって",
+        "道具の話。",
+        "前の名前は、",
+        "NotebookLMね。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ノートブック? 新しいノートパソコンなのだ?",
+      "news_index": 2,
+      "start_sec": 145.59,
+      "end_sec": 148.89,
+      "caption_phrases": [
+        "ノートブック? 新しい",
+        "ノートパソコンなのだ?"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "機械じゃないわ。自分で入れた資料を中心に読んで、その中身について答えてくれるAIのアプリよ。頼んだときだけ、ウェブ検索も使えるわ。",
+      "news_index": 2,
+      "start_sec": 149.04,
+      "end_sec": 157.76,
+      "caption_phrases": [
+        "機械じゃないわ。",
+        "自分で入れた資料を",
+        "中心に読んで、",
+        "その中身について",
+        "答えてくれる",
+        "AIのアプリよ。",
+        "頼んだときだけ、",
+        "ウェブ検索も使えるわ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、教科書だけ見ていい、持ち込み可のテストなのだ!",
+      "news_index": 2,
+      "start_sec": 157.91,
+      "end_sec": 161.49,
+      "caption_phrases": [
+        "あ、教科書だけ",
+        "見ていい、",
+        "持ち込み可の",
+        "テストなのだ!"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。その頭脳が、新しいジェミニ ヨンに入れ替わったの。",
+      "news_index": 2,
+      "start_sec": 161.64,
+      "end_sec": 165.56,
+      "display": "いい例えね。その頭脳が、新しいGemini 4に入れ替わったの。",
+      "caption_phrases": [
+        "いい例えね。",
+        "その頭脳が、",
+        "新しいGemini 4に",
+        "入れ替わったの。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "頭が良くなると、何が変わるのだ?",
+      "news_index": 2,
+      "start_sec": 165.71,
+      "end_sec": 168.42,
+      "caption_phrases": [
+        "頭が良くなると、",
+        "何が変わるのだ?"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グーグルの発表だと、ハルシネーションが合わせて93%減ったって。ハルシネーションは、AIがもっともらしい嘘をつくことよ。",
+      "news_index": 2,
+      "start_sec": 168.57,
+      "end_sec": 176.6,
+      "display": "Googleの発表だと、ハルシネーションが合わせて93%減ったって。ハルシネーションは、AIがもっともらしい嘘をつくことよ。",
+      "caption_phrases": [
+        "Googleの発表だと、",
+        "ハルシネーションが",
+        "合わせて",
+        "93%減ったって。",
+        "ハルシネーションは、",
+        "AIがもっともらしい",
+        "嘘をつくことよ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "93%!? 嘘つきが、ほぼ正直者になったってこと!?",
+      "news_index": 2,
+      "start_sec": 176.75,
+      "end_sec": 181.45,
+      "caption_phrases": [
+        "93%!? 嘘つきが、",
+        "ほぼ正直者に",
+        "なったってこと!?"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "さらに、資料のどこに書いてあるかを示す、引用の回数も21%増えたそうよ。",
+      "news_index": 2,
+      "start_sec": 181.6,
+      "end_sec": 187.31,
+      "caption_phrases": [
+        "さらに、",
+        "資料のどこに",
+        "書いてあるかを示す、",
+        "引用の回数も",
+        "21%増えたそうよ。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ここに書いてあります、って指差してくれるのだ。親切なのだ!",
+      "news_index": 2,
+      "start_sec": 187.46,
+      "end_sec": 191.95,
+      "caption_phrases": [
+        "ここに書いてあります、",
+        "って指差してくれるのだ。",
+        "親切なのだ!"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただし注意点があって、93%はグーグルが自社のノートブックベンチで測った、ジェミニ スリー比の相対的な数字なの。元の誤り率や詳しい評価データは公表されてないわ。",
+      "news_index": 2,
+      "start_sec": 192.1,
+      "end_sec": 204.18,
+      "display": "ただし注意点があって、93%はGoogleが自社のノートブックベンチで測った、Gemini 3比の相対的な数字なの。元の誤り率や詳しい評価データは公表されてないわ。",
+      "caption_phrases": [
+        "ただし注意点があって、",
+        "93%はGoogleが",
+        "自社のノートブック",
+        "ベンチで測った、",
+        "Gemini 3比の",
+        "相対的な数字なの。",
+        "元の誤り率や",
+        "詳しい評価データは",
+        "公表されてないわ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "自分で付けた通知表じゃん。この話、前にも聞いた気がするのだ。",
+      "news_index": 2,
+      "start_sec": 204.33,
+      "end_sec": 209.48,
+      "caption_phrases": [
+        "自分で付けた",
+        "通知表じゃん。",
+        "この話、前にも",
+        "聞いた気がするのだ。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "よく覚えてたわね。外の人が測るまでは、話半分で聞いておくのが正解。",
+      "news_index": 2,
+      "start_sec": 209.63,
+      "end_sec": 214.65,
+      "caption_phrases": [
+        "よく覚えてたわね。",
+        "外の人が測るまでは、",
+        "話半分で",
+        "聞いておくのが正解。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあボクたちは、どう使えばいいのだ?",
+      "news_index": 2,
+      "start_sec": 214.8,
+      "end_sec": 217.5,
+      "caption_phrases": [
+        "じゃあボクたちは、",
+        "どう使えばいいのだ?"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "授業のプリントや取扱説明書を入れて質問する、みたいな使い道が、前より安心になるってこと。有料の会員から順に配られてるそうよ。",
+      "news_index": 2,
+      "start_sec": 217.65,
+      "end_sec": 226.84,
+      "caption_phrases": [
+        "授業のプリントや",
+        "取扱説明書を入れて",
+        "質問する、",
+        "みたいな使い道が、",
+        "前より",
+        "安心になるってこと。",
+        "有料の会員から",
+        "順に配られてるそうよ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "でも答えの横の引用は、ちゃんと押して確かめるのだ。",
+      "news_index": 2,
+      "start_sec": 226.99,
+      "end_sec": 230.61,
+      "caption_phrases": [
+        "でも答えの横の引用は、",
+        "ちゃんと押して",
+        "確かめるのだ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そう、それが一番かしこい使い道ね。次いくわよ。",
+      "news_index": 2,
+      "start_sec": 230.76,
+      "end_sec": 234.64,
+      "caption_phrases": [
+        "そう、それが一番",
+        "かしこい使い道ね。",
+        "次いくわよ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目はちょっと面白い実験。AIの実力を調べる研究団体、エポック エーアイが、AIにボードゲームを練習させたの。",
+      "news_index": 3,
+      "start_sec": 234.72,
+      "end_sec": 242.87,
+      "display": "三本目はちょっと面白い実験。AIの実力を調べる研究団体、Epoch AIが、AIにボードゲームを練習させたの。",
+      "caption_phrases": [
+        "三本目はちょっと",
+        "面白い実験。",
+        "AIの実力を調べる",
+        "研究団体、",
+        "Epoch AIが、",
+        "AIにボードゲームを",
+        "練習させたの。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、AIがボードゲーム!? すごろくで、一回休みとかするのだ?",
+      "news_index": 3,
+      "start_sec": 243.02,
+      "end_sec": 248.06,
+      "caption_phrases": [
+        "えっ、AIが",
+        "ボードゲーム!? ",
+        "すごろくで、",
+        "一回休みとかするのだ?"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "すごろくじゃないわ。アースボーン レンジャーズっていう、みんなで協力して目標をこなすゲームよ。",
+      "news_index": 3,
+      "start_sec": 248.21,
+      "end_sec": 253.64,
+      "caption_phrases": [
+        "すごろくじゃないわ。",
+        "アースボーン レンジャーズ",
+        "っていう、",
+        "みんなで協力して",
+        "目標をこなすゲームよ。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "協力ゲーム? 勝ち負けじゃなくて、何個できたかを見るってこと?",
+      "news_index": 3,
+      "start_sec": 253.79,
+      "end_sec": 258.37,
+      "caption_phrases": [
+        "協力ゲーム? 勝ち負けじゃなくて、",
+        "何個できたかを",
+        "見るってこと?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、こなせた目標の数を数えるの。主役はグーグルのジェミニ ヨン カーボンで、最初は11.2個だったわ。",
+      "news_index": 3,
+      "start_sec": 258.52,
+      "end_sec": 265.49,
+      "display": "そう、こなせた目標の数を数えるの。主役はGoogleのGemini 4 Carbonで、最初は11.2個だったわ。",
+      "caption_phrases": [
+        "そう、こなせた",
+        "目標の数を数えるの。",
+        "主役はGoogleの",
+        "Gemini 4 Carbonで、",
+        "最初は",
+        "11.2個だったわ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、練習したらどうなったのだ?",
+      "news_index": 3,
+      "start_sec": 265.64,
+      "end_sec": 268.05,
+      "caption_phrases": [
+        "で、練習したら",
+        "どうなったのだ?"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "点数の付かない練習を八回したら、18.4個まで伸びたの。満点の目安は21個ね。",
+      "news_index": 3,
+      "start_sec": 268.2,
+      "end_sec": 274.4,
+      "display": "点数の付かない練習を8回したら、18.4個まで伸びたの。満点の目安は21個ね。",
+      "caption_phrases": [
+        "点数の付かない",
+        "練習を8回したら、",
+        "18.4個まで伸びたの。",
+        "満点の",
+        "目安は21個ね。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "7個も増えたのだ!? ボクのテストの点は、練習しても横ばいなのだ!",
+      "news_index": 3,
+      "start_sec": 274.55,
+      "end_sec": 279.17,
+      "caption_phrases": [
+        "7個も増えたのだ!? ",
+        "ボクのテストの点は、",
+        "練習しても",
+        "横ばいなのだ!"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "人間の参加者は、真ん中くらいの人で9個伸びたの。だからカーボンの伸びは、人間の約8割ってこと。",
+      "news_index": 3,
+      "start_sec": 279.32,
+      "end_sec": 286.08,
+      "caption_phrases": [
+        "人間の参加者は、",
+        "真ん中くらいの人で",
+        "9個伸びたの。",
+        "だからカーボンの伸びは、",
+        "人間の約8割ってこと。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "練習で上手くなるAIなのだ! 部活の後輩みたいなのだ!",
+      "news_index": 3,
+      "start_sec": 286.23,
+      "end_sec": 290.18,
+      "caption_phrases": [
+        "練習で上手くなる",
+        "AIなのだ! 部活の後輩",
+        "みたいなのだ!"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "正直に言うと、カーボンは最初から人間より点が高くて、むしろ伸びしろは小さかったの。伸びたモデルたちは、隠れた目標を効率よく見つけて、メモを何度も書き直し、ほぼ毎回読み返せたって分析ね。",
+      "news_index": 3,
+      "start_sec": 290.33,
+      "end_sec": 303.71,
+      "caption_phrases": [
+        "正直に言うと、",
+        "カーボンは最初から",
+        "人間より点が高くて、",
+        "むしろ伸びしろは",
+        "小さかったの。",
+        "伸びたモデルたちは、",
+        "隠れた目標を",
+        "効率よく見つけて、",
+        "メモを何度も書き直し、",
+        "ほぼ毎回",
+        "読み返せたって分析ね。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "メモ? 攻略ノートを自分で作ったのだ?",
+      "news_index": 3,
+      "start_sec": 303.86,
+      "end_sec": 307.01,
+      "caption_phrases": [
+        "メモ? 攻略ノートを",
+        "自分で作ったのだ?"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。要するに、一回きりの天才じゃなくて、やりながら覚えるAIに近づいてるって話ね。",
+      "news_index": 3,
+      "start_sec": 307.16,
+      "end_sec": 313.61,
+      "caption_phrases": [
+        "そういうこと。",
+        "要するに、",
+        "一回きりの天才じゃなくて、",
+        "やりながら覚えるAIに",
+        "近づいてるって話ね。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "それ、ボクたちには何が変わるのだ?",
+      "news_index": 3,
+      "start_sec": 313.76,
+      "end_sec": 316.37,
+      "caption_phrases": [
+        "それ、ボクたちには",
+        "何が変わるのだ?"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "今すぐは変わらないわ。でも先々、使うほどあなたの仕事のやり方を覚えて上手くなるAIに、つながるかもね。",
+      "news_index": 3,
+      "start_sec": 316.52,
+      "end_sec": 323.94,
+      "caption_phrases": [
+        "今すぐは変わらないわ。",
+        "でも先々、",
+        "使うほど",
+        "あなたの仕事のやり方を",
+        "覚えて上手くなるAIに、",
+        "つながるかもね。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボク専属の、育つ助手じゃん。楽しみなのだー!",
+      "news_index": 3,
+      "start_sec": 324.09,
+      "end_sec": 327.85,
+      "caption_phrases": [
+        "ボク専属の、",
+        "育つ助手じゃん。",
+        "楽しみなのだー!"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ラストは重めだから手短に。アメリカの新聞、ワシントン ポストが十二月八日に、ある報道をしたの。",
+      "news_index": 4,
+      "start_sec": 328.0,
+      "end_sec": 335.01,
+      "display": "ラストは重めだから手短に。アメリカの新聞、ワシントン ポストが12月8日に、ある報道をしたの。",
+      "caption_phrases": [
+        "ラストは重めだから手短に。",
+        "アメリカの新聞、",
+        "ワシントン ポストが",
+        "12月8日に、",
+        "ある報道をしたの。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "どんな報道なのだ?",
+      "news_index": 4,
+      "start_sec": 335.16,
+      "end_sec": 336.79
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アメリカのスパイ機関、シーアイエーが、中国のAIについての最高機密の情報を、アメリカのAI企業に伝え始めたって。",
+      "news_index": 4,
+      "start_sec": 336.94,
+      "end_sec": 345.09,
+      "display": "アメリカのスパイ機関、CIAが、中国のAIについての最高機密の情報を、アメリカのAI企業に伝え始めたって。",
+      "caption_phrases": [
+        "アメリカのスパイ機関、",
+        "CIAが、",
+        "中国のAIについての",
+        "最高機密の情報を、",
+        "アメリカのAI企業に",
+        "伝え始めたって。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、スパイの情報を、会社に渡すのだ!?",
+      "news_index": 4,
+      "start_sec": 345.24,
+      "end_sec": 348.51,
+      "caption_phrases": [
+        "えっ、スパイの情報を、",
+        "会社に渡すのだ!?"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "狙いは、アメリカのAI企業が中国より先を走り続けられるようにすること。現役のアメリカ政府関係者一人と、元政府関係者二人の話をもとにした報道よ。",
+      "news_index": 4,
+      "start_sec": 348.66,
+      "end_sec": 359.36,
+      "display": "狙いは、アメリカのAI企業が中国より先を走り続けられるようにすること。現役のアメリカ政府関係者1人と、元政府関係者2人の話をもとにした報道よ。",
+      "caption_phrases": [
+        "狙いは、",
+        "アメリカのAI企業が",
+        "中国より先を",
+        "走り続けられる",
+        "ようにすること。",
+        "現役のアメリカ",
+        "政府関係者1人と、",
+        "元政府関係者2人の",
+        "話をもとにした報道よ。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "どの会社が、もらってるのだ?",
+      "news_index": 4,
+      "start_sec": 359.51,
+      "end_sec": 361.72,
+      "caption_phrases": [
+        "どの会社が、",
+        "もらってるのだ?"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "オープンエーアイ、アンソロピック、グーグル、メタ、エックスエーアイが候補に挙がってるわ。でも、実際にどこが参加してるかは確認できてないって。",
+      "news_index": 4,
+      "start_sec": 361.87,
+      "end_sec": 371.2,
+      "display": "OpenAI、Anthropic、Google、Meta、xAIが候補に挙がってるわ。でも、実際にどこが参加してるかは確認できてないって。",
+      "caption_phrases": [
+        "OpenAI、Anthropic、",
+        "Google、Meta、xAIが",
+        "候補に挙がってるわ。",
+        "でも、実際にどこが",
+        "参加してるかは",
+        "確認できてないって。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "名前は出てるのに、確定じゃないのだ? 頭がぐるぐるするのだ……。",
+      "news_index": 4,
+      "start_sec": 371.35,
+      "end_sec": 376.63,
+      "caption_phrases": [
+        "名前は出てるのに、",
+        "確定じゃないのだ? ",
+        "頭がぐるぐるするのだ……。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "外国で集めた商業秘密を、アメリカ企業に競争上の利益を与えるために渡すのは、長年避けてきた形なの。議会には知らせてあるそうで、中国は強い懸念を示したわ。",
+      "news_index": 4,
+      "start_sec": 376.78,
+      "end_sec": 387.87,
+      "caption_phrases": [
+        "外国で集めた商業秘密を、",
+        "アメリカ企業に",
+        "競争上の利益を",
+        "与えるために",
+        "渡すのは、",
+        "長年避けてきた形なの。",
+        "議会には",
+        "知らせてあるそうで、",
+        "中国は強い懸念を",
+        "示したわ。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクたちの生活には、関係あるのだ?",
+      "news_index": 4,
+      "start_sec": 388.02,
+      "end_sec": 391.0,
+      "caption_phrases": [
+        "ボクたちの生活には、",
+        "関係あるのだ?"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今日明日の暮らしは変わらないわ。ただ、AIが国同士の競争の道具として扱われてる空気は、覚えておいて損はないわね。",
+      "news_index": 4,
+      "start_sec": 391.15,
+      "end_sec": 398.95,
+      "caption_phrases": [
+        "今日明日の暮らしは",
+        "変わらないわ。",
+        "ただ、AIが国同士の",
+        "競争の道具として",
+        "扱われてる空気は、",
+        "覚えておいて",
+        "損はないわね。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "AIは、もう国を背負った代表選手なのだ……。",
+      "news_index": 4,
+      "start_sec": 399.1,
+      "end_sec": 403.15,
+      "caption_phrases": [
+        "AIは、もう",
+        "国を背負った",
+        "代表選手なのだ……。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そろそろまとめね。文字が描けるミッドジャーニーのブイナイン、嘘が減ったジェミニ ノートブック、練習で伸びたAI、そしてシーアイエーの話だったわ。",
+      "news_index": 0,
+      "start_sec": 403.3,
+      "end_sec": 412.05,
+      "display": "そろそろまとめね。文字が描けるMidjourneyのV9、嘘が減ったGemini NotebookLM、練習で伸びたAI、そしてCIAの話だったわ。",
+      "caption_phrases": [
+        "そろそろまとめね。",
+        "文字が描ける",
+        "MidjourneyのV9、",
+        "嘘が減った",
+        "Gemini NotebookLM、",
+        "練習で伸びたAI、",
+        "そしてCIAの話だったわ。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "呪文の看板と、持ち込み可のテストと、部活の後輩。今日の雑談で言うのだ!",
+      "news_index": 0,
+      "start_sec": 412.2,
+      "end_sec": 418.39,
+      "caption_phrases": [
+        "呪文の看板と、",
+        "持ち込み可のテストと、",
+        "部活の後輩。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "例えばっかりね。まあ、いいわ。",
+      "news_index": 0,
+      "start_sec": 418.54,
+      "end_sec": 420.98,
+      "caption_phrases": [
+        "例えばっかりね。",
+        "まあ、いいわ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日のテック朝便で会うのだー!",
+      "news_index": 0,
+      "start_sec": 421.13,
+      "end_sec": 423.5,
+      "caption_phrases": [
+        "また明日の",
+        "テック朝便で",
+        "会うのだー!"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "聴いてくれてるかた、いってらっしゃい。気をつけてね。",
+      "news_index": 0,
+      "start_sec": 423.65,
+      "end_sec": 426.78,
+      "caption_phrases": [
+        "聴いてくれてるかた、",
+        "いってらっしゃい。",
+        "気をつけてね。"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 427.48,
+      "end_sec": 434.12
+    }
+  ],
+  "wall_time_sec": 10.64,
+  "audio_url": "/audio/ai/20261212_051113.mp3?v=1797026583"
+}

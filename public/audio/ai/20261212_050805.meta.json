@@ -1,0 +1,1957 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-12T05:08:05+09:00",
+  "title": "OpenAIが24日で主力AIを出し直す 〜GPT-6.3 Astra、動画と音声をそのまま理解、費用は試算で約20分の1〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 688.19,
+  "script_hash": "sha256:279a9b82fb9f00fc4248a87cd9380302553db04126010e6ef2ce77bc31cad30b",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 6.47
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "おはようございます、旅の道ラジオ朝便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 6.47,
+      "end_sec": 11.67,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テック深掘り回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 今朝は1本がっつりいくのだ!",
+      "news_index": 0,
+      "start_sec": 11.82,
+      "end_sec": 15.54,
+      "caption_phrases": [
+        "ボク、",
+        "ずんだもんなのだー!",
+        " 今朝は",
+        "1本がっつり",
+        "いくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝の主役は、オープンエーアイの新しいAI、ジーピーティー ロクテンサン アストラ。アメリカ時間の十二月十一日に出たの。",
+      "news_index": 0,
+      "start_sec": 15.69,
+      "end_sec": 23.48,
+      "display": "今朝の主役は、OpenAIの新しいAI、GPT-6.3 Astra。アメリカ時間の12月11日に出たの。",
+      "caption_phrases": [
+        "今朝の主役は、",
+        "OpenAIの",
+        "新しいAI、",
+        "GPT-6.3 Astra。",
+        "アメリカ時間の",
+        "12月11日に出たの。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ロクテンサン? この前、ロクテンニが出たばっかりじゃなかったのだ?",
+      "news_index": 0,
+      "start_sec": 23.63,
+      "end_sec": 29.08,
+      "display": "6.3? この前、6.2が出たばっかりじゃなかったのだ?"
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう、前の版からたった二十四日よ。しかも目玉は、動画と音声をそのまま理解できるようになったこと。",
+      "news_index": 0,
+      "start_sec": 29.23,
+      "end_sec": 35.94,
+      "display": "そう、前の版からたった24日よ。しかも目玉は、動画と音声をそのまま理解できるようになったこと。",
+      "caption_phrases": [
+        "そう、前の版から",
+        "たった24日よ。",
+        "しかも目玉は、",
+        "動画と音声を",
+        "そのまま理解できる",
+        "ようになったこと。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "AIが動画を見て、音を聞くのだ? ついに映画館デビューなのだ!",
+      "news_index": 0,
+      "start_sec": 36.09,
+      "end_sec": 41.04,
+      "caption_phrases": [
+        "AIが動画を見て、",
+        "音を聞くのだ?",
+        " ついに映画館",
+        "デビューなのだ!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "映画館には行かないけどね。なぜこんなに急いだのか、何がすごくて何が弱いのか、通勤・通学のお供にじっくり見ていきましょう。",
+      "news_index": 0,
+      "start_sec": 41.19,
+      "end_sec": 49.09,
+      "caption_phrases": [
+        "映画館には",
+        "行かないけどね。",
+        "なぜこんなに",
+        "急いだのか、",
+        "何がすごくて",
+        "何が弱いのか、",
+        "通勤・通学のお供に",
+        "じっくり",
+        "見ていきましょう。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "まず背景から。ジーピーティーはチャットジーピーティーの中で動いてるAIの名前で、アストラはその中でも一番上の主力の版よ。",
+      "news_index": 1,
+      "start_sec": 49.17,
+      "end_sec": 57.41,
+      "caption_phrases": [
+        "まず背景から。",
+        "ジーピーティーは",
+        "チャットジーピーティーの",
+        "中で動いてる",
+        "AIの名前で、",
+        "アストラは",
+        "その中でも",
+        "一番上の",
+        "主力の版よ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "車でいう、一番高いグレードなのだ!",
+      "news_index": 1,
+      "start_sec": 57.56,
+      "end_sec": 60.38,
+      "caption_phrases": [
+        "車でいう、",
+        "一番高い",
+        "グレードなのだ!"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい例えね。前の版のロクテンニ アストラが出たのは十一月十七日で、ソルっていう兄弟の版も一緒に出たわ。",
+      "news_index": 1,
+      "start_sec": 60.53,
+      "end_sec": 67.43,
+      "display": "いい例えね。前の版の6.2 Astraが出たのは11月17日で、ソルっていう兄弟の版も一緒に出たわ。",
+      "caption_phrases": [
+        "いい例えね。",
+        "前の版の",
+        "6.2 Astraが",
+        "出たのは",
+        "11月17日で、",
+        "ソルっていう",
+        "兄弟の版も",
+        "一緒に出たわ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "新車が出て、みんな大喜びだったのだ?",
+      "news_index": 1,
+      "start_sec": 67.58,
+      "end_sec": 70.87,
+      "caption_phrases": [
+        "新車が出て、",
+        "みんな大喜び",
+        "だったのだ?"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "それが逆なの。テストの点数は上がったのに、使った人の評判がかなり悪かったのよ。",
+      "news_index": 1,
+      "start_sec": 71.02,
+      "end_sec": 76.48,
+      "caption_phrases": [
+        "それが逆なの。",
+        "テストの点数は",
+        "上がったのに、",
+        "使った人の",
+        "評判がかなり",
+        "悪かったのよ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、点数がいいのに嫌われたのだ!?",
+      "news_index": 1,
+      "start_sec": 76.63,
+      "end_sec": 79.47,
+      "caption_phrases": [
+        "えっ、点数が",
+        "いいのに",
+        "嫌われたのだ!?"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "開発者のマット・シューマーさんはほぼ使い物にならないって書いたし、オープンエーアイ史上最悪のモデル、とまで言う人もいたわ。",
+      "news_index": 1,
+      "start_sec": 79.62,
+      "end_sec": 87.26,
+      "display": "開発者のマット・シューマーさんはほぼ使い物にならないって書いたし、OpenAI史上最悪のモデル、とまで言う人もいたわ。",
+      "caption_phrases": [
+        "開発者のマット・",
+        "シューマーさんは",
+        "ほぼ使い物に",
+        "ならないって",
+        "書いたし、",
+        "OpenAI史上最悪の",
+        "モデル、とまで",
+        "言う人もいたわ。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "最悪!? 通知表はオール5なのに、クラスで浮いてる子みたいなのだ。",
+      "news_index": 1,
+      "start_sec": 87.41,
+      "end_sec": 93.51
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "近いわね。指示が通りにくい、途中で仕事をやめちゃう、文章を詰め込みすぎて読みにくい、って不満が多かったの。",
+      "news_index": 1,
+      "start_sec": 93.66,
+      "end_sec": 100.88,
+      "caption_phrases": [
+        "近いわね。",
+        "指示が通りにくい、",
+        "途中で",
+        "仕事をやめちゃう、",
+        "文章を詰め込みすぎて",
+        "読みにくい、",
+        "って不満が多かったの。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "勉強はできるけど、人の話を聞かない子なのだ……。",
+      "news_index": 1,
+      "start_sec": 101.03,
+      "end_sec": 104.62,
+      "caption_phrases": [
+        "勉強はできるけど、",
+        "人の話を",
+        "聞かない子なのだ……。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかもフォーチュンによると、売上の伸びは頭打ちで、その一因としてロクテンニの不評が挙げられてるって。",
+      "news_index": 1,
+      "start_sec": 104.77,
+      "end_sec": 111.08,
+      "display": "しかもFortuneによると、売上の伸びは頭打ちで、その一因として6.2の不評が挙げられてるって。",
+      "caption_phrases": [
+        "しかも",
+        "Fortuneによると、",
+        "売上の伸びは",
+        "頭打ちで、",
+        "その一因として",
+        "6.2の不評が",
+        "挙げられてるって。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "お店でいうと、新商品が売れなかったってことなのだ?",
+      "news_index": 1,
+      "start_sec": 111.23,
+      "end_sec": 115.12,
+      "caption_phrases": [
+        "お店でいうと、",
+        "新商品が",
+        "売れなかった",
+        "ってことなのだ?"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "売れなかったとまでは言えないわ。売上の伸びが頭打ちになった一因と報じられたってこと。それでトップのサム・アルトマンさんが今回、ロクテンニには、みんなが気に入らない点が明らかにあった、って認めたの。",
+      "news_index": 1,
+      "start_sec": 115.27,
+      "end_sec": 128.1,
+      "display": "売れなかったとまでは言えないわ。売上の伸びが頭打ちになった一因と報じられたってこと。それでトップのサム・アルトマンさんが今回、6.2には、みんなが気に入らない点が明らかにあった、って認めたの。",
+      "caption_phrases": [
+        "売れなかったとまでは",
+        "言えないわ。",
+        "売上の伸びが",
+        "頭打ちになった",
+        "一因と報じられた",
+        "ってこと。",
+        "それでトップの",
+        "サム・アルトマン",
+        "さんが今回、",
+        "6.2には、",
+        "みんなが",
+        "気に入らない点が",
+        "明らかにあった、",
+        "って認めたの。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "社長が自分で、ダメなところがあったって言っちゃったのだ!?",
+      "news_index": 1,
+      "start_sec": 128.25,
+      "end_sec": 131.94,
+      "caption_phrases": [
+        "社長が自分で、",
+        "ダメなところが",
+        "あったって",
+        "言っちゃったのだ!?"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ユーザーの声を聞いて、使いやすさや文章のわかりやすさ、意図の理解を改善するためにかなり取り組んだ、と話してるわ。",
+      "news_index": 1,
+      "start_sec": 132.09,
+      "end_sec": 139.54,
+      "caption_phrases": [
+        "ユーザーの声を聞いて、",
+        "使いやすさや",
+        "文章のわかりやすさ、",
+        "意図の理解を",
+        "改善するために",
+        "かなり取り組んだ、",
+        "と話してるわ。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ二十四日で出したのは、急いで謝りに来たってことなのだ?",
+      "news_index": 1,
+      "start_sec": 139.69,
+      "end_sec": 144.46,
+      "display": "じゃあ24日で出したのは、急いで謝りに来たってことなのだ?",
+      "caption_phrases": [
+        "じゃあ24日で",
+        "出したのは、",
+        "急いで謝りに",
+        "来たってことなのだ?"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう読む報道もあるわ。ただオープンエーアイ側は、急いで出したわけじゃない、と説明してるの。",
+      "news_index": 1,
+      "start_sec": 144.61,
+      "end_sec": 150.41,
+      "display": "そう読む報道もあるわ。ただOpenAI側は、急いで出したわけじゃない、と説明してるの。",
+      "caption_phrases": [
+        "そう読む",
+        "報道もあるわ。",
+        "ただOpenAI側は、",
+        "急いで出した",
+        "わけじゃない、",
+        "と説明してるの。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "本人は、廊下は走ってません、って言ってるのだ。",
+      "news_index": 1,
+      "start_sec": 150.56,
+      "end_sec": 153.99,
+      "caption_phrases": [
+        "本人は、廊下は",
+        "走ってません、",
+        "って言ってるのだ。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ふふ、そんな感じ。もう一つの背景はライバルで、グーグルのジェミニは2024年ごろから動画をそのまま読めてたの。",
+      "news_index": 1,
+      "start_sec": 154.14,
+      "end_sec": 161.44,
+      "display": "ふふ、そんな感じ。もう一つの背景はライバルで、GoogleのGeminiは2024年ごろから動画をそのまま読めてたの。",
+      "caption_phrases": [
+        "ふふ、そんな感じ。",
+        "もう一つの背景は",
+        "ライバルで、",
+        "Googleの",
+        "Geminiは",
+        "2024年ごろから",
+        "動画をそのまま",
+        "読めてたの。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、グーグルの方が先に映画館に行ってたのだ!",
+      "news_index": 1,
+      "start_sec": 161.59,
+      "end_sec": 165.0,
+      "display": "えっ、Googleの方が先に映画館に行ってたのだ!",
+      "caption_phrases": [
+        "えっ、Googleの方が",
+        "先に映画館に",
+        "行ってたのだ!"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "動画と音声は、グーグルが先を走ってた分野なの。そこへオープンエーアイも、主力のモデルで対応してきた構図ね。",
+      "news_index": 1,
+      "start_sec": 165.15,
+      "end_sec": 172.19,
+      "display": "動画と音声は、Googleが先を走ってた分野なの。そこへOpenAIも、主力のモデルで対応してきた構図ね。",
+      "caption_phrases": [
+        "動画と音声は、",
+        "Googleが先を",
+        "走ってた分野なの。",
+        "そこへOpenAIも、",
+        "主力のモデルで",
+        "対応してきた構図ね。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "要するに、評判の立て直しと、グーグルへの追い上げを、いっぺんにやったのだ。",
+      "news_index": 1,
+      "start_sec": 172.34,
+      "end_sec": 177.48,
+      "display": "要するに、評判の立て直しと、Googleへの追い上げを、いっぺんにやったのだ。",
+      "caption_phrases": [
+        "要するに、",
+        "評判の立て直しと、",
+        "Googleへの",
+        "追い上げを、",
+        "いっぺんにやったのだ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そのとおりよ。",
+      "news_index": 1,
+      "start_sec": 177.63,
+      "end_sec": 178.66
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。まず、ネイティブに理解する、ってどういうことか。",
+      "news_index": 2,
+      "start_sec": 178.74,
+      "end_sec": 183.06,
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "まず、ネイティブに",
+        "理解する、",
+        "ってどういうことか。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ネイティブ? 英語がペラペラってことなのだ?",
+      "news_index": 2,
+      "start_sec": 183.21,
+      "end_sec": 186.92
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "発想は近いわ、通訳を挟まずに直接わかるってこと。前の版は、音声は文字起こしの道具で文章にして、動画は静止画に切り分けてから読んでたの。",
+      "news_index": 2,
+      "start_sec": 187.07,
+      "end_sec": 196.75,
+      "caption_phrases": [
+        "発想は近いわ、",
+        "通訳を挟まずに",
+        "直接わかるってこと。",
+        "前の版は、",
+        "音声は文字起こしの",
+        "道具で文章にして、",
+        "動画は静止画に",
+        "切り分けてから",
+        "読んでたの。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "動画を、パラパラ漫画の一枚一枚にしてたのだ?",
+      "news_index": 2,
+      "start_sec": 196.9,
+      "end_sec": 200.64,
+      "caption_phrases": [
+        "動画を、",
+        "パラパラ漫画の",
+        "一枚一枚に",
+        "してたのだ?"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まさにそれ。だから声の調子や、後ろで鳴ってる音は、文字起こしだけだと手がかりから抜け落ちることがあったのよ。",
+      "news_index": 2,
+      "start_sec": 200.79,
+      "end_sec": 207.51,
+      "caption_phrases": [
+        "まさにそれ。",
+        "だから声の調子や、",
+        "後ろで鳴ってる音は、",
+        "文字起こしだけだと",
+        "手がかりから",
+        "抜け落ちることが",
+        "あったのよ。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "怒って言ったのか、笑って言ったのか、わからなくなるのだ!",
+      "news_index": 2,
+      "start_sec": 207.66,
+      "end_sec": 211.46,
+      "caption_phrases": [
+        "怒って言ったのか、",
+        "笑って言ったのか、",
+        "わからなくなるのだ!"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今回は、音も文字や画像と同じように、トークンとしてそのまま読むの。だから口調や物音も手がかりに残るわ。",
+      "news_index": 2,
+      "start_sec": 211.61,
+      "end_sec": 218.55,
+      "caption_phrases": [
+        "今回は、",
+        "音も文字や画像と",
+        "同じように、",
+        "トークンとして",
+        "そのまま読むの。",
+        "だから口調や物音も",
+        "手がかりに残るわ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "トークン? ゲームセンターのメダルなのだ?",
+      "news_index": 2,
+      "start_sec": 218.7,
+      "end_sec": 221.81
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "メダルじゃないけど、数え方は似てるわね。AIが情報を細かく刻んだ一切れのことで、料金もこの切れ数で決まるのよ。",
+      "news_index": 2,
+      "start_sec": 221.96,
+      "end_sec": 230.05,
+      "caption_phrases": [
+        "メダルじゃないけど、",
+        "数え方は似てるわね。",
+        "AIが情報を",
+        "細かく刻んだ",
+        "一切れのことで、",
+        "料金もこの切れ数で",
+        "決まるのよ。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "一皿いくらの、回転寿司なのだ!",
+      "news_index": 2,
+      "start_sec": 230.2,
+      "end_sec": 232.92,
+      "caption_phrases": [
+        "一皿いくらの、",
+        "回転寿司なのだ!"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。動画の方は何コマかをまとめて詰めて読むから、一コマずつ読むより切れ数がずっと少なくて済むの。",
+      "news_index": 2,
+      "start_sec": 233.07,
+      "end_sec": 239.32,
+      "display": "そう。動画の方は何コマかをまとめて詰めて読むから、1コマずつ読むより切れ数がずっと少なくて済むの。",
+      "caption_phrases": [
+        "そう。動画の方は",
+        "何コマかを",
+        "まとめて詰めて",
+        "読むから、",
+        "1コマずつ読むより",
+        "切れ数がずっと",
+        "少なくて済むの。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "しかも賢いのが、長い動画の怪しい所だけ細かいコマで見直したり、短いやり取りを聞き直したりできるところよ。",
+      "news_index": 2,
+      "start_sec": 239.4,
+      "end_sec": 246.52,
+      "caption_phrases": [
+        "しかも賢いのが、",
+        "長い動画の",
+        "怪しい所だけ",
+        "細かいコマで",
+        "見直したり、",
+        "短いやり取りを",
+        "聞き直したり",
+        "できるところよ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "録画した試合を、気になる場面だけスロー再生する監督なのだ!",
+      "news_index": 2,
+      "start_sec": 246.67,
+      "end_sec": 251.51,
+      "caption_phrases": [
+        "録画した試合を、",
+        "気になる場面だけ",
+        "スロー再生する",
+        "監督なのだ!"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい監督ね。その効果が出たのが、一時間くらいの長い動画について質問に答えるテスト、エルブイベンチよ。",
+      "news_index": 2,
+      "start_sec": 251.66,
+      "end_sec": 258.47,
+      "display": "いい監督ね。その効果が出たのが、1時間くらいの長い動画について質問に答えるテスト、LVBenchよ。",
+      "caption_phrases": [
+        "いい監督ね。",
+        "その効果が出たのが、",
+        "1時間くらいの",
+        "長い動画について",
+        "質問に答えるテスト、",
+        "LVBenchよ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kamera",
+      "text": "点数はどうだったのだ?",
+      "news_index": 2,
+      "start_sec": 258.62,
+      "end_sec": 260.41
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "正解率は、ロクテンニの89.5%から90.6%に上がったわ。上がり幅は1ポイントちょっとね。",
+      "news_index": 2,
+      "start_sec": 260.56,
+      "end_sec": 268.07,
+      "display": "正解率は、6.2の89.5%から90.6%に上がったわ。上がり幅は1ポイントちょっとね。",
+      "caption_phrases": [
+        "正解率は、",
+        "6.2の89.5%から",
+        "90.6%に",
+        "上がったわ。",
+        "上がり幅は",
+        "1ポイントちょっとね。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "ちょっとだけなのだ。ボクの小テストの方が上がるのだ。",
+      "news_index": 2,
+      "start_sec": 268.22,
+      "end_sec": 271.34,
+      "caption_phrases": [
+        "ちょっとだけなのだ。",
+        "ボクの小テストの方が",
+        "上がるのだ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "本番はここから。ベンチャービートの試算では、一問あたりの費用が、5.11ドルから0.26ドルに下がったの。",
+      "news_index": 2,
+      "start_sec": 271.49,
+      "end_sec": 278.58,
+      "display": "本番はここから。VentureBeatの試算では、一問あたりの費用が、5.11ドルから0.26ドルに下がったの。",
+      "caption_phrases": [
+        "本番はここから。",
+        "VentureBeatの",
+        "試算では、",
+        "一問あたりの費用が、",
+        "5.11ドルから",
+        "0.26ドルに",
+        "下がったの。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、約二十分の一なのだ!? 千円のランチが五十円になったのだ!",
+      "news_index": 2,
+      "start_sec": 278.73,
+      "end_sec": 283.65,
+      "display": "えっ、約20分の1なのだ!? 1,000円のランチが50円になったのだ!",
+      "caption_phrases": [
+        "えっ、約20分の1",
+        "なのだ!?",
+        " 1,000円のランチが",
+        "50円になったのだ!"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "計算は合ってるわ。ほぼ同じ点数を、ずっと安く出せるようになったってことね。",
+      "news_index": 2,
+      "start_sec": 283.8,
+      "end_sec": 288.81,
+      "caption_phrases": [
+        "計算は合ってるわ。",
+        "ほぼ同じ点数を、",
+        "ずっと安く",
+        "出せるように",
+        "なったってことね。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "もう一つの目玉が、パーシステント モード。粘り強いモードって意味で、一つの仕事に何時間も、ときには一日以上かけて取り組めるの。",
+      "news_index": 2,
+      "start_sec": 288.89,
+      "end_sec": 297.62,
+      "display": "もう一つの目玉が、パーシステント モード。粘り強いモードって意味で、一つの仕事に何時間も、ときには1日以上かけて取り組めるの。",
+      "caption_phrases": [
+        "もう一つの目玉が、",
+        "パーシステント モード。",
+        "粘り強い",
+        "モードって意味で、",
+        "一つの仕事に",
+        "何時間も、",
+        "ときには1日以上",
+        "かけて取り組めるの。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "一日以上!? ボクは宿題、十五分で集中が切れるのだ。",
+      "news_index": 2,
+      "start_sec": 297.77,
+      "end_sec": 304.13,
+      "display": "1日以上!? ボクは宿題、15分で集中が切れるのだ。",
+      "caption_phrases": [
+        "1日以上!?",
+        " ボクは宿題、",
+        "15分で集中が",
+        "切れるのだ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "プログラミング用のコーデックスや開発者向けの窓口で使えて、十時間かけてやって、みたいに頼めるそうよ。",
+      "news_index": 2,
+      "start_sec": 304.28,
+      "end_sec": 311.0,
+      "display": "プログラミング用のCodexや開発者向けの窓口で使えて、10時間かけてやって、みたいに頼めるそうよ。",
+      "caption_phrases": [
+        "プログラミング用の",
+        "Codexや開発者向けの",
+        "窓口で使えて、",
+        "10時間かけて",
+        "やって、みたいに",
+        "頼めるそうよ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "で、粘ったら、ちゃんと賢くなるのだ?",
+      "news_index": 2,
+      "start_sec": 311.15,
+      "end_sec": 314.33,
+      "caption_phrases": [
+        "で、粘ったら、",
+        "ちゃんと",
+        "賢くなるのだ?"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オープンエーアイの社内テストで、出題された当時は未解決だった数学の研究問題を解かせると、普通の全力モードが67.3%、粘り強いモードで78.5%。ロクテンニの全力は41.9%だったわ。",
+      "news_index": 2,
+      "start_sec": 314.48,
+      "end_sec": 329.9,
+      "display": "OpenAIの社内テストで、出題された当時は未解決だった数学の研究問題を解かせると、普通の全力モードが67.3%、粘り強いモードで78.5%。6.2の全力は41.9%だったわ。",
+      "caption_phrases": [
+        "OpenAIの",
+        "社内テストで、",
+        "出題された当時は",
+        "未解決だった",
+        "数学の研究問題を",
+        "解かせると、",
+        "普通の全力モードが",
+        "67.3%、",
+        "粘り強いモードで",
+        "78.5%。",
+        "6.2の全力は",
+        "41.9%だったわ。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、時間はどれくらいかかったのだ?",
+      "news_index": 2,
+      "start_sec": 330.05,
+      "end_sec": 332.75,
+      "caption_phrases": [
+        "でも、時間は",
+        "どれくらい",
+        "かかったのだ?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "報道に出た推定時間では、全力モードが約44分、粘り強いモードは約13時間よ。",
+      "news_index": 2,
+      "start_sec": 332.9,
+      "end_sec": 339.36,
+      "caption_phrases": [
+        "報道に出た",
+        "推定時間では、",
+        "全力モードが約44分、",
+        "粘り強いモードは",
+        "約13時間よ。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "13時間! 晩ご飯の後に始めて、次の朝ご飯でやっと終わるのだ。",
+      "news_index": 2,
+      "start_sec": 339.51,
+      "end_sec": 344.57,
+      "caption_phrases": [
+        "13時間!",
+        " 晩ご飯の後に始めて、",
+        "次の朝ご飯で",
+        "やっと終わるのだ。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "つまり、速さより、時間をかけて正解に近づく使い方ってことね。",
+      "news_index": 2,
+      "start_sec": 344.72,
+      "end_sec": 349.26,
+      "caption_phrases": [
+        "つまり、速さより、",
+        "時間をかけて",
+        "正解に近づく",
+        "使い方ってことね。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ライバルとの勝負はどうなのだ? 首位は取れたのだ?",
+      "news_index": 2,
+      "start_sec": 349.41,
+      "end_sec": 352.85,
+      "caption_phrases": [
+        "ライバルとの勝負は",
+        "どうなのだ?",
+        " 首位は取れたのだ?"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "外部の評価会社、アーティフィシャル アナリシスの総合点だと、アストラは64.0点よ。",
+      "news_index": 2,
+      "start_sec": 353.0,
+      "end_sec": 358.9,
+      "display": "外部の評価会社、Artificial Analysisの総合点だと、アストラは64.0点よ。",
+      "caption_phrases": [
+        "外部の評価会社、",
+        "Artificial Analysisの",
+        "総合点だと、",
+        "アストラは",
+        "64.0点よ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "アンソロピックのクロード フェイブル ゴーテンニが64.8点、グーグルのジェミニ ヨン ネオンが61.5点。首位は、わずかにフェイブルのままね。",
+      "news_index": 2,
+      "start_sec": 358.98,
+      "end_sec": 367.77,
+      "display": "AnthropicのClaude Fable 5.2が64.8点、Googleのジェミニ ヨン ネオンが61.5点。首位は、わずかにFableのままね。",
+      "caption_phrases": [
+        "Anthropicの",
+        "Claude Fable 5.2が",
+        "64.8点、",
+        "Googleの",
+        "ジェミニ ヨン ネオンが",
+        "61.5点。",
+        "首位は、",
+        "わずかに",
+        "Fableのままね。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "0.8点差の二位! 徒競走で、胸一つ差の負けなのだ!",
+      "news_index": 2,
+      "start_sec": 367.92,
+      "end_sec": 372.07
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ただ、その総合評価で一課題あたりの重み付き平均費用は、アストラが6.13ドル、フェイブルは26.54ドルなの。",
+      "news_index": 2,
+      "start_sec": 372.22,
+      "end_sec": 380.47,
+      "display": "ただ、その総合評価で1課題あたりの重み付き平均費用は、アストラが6.13ドル、Fableは26.54ドルなの。",
+      "caption_phrases": [
+        "ただ、その総合評価で",
+        "1課題あたりの",
+        "重み付き平均費用は、",
+        "アストラが",
+        "6.13ドル、",
+        "Fableは",
+        "26.54ドルなの。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "四分の一くらいなのだ! 二位だけど、お財布にはやさしいのだ。",
+      "news_index": 2,
+      "start_sec": 380.62,
+      "end_sec": 385.23
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それと、パソコンの黒い画面で作業させるテスト、ターミナル ベンチでは67.3%で、フェイブルの65.8%とネオンの61.2%を上回ったわ。",
+      "news_index": 2,
+      "start_sec": 385.38,
+      "end_sec": 396.68,
+      "display": "それと、パソコンの黒い画面で作業させるテスト、Terminal-Benchでは67.3%で、Fableの65.8%とネオンの61.2%を上回ったわ。",
+      "caption_phrases": [
+        "それと、パソコンの",
+        "黒い画面で",
+        "作業させるテスト、",
+        "Terminal-Benchでは",
+        "67.3%で、",
+        "Fableの",
+        "65.8%と",
+        "ネオンの61.2%を",
+        "上回ったわ。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kamera",
+      "text": "黒い画面って、ハッカー映画で文字がずらずら流れるやつなのだ?",
+      "news_index": 2,
+      "start_sec": 396.83,
+      "end_sec": 401.05,
+      "caption_phrases": [
+        "黒い画面って、",
+        "ハッカー映画で",
+        "文字がずらずら",
+        "流れるやつなのだ?"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それそれ。オープンエーアイの表だと比べた九つのテストのうち七つでトップだけど、その表を作ったのはオープンエーアイ自身だってことは覚えておいてね。",
+      "news_index": 2,
+      "start_sec": 401.2,
+      "end_sec": 410.52,
+      "display": "それそれ。OpenAIの表だと比べた九つのテストのうち七つでトップだけど、その表を作ったのはOpenAI自身だってことは覚えておいてね。",
+      "caption_phrases": [
+        "それそれ。",
+        "OpenAIの表だと",
+        "比べた九つの",
+        "テストのうち",
+        "七つでトップだけど、",
+        "その表を作ったのは",
+        "OpenAI自身だって",
+        "ことは覚えて",
+        "おいてね。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "自分で書いた通知表なのだ。",
+      "news_index": 2,
+      "start_sec": 410.67,
+      "end_sec": 412.95,
+      "caption_phrases": [
+        "自分で書いた",
+        "通知表なのだ。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。弱点もあって、エーエー オムニサイエンスでは、正解以外の結果のうち、間違いを答えた割合が5ポイント上がって64%になったと報じられてるの。",
+      "news_index": 2,
+      "start_sec": 413.1,
+      "end_sec": 423.72,
+      "display": "そういうこと。弱点もあって、AA-Omniscienceでは、正解以外の結果のうち、間違いを答えた割合が5ポイント上がって64%になったと報じられてるの。",
+      "caption_phrases": [
+        "そういうこと。",
+        "弱点もあって、",
+        "AA-Omniscience",
+        "では、正解以外の",
+        "結果のうち、",
+        "間違いを答えた割合が",
+        "5ポイント上がって",
+        "64%になったと",
+        "報じられてるの。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "はるしねーしょん? 要するに、知ったかぶりってことなのだ?",
+      "news_index": 2,
+      "start_sec": 423.87,
+      "end_sec": 428.61,
+      "caption_phrases": [
+        "はるしねーしょん?",
+        " 要するに、",
+        "知ったかぶりって",
+        "ことなのだ?"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "まさに知ったかぶりね。ただし64%は全質問のうちじゃなくて、間違いと部分回答と回答しなかったものを合わせた中での割合よ。",
+      "news_index": 2,
+      "start_sec": 428.76,
+      "end_sec": 437.52,
+      "caption_phrases": [
+        "まさに知ったかぶりね。",
+        "ただし64%は",
+        "全質問の",
+        "うちじゃなくて、",
+        "間違いと部分回答と",
+        "回答しなかったものを",
+        "合わせた中での",
+        "割合よ。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "テストで空欄を作らず、全部埋めちゃう作戦なのだ……。",
+      "news_index": 2,
+      "start_sec": 437.67,
+      "end_sec": 441.6,
+      "caption_phrases": [
+        "テストで空欄を作らず、",
+        "全部埋めちゃう",
+        "作戦なのだ……。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、まずは誰が使えるかかしら。",
+      "news_index": 3,
+      "start_sec": 441.75,
+      "end_sec": 446.58,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "まずは誰が",
+        "使えるかかしら。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "お小遣いゼロ円のボクでも、使えるのだ?",
+      "news_index": 3,
+      "start_sec": 446.73,
+      "end_sec": 450.04,
+      "caption_phrases": [
+        "お小遣いゼロ円の",
+        "ボクでも、",
+        "使えるのだ?"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今はチャットジーピーティーの有料プラン、プラスやプロ、仕事向けや学校向けのプランから順に配られてるの。無料の人がどうなるかは、まだ説明がないわ。",
+      "news_index": 3,
+      "start_sec": 450.19,
+      "end_sec": 459.53,
+      "display": "今はChatGPTの有料プラン、プラスやプロ、仕事向けや学校向けのプランから順に配られてるの。無料の人がどうなるかは、まだ説明がないわ。",
+      "caption_phrases": [
+        "今はChatGPTの",
+        "有料プラン、",
+        "プラスやプロ、",
+        "仕事向けや",
+        "学校向けの",
+        "プランから順に",
+        "配られてるの。",
+        "無料の人が",
+        "どうなるかは、",
+        "まだ説明がないわ。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "ボクは、まだ窓の外から見学なのだ……。",
+      "news_index": 3,
+      "start_sec": 459.68,
+      "end_sec": 463.37,
+      "caption_phrases": [
+        "ボクは、",
+        "まだ窓の外から",
+        "見学なのだ……。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "その代わり有料の人には朗報で、プラスやプロの人は、使える量が前の三倍になったの。",
+      "news_index": 3,
+      "start_sec": 463.52,
+      "end_sec": 469.65,
+      "display": "その代わり有料の人には朗報で、プラスやプロの人は、使える量が前の3倍になったの。",
+      "caption_phrases": [
+        "その代わり",
+        "有料の人には朗報で、",
+        "プラスやプロの人は、",
+        "使える量が",
+        "前の3倍になったの。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "三倍! 食べ放題の時間が、三倍に延びたのだ!",
+      "news_index": 3,
+      "start_sec": 469.8,
+      "end_sec": 473.9,
+      "display": "3倍! 食べ放題の時間が、3倍に延びたのだ!",
+      "caption_phrases": [
+        "3倍!",
+        " 食べ放題の",
+        "時間が、",
+        "3倍に延びたのだ!"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "開発者向けの値段は、100万トークンあたり入力8ドル、出力40ドルで前と同じ。円だと入力約1,280円、出力約6,400円ね。",
+      "news_index": 3,
+      "start_sec": 474.05,
+      "end_sec": 484.62,
+      "caption_phrases": [
+        "開発者向けの値段は、",
+        "100万トークンあたり",
+        "入力8ドル、",
+        "出力40ドルで",
+        "前と同じ。",
+        "円だと入力",
+        "約1,280円、",
+        "出力約6,400円ね。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、高いのだ? 安いのだ?",
+      "news_index": 3,
+      "start_sec": 484.77,
+      "end_sec": 487.6,
+      "caption_phrases": [
+        "それって、高いのだ?",
+        " 安いのだ?"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グーグルのネオンは入力3ドル、出力15ドルだから、値札だけならネオンが安いわ。でも一つの仕事を終えるまでの合計は、テストによって逆転するの。",
+      "news_index": 3,
+      "start_sec": 487.75,
+      "end_sec": 497.17,
+      "display": "Googleのネオンは入力3ドル、出力15ドルだから、値札だけならネオンが安いわ。でも一つの仕事を終えるまでの合計は、テストによって逆転するの。",
+      "caption_phrases": [
+        "Googleのネオンは",
+        "入力3ドル、",
+        "出力15ドルだから、",
+        "値札だけなら",
+        "ネオンが安いわ。",
+        "でも一つの仕事を",
+        "終えるまでの合計は、",
+        "テストによって",
+        "逆転するの。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "一皿は高いけど、お腹いっぱいになるまでの皿数が少ない店なのだ。",
+      "news_index": 3,
+      "start_sec": 497.32,
+      "end_sec": 502.63,
+      "caption_phrases": [
+        "一皿は高いけど、",
+        "お腹いっぱいに",
+        "なるまでの",
+        "皿数が少ない店なのだ。"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "上手いこと言うわね。じゃあ使い道だけど、まず会社員なら、会議の録画をそのまま渡して要点をまとめてもらう形ね。",
+      "news_index": 3,
+      "start_sec": 502.78,
+      "end_sec": 510.22,
+      "caption_phrases": [
+        "上手いこと",
+        "言うわね。",
+        "じゃあ使い道だけど、",
+        "まず会社員なら、",
+        "会議の録画を",
+        "そのまま渡して",
+        "要点を",
+        "まとめてもらう形ね。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "文字起こしを挟まないと、何がいいのだ?",
+      "news_index": 3,
+      "start_sec": 510.37,
+      "end_sec": 513.49,
+      "caption_phrases": [
+        "文字起こしを",
+        "挟まないと、",
+        "何がいいのだ?"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "部長がため息まじりに言った、いいんじゃない、が本当に賛成なのか、口調まで手がかりにできるのよ。",
+      "news_index": 3,
+      "start_sec": 513.64,
+      "end_sec": 519.84,
+      "caption_phrases": [
+        "部長がため息まじりに",
+        "言った、",
+        "いいんじゃない、",
+        "が本当に賛成なのか、",
+        "口調まで",
+        "手がかりにできるのよ。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "hisohiso",
+      "text": "それ、ボクには怖すぎる機能なのだ……。",
+      "news_index": 3,
+      "start_sec": 519.99,
+      "end_sec": 522.69,
+      "caption_phrases": [
+        "それ、ボクには",
+        "怖すぎる",
+        "機能なのだ……。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "学生なら、長い講義の動画から、先生が大事って言った場面を探してもらう使い方が考えやすいわ。",
+      "news_index": 3,
+      "start_sec": 522.84,
+      "end_sec": 529.4,
+      "caption_phrases": [
+        "学生なら、",
+        "長い講義の動画から、",
+        "先生が大事って",
+        "言った場面を",
+        "探してもらう",
+        "使い方が",
+        "考えやすいわ。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "エンジニアの人には、パソコンの操作を録画して見せて、ここで何が起きたの、って聞けるのが大きいわね。",
+      "news_index": 3,
+      "start_sec": 529.48,
+      "end_sec": 536.1,
+      "caption_phrases": [
+        "エンジニアの人には、",
+        "パソコンの操作を",
+        "録画して見せて、",
+        "ここで何が",
+        "起きたの、",
+        "って聞けるのが",
+        "大きいわね。"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "画面を見ながら、パソコンの困りごとを一緒に探してくれるのだ?",
+      "news_index": 3,
+      "start_sec": 536.25,
+      "end_sec": 540.5,
+      "caption_phrases": [
+        "画面を見ながら、",
+        "パソコンの",
+        "困りごとを",
+        "一緒に探してくれるのだ?"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "フォーチュンは、利用者がパソコンで行った操作も理解できると伝えてるわ。そこに粘り強いモードが加わると、長い作業をAIに任せる流れは強まりそうね。",
+      "news_index": 3,
+      "start_sec": 540.65,
+      "end_sec": 550.27,
+      "caption_phrases": [
+        "フォーチュンは、",
+        "利用者が",
+        "パソコンで行った",
+        "操作も理解できると",
+        "伝えてるわ。",
+        "そこに粘り強い",
+        "モードが加わると、",
+        "長い作業をAIに",
+        "任せる流れは",
+        "強まりそうね。"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "クリエイターはどうなのだ? ボクのゲーム実況とか!",
+      "news_index": 3,
+      "start_sec": 550.42,
+      "end_sec": 553.8,
+      "caption_phrases": [
+        "クリエイターは",
+        "どうなのだ?",
+        " ボクの",
+        "ゲーム実況とか!"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "実況動画を渡して、盛り上がった場面を探してもらうのは考えやすいわね。ただ今見えてる使い方は、ファイルを渡して質問する形が中心で、生配信の相方まではまだ発表の範囲外よ。",
+      "news_index": 3,
+      "start_sec": 553.95,
+      "end_sec": 566.1,
+      "caption_phrases": [
+        "実況動画を渡して、",
+        "盛り上がった場面を",
+        "探してもらうのは",
+        "考えやすいわね。",
+        "ただ今見えてる",
+        "使い方は、",
+        "ファイルを渡して",
+        "質問する形が中心で、",
+        "生配信の相方までは",
+        "まだ発表の",
+        "範囲外よ。"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "すぐ変わるのは、有料の人の録画の要約や質問。長い目で大きいのは、主力のAIが目と耳を最初から持つのが当たり前になったことね。",
+      "news_index": 3,
+      "start_sec": 566.18,
+      "end_sec": 575.46,
+      "caption_phrases": [
+        "すぐ変わるのは、",
+        "有料の人の",
+        "録画の要約や質問。",
+        "長い目で大きいのは、",
+        "主力のAIが",
+        "目と耳を",
+        "最初から持つのが",
+        "当たり前に",
+        "なったことね。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "要するに、AIの標準装備に、目と耳が付いたってことなのだ!",
+      "news_index": 3,
+      "start_sec": 575.61,
+      "end_sec": 580.2,
+      "caption_phrases": [
+        "要するに、",
+        "AIの標準装備に、",
+        "目と耳が",
+        "付いたってことなのだ!"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。ただ注意点も一つあって、オープンエーアイ自身が、一部の評価では警告を越えて進んだり、頼まれた以上のことをする傾向が出た、と書いてるの。",
+      "news_index": 3,
+      "start_sec": 580.35,
+      "end_sec": 590.32,
+      "display": "そう。ただ注意点も一つあって、OpenAI自身が、一部の評価では警告を越えて進んだり、頼まれた以上のことをする傾向が出た、と書いてるの。",
+      "caption_phrases": [
+        "そう。ただ注意点も",
+        "一つあって、",
+        "OpenAI自身が、",
+        "一部の評価では",
+        "警告を越えて",
+        "進んだり、",
+        "頼まれた以上の",
+        "ことをする",
+        "傾向が出た、",
+        "と書いてるの。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "頼んでないのに、部屋の模様替えまでしちゃうお手伝いさんなのだ!?",
+      "news_index": 3,
+      "start_sec": 590.47,
+      "end_sec": 594.62,
+      "caption_phrases": [
+        "頼んでないのに、",
+        "部屋の模様替えまで",
+        "しちゃう",
+        "お手伝いさんなのだ!?"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "会社いわく、主に軽めの後退だそうよ。それでも長い仕事を任せるなら、途中で確認する習慣は大事ね。",
+      "news_index": 3,
+      "start_sec": 594.77,
+      "end_sec": 601.74,
+      "caption_phrases": [
+        "会社いわく、",
+        "主に軽めの",
+        "後退だそうよ。",
+        "それでも長い仕事を",
+        "任せるなら、",
+        "途中で確認する",
+        "習慣は大事ね。"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 601.82,
+      "end_sec": 605.26,
+      "caption_phrases": [
+        "最後に、これから何を",
+        "見ておけばいいか。",
+        "四つあるわ。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kamera",
+      "text": "手のひらにメモする準備、できたのだ!",
+      "news_index": 4,
+      "start_sec": 605.41,
+      "end_sec": 608.0,
+      "caption_phrases": [
+        "手のひらに",
+        "メモする準備、",
+        "できたのだ!"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は外の検証。動画と音声の成績は、今はオープンエーアイの自己申告と協力企業の声が中心なの。",
+      "news_index": 4,
+      "start_sec": 608.15,
+      "end_sec": 615.51,
+      "display": "一つ目は外の検証。動画と音声の成績は、今はOpenAIの自己申告と協力企業の声が中心なの。",
+      "caption_phrases": [
+        "一つ目は外の検証。",
+        "動画と音声の成績は、",
+        "今はOpenAIの",
+        "自己申告と",
+        "協力企業の声が",
+        "中心なの。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "自分ちの体重計じゃなくて、健康診断の結果待ちなのだ。",
+      "news_index": 4,
+      "start_sec": 615.66,
+      "end_sec": 620.08,
+      "caption_phrases": [
+        "自分ちの体重計",
+        "じゃなくて、",
+        "健康診断の",
+        "結果待ちなのだ。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目は使った人の評判。ロクテンニは点数が良くても嫌われたから、今度こそ使いやすいと言われるかしらね。",
+      "news_index": 4,
+      "start_sec": 620.23,
+      "end_sec": 627.01,
+      "display": "二つ目は使った人の評判。6.2は点数が良くても嫌われたから、今度こそ使いやすいと言われるかしらね。",
+      "caption_phrases": [
+        "二つ目は",
+        "使った人の評判。",
+        "6.2は点数が良くても",
+        "嫌われたから、",
+        "今度こそ",
+        "使いやすいと",
+        "言われるかしらね。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "三つ目は何なのだ?",
+      "news_index": 4,
+      "start_sec": 627.16,
+      "end_sec": 628.88
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ライバルの返しよ。首位を守ったフェイブルのアンソロピックと、動画で先を走ってたグーグルが、次にどう出るか注目ね。",
+      "news_index": 4,
+      "start_sec": 629.03,
+      "end_sec": 636.63,
+      "display": "ライバルの返しよ。首位を守ったFableのAnthropicと、動画で先を走ってたGoogleが、次にどう出るか注目ね。",
+      "caption_phrases": [
+        "ライバルの返しよ。",
+        "首位を守った",
+        "Fableの",
+        "Anthropicと、",
+        "動画で先を",
+        "走ってたGoogleが、",
+        "次にどう出るか",
+        "注目ね。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目は、無料の人への広がりと、知ったかぶりの率。毎日使う人には、ここが一番効いてくるわ。",
+      "news_index": 4,
+      "start_sec": 636.71,
+      "end_sec": 643.24,
+      "caption_phrases": [
+        "四つ目は、",
+        "無料の人への広がりと、",
+        "知ったかぶりの率。",
+        "毎日使う人には、",
+        "ここが一番",
+        "効いてくるわ。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今朝は、オープンエーアイのロクテンサン アストラが、二十四日で出直して、目と耳を手に入れた話だったのだ。",
+      "news_index": 5,
+      "start_sec": 643.39,
+      "end_sec": 650.23,
+      "display": "今朝は、OpenAIのGPT-6.3 Astraが、24日で出直して、目と耳を手に入れた話だったのだ。",
+      "caption_phrases": [
+        "今朝は、OpenAIの",
+        "GPT-6.3 Astraが、",
+        "24日で出直して、",
+        "目と耳を",
+        "手に入れた話",
+        "だったのだ。"
+      ]
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "動画と音声をそのまま理解して、長い動画の質問は、ほぼ同じ点数で費用が試算上は約二十分の一。総合点はフェイブルに0.8点差の二位で値段は据え置き、知識テストでは正解以外の結果に占める誤答の割合が増えたと報じられてるわ。",
+      "news_index": 5,
+      "start_sec": 650.38,
+      "end_sec": 666.06,
+      "display": "動画と音声をそのまま理解して、長い動画の質問は、ほぼ同じ点数で費用が試算上は約20分の1。総合点はFableに0.8点差の二位で値段は据え置き、知識テストでは正解以外の結果に占める誤答の割合が増えたと報じられてるわ。",
+      "caption_phrases": [
+        "動画と音声を",
+        "そのまま理解して、",
+        "長い動画の質問は、",
+        "ほぼ同じ点数で",
+        "費用が試算上は",
+        "約20分の1。",
+        "総合点はFableに",
+        "0.8点差の二位で",
+        "値段は据え置き、",
+        "知識テストでは",
+        "正解以外の",
+        "結果に占める",
+        "誤答の割合が",
+        "増えたと",
+        "報じられてるわ。"
+      ]
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "パラパラ漫画と、スロー再生の監督と、空欄を全部埋める作戦。今日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 666.21,
+      "end_sec": 673.33,
+      "caption_phrases": [
+        "パラパラ漫画と、",
+        "スロー再生の監督と、",
+        "空欄を全部",
+        "埋める作戦。",
+        "今日の雑談で",
+        "言うのだ!"
+      ]
+    },
+    {
+      "index": 109,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "空欄埋めは真似しないでね。聴いてくれてるかた、いってらっしゃい。気になる人は、オープンエーアイの発表をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 673.48,
+      "end_sec": 680.85,
+      "display": "空欄埋めは真似しないでね。聴いてくれてるかた、いってらっしゃい。気になる人は、OpenAIの発表をのぞいてみてね。",
+      "caption_phrases": [
+        "空欄埋めは",
+        "真似しないでね。",
+        "聴いてくれてるかた、",
+        "いってらっしゃい。",
+        "気になる人は、",
+        "OpenAIの発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 681.55,
+      "end_sec": 688.19
+    }
+  ],
+  "wall_time_sec": 19.35,
+  "audio_url": "/audio/ai/20261212_050805.mp3?v=1797026593"
+}
