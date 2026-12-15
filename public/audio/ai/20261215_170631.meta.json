@@ -1,0 +1,1926 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-15T17:06:31+09:00",
+  "title": "OpenAIのChatGPTがMacを声で操作する 〜Skydive、作業11分を約2分に〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 677.39,
+  "script_hash": "sha256:f33aa004ab82192c0af2a13eecd894d7a22d2f597d59ba68c0fc2e7b53e35428",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.56
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便。今夜はテックの深掘り回、四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 5.56,
+      "end_sec": 10.86,
+      "caption_phrases": [
+        "こんばんは、",
+        "旅の道ラジオ夜便。",
+        "今夜はテックの",
+        "深掘り回、",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだ! 今夜は一本だけ、がっつり掘るのだ!",
+      "news_index": 0,
+      "start_sec": 11.01,
+      "end_sec": 15.23,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだ!",
+        " 今夜は一本だけ、",
+        "がっつり掘るのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役は、オープンエーアイが十二月十四日に出した、スカイダイブよ。マックのチャットジーピーティーで、声で頼むとAIがパソコンを操作してくれる機能ね。",
+      "news_index": 0,
+      "start_sec": 15.38,
+      "end_sec": 25.18,
+      "display": "今夜の主役は、OpenAIが12月14日に出した、Skydiveよ。MacのChatGPTで、声で頼むとAIがパソコンを操作してくれる機能ね。",
+      "caption_phrases": [
+        "今夜の主役は、",
+        "OpenAIが",
+        "12月14日に出した、",
+        "Skydiveよ。",
+        "MacのChatGPTで、",
+        "声で頼むと",
+        "AIがパソコンを",
+        "操作してくれる",
+        "機能ね。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "今朝の朝便でちょっと聞いたやつなのだ。飛行機から飛び降りないほうのスカイダイブなのだ。",
+      "news_index": 0,
+      "start_sec": 25.33,
+      "end_sec": 30.91,
+      "display": "今朝の朝便でちょっと聞いたやつなのだ。飛行機から飛び降りないほうのSkydiveなのだ。",
+      "caption_phrases": [
+        "今朝の朝便で",
+        "ちょっと聞いた",
+        "やつなのだ。",
+        "飛行機から",
+        "飛び降りないほうの",
+        "Skydiveなのだ。"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう、落ちないほう。朝は数行だったから、今夜は数字の中身と、なぜ今なのかまで踏み込むわ。",
+      "news_index": 0,
+      "start_sec": 31.06,
+      "end_sec": 37.36,
+      "caption_phrases": [
+        "そう、落ちないほう。",
+        "朝は数行だったから、",
+        "今夜は数字の中身と、",
+        "なぜ今なのかまで",
+        "踏み込むわ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "速さが十七倍って聞いて、一日じゅう気になってたのだ。",
+      "news_index": 0,
+      "start_sec": 37.51,
+      "end_sec": 41.33,
+      "display": "速さが17倍って聞いて、一日じゅう気になってたのだ。",
+      "caption_phrases": [
+        "速さが17倍って",
+        "聞いて、",
+        "一日じゅう",
+        "気になってたのだ。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "一言でいうと、AIの手元のもたつきを消しにきた話よ。じゃあ背景から行きましょう。",
+      "news_index": 0,
+      "start_sec": 41.48,
+      "end_sec": 47.54,
+      "caption_phrases": [
+        "一言でいうと、",
+        "AIの手元の",
+        "もたつきを",
+        "消しにきた話よ。",
+        "じゃあ背景から",
+        "行きましょう。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず、AIがパソコンを操作する話自体は、新しくないの。業界ではコンピューター ユースって呼ばれてるわ。",
+      "news_index": 1,
+      "start_sec": 47.62,
+      "end_sec": 54.52,
+      "display": "まず、AIがパソコンを操作する話自体は、新しくないの。業界ではComputer Useって呼ばれてるわ。",
+      "caption_phrases": [
+        "まず、AIが",
+        "パソコンを",
+        "操作する話自体は、",
+        "新しくないの。",
+        "業界では",
+        "Computer Useって",
+        "呼ばれてるわ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、もうAIがマウスを握ってたのだ!? ボクのパソコンも乗っ取られてたのだ?",
+      "news_index": 1,
+      "start_sec": 54.67,
+      "end_sec": 59.8,
+      "caption_phrases": [
+        "えっ、もうAIが",
+        "マウスを握ってたのだ!?",
+        " ボクのパソコンも",
+        "乗っ取られてたのだ?"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "勝手にじゃないわよ、頼んだときだけ。人の代わりに画面を見て、クリックや入力をしてくれる機能のことね。",
+      "news_index": 1,
+      "start_sec": 59.95,
+      "end_sec": 66.42,
+      "caption_phrases": [
+        "勝手にじゃないわよ、",
+        "頼んだときだけ。",
+        "人の代わりに",
+        "画面を見て、",
+        "クリックや入力を",
+        "してくれる",
+        "機能のことね。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "あ、パソコン作業を代わりにやってくれる、お手伝いさんなのだ。",
+      "news_index": 1,
+      "start_sec": 66.57,
+      "end_sec": 70.96,
+      "caption_phrases": [
+        "あ、パソコン作業を",
+        "代わりに",
+        "やってくれる、",
+        "お手伝いさんなのだ。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オープンエーアイだと、2025年の一月にオペレーターって道具を出したのが始まりよ。七月には、それがチャットジーピーティー エージェントとして本体に入ったわ。",
+      "news_index": 1,
+      "start_sec": 71.11,
+      "end_sec": 80.83,
+      "display": "OpenAIだと、2025年の1月にOperatorって道具を出したのが始まりよ。7月には、それがChatGPT エージェントとして本体に入ったわ。",
+      "caption_phrases": [
+        "OpenAIだと、",
+        "2025年の1月に",
+        "Operatorって",
+        "道具を出したのが",
+        "始まりよ。",
+        "7月には、",
+        "それが",
+        "ChatGPT エージェント",
+        "として本体に",
+        "入ったわ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "もう二年近く前からやってたのだ。そのころから速かったのだ?",
+      "news_index": 1,
+      "start_sec": 80.98,
+      "end_sec": 85.27,
+      "display": "もう2年近く前からやってたのだ。そのころから速かったのだ?",
+      "caption_phrases": [
+        "もう2年近く前から",
+        "やってたのだ。",
+        "そのころから",
+        "速かったのだ?"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それが、遅いって評判だったの。パソコン操作の実力を測るオーエスワールドってテストで、最初のオペレーターは38.1%よ。今とは版の違う、古いテストだけどね。",
+      "news_index": 1,
+      "start_sec": 85.42,
+      "end_sec": 96.63,
+      "display": "それが、遅いって評判だったの。パソコン操作の実力を測るOSWorldってテストで、最初のOperatorは38.1%よ。今とは版の違う、古いテストだけどね。",
+      "caption_phrases": [
+        "それが、遅いって",
+        "評判だったの。",
+        "パソコン操作の",
+        "実力を測る",
+        "OSWorldってテストで、",
+        "最初のOperatorは",
+        "38.1%よ。",
+        "今とは版の違う、",
+        "古いテストだけどね。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "四割にも届かないのだ!? ボクの数学の小テストと、いい勝負なのだ。",
+      "news_index": 1,
+      "start_sec": 96.78,
+      "end_sec": 102.8,
+      "display": "4割にも届かないのだ!? ボクの数学の小テストと、いい勝負なのだ。",
+      "caption_phrases": [
+        "4割にも届かないのだ!?",
+        " ボクの数学の",
+        "小テストと、",
+        "いい勝負なのだ。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "張り合わないの。要するに、できるけど遅くて、よく間違える見習いさんだったってこと。",
+      "news_index": 1,
+      "start_sec": 102.95,
+      "end_sec": 108.23,
+      "caption_phrases": [
+        "張り合わないの。",
+        "要するに、",
+        "できるけど遅くて、",
+        "よく間違える",
+        "見習いさんだった",
+        "ってこと。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "その見習いさんが、どうやって今の速さになったのだ?",
+      "news_index": 1,
+      "start_sec": 108.38,
+      "end_sec": 111.93,
+      "caption_phrases": [
+        "その見習いさんが、",
+        "どうやって",
+        "今の速さに",
+        "なったのだ?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "鍵の一つが買収よ。2025年の十月に、オープンエーアイはスカイっていうマック向けアプリを作った、ソフトウェア・アプリケーションズ社を買ったの。",
+      "news_index": 1,
+      "start_sec": 112.08,
+      "end_sec": 121.68,
+      "display": "鍵の一つが買収よ。2025年の10月に、OpenAIはSkyっていうMac向けアプリを作った、ソフトウェア・アプリケーションズ社を買ったの。",
+      "caption_phrases": [
+        "鍵の一つが買収よ。",
+        "2025年の10月に、",
+        "OpenAIは",
+        "Skyっていう",
+        "Mac向けアプリを",
+        "作った、",
+        "ソフトウェア・",
+        "アプリケーションズ社を",
+        "買ったの。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "スカイ! 空なのだ! 今回のスカイダイブと、名前が似てるのだ!",
+      "news_index": 1,
+      "start_sec": 121.83,
+      "end_sec": 126.35,
+      "display": "Sky! 空なのだ! 今回のSkydiveと、名前が似てるのだ!",
+      "caption_phrases": [
+        "Sky! 空なのだ!",
+        " 今回のSkydiveと、",
+        "名前が似てるのだ!"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いいところに気づいたわね。スカイはマックの画面を理解して、アプリをまたいで作業を手伝うアプリで、それを作ったアリ・ワインスタインさんが今回のスカイダイブを率いてると報じられてるわ。",
+      "news_index": 1,
+      "start_sec": 126.5,
+      "end_sec": 137.62,
+      "display": "いいところに気づいたわね。SkyはMacの画面を理解して、アプリをまたいで作業を手伝うアプリで、それを作ったアリ・ワインスタインさんが今回のSkydiveを率いてると報じられてるわ。",
+      "caption_phrases": [
+        "いいところに",
+        "気づいたわね。",
+        "SkyはMacの",
+        "画面を理解して、",
+        "アプリをまたいで",
+        "作業を手伝うアプリで、",
+        "それを作ったアリ・",
+        "ワインスタインさんが",
+        "今回のSkydiveを",
+        "率いてると",
+        "報じられてるわ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "空のアプリから、空に飛び込むアプリへ。名前の出世魚なのだ。",
+      "news_index": 1,
+      "start_sec": 137.77,
+      "end_sec": 142.65,
+      "caption_phrases": [
+        "空のアプリから、",
+        "空に飛び込む",
+        "アプリへ。",
+        "名前の出世魚なのだ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次に中身のAI。スカイダイブを動かしてるのは、ジーピーティー ロクテンイチ テラってモデルよ。",
+      "news_index": 1,
+      "start_sec": 142.8,
+      "end_sec": 148.33,
+      "display": "次に中身のAI。Skydiveを動かしてるのは、GPT-6.1 Terraってモデルよ。",
+      "caption_phrases": [
+        "次に中身のAI。",
+        "Skydiveを",
+        "動かしてるのは、",
+        "GPT-6.1 Terraって",
+        "モデルよ。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "テラ? 前の夜便で聞いたのは、アストラだったのだ。名前が多すぎて、頭の中が星座盤なのだ。",
+      "news_index": 1,
+      "start_sec": 148.48,
+      "end_sec": 157.1,
+      "display": "Terra? 前の夜便で聞いたのは、Astraだったのだ。名前が多すぎて、頭の中が星座盤なのだ。",
+      "caption_phrases": [
+        "Terra?",
+        " 前の夜便で",
+        "聞いたのは、",
+        "Astraだったのだ。",
+        "名前が多すぎて、",
+        "頭の中が",
+        "星座盤なのだ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "オープンエーアイは、上からアストラ、ソル、テラ、ルナって、大きさの違う版を並べてるの。テラは上から三番目、中くらいの版ね。",
+      "news_index": 1,
+      "start_sec": 157.25,
+      "end_sec": 165.59,
+      "display": "OpenAIは、上からAstra、Sol、Terra、Lunaって、大きさの違う版を並べてるの。Terraは上から三番目、中くらいの版ね。",
+      "caption_phrases": [
+        "OpenAIは、",
+        "上からAstra、",
+        "Sol、Terra、",
+        "Lunaって、",
+        "大きさの違う版を",
+        "並べてるの。",
+        "Terraは",
+        "上から三番目、",
+        "中くらいの版ね。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "松竹梅の、梅のちょっと上くらいなのだ!",
+      "news_index": 1,
+      "start_sec": 165.74,
+      "end_sec": 168.62,
+      "caption_phrases": [
+        "松竹梅の、",
+        "梅のちょっと",
+        "上くらいなのだ!"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そんな感じ。テラが出たのは十月二十六日で、パソコン操作が得意で安い版として売り出されたの。スカイダイブは、そこから四十九日後よ。",
+      "news_index": 1,
+      "start_sec": 168.77,
+      "end_sec": 177.71,
+      "display": "そんな感じ。Terraが出たのは10月26日で、パソコン操作が得意で安い版として売り出されたの。Skydiveは、そこから49日後よ。",
+      "caption_phrases": [
+        "そんな感じ。",
+        "Terraが出たのは",
+        "10月26日で、",
+        "パソコン操作が",
+        "得意で安い版として",
+        "売り出されたの。",
+        "Skydiveは、",
+        "そこから49日後よ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "一か月半で、もう新しい乗り物を出したのだ!?",
+      "news_index": 1,
+      "start_sec": 177.86,
+      "end_sec": 181.31,
+      "display": "1か月半で、もう新しい乗り物を出したのだ!?",
+      "caption_phrases": [
+        "1か月半で、",
+        "もう新しい",
+        "乗り物を",
+        "出したのだ!?"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "しかも、ここ数週間はライバルの動きが激しかったの。グーグルは十二月にジェミニ ヨン ライブって声のAIを出して、アンソロピックもクロード デュエットってエージェントのアプリを広げてたわ。",
+      "news_index": 1,
+      "start_sec": 181.46,
+      "end_sec": 192.71,
+      "display": "しかも、ここ数週間はライバルの動きが激しかったの。Googleは12月にGemini 4 Liveって声のAIを出して、AnthropicもClaude Duetってエージェントのアプリを広げてたわ。",
+      "caption_phrases": [
+        "しかも、",
+        "ここ数週間は",
+        "ライバルの動きが",
+        "激しかったの。",
+        "Googleは12月に",
+        "Gemini 4 Liveって",
+        "声のAIを出して、",
+        "Anthropicも",
+        "Claude Duetって",
+        "エージェントの",
+        "アプリを広げてたわ。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "声で話すAI、みんな同じ方向に走ってるのだ。",
+      "news_index": 1,
+      "start_sec": 192.86,
+      "end_sec": 196.64,
+      "caption_phrases": [
+        "声で話すAI、",
+        "みんな同じ方向に",
+        "走ってるのだ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それに、発表の前からブルームバーグが、出すって報じてたわ。準備はかなり前から進んでたってことね。",
+      "news_index": 1,
+      "start_sec": 196.79,
+      "end_sec": 203.13,
+      "display": "それに、発表の前からBloombergが、出すって報じてたわ。準備はかなり前から進んでたってことね。",
+      "caption_phrases": [
+        "それに、",
+        "発表の前から",
+        "Bloombergが、",
+        "出すって",
+        "報じてたわ。",
+        "準備はかなり前から",
+        "進んでたってことね。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、なんで今だったのだ?",
+      "news_index": 1,
+      "start_sec": 203.28,
+      "end_sec": 205.51,
+      "caption_phrases": [
+        "じゃあ、",
+        "なんで今だったのだ?"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "私の見立てだと、ライバルが声のAIをそろえてきた中で、パソコン操作の速さで差をつけたかったんじゃないかな。要するに、できるかの勝負から、どれだけ速く自然にできるかの勝負に移った合図ね。",
+      "news_index": 1,
+      "start_sec": 205.66,
+      "end_sec": 217.81,
+      "caption_phrases": [
+        "私の見立てだと、",
+        "ライバルが",
+        "声のAIを",
+        "そろえてきた中で、",
+        "パソコン操作の",
+        "速さで差を",
+        "つけたかった",
+        "んじゃないかな。",
+        "要するに、",
+        "できるかの勝負から、",
+        "どれだけ速く",
+        "自然にできるかの",
+        "勝負に移った合図ね。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。一番大きな違いは、パソコンの画面の見方よ。",
+      "news_index": 2,
+      "start_sec": 217.89,
+      "end_sec": 222.38,
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "一番大きな違いは、",
+        "パソコンの",
+        "画面の見方よ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "画面の見方? AIにも、目玉があるのだ?",
+      "news_index": 2,
+      "start_sec": 222.53,
+      "end_sec": 226.12,
+      "caption_phrases": [
+        "画面の見方?",
+        " AIにも、",
+        "目玉があるのだ?"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "これまでは、画面を写真に撮って、読んで、クリックして、また撮る、の繰り返しだったの。スクリーンショットの往復ね。",
+      "news_index": 2,
+      "start_sec": 226.27,
+      "end_sec": 233.45,
+      "caption_phrases": [
+        "これまでは、",
+        "画面を写真に撮って、",
+        "読んで、",
+        "クリックして、",
+        "また撮る、の",
+        "繰り返しだったの。",
+        "スクリーンショットの",
+        "往復ね。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "一回ごとに写真を撮るのだ!? ボクなら途中で飽きて寝ちゃうのだ。",
+      "news_index": 2,
+      "start_sec": 233.6,
+      "end_sec": 239.01,
+      "caption_phrases": [
+        "一回ごとに",
+        "写真を撮るのだ!?",
+        " ボクなら途中で",
+        "飽きて寝ちゃうのだ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "AIは寝ないけど、そのたびに待ち時間が出るのよ。スカイダイブは画面全体を動画のまま流し込んで、マイクの声も同時にそのまま聞くの。",
+      "news_index": 2,
+      "start_sec": 239.16,
+      "end_sec": 247.61,
+      "display": "AIは寝ないけど、そのたびに待ち時間が出るのよ。Skydiveは画面全体を動画のまま流し込んで、マイクの声も同時にそのまま聞くの。",
+      "caption_phrases": [
+        "AIは寝ないけど、",
+        "そのたびに",
+        "待ち時間が",
+        "出るのよ。",
+        "Skydiveは",
+        "画面全体を",
+        "動画のまま",
+        "流し込んで、",
+        "マイクの声も",
+        "同時にそのまま聞くの。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "写真のパラパラ漫画から、生中継のテレビに変わったのだ!",
+      "news_index": 2,
+      "start_sec": 247.76,
+      "end_sec": 252.02,
+      "caption_phrases": [
+        "写真のパラパラ漫画から、",
+        "生中継のテレビに",
+        "変わったのだ!"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "いい例えね。だから、まだしゃべってる途中でも、一歩目のクリックを始められるの。",
+      "news_index": 2,
+      "start_sec": 252.17,
+      "end_sec": 257.43,
+      "caption_phrases": [
+        "いい例えね。だから、",
+        "まだしゃべってる途中でも、",
+        "一歩目のクリックを",
+        "始められるの。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、ボクが言い終わる前に動くのだ!? 先読みの名人なのだ。",
+      "news_index": 2,
+      "start_sec": 257.58,
+      "end_sec": 261.93,
+      "caption_phrases": [
+        "えっ、ボクが",
+        "言い終わる前に",
+        "動くのだ!?",
+        " 先読みの名人なのだ。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次は数字。オープンエーアイの測定では、これまでのテラのパソコン操作と比べて、標準の速さで17倍、最速の設定で26倍の反応速度よ。",
+      "news_index": 2,
+      "start_sec": 262.08,
+      "end_sec": 271.89,
+      "display": "次は数字。OpenAIの測定では、これまでのTerraのパソコン操作と比べて、標準の速さで17倍、最速の設定で26倍の反応速度よ。",
+      "caption_phrases": [
+        "次は数字。",
+        "OpenAIの測定では、",
+        "これまでのTerraの",
+        "パソコン操作と",
+        "比べて、",
+        "標準の速さで17倍、",
+        "最速の設定で",
+        "26倍の反応速度よ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "26倍!? ボクが給食を一人分食べる間に、AIは二十六人分たいらげるのだ!",
+      "news_index": 2,
+      "start_sec": 272.04,
+      "end_sec": 279.7,
+      "display": "26倍!? ボクが給食を一人分食べる間に、AIは26人分たいらげるのだ!",
+      "caption_phrases": [
+        "26倍!?",
+        " ボクが給食を",
+        "一人分食べる間に、",
+        "AIは26人分",
+        "たいらげるのだ!"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "食べ物で測らないの。それに、これは反応の速さの話で、仕事まるごとが26倍速くなるわけじゃないわ。",
+      "news_index": 2,
+      "start_sec": 279.85,
+      "end_sec": 286.88,
+      "caption_phrases": [
+        "食べ物で測らないの。",
+        "それに、これは",
+        "反応の速さの話で、",
+        "仕事まるごとが",
+        "26倍速くなる",
+        "わけじゃないわ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、仕事まるごとだと、どのくらいなのだ?",
+      "news_index": 2,
+      "start_sec": 287.03,
+      "end_sec": 290.3,
+      "caption_phrases": [
+        "じゃあ、",
+        "仕事まるごとだと、",
+        "どのくらいなのだ?"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オーエスワールド ニーテンイチっていう、パソコン操作のテストの新しい版で比べてるの。一つの作業に平均で約11分かかってたのが、約2分になったって。",
+      "news_index": 2,
+      "start_sec": 290.45,
+      "end_sec": 300.06,
+      "display": "OSWorld 2.1っていう、パソコン操作のテストの新しい版で比べてるの。一つの作業に平均で約11分かかってたのが、約2分になったって。",
+      "caption_phrases": [
+        "OSWorld 2.1っていう、",
+        "パソコン操作の",
+        "テストの",
+        "新しい版で",
+        "比べてるの。",
+        "一つの作業に",
+        "平均で約11分",
+        "かかってたのが、",
+        "約2分になったって。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "カップ麺を三つ待てた時間が、一つ分にもならないのだ!",
+      "news_index": 2,
+      "start_sec": 300.21,
+      "end_sec": 304.51,
+      "caption_phrases": [
+        "カップ麺を三つ",
+        "待てた時間が、",
+        "一つ分にも",
+        "ならないのだ!"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも正確さは、これまでのテラと同じくらいを保ったままって説明よ。頭の良さはそのままで、手が速くなったってことね。",
+      "news_index": 2,
+      "start_sec": 304.66,
+      "end_sec": 311.97,
+      "display": "しかも正確さは、これまでのTerraと同じくらいを保ったままって説明よ。頭の良さはそのままで、手が速くなったってことね。",
+      "caption_phrases": [
+        "しかも正確さは、",
+        "これまでのTerraと",
+        "同じくらいを",
+        "保ったままって説明よ。",
+        "頭の良さは",
+        "そのままで、",
+        "手が速くなった",
+        "ってことね。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "そもそも、テラの頭の良さはどのくらいなのだ?",
+      "news_index": 2,
+      "start_sec": 312.12,
+      "end_sec": 315.47,
+      "display": "そもそも、Terraの頭の良さはどのくらいなのだ?",
+      "caption_phrases": [
+        "そもそも、",
+        "Terraの頭の良さは",
+        "どのくらいなのだ?"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オープンエーアイの自己申告だと、オーエスワールド ニーテンイチで74.2%。同じ比較表では、一つ上のソルと3.8ポイント、主力のアストラとは6.7ポイントの差があるわ。",
+      "news_index": 2,
+      "start_sec": 315.62,
+      "end_sec": 327.19,
+      "display": "OpenAIの自己申告だと、OSWorld 2.1で74.2%。同じ比較表では、一つ上のSolと3.8ポイント、主力のAstraとは6.7ポイントの差があるわ。",
+      "caption_phrases": [
+        "OpenAIの自己申告だと、",
+        "OSWorld 2.1で",
+        "74.2%。",
+        "同じ比較表では、",
+        "一つ上のSolと",
+        "3.8ポイント、",
+        "主力のAstraとは",
+        "6.7ポイントの",
+        "差があるわ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、ライバルのクロードと比べたらどうなのだ?",
+      "news_index": 2,
+      "start_sec": 327.34,
+      "end_sec": 330.56,
+      "display": "じゃあ、ライバルのClaudeと比べたらどうなのだ?",
+      "caption_phrases": [
+        "じゃあ、",
+        "ライバルのClaudeと",
+        "比べたらどうなのだ?"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "オープンエーアイの同じ比較表だと、クロード ソネット ゴーテンゴは83.9%で、こっちが上ね。少なくともこの比較条件では、クロードが先行してるってこと。",
+      "news_index": 2,
+      "start_sec": 330.71,
+      "end_sec": 341.71,
+      "display": "OpenAIの同じ比較表だと、Claude Sonnet 5.5は83.9%で、こっちが上ね。少なくともこの比較条件では、Claudeが先行してるってこと。",
+      "caption_phrases": [
+        "OpenAIの",
+        "同じ比較表だと、",
+        "Claude Sonnet 5.5は",
+        "83.9%で、",
+        "こっちが上ね。",
+        "少なくとも",
+        "この比較条件では、",
+        "Claudeが",
+        "先行してるってこと。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、速さで勝って、正確さで負けてるのだ!?",
+      "news_index": 2,
+      "start_sec": 341.86,
+      "end_sec": 345.31,
+      "caption_phrases": [
+        "えっ、速さで勝って、",
+        "正確さで",
+        "負けてるのだ!?"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、でもお値段が違うの。エージェント向けの別のテストでは、テラが60.0%で一件あたり約1ドル、オーパス ゴーテンゴは63.2%で約8.8ドルだったって。",
+      "news_index": 2,
+      "start_sec": 345.46,
+      "end_sec": 356.99,
+      "display": "そう、でもお値段が違うの。エージェント向けの別のテストでは、Terraが60.0%で一件あたり約1ドル、Opus 5.5は63.2%で約8.8ドルだったって。",
+      "caption_phrases": [
+        "そう、でも",
+        "お値段が違うの。",
+        "エージェント向けの",
+        "別のテストでは、",
+        "Terraが60.0%で",
+        "一件あたり約1ドル、",
+        "Opus 5.5は",
+        "63.2%で",
+        "約8.8ドルだったって。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "点数はちょっと負けて、お会計は九分の一くらいなのだ。学食とホテルのランチなのだ!",
+      "news_index": 2,
+      "start_sec": 357.14,
+      "end_sec": 363.74,
+      "caption_phrases": [
+        "点数はちょっと負けて、",
+        "お会計は",
+        "九分の一くらいなのだ。",
+        "学食とホテルの",
+        "ランチなのだ!"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "要するに、安さと速さで勝負する作戦ってことね。ただ数字は会社の自己申告が中心だから、そこは割り引いて聞いてね。",
+      "news_index": 2,
+      "start_sec": 363.89,
+      "end_sec": 371.64,
+      "caption_phrases": [
+        "要するに、",
+        "安さと速さで",
+        "勝負する",
+        "作戦ってことね。",
+        "ただ数字は",
+        "会社の自己申告が",
+        "中心だから、",
+        "そこは割り引いて",
+        "聞いてね。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "見た目で何か変わったところはあるのだ?",
+      "news_index": 2,
+      "start_sec": 371.79,
+      "end_sec": 374.36,
+      "caption_phrases": [
+        "見た目で",
+        "何か変わった",
+        "ところはあるのだ?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "あるわ。画面の上に文字や印や線を描いて、ここを押すよ、って見せてくれるの。",
+      "news_index": 2,
+      "start_sec": 374.51,
+      "end_sec": 379.62,
+      "caption_phrases": [
+        "あるわ。画面の上に",
+        "文字や印や線を",
+        "描いて、",
+        "ここを押すよ、",
+        "って見せてくれるの。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "先生が黒板に、チョークで丸をつけるやつなのだ!",
+      "news_index": 2,
+      "start_sec": 379.77,
+      "end_sec": 383.19,
+      "caption_phrases": [
+        "先生が黒板に、",
+        "チョークで",
+        "丸をつける",
+        "やつなのだ!"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そうね。話しかけるのと文字で打つのも、途中で切り替えられるわ。指でつまんで拡大する操作だけは、まだできないそうよ。",
+      "news_index": 2,
+      "start_sec": 383.34,
+      "end_sec": 390.93,
+      "caption_phrases": [
+        "そうね。話しかけるのと",
+        "文字で打つのも、",
+        "途中で",
+        "切り替えられるわ。",
+        "指でつまんで",
+        "拡大する操作だけは、",
+        "まだできないそうよ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "つまむのは苦手なのだ。ボクも、お箸で豆をつまむのは苦手なのだ。",
+      "news_index": 2,
+      "start_sec": 391.08,
+      "end_sec": 396.95,
+      "caption_phrases": [
+        "つまむのは",
+        "苦手なのだ。",
+        "ボクも、お箸で豆を",
+        "つまむのは",
+        "苦手なのだ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "あなたのお箸は関係ないわ。要するに、目と耳がつながりっぱなしになって、一緒に画面を見ながら作業する相棒になった、ってことね。",
+      "news_index": 2,
+      "start_sec": 397.1,
+      "end_sec": 405.72,
+      "caption_phrases": [
+        "あなたのお箸は",
+        "関係ないわ。",
+        "要するに、",
+        "目と耳が",
+        "つながりっぱなしに",
+        "なって、",
+        "一緒に画面を",
+        "見ながら作業する",
+        "相棒になった、",
+        "ってことね。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、まずは誰が使えるかね。",
+      "news_index": 3,
+      "start_sec": 405.8,
+      "end_sec": 410.48,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "まずは誰が",
+        "使えるかね。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクのマックでも、今夜から飛べるのだ?",
+      "news_index": 3,
+      "start_sec": 410.63,
+      "end_sec": 413.63,
+      "display": "ボクのMacでも、今夜から飛べるのだ?",
+      "caption_phrases": [
+        "ボクのMacでも、",
+        "今夜から飛べるのだ?"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今は有料のプロのプランと、会社向けのビジネス プレミアムが対象よ。無料やゴー、プラスのプランはまだね。",
+      "news_index": 3,
+      "start_sec": 413.78,
+      "end_sec": 420.49,
+      "display": "今は有料のProのプランと、会社向けのビジネス プレミアムが対象よ。無料やGo、Plusのプランはまだね。",
+      "caption_phrases": [
+        "今は有料のProの",
+        "プランと、",
+        "会社向けの",
+        "ビジネス プレミアムが",
+        "対象よ。",
+        "無料やGo、",
+        "Plusのプランはまだね。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "ボクは、また滑走路の外から見学なのだ……。",
+      "news_index": 3,
+      "start_sec": 420.64,
+      "end_sec": 423.89,
+      "caption_phrases": [
+        "ボクは、",
+        "また滑走路の",
+        "外から見学なのだ……。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "プラスにも今月中に来るって、ブルームバーグは報じてるわ。オープンエーアイの発表には書いてないから、まだ報道の段階ね。",
+      "news_index": 3,
+      "start_sec": 424.04,
+      "end_sec": 432.08,
+      "display": "Plusにも今月中に来るって、Bloombergは報じてるわ。OpenAIの発表には書いてないから、まだ報道の段階ね。",
+      "caption_phrases": [
+        "Plusにも",
+        "今月中に来るって、",
+        "Bloombergは",
+        "報じてるわ。",
+        "OpenAIの発表には",
+        "書いてないから、",
+        "まだ報道の段階ね。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "日本は入ってるのだ?",
+      "news_index": 3,
+      "start_sec": 432.23,
+      "end_sec": 433.98
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "プロの人は、ヨーロッパの経済圏とイギリス、スイスを除く地域が対象よ。日本は外れてないけど順番に配ってるから、まだ届いてない人もいるわ。",
+      "news_index": 3,
+      "start_sec": 434.13,
+      "end_sec": 443.37,
+      "display": "Proの人は、ヨーロッパの経済圏とイギリス、スイスを除く地域が対象よ。日本は外れてないけど順番に配ってるから、まだ届いてない人もいるわ。",
+      "caption_phrases": [
+        "Proの人は、",
+        "ヨーロッパの",
+        "経済圏とイギリス、",
+        "スイスを除く",
+        "地域が対象よ。",
+        "日本は外れてないけど",
+        "順番に配ってるから、",
+        "まだ届いてない",
+        "人もいるわ。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "最速の設定は、誰でも使えるのだ?",
+      "news_index": 3,
+      "start_sec": 443.52,
+      "end_sec": 446.5,
+      "caption_phrases": [
+        "最速の設定は、",
+        "誰でも使えるのだ?"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "一番速いのは、月500ドルのプランだけよ。1ドル160円で計算すると、月に約8万円ね。",
+      "news_index": 3,
+      "start_sec": 446.65,
+      "end_sec": 453.43,
+      "caption_phrases": [
+        "一番速いのは、",
+        "月500ドルの",
+        "プランだけよ。",
+        "1ドル160円で",
+        "計算すると、",
+        "月に約8万円ね。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "月8万円!? 自作パソコンが一台組める値段を、毎月払うのだ!",
+      "news_index": 3,
+      "start_sec": 453.58,
+      "end_sec": 458.62,
+      "caption_phrases": [
+        "月8万円!?",
+        " 自作パソコンが",
+        "一台組める値段を、",
+        "毎月払うのだ!"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "仕事で毎日使う人向けの値段ね。それに、使える時間には目安があるの。",
+      "news_index": 3,
+      "start_sec": 458.77,
+      "end_sec": 463.77,
+      "caption_phrases": [
+        "仕事で毎日使う",
+        "人向けの値段ね。",
+        "それに、",
+        "使える時間には",
+        "目安があるの。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "どのくらい使えるのだ?",
+      "news_index": 3,
+      "start_sec": 463.92,
+      "end_sec": 465.71
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "全部スカイダイブに使った場合、標準の速さなら一番安いプロで週に約5時間、月500ドルのプランで週に約25時間。最速にすると、週に約2.7時間よ。",
+      "news_index": 3,
+      "start_sec": 465.86,
+      "end_sec": 477.09,
+      "display": "全部Skydiveに使った場合、標準の速さなら一番安いProで週に約5時間、月500ドルのプランで週に約25時間。最速にすると、週に約2.7時間よ。",
+      "caption_phrases": [
+        "全部Skydiveに",
+        "使った場合、",
+        "標準の速さなら",
+        "一番安いProで",
+        "週に約5時間、",
+        "月500ドルのプランで",
+        "週に約25時間。",
+        "最速にすると、",
+        "週に約2.7時間よ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "速くすると、使える時間が十分の一近くに縮むのだ!? 新幹線は高い、ってことなのだ。",
+      "news_index": 3,
+      "start_sec": 477.24,
+      "end_sec": 485.29,
+      "caption_phrases": [
+        "速くすると、",
+        "使える時間が",
+        "十分の一近くに",
+        "縮むのだ!?",
+        " 新幹線は高い、",
+        "ってことなのだ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そういうこと。しかも、聞いてるだけの時間も使った量に数えられるの。",
+      "news_index": 3,
+      "start_sec": 485.44,
+      "end_sec": 489.78,
+      "caption_phrases": [
+        "そういうこと。しかも、",
+        "聞いてるだけの",
+        "時間も使った量に",
+        "数えられるの。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、どんな人に一番効くのだ?",
+      "news_index": 3,
+      "start_sec": 489.93,
+      "end_sec": 492.49,
+      "caption_phrases": [
+        "じゃあ、",
+        "どんな人に",
+        "一番効くのだ?"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "例えば会社員なら、表の数字を別のアプリに写す、みたいな地味な作業ね。声で頼んで、自分は横で確認する形になるわ。",
+      "news_index": 3,
+      "start_sec": 492.64,
+      "end_sec": 500.98,
+      "caption_phrases": [
+        "例えば会社員なら、",
+        "表の数字を",
+        "別のアプリに写す、",
+        "みたいな",
+        "地味な作業ね。",
+        "声で頼んで、",
+        "自分は横で",
+        "確認する形になるわ。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "エンジニアの人は、どうなのだ?",
+      "news_index": 3,
+      "start_sec": 501.13,
+      "end_sec": 503.46,
+      "caption_phrases": [
+        "エンジニアの人は、",
+        "どうなのだ?"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "画面を見せながら、この設定どこ、って聞けば、印を描いて教えてくれる使い方が考えられるわ。学生さんなら、パソコンに慣れてない人の、隣の先輩役ね。",
+      "news_index": 3,
+      "start_sec": 503.61,
+      "end_sec": 513.96,
+      "caption_phrases": [
+        "画面を見せながら、",
+        "この設定どこ、",
+        "って聞けば、",
+        "印を描いて",
+        "教えてくれる",
+        "使い方が考えられるわ。",
+        "学生さんなら、",
+        "パソコンに慣れてない",
+        "人の、隣の先輩役ね。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "おじいちゃんのパソコンの隣に、ずっと座ってくれる孫なのだ。",
+      "news_index": 3,
+      "start_sec": 514.11,
+      "end_sec": 518.27,
+      "caption_phrases": [
+        "おじいちゃんの",
+        "パソコンの隣に、",
+        "ずっと",
+        "座ってくれる孫なのだ。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それは本当に効きそうね。ただ気になるのは、画面を全部見せることよ。",
+      "news_index": 3,
+      "start_sec": 518.42,
+      "end_sec": 523.12,
+      "caption_phrases": [
+        "それは本当に",
+        "効きそうね。",
+        "ただ気になるのは、",
+        "画面を全部",
+        "見せることよ。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "hisohiso",
+      "text": "ボクの秘密のフォルダも、見られちゃうのだ……?",
+      "news_index": 3,
+      "start_sec": 523.27,
+      "end_sec": 526.1,
+      "caption_phrases": [
+        "ボクの秘密の",
+        "フォルダも、",
+        "見られちゃうのだ……?"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オープンエーアイは、画面の画像や動画、マイクの音声は保存しないって言ってるわ。学習にも使わない予定だって。",
+      "news_index": 3,
+      "start_sec": 526.25,
+      "end_sec": 533.16,
+      "display": "OpenAIは、画面の画像や動画、マイクの音声は保存しないって言ってるわ。学習にも使わない予定だって。",
+      "caption_phrases": [
+        "OpenAIは、",
+        "画面の画像や動画、",
+        "マイクの音声は",
+        "保存しないって",
+        "言ってるわ。",
+        "学習にも使わない",
+        "予定だって。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "じゃあ、安心なのだ!",
+      "news_index": 3,
+      "start_sec": 533.31,
+      "end_sec": 535.25
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "全部じゃないわ。安全チェックで気になる点が見つかると、話した内容の文字起こしや画面のまとめ、操作の記録を保存することがあって、必要に応じて人が確認するそうよ。",
+      "news_index": 3,
+      "start_sec": 535.4,
+      "end_sec": 545.81,
+      "caption_phrases": [
+        "全部じゃないわ。",
+        "安全チェックで",
+        "気になる点が",
+        "見つかると、",
+        "話した内容の",
+        "文字起こしや",
+        "画面のまとめ、",
+        "操作の記録を",
+        "保存することがあって、",
+        "必要に応じて",
+        "人が確認するそうよ。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "監視カメラの録画は消すけど、日誌は残すってことなのだ。",
+      "news_index": 3,
+      "start_sec": 545.96,
+      "end_sec": 550.06,
+      "caption_phrases": [
+        "監視カメラの",
+        "録画は消すけど、",
+        "日誌は残すって",
+        "ことなのだ。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "いい整理ね。それと、画面に表示中の内容は見える作りだから、見せたくないものは閉じておくのが基本よ。",
+      "news_index": 3,
+      "start_sec": 550.21,
+      "end_sec": 557.2,
+      "caption_phrases": [
+        "いい整理ね。それと、",
+        "画面に表示中の",
+        "内容は見える",
+        "作りだから、",
+        "見せたくないものは",
+        "閉じておくのが基本よ。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "勝手にメールを送ったりしないのだ?",
+      "news_index": 3,
+      "start_sec": 557.35,
+      "end_sec": 559.77,
+      "caption_phrases": [
+        "勝手にメールを",
+        "送ったりしないのだ?"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "送信や削除みたいな大事な操作の前には、いったん止まって確認するわ。自分でマウスを動かせば人のほうが優先で、エスケープを二回押せば止まるの。",
+      "news_index": 3,
+      "start_sec": 559.92,
+      "end_sec": 569.25,
+      "caption_phrases": [
+        "送信や削除みたいな",
+        "大事な操作の前には、",
+        "いったん止まって",
+        "確認するわ。",
+        "自分でマウスを",
+        "動かせば",
+        "人のほうが優先で、",
+        "エスケープを",
+        "二回押せば止まるの。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "運転を代わってもらってても、ハンドルを握ったらボクが運転手なのだ!",
+      "news_index": 3,
+      "start_sec": 569.4,
+      "end_sec": 573.82,
+      "caption_phrases": [
+        "運転を代わって",
+        "もらってても、",
+        "ハンドルを握ったら",
+        "ボクが運転手なのだ!"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そういうこと。まとめると、すぐ生活が変わるのは高いプランでマックを使う人だけ、でも、パソコンは声で頼むもの、って流れは業界全体で強まるわ。",
+      "news_index": 3,
+      "start_sec": 573.97,
+      "end_sec": 584.27,
+      "display": "そういうこと。まとめると、すぐ生活が変わるのは高いプランでMacを使う人だけ、でも、パソコンは声で頼むもの、って流れは業界全体で強まるわ。",
+      "caption_phrases": [
+        "そういうこと。",
+        "まとめると、",
+        "すぐ生活が変わるのは",
+        "高いプランで",
+        "Macを使う人だけ、",
+        "でも、パソコンは",
+        "声で頼むもの、",
+        "って流れは",
+        "業界全体で",
+        "強まるわ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 584.35,
+      "end_sec": 587.78,
+      "caption_phrases": [
+        "最後に、",
+        "これから何を",
+        "見ておけばいいか。",
+        "四つあるわ。"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "手の甲にメモする準備、できたのだ!",
+      "news_index": 4,
+      "start_sec": 587.93,
+      "end_sec": 590.52,
+      "caption_phrases": [
+        "手の甲に",
+        "メモする準備、",
+        "できたのだ!"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目はプラスへの到着、今月中という報道が本当になるかね。二つ目はウィンドウズ版、後から出すとは言ってるけど、時期はまだよ。",
+      "news_index": 4,
+      "start_sec": 590.67,
+      "end_sec": 599.2,
+      "display": "一つ目はPlusへの到着、今月中という報道が本当になるかね。二つ目はWindows版、後から出すとは言ってるけど、時期はまだよ。",
+      "caption_phrases": [
+        "一つ目は",
+        "Plusへの到着、",
+        "今月中という",
+        "報道が本当になるかね。",
+        "二つ目は",
+        "Windows版、",
+        "後から出すとは",
+        "言ってるけど、",
+        "時期はまだよ。"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "世の中のパソコンは、ウィンドウズのほうが多いのだ。そこからが本番なのだ。",
+      "news_index": 4,
+      "start_sec": 599.35,
+      "end_sec": 604.41,
+      "display": "世の中のパソコンは、Windowsのほうが多いのだ。そこからが本番なのだ。",
+      "caption_phrases": [
+        "世の中のパソコンは、",
+        "Windowsのほうが",
+        "多いのだ。",
+        "そこからが本番なのだ。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "三つ目は外の検証。17倍や約2分は、オープンエーアイ自身の計測なの。",
+      "news_index": 4,
+      "start_sec": 604.56,
+      "end_sec": 609.92,
+      "display": "三つ目は外の検証。17倍や約2分は、OpenAI自身の計測なの。",
+      "caption_phrases": [
+        "三つ目は外の検証。",
+        "17倍や約2分は、",
+        "OpenAI自身の",
+        "計測なの。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "自分ちのストップウォッチじゃなくて、陸上大会の公式計測を待つのだ。",
+      "news_index": 4,
+      "start_sec": 610.07,
+      "end_sec": 614.81,
+      "caption_phrases": [
+        "自分ちの",
+        "ストップウォッチ",
+        "じゃなくて、",
+        "陸上大会の",
+        "公式計測を待つのだ。"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目はライバルの返し技。クロードやジェミニが同じ速さの土俵に上がってくるか、正確さで突き放すかよ。",
+      "news_index": 4,
+      "start_sec": 614.96,
+      "end_sec": 621.87,
+      "display": "四つ目はライバルの返し技。ClaudeやGeminiが同じ速さの土俵に上がってくるか、正確さで突き放すかよ。",
+      "caption_phrases": [
+        "四つ目は",
+        "ライバルの返し技。",
+        "ClaudeやGeminiが",
+        "同じ速さの",
+        "土俵に上がってくるか、",
+        "正確さで",
+        "突き放すかよ。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "速いチームと正確なチームの、リレー対決なのだ。",
+      "news_index": 4,
+      "start_sec": 622.02,
+      "end_sec": 626.06,
+      "caption_phrases": [
+        "速いチームと",
+        "正確なチームの、",
+        "リレー対決なのだ。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "正確さで先を行く側と、速さと安さで来た側。どっちが毎日の道具の標準になるかは、まだ分からないわ。",
+      "news_index": 4,
+      "start_sec": 626.21,
+      "end_sec": 633.58,
+      "caption_phrases": [
+        "正確さで先を行く側と、",
+        "速さと安さで来た側。",
+        "どっちが",
+        "毎日の道具の",
+        "標準になるかは、",
+        "まだ分からないわ。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今夜は、オープンエーアイのスカイダイブが、パソコン作業を約11分から約2分に縮めた話だったのだ。",
+      "news_index": 5,
+      "start_sec": 633.73,
+      "end_sec": 640.69,
+      "display": "今夜は、OpenAIのSkydiveが、パソコン作業を約11分から約2分に縮めた話だったのだ。",
+      "caption_phrases": [
+        "今夜は、",
+        "OpenAIの",
+        "Skydiveが、",
+        "パソコン作業を",
+        "約11分から",
+        "約2分に縮めた",
+        "話だったのだ。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね。写真の往復をやめて画面を生中継で見るようにして、反応は最大26倍。ただ正確さの首位はまだクロードで、使えるのは今は高いプランのマックだけよ。",
+      "news_index": 5,
+      "start_sec": 640.84,
+      "end_sec": 651.83,
+      "display": "まとめるわね。写真の往復をやめて画面を生中継で見るようにして、反応は最大26倍。ただ正確さの首位はまだClaudeで、使えるのは今は高いプランのMacだけよ。",
+      "caption_phrases": [
+        "まとめるわね。",
+        "写真の往復をやめて",
+        "画面を生中継で",
+        "見るようにして、",
+        "反応は最大26倍。",
+        "ただ正確さの",
+        "首位はまだClaudeで、",
+        "使えるのは",
+        "今は高いプランの",
+        "Macだけよ。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "生中継のテレビと、黒板の丸つけと、学食とホテルのランチ。明日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 651.98,
+      "end_sec": 658.2,
+      "caption_phrases": [
+        "生中継のテレビと、",
+        "黒板の丸つけと、",
+        "学食とホテルのランチ。",
+        "明日の雑談で",
+        "言うのだ!"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "ランチの話は、ちゃんと数字を添えてね。聴いてくれてるかた、今夜もお疲れさま、気になる人はオープンエーアイの発表をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 658.35,
+      "end_sec": 666.77,
+      "display": "ランチの話は、ちゃんと数字を添えてね。聴いてくれてるかた、今夜もお疲れさま、気になる人はOpenAIの発表をのぞいてみてね。",
+      "caption_phrases": [
+        "ランチの話は、",
+        "ちゃんと数字を",
+        "添えてね。",
+        "聴いてくれてるかた、",
+        "今夜もお疲れさま、",
+        "気になる人は",
+        "OpenAIの発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "おやすみなさいなのだ!",
+      "news_index": 5,
+      "start_sec": 666.92,
+      "end_sec": 668.39
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 669.09,
+      "end_sec": 677.39
+    }
+  ],
+  "wall_time_sec": 17.9,
+  "audio_url": "/audio/ai/20261215_170631.mp3?v=1797323326"
+}
