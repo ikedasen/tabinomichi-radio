@@ -1,0 +1,1874 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-17T05:07:50+09:00",
+  "title": "Googleが強すぎるAIを審査制で配る 〜Gemini Titanium、48時間でゼロデイ100件以上〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 676.91,
+  "script_hash": "sha256:d04f832d998e9f4fb55e50f3c31a9425359979a8bc3278ded5a99390f2e65f17",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.56
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "おはようございます、旅の道ラジオ朝便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 5.56,
+      "end_sec": 10.76,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テック深掘り回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 今朝は1本がっつりいくのだ!",
+      "news_index": 0,
+      "start_sec": 10.91,
+      "end_sec": 14.64,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "今朝は1本",
+        "がっつりいくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝の主役はグーグル。サイバー防衛に特化したAI、ジェミニ チタニウムを、十二月十六日に発表したの。",
+      "news_index": 0,
+      "start_sec": 14.79,
+      "end_sec": 21.83,
+      "display": "今朝の主役はGoogle。サイバー防衛に特化したAI、Gemini Titaniumを、12月16日に発表したの。",
+      "caption_phrases": [
+        "今朝の主役はGoogle。",
+        "サイバー防衛に",
+        "特化したAI、",
+        "Gemini Titaniumを、",
+        "12月16日に",
+        "発表したの。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "サイバー防衛? ネットの警備員さんみたいなAIなのだ?",
+      "news_index": 0,
+      "start_sec": 21.98,
+      "end_sec": 26.31,
+      "caption_phrases": [
+        "サイバー防衛? ",
+        "ネットの警備員さん",
+        "みたいなAIなのだ?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう、ネットの守り役よ。ただ強すぎて、審査に通った相手にしか渡さないっていう出し方が話題なの。",
+      "news_index": 0,
+      "start_sec": 26.46,
+      "end_sec": 33.19,
+      "caption_phrases": [
+        "そう、ネットの守り役よ。",
+        "ただ強すぎて、",
+        "審査に通った相手にしか",
+        "渡さないっていう",
+        "出し方が話題なの。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、グーグルがお客さんを選ぶのだ!? 会員制のお店なのだ!",
+      "news_index": 0,
+      "start_sec": 33.34,
+      "end_sec": 37.75,
+      "display": "えっ、Googleがお客さんを選ぶのだ!? 会員制のお店なのだ!",
+      "caption_phrases": [
+        "えっ、Googleがお客さんを",
+        "選ぶのだ!? ",
+        "会員制のお店なのだ!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "近いわね。今朝は、強すぎるAIをどう配るのか、って話をじっくり掘るわ。",
+      "news_index": 0,
+      "start_sec": 37.9,
+      "end_sec": 43.13,
+      "caption_phrases": [
+        "近いわね。",
+        "今朝は、",
+        "強すぎるAIをどう配るのか、",
+        "って話をじっくり掘るわ。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。ソフトの中には、作った人も気づいてない欠陥が隠れてることがあるの。",
+      "news_index": 1,
+      "start_sec": 43.21,
+      "end_sec": 48.52,
+      "caption_phrases": [
+        "まず背景から。",
+        "ソフトの中には、",
+        "作った人も",
+        "気づいてない",
+        "欠陥が隠れてることがあるの。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "欠陥? バグってやつなのだ?",
+      "news_index": 1,
+      "start_sec": 48.67,
+      "end_sec": 51.04,
+      "caption_phrases": [
+        "欠陥? ",
+        "バグってやつなのだ?"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。中でも悪い人が入り込める穴を脆弱性、作った側がまだ知らないか、直す時間を持てていない穴をゼロデイって呼ぶわ。",
+      "news_index": 1,
+      "start_sec": 51.19,
+      "end_sec": 59.18,
+      "caption_phrases": [
+        "そう。中でも",
+        "悪い人が入り込める穴を",
+        "脆弱性、",
+        "作った側がまだ知らないか、",
+        "直す時間を持てていない穴を",
+        "ゼロデイって呼ぶわ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ぜろでい? 0日目って、なんの0日目なのだ?",
+      "news_index": 1,
+      "start_sec": 59.33,
+      "end_sec": 63.95,
+      "caption_phrases": [
+        "ぜろでい? ",
+        "0日目って、",
+        "なんの0日目なのだ?"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "作った側が直すのに使えた日数が、ゼロってこと。見つかった日にもう狙われてるかもしれない、一番怖い穴よ。",
+      "news_index": 1,
+      "start_sec": 64.1,
+      "end_sec": 71.58,
+      "caption_phrases": [
+        "作った側が",
+        "直すのに使えた日数が、",
+        "ゼロってこと。",
+        "見つかった日にもう",
+        "狙われてるかもしれない、",
+        "一番怖い穴よ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "家の鍵が壊れてるのに、家の人だけ知らないやつなのだ!",
+      "news_index": 1,
+      "start_sec": 71.73,
+      "end_sec": 75.6,
+      "caption_phrases": [
+        "家の鍵が壊れてるのに、",
+        "家の人だけ知らない",
+        "やつなのだ!"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい例えね。要するに、泥棒より先にその壊れた鍵を見つけるのが、守る側の仕事なの。",
+      "news_index": 1,
+      "start_sec": 75.75,
+      "end_sec": 81.59,
+      "caption_phrases": [
+        "いい例えね。",
+        "要するに、",
+        "泥棒より先に",
+        "その壊れた鍵を",
+        "見つけるのが、",
+        "守る側の仕事なの。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "グーグルは前から、AIで鍵探しをしてたのだ?",
+      "news_index": 1,
+      "start_sec": 81.74,
+      "end_sec": 85.37,
+      "display": "Googleは前から、AIで鍵探しをしてたのだ?",
+      "caption_phrases": [
+        "Googleは前から、",
+        "AIで鍵探しを",
+        "してたのだ?"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "してたわ。2024年の秋、ビッグ スリープっていうAIが、データベースのソフト、エスキューライトの穴を見つけたの。",
+      "news_index": 1,
+      "start_sec": 85.52,
+      "end_sec": 92.83,
+      "display": "してたわ。2024年の秋、Big SleepっていうAIが、データベースのソフト、SQLiteの穴を見つけたの。",
+      "caption_phrases": [
+        "してたわ。",
+        "2024年の秋、",
+        "Big SleepっていうAIが、",
+        "データベースのソフト、",
+        "SQLiteの穴を",
+        "見つけたの。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "エスキューライトって、ボクのスマホにも入ってるのだ?",
+      "news_index": 1,
+      "start_sec": 92.98,
+      "end_sec": 96.28,
+      "display": "SQLiteって、ボクのスマホにも入ってるのだ?",
+      "caption_phrases": [
+        "SQLiteって、",
+        "ボクのスマホにも",
+        "入ってるのだ?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "たくさんのスマホやアプリの中で、データの整理係として使われてるわ。しかも正式に配られる前に見つけたから、使う人に被害はなかったの。",
+      "news_index": 1,
+      "start_sec": 96.43,
+      "end_sec": 105.15,
+      "caption_phrases": [
+        "たくさんのスマホや",
+        "アプリの中で、",
+        "データの整理係として",
+        "使われてるわ。",
+        "しかも正式に",
+        "配られる前に",
+        "見つけたから、",
+        "使う人に被害はなかったの。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "泥棒が来る前に、鍵屋さんが先回りしたのだ。",
+      "news_index": 1,
+      "start_sec": 105.3,
+      "end_sec": 109.25,
+      "caption_phrases": [
+        "泥棒が来る前に、",
+        "鍵屋さんが",
+        "先回りしたのだ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そのあと、コードメンダーっていう、穴を見つけて直し方まで書くAIの道具も出したの。最初の半年で、公開のソフトに72件の修正を送ったそうよ。",
+      "news_index": 1,
+      "start_sec": 109.4,
+      "end_sec": 119.13,
+      "display": "そのあと、CodeMenderっていう、穴を見つけて直し方まで書くAIの道具も出したの。最初の半年で、公開のソフトに72件の修正を送ったそうよ。",
+      "caption_phrases": [
+        "そのあと、",
+        "CodeMenderっていう、",
+        "穴を見つけて",
+        "直し方まで書く",
+        "AIの道具も出したの。",
+        "最初の半年で、",
+        "公開のソフトに",
+        "72件の修正を",
+        "送ったそうよ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "見つけるだけじゃなくて直すのだ? 鍵屋さんが、ドアごと付け替えてくれる感じなのだ。",
+      "news_index": 1,
+      "start_sec": 119.28,
+      "end_sec": 124.86,
+      "caption_phrases": [
+        "見つけるだけじゃなくて",
+        "直すのだ? ",
+        "鍵屋さんが、",
+        "ドアごと",
+        "付け替えてくれる感じなのだ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。で、今年の九月には、フェアウィンドっていう守る人向けの特別な枠を作ったの。",
+      "news_index": 1,
+      "start_sec": 125.01,
+      "end_sec": 130.65,
+      "display": "そう。で、今年の9月には、フェアウィンドっていう守る人向けの特別な枠を作ったの。",
+      "caption_phrases": [
+        "そう。で、",
+        "今年の9月には、",
+        "フェアウィンドっていう",
+        "守る人向けの",
+        "特別な枠を作ったの。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ふぇあうぃんど? 追い風のことなのだ?",
+      "news_index": 1,
+      "start_sec": 130.8,
+      "end_sec": 134.01,
+      "caption_phrases": [
+        "ふぇあうぃんど? ",
+        "追い風のことなのだ?"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "英語だとそうね。政府や信頼できる会社だけに、サイバーに強いAIを先に使わせる仕組みで、参加は650以上の組織だとグーグルは言ってるわ。",
+      "news_index": 1,
+      "start_sec": 134.16,
+      "end_sec": 143.81,
+      "display": "英語だとそうね。政府や信頼できる会社だけに、サイバーに強いAIを先に使わせる仕組みで、参加は650以上の組織だとGoogleは言ってるわ。",
+      "caption_phrases": [
+        "英語だとそうね。",
+        "政府や信頼できる会社だけに、",
+        "サイバーに強いAIを",
+        "先に使わせる仕組みで、",
+        "参加は650以上の組織だと",
+        "Googleは言ってるわ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "650!? ボクの知り合い全員の、二十倍以上なのだ!",
+      "news_index": 1,
+      "start_sec": 143.96,
+      "end_sec": 148.19,
+      "display": "650!? ボクの知り合い全員の、20倍以上なのだ!",
+      "caption_phrases": [
+        "650!? ",
+        "ボクの知り合い全員の、",
+        "20倍以上なのだ!"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "人じゃなくて、組織の数よ。今回のチタニウムは、その枠の中にさらに厳しい部屋を作って入れたの。",
+      "news_index": 1,
+      "start_sec": 148.34,
+      "end_sec": 154.64,
+      "display": "人じゃなくて、組織の数よ。今回のTitaniumは、その枠の中にさらに厳しい部屋を作って入れたの。",
+      "caption_phrases": [
+        "人じゃなくて、",
+        "組織の数よ。",
+        "今回のTitaniumは、",
+        "その枠の中に",
+        "さらに厳しい部屋を",
+        "作って入れたの。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ほかの会社も、こういう出し方をしてるのだ?",
+      "news_index": 1,
+      "start_sec": 154.79,
+      "end_sec": 157.8,
+      "caption_phrases": [
+        "ほかの会社も、",
+        "こういう出し方を",
+        "してるのだ?"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アンソロピックも今年の四月、サイバーに強いクロード ミトスを、選んだ組織だけに使わせる取り組みを始めたわ。",
+      "news_index": 1,
+      "start_sec": 157.95,
+      "end_sec": 164.68,
+      "display": "Anthropicも今年の4月、サイバーに強いClaude Mythosを、選んだ組織だけに使わせる取り組みを始めたわ。",
+      "caption_phrases": [
+        "Anthropicも今年の4月、",
+        "サイバーに強い",
+        "Claude Mythosを、",
+        "選んだ組織だけに",
+        "使わせる取り組みを",
+        "始めたわ。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、強いAIは会員制っていうのが流行りなのだ?",
+      "news_index": 1,
+      "start_sec": 164.83,
+      "end_sec": 168.95,
+      "caption_phrases": [
+        "じゃあ、",
+        "強いAIは会員制っていうのが",
+        "流行りなのだ?"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "流行りというより、各社が同じ悩みにぶつかってるの。つまり、守る力はそのまま攻める力にもなるってことよ。",
+      "news_index": 1,
+      "start_sec": 169.1,
+      "end_sec": 176.32,
+      "caption_phrases": [
+        "流行りというより、",
+        "各社が同じ悩みに",
+        "ぶつかってるの。",
+        "つまり、",
+        "守る力はそのまま",
+        "攻める力にもなるってことよ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "鍵屋さんの技術は、泥棒の技術でもあるのだ……。",
+      "news_index": 1,
+      "start_sec": 176.47,
+      "end_sec": 180.73,
+      "caption_phrases": [
+        "鍵屋さんの技術は、",
+        "泥棒の技術でもあるのだ……。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。チタニウムは、グーグルのジェミニ フォーの安全の仕組みの上に作った、サイバー専門版よ。",
+      "news_index": 2,
+      "start_sec": 180.88,
+      "end_sec": 187.55,
+      "display": "ここからは中身ね。Titaniumは、GoogleのGemini 4の安全の仕組みの上に作った、サイバー専門版よ。",
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "Titaniumは、",
+        "GoogleのGemini 4の",
+        "安全の仕組みの上に",
+        "作った、",
+        "サイバー専門版よ。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "普段のジェミニと、何が違うのだ?",
+      "news_index": 2,
+      "start_sec": 187.7,
+      "end_sec": 190.45,
+      "display": "普段のGeminiと、何が違うのだ?",
+      "caption_phrases": [
+        "普段のGeminiと、",
+        "何が違うのだ?"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "サイバー分野の専門家ね。穴を見つける、悪用できるか試す、侵入テスト、直し方を書く、マルウェアを解析する、会社の守りを手伝う、それにエーアイを攻撃役として試す。七つの力があるとグーグルは言ってるわ。",
+      "news_index": 2,
+      "start_sec": 190.6,
+      "end_sec": 204.43,
+      "display": "サイバー分野の専門家ね。穴を見つける、悪用できるか試す、侵入テスト、直し方を書く、マルウェアを解析する、会社の守りを手伝う、それにAIを攻撃役として試す。七つの力があるとGoogleは言ってるわ。",
+      "caption_phrases": [
+        "サイバー分野の専門家ね。",
+        "穴を見つける、",
+        "悪用できるか試す、",
+        "侵入テスト、",
+        "直し方を書く、",
+        "マルウェアを解析する、",
+        "会社の守りを手伝う、",
+        "それにAIを攻撃役として試す。",
+        "七つの力があると",
+        "Googleは言ってるわ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "見つける、試す、直す。健康診断と再検査と手術を、一人でやるお医者さんなのだ!",
+      "news_index": 2,
+      "start_sec": 204.58,
+      "end_sec": 210.78,
+      "caption_phrases": [
+        "見つける、試す、直す。",
+        "健康診断と再検査と手術を、",
+        "一人でやる",
+        "お医者さんなのだ!"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "ちょっと大げさだけど、流れはそれね。まず目玉は、腕利きの研究者や研究グループ五組に、48時間だけ触ってもらった結果よ。",
+      "news_index": 2,
+      "start_sec": 210.93,
+      "end_sec": 219.76,
+      "display": "ちょっと大げさだけど、流れはそれね。まず目玉は、腕利きの研究者や研究グループ5組に、48時間だけ触ってもらった結果よ。",
+      "caption_phrases": [
+        "ちょっと大げさだけど、",
+        "流れはそれね。",
+        "まず目玉は、",
+        "腕利きの研究者や",
+        "研究グループ5組に、",
+        "48時間だけ",
+        "触ってもらった結果よ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "48時間って、二日なのだ。二日で何が見つかるのだ?",
+      "news_index": 2,
+      "start_sec": 219.91,
+      "end_sec": 224.21,
+      "display": "48時間って、2日なのだ。2日で何が見つかるのだ?",
+      "caption_phrases": [
+        "48時間って、",
+        "2日なのだ。",
+        "2日で何が見つかるのだ?"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ネットの大事なシステムで、ゼロデイを100件以上見つけて報告したそうよ。",
+      "news_index": 2,
+      "start_sec": 224.36,
+      "end_sec": 229.01,
+      "caption_phrases": [
+        "ネットの大事なシステムで、",
+        "ゼロデイを100件以上",
+        "見つけて報告したそうよ。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "二日で100個!? ボクが二日かけて見つけられるのは、なくした消しゴム一個なのだ!",
+      "news_index": 2,
+      "start_sec": 229.16,
+      "end_sec": 234.35,
+      "display": "2日で100個!? ボクが2日かけて見つけられるのは、なくした消しゴム一個なのだ!",
+      "caption_phrases": [
+        "2日で100個!? ",
+        "ボクが2日かけて",
+        "見つけられるのは、",
+        "なくした消しゴム",
+        "一個なのだ!"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "消しゴムと一緒にしないで。見つかった穴は全部、持ち主へ知らせる責任ある開示の手順に回していて、今は詳しい中身を公表していないわ。",
+      "news_index": 2,
+      "start_sec": 234.5,
+      "end_sec": 243.26,
+      "caption_phrases": [
+        "消しゴムと一緒にしないで。",
+        "見つかった穴は全部、",
+        "持ち主へ知らせる",
+        "責任ある開示の手順に",
+        "回していて、",
+        "今は詳しい中身を",
+        "公表していないわ。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "直る前に言いふらしたら、泥棒に地図を配るようなものなのだ。",
+      "news_index": 2,
+      "start_sec": 243.41,
+      "end_sec": 247.67,
+      "caption_phrases": [
+        "直る前に",
+        "言いふらしたら、",
+        "泥棒に地図を",
+        "配るようなものなのだ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。次はクロミウム、グーグルのブラウザ、クロームの土台になってる公開のソフトよ。",
+      "news_index": 2,
+      "start_sec": 247.82,
+      "end_sec": 253.59,
+      "display": "そういうこと。次はChromium、Googleのブラウザ、Chromeの土台になってる公開のソフトよ。",
+      "caption_phrases": [
+        "そういうこと。",
+        "次はChromium、",
+        "Googleのブラウザ、",
+        "Chromeの土台になってる",
+        "公開のソフトよ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "クロームって、ボクが毎日動画を見てるやつなのだ!",
+      "news_index": 2,
+      "start_sec": 253.74,
+      "end_sec": 257.47,
+      "display": "Chromeって、ボクが毎日動画を見てるやつなのだ!",
+      "caption_phrases": [
+        "Chromeって、",
+        "ボクが毎日",
+        "動画を見てるやつなのだ!"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "クロームの守りのチームが、コードメンダーに入れて試したら、同じクラスの競合モデルの五倍もの確認済みの穴を見つけたそうよ。",
+      "news_index": 2,
+      "start_sec": 257.62,
+      "end_sec": 265.21,
+      "display": "Chromeの守りのチームが、CodeMenderに入れて試したら、同じクラスの競合モデルの5倍もの確認済みの穴を見つけたそうよ。",
+      "caption_phrases": [
+        "Chromeの守りのチームが、",
+        "CodeMenderに入れて試したら、",
+        "同じクラスの競合モデルの",
+        "5倍もの確認済みの",
+        "穴を見つけたそうよ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "五倍!? 宝探しで、友達が一個掘り当てる間に五個掘り当てるのだ!",
+      "news_index": 2,
+      "start_sec": 265.36,
+      "end_sec": 270.26,
+      "display": "5倍!? 宝探しで、友達が一個掘り当てる間に5個掘り当てるのだ!",
+      "caption_phrases": [
+        "5倍!? ",
+        "宝探しで、",
+        "友達が一個掘り当てる間に",
+        "5個掘り当てるのだ!"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "これまで知られてなかった穴が140件よ。直し方も、ほかの有力なモデルより良いものを、97%以上の場面で書けたそうなの。",
+      "news_index": 2,
+      "start_sec": 270.41,
+      "end_sec": 279.2,
+      "caption_phrases": [
+        "これまで知られてなかった",
+        "穴が140件よ。",
+        "直し方も、",
+        "ほかの有力なモデルより",
+        "良いものを、",
+        "97%以上の場面で",
+        "書けたそうなの。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、負けた競合って、どこの会社なのだ?",
+      "news_index": 2,
+      "start_sec": 279.35,
+      "end_sec": 282.61,
+      "caption_phrases": [
+        "で、負けた競合って、",
+        "どこの会社なのだ?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこは名前を出してないの。だから五倍は、相手の分からない比べっことして割り引いて聞くのがいいわ。",
+      "news_index": 2,
+      "start_sec": 282.76,
+      "end_sec": 288.79,
+      "display": "そこは名前を出してないの。だから5倍は、相手の分からない比べっことして割り引いて聞くのがいいわ。",
+      "caption_phrases": [
+        "そこは名前を出してないの。",
+        "だから5倍は、",
+        "相手の分からない",
+        "比べっことして",
+        "割り引いて聞くのがいいわ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "相手の名前を隠した徒競走だよ。ちょっとずるいのだ。",
+      "news_index": 2,
+      "start_sec": 288.94,
+      "end_sec": 292.3,
+      "caption_phrases": [
+        "相手の名前を隠した",
+        "徒競走だよ。",
+        "ちょっとずるいのだ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次は守る現場の話、アラートの仕分けよ。",
+      "news_index": 2,
+      "start_sec": 292.45,
+      "end_sec": 295.39,
+      "caption_phrases": [
+        "次は守る現場の話、",
+        "アラートの仕分けよ。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "あらーと? 朝の目覚まし時計なのだ?",
+      "news_index": 2,
+      "start_sec": 295.54,
+      "end_sec": 299.0,
+      "caption_phrases": [
+        "あらーと? ",
+        "朝の目覚まし時計なのだ?"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "会社のネットで怪しい動きがあると鳴る、警報のことよ。毎日山ほど鳴るから、本物か空振りかを見分けるのが大仕事なの。",
+      "news_index": 2,
+      "start_sec": 299.15,
+      "end_sec": 306.97,
+      "caption_phrases": [
+        "会社のネットで",
+        "怪しい動きがあると",
+        "鳴る、警報のことよ。",
+        "毎日山ほど鳴るから、",
+        "本物か空振りかを",
+        "見分けるのが大仕事なの。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "オオカミ少年の警報が、毎日何百回も鳴ってる感じなのだ。",
+      "news_index": 2,
+      "start_sec": 307.12,
+      "end_sec": 313.46,
+      "caption_phrases": [
+        "オオカミ少年の警報が、",
+        "毎日何百回も",
+        "鳴ってる感じなのだ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まさにそれ。本物のお客さんの警報を使ったテストで正答率は85.2%、前に一番点が高かったモデルより2.3倍以上速かったそうよ。",
+      "news_index": 2,
+      "start_sec": 313.61,
+      "end_sec": 323.82,
+      "caption_phrases": [
+        "まさにそれ。",
+        "本物のお客さんの",
+        "警報を使ったテストで",
+        "正答率は85.2%、",
+        "前に一番点が高かった",
+        "モデルより",
+        "2.3倍以上",
+        "速かったそうよ。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "グーグルのほかにも、試した会社はあるのだ?",
+      "news_index": 2,
+      "start_sec": 323.97,
+      "end_sec": 327.01,
+      "display": "Googleのほかにも、試した会社はあるのだ?",
+      "caption_phrases": [
+        "Googleのほかにも、",
+        "試した会社はあるのだ?"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グーグル傘下のクラウドセキュリティ会社ウィズが、グーグルと一緒に、現実の攻撃経路をもとにした42個の模擬環境で侵入テストの評価を作ったの。成功率はチタニウムが約76%、一般向けのジェミニ フォー ネオンが約46%よ。",
+      "news_index": 2,
+      "start_sec": 327.16,
+      "end_sec": 343.08,
+      "display": "Google傘下のクラウドセキュリティ会社Wizが、Googleと一緒に、現実の攻撃経路をもとにした42個の模擬環境で侵入テストの評価を作ったの。成功率はTitaniumが約76%、一般向けのGemini 4 Neonが約46%よ。",
+      "caption_phrases": [
+        "Google傘下の",
+        "クラウドセキュリティ会社Wizが、",
+        "Googleと一緒に、",
+        "現実の攻撃経路をもとにした",
+        "42個の模擬環境で",
+        "侵入テストの評価を作ったの。",
+        "成功率はTitaniumが約76%、",
+        "一般向けのGemini 4 Neonが",
+        "約46%よ。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "30点も差があるのだ! テストが46点から76点になったら、誰だって泣いて喜ぶのだ!",
+      "news_index": 2,
+      "start_sec": 343.23,
+      "end_sec": 349.91,
+      "caption_phrases": [
+        "30点も差があるのだ! ",
+        "テストが46点から76点になったら、",
+        "誰だって",
+        "泣いて喜ぶのだ!"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ、そのテストは一緒に作った会社のもので、ウィズはこのモデルを使う商品も売ってるの。身内の採点だって点は覚えておいてね。",
+      "news_index": 2,
+      "start_sec": 350.06,
+      "end_sec": 357.92,
+      "display": "ただ、そのテストは一緒に作った会社のもので、Wizはこのモデルを使う商品も売ってるの。身内の採点だって点は覚えておいてね。",
+      "caption_phrases": [
+        "ただ、そのテストは",
+        "一緒に作った会社のもので、",
+        "Wizはこのモデルを使う",
+        "商品も売ってるの。",
+        "身内の採点だって点は",
+        "覚えておいてね。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "親戚のおじさんが審査員の、のど自慢大会なのだ。",
+      "news_index": 2,
+      "start_sec": 358.07,
+      "end_sec": 362.26,
+      "caption_phrases": [
+        "親戚のおじさんが審査員の、",
+        "のど自慢大会なのだ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次は出し方の仕組みよ。新しくできたのが、フェアウィンド ビーコンっていう一段厳しい部屋なの。",
+      "news_index": 2,
+      "start_sec": 362.41,
+      "end_sec": 368.01,
+      "caption_phrases": [
+        "次は出し方の仕組みよ。",
+        "新しくできたのが、",
+        "フェアウィンド ビーコンっていう",
+        "一段厳しい部屋なの。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ビーコンって、灯台の光みたいなやつなのだ?",
+      "news_index": 2,
+      "start_sec": 368.16,
+      "end_sec": 371.49,
+      "caption_phrases": [
+        "ビーコンって、",
+        "灯台の光みたいなやつなのだ?"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、のろしや灯台の意味ね。入れるのは、審査を通った電気や水道みたいな大事な設備の会社、同盟国の政府、それに認められた攻撃テストや研究の会社だけよ。",
+      "news_index": 2,
+      "start_sec": 371.64,
+      "end_sec": 382.42,
+      "caption_phrases": [
+        "そう、のろしや灯台の意味ね。",
+        "入れるのは、",
+        "審査を通った",
+        "電気や水道みたいな",
+        "大事な設備の会社、",
+        "同盟国の政府、",
+        "それに認められた",
+        "攻撃テストや",
+        "研究の会社だけよ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "攻撃テストの会社? 攻撃しちゃうのだ?",
+      "news_index": 2,
+      "start_sec": 382.57,
+      "end_sec": 385.67,
+      "caption_phrases": [
+        "攻撃テストの会社? ",
+        "攻撃しちゃうのだ?"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "頼まれて、わざと忍び込んで穴を探す会社よ。本物の泥棒より先に、防犯の弱いところを見つける役ね。",
+      "news_index": 2,
+      "start_sec": 385.82,
+      "end_sec": 392.83,
+      "caption_phrases": [
+        "頼まれて、",
+        "わざと忍び込んで",
+        "穴を探す会社よ。",
+        "本物の泥棒より先に、",
+        "防犯の弱いところを",
+        "見つける役ね。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "防犯チェックの、泥棒役のプロなのだ。",
+      "news_index": 2,
+      "start_sec": 392.98,
+      "end_sec": 396.12,
+      "caption_phrases": [
+        "防犯チェックの、",
+        "泥棒役のプロなのだ。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "この部屋の中だけ、サイバーの悪用を止めるブレーキを、許可されたテストのためにゆるめられるの。一方で、生物兵器や核みたいな危険につながる守りは、ずっとかかったままよ。",
+      "news_index": 2,
+      "start_sec": 396.27,
+      "end_sec": 407.65,
+      "caption_phrases": [
+        "この部屋の中だけ、",
+        "サイバーの悪用を止める",
+        "ブレーキを、",
+        "許可されたテストのために",
+        "ゆるめられるの。",
+        "一方で、",
+        "生物兵器や核みたいな",
+        "危険につながる守りは、",
+        "ずっとかかったままよ。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "ブレーキをゆるめるって、ちょっとこわいのだ。",
+      "news_index": 2,
+      "start_sec": 407.8,
+      "end_sec": 411.3,
+      "caption_phrases": [
+        "ブレーキをゆるめるって、",
+        "ちょっとこわいのだ。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "だから審査を厳しくしてるの。名前が出てる参加企業は、クラウドストライクやパロアルトネットワークスなど、セキュリティの大手を中心に九社よ。",
+      "news_index": 2,
+      "start_sec": 411.45,
+      "end_sec": 420.02,
+      "display": "だから審査を厳しくしてるの。名前が出てる参加企業は、CrowdStrikeやPalo Alto Networksなど、セキュリティの大手を中心に9社よ。",
+      "caption_phrases": [
+        "だから審査を",
+        "厳しくしてるの。",
+        "名前が出てる参加企業は、",
+        "CrowdStrikeや",
+        "Palo Alto Networksなど、",
+        "セキュリティの大手を",
+        "中心に9社よ。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "お値段は、いくらなのだ?",
+      "news_index": 2,
+      "start_sec": 420.17,
+      "end_sec": 422.07
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "読ませる文字百万トークンで6ドル、書かせる文字百万トークンで30ドルよ。トークンは、AIが文字を数える単位ね。",
+      "news_index": 2,
+      "start_sec": 422.22,
+      "end_sec": 429.79,
+      "display": "読ませる文字100万トークンで6ドル、書かせる文字100万トークンで30ドルよ。トークンは、AIが文字を数える単位ね。",
+      "caption_phrases": [
+        "読ませる文字",
+        "100万トークンで6ドル、",
+        "書かせる文字",
+        "100万トークンで30ドルよ。",
+        "トークンは、",
+        "AIが文字を数える単位ね。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "高いのか安いのか、さっぱり分からないのだ。",
+      "news_index": 2,
+      "start_sec": 429.94,
+      "end_sec": 433.67,
+      "caption_phrases": [
+        "高いのか安いのか、",
+        "さっぱり分からないのだ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "報道によると、一般向けのネオンのちょうど倍ね。しかもお金を払えば誰でも使えるわけじゃなくて、審査に通った相手だけなの。",
+      "news_index": 2,
+      "start_sec": 433.82,
+      "end_sec": 442.03,
+      "display": "報道によると、一般向けのNeonのちょうど倍ね。しかもお金を払えば誰でも使えるわけじゃなくて、審査に通った相手だけなの。",
+      "caption_phrases": [
+        "報道によると、",
+        "一般向けのNeonの",
+        "ちょうど倍ね。",
+        "しかもお金を払えば",
+        "誰でも使えるわけじゃなくて、",
+        "審査に通った相手だけなの。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "お金があっても入れない、超高級の会員制レストランなのだ。",
+      "news_index": 2,
+      "start_sec": 442.18,
+      "end_sec": 446.1,
+      "caption_phrases": [
+        "お金があっても入れない、",
+        "超高級の",
+        "会員制レストランなのだ。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、分けて考えましょう。",
+      "news_index": 3,
+      "start_sec": 446.25,
+      "end_sec": 450.65,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちにどう関わるか、",
+        "分けて考えましょう。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクのスマホのジェミニに、明日からチタニウムが入るのだ?",
+      "news_index": 3,
+      "start_sec": 450.8,
+      "end_sec": 454.73,
+      "display": "ボクのスマホのGeminiに、明日からTitaniumが入るのだ?",
+      "caption_phrases": [
+        "ボクのスマホのGeminiに、",
+        "明日からTitaniumが",
+        "入るのだ?"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "普段のジェミニにする予定はない、とグーグルが話したと報じられてるわ。普通の人が直接さわる日は、当分来ないわね。",
+      "news_index": 3,
+      "start_sec": 454.88,
+      "end_sec": 462.23,
+      "display": "普段のGeminiにする予定はない、とGoogleが話したと報じられてるわ。普通の人が直接さわる日は、当分来ないわね。",
+      "caption_phrases": [
+        "普段のGeminiにする",
+        "予定はない、",
+        "とGoogleが話したと",
+        "報じられてるわ。",
+        "普通の人が直接さわる日は、",
+        "当分来ないわね。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "また入り口の前で、指をくわえて見てるだけなのだ……。",
+      "news_index": 3,
+      "start_sec": 462.38,
+      "end_sec": 466.09,
+      "caption_phrases": [
+        "また入り口の前で、",
+        "指をくわえて",
+        "見てるだけなのだ……。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "でも、間接的には関係あるの。一番近いのはクロームよ。",
+      "news_index": 3,
+      "start_sec": 466.24,
+      "end_sec": 470.56,
+      "display": "でも、間接的には関係あるの。一番近いのはChromeよ。",
+      "caption_phrases": [
+        "でも、間接的には",
+        "関係あるの。",
+        "一番近いのはChromeよ。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ボクが動画を見てるブラウザなのだ?",
+      "news_index": 3,
+      "start_sec": 470.71,
+      "end_sec": 473.07,
+      "caption_phrases": [
+        "ボクが動画を見てる",
+        "ブラウザなのだ?"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。穴が先に見つかって直れば、ブラウザを更新するだけでその守りを受け取れるの。クロームは今年、2,000件以上の安全の修正を入れたそうよ。",
+      "news_index": 3,
+      "start_sec": 473.22,
+      "end_sec": 482.38,
+      "display": "そう。穴が先に見つかって直れば、ブラウザを更新するだけでその守りを受け取れるの。Chromeは今年、2,000件以上の安全の修正を入れたそうよ。",
+      "caption_phrases": [
+        "そう。穴が先に見つかって",
+        "直れば、",
+        "ブラウザを更新するだけで",
+        "その守りを受け取れるの。",
+        "Chromeは今年、",
+        "2,000件以上の",
+        "安全の修正を",
+        "入れたそうよ。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "じゃあ、更新ボタンをちゃんと押すのが、ボクの仕事なのだ!",
+      "news_index": 3,
+      "start_sec": 482.53,
+      "end_sec": 486.32,
+      "caption_phrases": [
+        "じゃあ、",
+        "更新ボタンを",
+        "ちゃんと押すのが、",
+        "ボクの仕事なのだ!"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それが一番効くわ。次は会社で働く人ね。セキュリティの担当者には、警報の仕分けを手伝う相棒になってくれそうだわ。",
+      "news_index": 3,
+      "start_sec": 486.47,
+      "end_sec": 494.22,
+      "caption_phrases": [
+        "それが一番効くわ。",
+        "次は会社で働く人ね。",
+        "セキュリティの担当者には、",
+        "警報の仕分けを手伝う",
+        "相棒になってくれそうだわ。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "夜中に警報で叩き起こされる人が、減るのだ?",
+      "news_index": 3,
+      "start_sec": 494.37,
+      "end_sec": 499.24,
+      "caption_phrases": [
+        "夜中に警報で",
+        "叩き起こされる人が、",
+        "減るのだ?"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "減る可能性はあるわ。ただ使えるのは審査を通った会社だけだから、まずは大きな会社や、守りの会社のお客さんからね。",
+      "news_index": 3,
+      "start_sec": 499.39,
+      "end_sec": 507.38,
+      "caption_phrases": [
+        "減る可能性はあるわ。",
+        "ただ使えるのは",
+        "審査を通った会社だけだから、",
+        "まずは大きな会社や、",
+        "守りの会社の",
+        "お客さんからね。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "小さい会社や役所は、置いていかれるのだ?",
+      "news_index": 3,
+      "start_sec": 507.53,
+      "end_sec": 510.77,
+      "caption_phrases": [
+        "小さい会社や役所は、",
+        "置いていかれるのだ?"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこで、スキャン フォー グッドっていう取り組みがあるの。大事な設備や公共の団体を無料で診断していて、そこにチタニウムを使い始めたそうよ。",
+      "news_index": 3,
+      "start_sec": 510.92,
+      "end_sec": 519.6,
+      "display": "そこで、スキャン フォー グッドっていう取り組みがあるの。大事な設備や公共の団体を無料で診断していて、そこにTitaniumを使い始めたそうよ。",
+      "caption_phrases": [
+        "そこで、",
+        "スキャン フォー グッドっていう",
+        "取り組みがあるの。",
+        "大事な設備や",
+        "公共の団体を",
+        "無料で診断していて、",
+        "そこにTitaniumを",
+        "使い始めたそうよ。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "無料なのだ! 町の無料健康相談みたいなのだ。",
+      "news_index": 3,
+      "start_sec": 519.75,
+      "end_sec": 523.51,
+      "caption_phrases": [
+        "無料なのだ! ",
+        "町の無料健康相談みたいなのだ。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次はプログラムを作る人。自分のソフトの穴を、思ったより早く指摘される時代になるわ。",
+      "news_index": 3,
+      "start_sec": 523.66,
+      "end_sec": 529.28,
+      "caption_phrases": [
+        "次はプログラムを作る人。",
+        "自分のソフトの穴を、",
+        "思ったより早く",
+        "指摘される時代になるわ。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "宿題を出した瞬間に、赤ペンが飛んでくるのだ……。",
+      "news_index": 3,
+      "start_sec": 529.43,
+      "end_sec": 533.85,
+      "caption_phrases": [
+        "宿題を出した瞬間に、",
+        "赤ペンが飛んでくるのだ……。"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "要するに、直す量が増えるってことね。参加企業のコメントにも、直すべきバグがずっと増えた、ってあったわ。",
+      "news_index": 3,
+      "start_sec": 534.0,
+      "end_sec": 540.85,
+      "caption_phrases": [
+        "要するに、",
+        "直す量が増えるってことね。",
+        "参加企業のコメントにも、",
+        "直すべきバグが",
+        "ずっと増えた、",
+        "ってあったわ。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "昨日の朝のディープシークの話とは、つながるのだ?",
+      "news_index": 3,
+      "start_sec": 541.0,
+      "end_sec": 544.48,
+      "display": "昨日の朝のDeepSeekの話とは、つながるのだ?",
+      "caption_phrases": [
+        "昨日の朝のDeepSeekの話とは、",
+        "つながるのだ?"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "同じ週、ディープシークの安い公開モデルが、サイバーの攻め方を競う外部の評価で、20の組み合わせの中で一位だったと報じられたの。解けた課題一件あたり、約1.08ドルよ。",
+      "news_index": 3,
+      "start_sec": 544.63,
+      "end_sec": 556.25,
+      "display": "同じ週、DeepSeekの安い公開モデルが、サイバーの攻め方を競う外部の評価で、20の組み合わせの中で一位だったと報じられたの。解けた課題一件あたり、約1.08ドルよ。",
+      "caption_phrases": [
+        "同じ週、",
+        "DeepSeekの安い公開モデルが、",
+        "サイバーの攻め方を競う",
+        "外部の評価で、",
+        "20の組み合わせの中で",
+        "一位だったと",
+        "報じられたの。",
+        "解けた課題一件あたり、",
+        "約1.08ドルよ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "1ドルちょっと!? 自販機のジュース一本ぶんで、鍵開けの仕事を一件こなすのだ!",
+      "news_index": 3,
+      "start_sec": 556.4,
+      "end_sec": 561.86,
+      "caption_phrases": [
+        "1ドルちょっと!? ",
+        "自販機のジュース一本ぶんで、",
+        "鍵開けの仕事を",
+        "一件こなすのだ!"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "つまり、安くて誰でも持てる公開モデルにも、審査で相手を選ぶ強いモデルにも、攻めと守りの両方に使える力があるってことね。守る側が先に強い道具を持たないと追いつかない、って焦りが背景にあるわ。",
+      "news_index": 3,
+      "start_sec": 562.01,
+      "end_sec": 575.64,
+      "caption_phrases": [
+        "つまり、",
+        "安くて誰でも持てる",
+        "公開モデルにも、",
+        "審査で相手を選ぶ",
+        "強いモデルにも、",
+        "攻めと守りの両方に",
+        "使える力があるってことね。",
+        "守る側が先に",
+        "強い道具を持たないと",
+        "追いつかない、",
+        "って焦りが背景にあるわ。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "同じ鍵開け道具でも、安い公開品と、会員制の高性能品が並んでるのだ。",
+      "news_index": 3,
+      "start_sec": 575.79,
+      "end_sec": 581.98,
+      "caption_phrases": [
+        "同じ鍵開け道具でも、",
+        "安い公開品と、",
+        "会員制の高性能品が",
+        "並んでるのだ。"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "うまくまとめたわね。すぐ生活が変わる話じゃなくて、裏側の守りが入れ替わってる話、と覚えておいて。",
+      "news_index": 3,
+      "start_sec": 582.13,
+      "end_sec": 588.79,
+      "caption_phrases": [
+        "うまくまとめたわね。",
+        "すぐ生活が変わる話じゃなくて、",
+        "裏側の守りが",
+        "入れ替わってる話、",
+        "と覚えておいて。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 588.87,
+      "end_sec": 592.31,
+      "caption_phrases": [
+        "最後に、",
+        "これから何を",
+        "見ておけばいいか。",
+        "四つあるわ。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "指を四本立てて、待ってるのだ!",
+      "news_index": 4,
+      "start_sec": 592.46,
+      "end_sec": 594.82,
+      "caption_phrases": [
+        "指を四本立てて、",
+        "待ってるのだ!"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は外の検証。今回の数字は、グーグルと協力企業が出したものばかりなの。",
+      "news_index": 4,
+      "start_sec": 594.97,
+      "end_sec": 600.41,
+      "display": "一つ目は外の検証。今回の数字は、Googleと協力企業が出したものばかりなの。",
+      "caption_phrases": [
+        "一つ目は外の検証。",
+        "今回の数字は、",
+        "Googleと協力企業が",
+        "出したものばかりなの。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "健康診断の結果を、別の病院でも確かめてもらう番なのだ。",
+      "news_index": 4,
+      "start_sec": 600.56,
+      "end_sec": 605.23,
+      "caption_phrases": [
+        "健康診断の結果を、",
+        "別の病院でも",
+        "確かめてもらう番なのだ。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目はコードメンダー。数週間のうちに、ビーコンの参加者向けにチタニウムが入る予定よ。",
+      "news_index": 4,
+      "start_sec": 605.38,
+      "end_sec": 611.2,
+      "display": "二つ目はCodeMender。数週間のうちに、ビーコンの参加者向けにTitaniumが入る予定よ。",
+      "caption_phrases": [
+        "二つ目はCodeMender。",
+        "数週間のうちに、",
+        "ビーコンの参加者向けに",
+        "Titaniumが入る予定よ。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "三つ目は何なのだ?",
+      "news_index": 4,
+      "start_sec": 611.35,
+      "end_sec": 612.93
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "審査の基準。対象になる組織や安全対策の大枠は公開されてるけど、総合評価で何をどこまで満たせば通るのかは見えないの。",
+      "news_index": 4,
+      "start_sec": 613.08,
+      "end_sec": 622.03,
+      "caption_phrases": [
+        "審査の基準。",
+        "対象になる組織や",
+        "安全対策の大枠は",
+        "公開されてるけど、",
+        "総合評価で",
+        "何をどこまで満たせば",
+        "通るのかは見えないの。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "入れる人の決め方が見えないと、ちょっとモヤモヤするのだ。",
+      "news_index": 4,
+      "start_sec": 622.18,
+      "end_sec": 625.74,
+      "caption_phrases": [
+        "入れる人の決め方が",
+        "見えないと、",
+        "ちょっとモヤモヤするのだ。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目は、ほかの会社の出方。ミトスみたいな会員制が広がるのか、安い公開モデルとの差がどう動くか、ね。",
+      "news_index": 4,
+      "start_sec": 625.89,
+      "end_sec": 633.22,
+      "display": "四つ目は、ほかの会社の出方。Mythosみたいな会員制が広がるのか、安い公開モデルとの差がどう動くか、ね。",
+      "caption_phrases": [
+        "四つ目は、",
+        "ほかの会社の出方。",
+        "Mythosみたいな",
+        "会員制が広がるのか、",
+        "安い公開モデルとの",
+        "差がどう動くか、ね。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今朝は、グーグルが強すぎる守りのAI、ジェミニ チタニウムを、審査に通った相手だけに渡した話だったのだ。",
+      "news_index": 5,
+      "start_sec": 633.37,
+      "end_sec": 640.67,
+      "display": "今朝は、Googleが強すぎる守りのAI、Gemini Titaniumを、審査に通った相手だけに渡した話だったのだ。",
+      "caption_phrases": [
+        "今朝は、",
+        "Googleが強すぎる守りのAI、",
+        "Gemini Titaniumを、",
+        "審査に通った相手だけに",
+        "渡した話だったのだ。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね。二日でゼロデイ100件以上、クロームでは競合の五倍とうたうけど、数字はどれも自己申告で、使えるのはビーコンの審査を通った相手だけよ。",
+      "news_index": 5,
+      "start_sec": 640.82,
+      "end_sec": 650.57,
+      "display": "まとめるわね。2日でゼロデイ100件以上、Chromeでは競合の5倍とうたうけど、数字はどれも自己申告で、使えるのはビーコンの審査を通った相手だけよ。",
+      "caption_phrases": [
+        "まとめるわね。",
+        "2日でゼロデイ100件以上、",
+        "Chromeでは",
+        "競合の5倍とうたうけど、",
+        "数字はどれも自己申告で、",
+        "使えるのはビーコンの",
+        "審査を通った相手だけよ。"
+      ]
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "壊れた鍵と、オオカミ少年の警報と、会員制の鍵屋さん。今日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 650.72,
+      "end_sec": 657.51,
+      "caption_phrases": [
+        "壊れた鍵と、",
+        "オオカミ少年の警報と、",
+        "会員制の鍵屋さん。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "雑談のついでに、クロームの更新も忘れずにね。聴いてくれてるかた、いってらっしゃい。気になる人は、グーグルの発表をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 657.66,
+      "end_sec": 666.26,
+      "display": "雑談のついでに、Chromeの更新も忘れずにね。聴いてくれてるかた、いってらっしゃい。気になる人は、Googleの発表をのぞいてみてね。",
+      "caption_phrases": [
+        "雑談のついでに、",
+        "Chromeの更新も",
+        "忘れずにね。",
+        "聴いてくれてるかた、",
+        "いってらっしゃい。",
+        "気になる人は、",
+        "Googleの発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 109,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "いってらっしゃいなのだー!",
+      "news_index": 5,
+      "start_sec": 666.41,
+      "end_sec": 667.91,
+      "caption_phrases": [
+        "いってらっしゃい",
+        "なのだー!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 668.61,
+      "end_sec": 676.91
+    }
+  ],
+  "wall_time_sec": 16.4,
+  "audio_url": "/audio/ai/20261217_050750.mp3?v=1797458600"
+}
