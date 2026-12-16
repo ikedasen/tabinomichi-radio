@@ -1,0 +1,1898 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-16T17:08:45+09:00",
+  "title": "OpenAIの自作AIチップがNVIDIAに挑む 〜Jalapeño、電力あたり最大17倍の条件〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 658.92,
+  "script_hash": "sha256:51b3c0ef87c20888e7708f7a96b79785f39461f7a41985c58463611bc40db676",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 6.47
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 6.47,
+      "end_sec": 11.29,
+      "caption_phrases": [
+        "こんばんは、",
+        "旅の道ラジオ夜便、",
+        "テック深掘り回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだ! 今夜は一本、がっつり掘るのだ!",
+      "news_index": 0,
+      "start_sec": 11.44,
+      "end_sec": 15.47,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだ! ",
+        "今夜は一本、",
+        "がっつり掘るのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役は、オープンエーアイが初めて自分で作ったAIのチップ、ハラペーニョよ。",
+      "news_index": 0,
+      "start_sec": 15.62,
+      "end_sec": 20.99,
+      "display": "今夜の主役は、OpenAIが初めて自分で作ったAIのチップ、Jalapeñoよ。",
+      "caption_phrases": [
+        "今夜の主役は、",
+        "OpenAIが初めて",
+        "自分で作った",
+        "AIのチップ、",
+        "Jalapeñoよ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ハラペーニョ!? チャットジーピーティーの会社が、唐辛子の八百屋さんを始めたのだ?",
+      "news_index": 0,
+      "start_sec": 21.14,
+      "end_sec": 26.45,
+      "display": "Jalapeño!? ChatGPTの会社が、唐辛子の八百屋さんを始めたのだ?",
+      "caption_phrases": [
+        "Jalapeño!? ",
+        "ChatGPTの会社が、",
+        "唐辛子の八百屋さんを",
+        "始めたのだ?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "始めてないわよ、唐辛子はチップの愛称。そのチップが、エヌビディアの最新の機械より、電気あたりで最大17倍よく働いたって結果が出たの。",
+      "news_index": 0,
+      "start_sec": 26.6,
+      "end_sec": 35.85,
+      "display": "始めてないわよ、唐辛子はチップの愛称。そのチップが、NVIDIAの最新の機械より、電気あたりで最大17倍よく働いたって結果が出たの。",
+      "caption_phrases": [
+        "始めてないわよ、",
+        "唐辛子はチップの愛称。",
+        "そのチップが、",
+        "NVIDIAの",
+        "最新の機械より、",
+        "電気あたりで",
+        "最大17倍",
+        "よく働いたって",
+        "結果が出たの。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "17倍!? でも最大って付くと、急に怪しく聞こえるのだ。",
+      "news_index": 0,
+      "start_sec": 36.0,
+      "end_sec": 40.5,
+      "caption_phrases": [
+        "17倍!? ",
+        "でも最大って付くと、",
+        "急に怪しく",
+        "聞こえるのだ。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい勘ね。今夜はその最大の中身まで、じっくりほどいていくわ。",
+      "news_index": 0,
+      "start_sec": 40.65,
+      "end_sec": 44.9,
+      "caption_phrases": [
+        "いい勘ね。",
+        "今夜はその",
+        "最大の中身まで、",
+        "じっくり",
+        "ほどいていくわ。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。AIのチップって聞いて、何を思い浮かべる?",
+      "news_index": 1,
+      "start_sec": 44.98,
+      "end_sec": 49.11,
+      "caption_phrases": [
+        "まず背景から。",
+        "AIのチップって聞いて、",
+        "何を思い浮かべる?"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "エヌビディアなのだ! 前に、AIの世界のお米屋さんって言ってたのだ。",
+      "news_index": 1,
+      "start_sec": 49.26,
+      "end_sec": 54.08,
+      "display": "NVIDIAなのだ! 前に、AIの世界のお米屋さんって言ってたのだ。",
+      "caption_phrases": [
+        "NVIDIAなのだ! ",
+        "前に、AIの世界の",
+        "お米屋さんって",
+        "言ってたのだ。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "よく覚えてたわね。AIを動かす計算は、ほとんどエヌビディアのジーピーユーっていうチップで回ってるの。",
+      "news_index": 1,
+      "start_sec": 54.23,
+      "end_sec": 60.58,
+      "display": "よく覚えてたわね。AIを動かす計算は、ほとんどNVIDIAのGPUっていうチップで回ってるの。",
+      "caption_phrases": [
+        "よく覚えてたわね。",
+        "AIを動かす計算は、",
+        "ほとんど",
+        "NVIDIAのGPUっていう",
+        "チップで回ってるの。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、オープンエーアイは、そのお米をいっぱい買ってるお客さんなのだ?",
+      "news_index": 1,
+      "start_sec": 60.73,
+      "end_sec": 65.1,
+      "display": "で、OpenAIは、そのお米をいっぱい買ってるお客さんなのだ?",
+      "caption_phrases": [
+        "で、OpenAIは、",
+        "そのお米を",
+        "いっぱい買ってる",
+        "お客さんなのだ?"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう、世界でも指折りの大口のお客さんよ。でも一社から買うしかないと、値段も納期も相手次第になっちゃうの。",
+      "news_index": 1,
+      "start_sec": 65.25,
+      "end_sec": 72.63,
+      "caption_phrases": [
+        "そう、世界でも",
+        "指折りの大口の",
+        "お客さんよ。",
+        "でも一社から",
+        "買うしかないと、",
+        "値段も納期も",
+        "相手次第に",
+        "なっちゃうの。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "お米屋さんが一軒しかない町なのだ。値上げされても、文句言えないのだ。",
+      "news_index": 1,
+      "start_sec": 72.78,
+      "end_sec": 77.36,
+      "caption_phrases": [
+        "お米屋さんが",
+        "一軒しかない町なのだ。",
+        "値上げされても、",
+        "文句言えないのだ。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。だから2025年の十月、オープンエーアイは半導体の会社ブロードコムと組んで、自前のチップを作るって発表したの。",
+      "news_index": 1,
+      "start_sec": 77.51,
+      "end_sec": 86.05,
+      "display": "そういうこと。だから2025年の10月、OpenAIは半導体の会社Broadcomと組んで、自前のチップを作るって発表したの。",
+      "caption_phrases": [
+        "そういうこと。",
+        "だから2025年の10月、",
+        "OpenAIは半導体の",
+        "会社Broadcomと",
+        "組んで、自前の",
+        "チップを作るって",
+        "発表したの。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ブロードコム? 聞いたことないのだ。",
+      "news_index": 1,
+      "start_sec": 86.2,
+      "end_sec": 88.66,
+      "display": "Broadcom? 聞いたことないのだ。",
+      "caption_phrases": [
+        "Broadcom? ",
+        "聞いたことないのだ。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "通信の部品や、大企業向けの特注チップが得意なアメリカの会社よ。グーグルの自前チップづくりも手伝ってきたと言われてるわ。",
+      "news_index": 1,
+      "start_sec": 88.81,
+      "end_sec": 96.69,
+      "display": "通信の部品や、大企業向けの特注チップが得意なアメリカの会社よ。Googleの自前チップづくりも手伝ってきたと言われてるわ。",
+      "caption_phrases": [
+        "通信の部品や、",
+        "大企業向けの",
+        "特注チップが得意な",
+        "アメリカの会社よ。",
+        "Googleの自前",
+        "チップづくりも",
+        "手伝ってきたと",
+        "言われてるわ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "特注って、オーダーメイドのスーツみたいなものなのだ?",
+      "news_index": 1,
+      "start_sec": 96.84,
+      "end_sec": 100.5,
+      "caption_phrases": [
+        "特注って、",
+        "オーダーメイドの",
+        "スーツみたいな",
+        "ものなのだ?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まさに。そのとき決めた規模が10ギガワット分で、2026年の後半から配り始めて、2029年の終わりまでに配り終える計画よ。",
+      "news_index": 1,
+      "start_sec": 100.65,
+      "end_sec": 109.67,
+      "caption_phrases": [
+        "まさに。",
+        "そのとき決めた規模が",
+        "10ギガワット分で、",
+        "2026年の後半から",
+        "配り始めて、",
+        "2029年の終わりまでに",
+        "配り終える計画よ。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ギガワット!? 電気の単位で、チップの量を数えるのだ!?",
+      "news_index": 1,
+      "start_sec": 109.82,
+      "end_sec": 113.87,
+      "caption_phrases": [
+        "ギガワット!? ",
+        "電気の単位で、",
+        "チップの量を",
+        "数えるのだ!?"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今のAI業界は、チップの個数より、どれだけの電気を食わせるかで規模を語るの。ここ、後で効いてくるわよ。",
+      "news_index": 1,
+      "start_sec": 114.02,
+      "end_sec": 121.09,
+      "caption_phrases": [
+        "今のAI業界は、",
+        "チップの個数より、",
+        "どれだけの電気を",
+        "食わせるかで",
+        "規模を語るの。",
+        "ここ、後で",
+        "効いてくるわよ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "了解なのだ。で、ハラペーニョはいつ出てきたのだ?",
+      "news_index": 1,
+      "start_sec": 121.24,
+      "end_sec": 124.71,
+      "display": "了解なのだ。で、Jalapeñoはいつ出てきたのだ?",
+      "caption_phrases": [
+        "了解なのだ。",
+        "で、Jalapeñoは",
+        "いつ出てきたのだ?"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "お披露目は2026年の六月二十四日。オープンエーアイ初の、AIの推論専用のチップとして発表されたの。",
+      "news_index": 1,
+      "start_sec": 124.86,
+      "end_sec": 132.43,
+      "display": "お披露目は2026年の6月24日。OpenAI初の、AIの推論専用のチップとして発表されたの。",
+      "caption_phrases": [
+        "お披露目は",
+        "2026年の6月24日。",
+        "OpenAI初の、",
+        "AIの推論専用の",
+        "チップとして",
+        "発表されたの。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "すいろん? 名探偵が犯人を当てるやつなのだ?",
+      "news_index": 1,
+      "start_sec": 132.58,
+      "end_sec": 136.24,
+      "caption_phrases": [
+        "すいろん? ",
+        "名探偵が犯人を",
+        "当てるやつなのだ?"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "惜しいわね。AIの仕事は勉強する学習と、勉強したことで答えを出す推論に分かれてて、チャットの返事は推論のほうよ。",
+      "news_index": 1,
+      "start_sec": 136.39,
+      "end_sec": 144.59,
+      "caption_phrases": [
+        "惜しいわね。",
+        "AIの仕事は",
+        "勉強する学習と、",
+        "勉強したことで",
+        "答えを出す推論に",
+        "分かれてて、",
+        "チャットの返事は",
+        "推論のほうよ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "あ、テスト勉強が学習で、本番のテストで答えを書くのが推論なのだ。",
+      "news_index": 1,
+      "start_sec": 144.74,
+      "end_sec": 150.01,
+      "caption_phrases": [
+        "あ、テスト勉強が",
+        "学習で、",
+        "本番のテストで",
+        "答えを書くのが",
+        "推論なのだ。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その通り。ハラペーニョは答えを出す側に特化してて、最初の回路設計コードから、製造用データを確定するテープアウトまでが約九か月だったって説明してるわ。",
+      "news_index": 1,
+      "start_sec": 150.16,
+      "end_sec": 160.34,
+      "display": "その通り。Jalapeñoは答えを出す側に特化してて、最初の回路設計コードから、製造用データを確定するテープアウトまでが約9か月だったって説明してるわ。",
+      "caption_phrases": [
+        "その通り。",
+        "Jalapeñoは",
+        "答えを出す側に",
+        "特化してて、",
+        "最初の回路設計",
+        "コードから、",
+        "製造用データを",
+        "確定する",
+        "テープアウトまでが",
+        "約9か月だったって",
+        "説明してるわ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "九か月!? チップって、もっと何年もかかるものじゃないのだ?",
+      "news_index": 1,
+      "start_sec": 160.49,
+      "end_sec": 164.73,
+      "display": "9か月!? チップって、もっと何年もかかるものじゃないのだ?",
+      "caption_phrases": [
+        "9か月!? ",
+        "チップって、",
+        "もっと何年も",
+        "かかるものじゃ",
+        "ないのだ?"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "普通はね。オープンエーアイの幹部は、自社のAIにも設計の探索や検証を手伝わせ、九か月でのテープアウトを支えたと説明しているわ。",
+      "news_index": 1,
+      "start_sec": 164.88,
+      "end_sec": 174.35,
+      "display": "普通はね。OpenAIの幹部は、自社のAIにも設計の探索や検証を手伝わせ、9か月でのテープアウトを支えたと説明しているわ。",
+      "caption_phrases": [
+        "普通はね。",
+        "OpenAIの幹部は、",
+        "自社のAIにも",
+        "設計の探索や",
+        "検証を手伝わせ、",
+        "9か月での",
+        "テープアウトを",
+        "支えたと",
+        "説明しているわ。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "AIが、自分の住む家を自分で設計したのだ。",
+      "news_index": 1,
+      "start_sec": 174.5,
+      "end_sec": 178.44,
+      "caption_phrases": [
+        "AIが、",
+        "自分の住む家を",
+        "自分で設計したのだ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "言い方はおしゃれね。作るのは台湾のティーエスエムシーと報じられてて、六月の時点で試作品がもう研究室で動いてたわ。",
+      "news_index": 1,
+      "start_sec": 178.59,
+      "end_sec": 186.25,
+      "display": "言い方はおしゃれね。作るのは台湾のTSMCと報じられてて、6月の時点で試作品がもう研究室で動いてたわ。",
+      "caption_phrases": [
+        "言い方はおしゃれね。",
+        "作るのは台湾の",
+        "TSMCと報じられてて、",
+        "6月の時点で",
+        "試作品がもう",
+        "研究室で動いてたわ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。今回の結果が出たのは、セミアナリシスっていう半導体の調査会社が運営する、AIの性能比べの場よ。",
+      "news_index": 2,
+      "start_sec": 186.33,
+      "end_sec": 194.55,
+      "display": "ここからは中身ね。今回の結果が出たのは、SemiAnalysisっていう半導体の調査会社が運営する、AIの性能比べの場よ。",
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "今回の結果が出たのは、",
+        "SemiAnalysisっていう",
+        "半導体の調査会社が",
+        "運営する、",
+        "AIの性能比べの場よ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "性能比べ? チップの運動会なのだ?",
+      "news_index": 2,
+      "start_sec": 194.7,
+      "end_sec": 197.89,
+      "caption_phrases": [
+        "性能比べ? ",
+        "チップの運動会なのだ?"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "近いわ。インファレンスエックスっていう比べっこの中に、エージェントエックスって種目があるの。",
+      "news_index": 2,
+      "start_sec": 198.04,
+      "end_sec": 203.36,
+      "display": "近いわ。InferenceXっていう比べっこの中に、AgentXって種目があるの。",
+      "caption_phrases": [
+        "近いわ。",
+        "InferenceXっていう",
+        "比べっこの中に、",
+        "AgentXって",
+        "種目があるの。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "エックスが多すぎて、目が回るのだ。",
+      "news_index": 2,
+      "start_sec": 203.51,
+      "end_sec": 206.61,
+      "caption_phrases": [
+        "エックスが多すぎて、",
+        "目が回るのだ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "中身はシンプル。実際のコーディングAIのセッションから、会話やコードの中身を取り除いて、入力の長さや分岐、タイミングを再現し、同じ形の負荷をチップにかけるの。",
+      "news_index": 2,
+      "start_sec": 206.76,
+      "end_sec": 217.66,
+      "caption_phrases": [
+        "中身はシンプル。",
+        "実際のコーディングAIの",
+        "セッションから、",
+        "会話やコードの",
+        "中身を取り除いて、",
+        "入力の長さや",
+        "分岐、タイミングを",
+        "再現し、",
+        "同じ形の負荷を",
+        "チップにかけるの。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "録画した試合を、別の選手にもう一回やらせる感じなのだ?",
+      "news_index": 2,
+      "start_sec": 217.81,
+      "end_sec": 222.25,
+      "caption_phrases": [
+        "録画した試合を、",
+        "別の選手に",
+        "もう一回やらせる",
+        "感じなのだ?"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "うまいわね。エージェント、ようは頼まれた用事を自分で何手も進めるAIの使い方を、本番に近い形で測る種目なのよ。",
+      "news_index": 2,
+      "start_sec": 222.4,
+      "end_sec": 230.43,
+      "caption_phrases": [
+        "うまいわね。",
+        "エージェント、",
+        "ようは頼まれた用事を",
+        "自分で何手も進める",
+        "AIの使い方を、",
+        "本番に近い形で",
+        "測る種目なのよ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、ハラペーニョが動かしたのは、チャットジーピーティーなのだ?",
+      "news_index": 2,
+      "start_sec": 230.58,
+      "end_sec": 234.5,
+      "display": "で、Jalapeñoが動かしたのは、ChatGPTなのだ?",
+      "caption_phrases": [
+        "で、Jalapeñoが",
+        "動かしたのは、",
+        "ChatGPTなのだ?"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そこが面白いところ。使ったのはメタのミューズ スパークの公開版で、総パラメータ8,160億の大きなモデルよ。",
+      "news_index": 2,
+      "start_sec": 234.65,
+      "end_sec": 242.22,
+      "display": "そこが面白いところ。使ったのはMetaのMuse Sparkの公開版で、総パラメータ8,160億の大きなモデルよ。",
+      "caption_phrases": [
+        "そこが面白いところ。",
+        "使ったのはMetaの",
+        "Muse Sparkの",
+        "公開版で、",
+        "総パラメータ",
+        "8,160億の",
+        "大きなモデルよ。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ライバルの会社のAIを、自分のチップで動かしたのだ!?",
+      "news_index": 2,
+      "start_sec": 242.37,
+      "end_sec": 246.27,
+      "caption_phrases": [
+        "ライバルの会社のAIを、",
+        "自分のチップで",
+        "動かしたのだ!?"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "わざとよ。自分のAI専用じゃない汎用のチップだって見せるためで、モデルを選んだのもオープンエーアイ自身ね。",
+      "news_index": 2,
+      "start_sec": 246.42,
+      "end_sec": 253.16,
+      "caption_phrases": [
+        "わざとよ。",
+        "自分のAI専用じゃない",
+        "汎用のチップだって",
+        "見せるためで、",
+        "モデルを選んだのも",
+        "オープンエーアイ自身ね。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "パラメータって何だったのだ? 8,160億って、何の数なのだ?",
+      "news_index": 2,
+      "start_sec": 253.31,
+      "end_sec": 258.59,
+      "caption_phrases": [
+        "パラメータって",
+        "何だったのだ? ",
+        "8,160億って、",
+        "何の数なのだ?"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIの脳みその中の、つまみの数みたいなものね。多いほど大きくて、動かすのに力がいるモデルよ。",
+      "news_index": 2,
+      "start_sec": 258.74,
+      "end_sec": 265.15,
+      "caption_phrases": [
+        "AIの脳みその中の、",
+        "つまみの数",
+        "みたいなものね。",
+        "多いほど大きくて、",
+        "動かすのに",
+        "力がいるモデルよ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "8,160億個のつまみ……。ボクはラジオのつまみ二個でも迷うのだ。",
+      "news_index": 2,
+      "start_sec": 265.3,
+      "end_sec": 271.93,
+      "caption_phrases": [
+        "8,160億個の",
+        "つまみ……。",
+        "ボクはラジオの",
+        "つまみ二個でも",
+        "迷うのだ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ肝心の数字。物差しは、電気1メガワットあたり、1秒に何トークン出せるか、よ。",
+      "news_index": 2,
+      "start_sec": 272.08,
+      "end_sec": 278.24,
+      "caption_phrases": [
+        "じゃあ肝心の数字。",
+        "物差しは、",
+        "電気1メガワット",
+        "あたり、",
+        "1秒に何トークン",
+        "出せるか、よ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "トークン? ゲームセンターのコインなのだ?",
+      "news_index": 2,
+      "start_sec": 278.39,
+      "end_sec": 281.41,
+      "caption_phrases": [
+        "トークン? ",
+        "ゲームセンターの",
+        "コインなのだ?"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIが文章を作るときの、言葉のかけらの単位よ。ざっくり、文字のひとかたまりだと思って。",
+      "news_index": 2,
+      "start_sec": 281.56,
+      "end_sec": 287.44,
+      "caption_phrases": [
+        "AIが文章を作るときの、",
+        "言葉のかけらの単位よ。",
+        "ざっくり、文字の",
+        "ひとかたまりだと",
+        "思って。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "じゃあ、同じ電気でどれだけたくさん言葉を出せるかの勝負なのだ。",
+      "news_index": 2,
+      "start_sec": 287.59,
+      "end_sec": 291.92,
+      "caption_phrases": [
+        "じゃあ、",
+        "同じ電気で",
+        "どれだけたくさん",
+        "言葉を出せるかの",
+        "勝負なのだ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。ハラペーニョは1メガワットあたり毎秒約2,210万トークン、エヌビディアのヴェラ ルービン エヌブイエル72は約129万トークンだったの。",
+      "news_index": 2,
+      "start_sec": 292.07,
+      "end_sec": 301.55,
+      "display": "そう。Jalapeñoは1メガワットあたり毎秒約2,210万トークン、NVIDIAのVera Rubin NVL72は約129万トークンだったの。",
+      "caption_phrases": [
+        "そう。Jalapeñoは",
+        "1メガワットあたり",
+        "毎秒約2,210万",
+        "トークン、",
+        "NVIDIAの",
+        "Vera Rubin NVL72は",
+        "約129万トークン",
+        "だったの。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "2,210万と129万!? ほんとに17倍くらいあるのだ!",
+      "news_index": 2,
+      "start_sec": 301.7,
+      "end_sec": 306.46,
+      "caption_phrases": [
+        "2,210万と129万!? ",
+        "ほんとに17倍くらい",
+        "あるのだ!"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ヴェラ ルービンはエヌビディアの最新世代。エヌブイエル72は、ジーピーユー72個を一つの棚にぎっしり詰めた大きな機械よ。",
+      "news_index": 2,
+      "start_sec": 306.61,
+      "end_sec": 314.49,
+      "display": "Vera RubinはNVIDIAの最新世代。NVL72は、GPU72個を一つの棚にぎっしり詰めた大きな機械よ。",
+      "caption_phrases": [
+        "Vera Rubinは",
+        "NVIDIAの最新世代。",
+        "NVL72は、",
+        "GPU72個を",
+        "一つの棚に",
+        "ぎっしり詰めた",
+        "大きな機械よ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "最新の横綱に、新入りの唐辛子が勝ったってことなのだ?",
+      "news_index": 2,
+      "start_sec": 314.64,
+      "end_sec": 319.02,
+      "caption_phrases": [
+        "最新の横綱に、",
+        "新入りの唐辛子が",
+        "勝ったってことなのだ?"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ここで条件を見てほしいの。比べたのは、返事が出そろうまで約4.4秒、十回に九回はその時間に収まる、っていう速さの地点よ。",
+      "news_index": 2,
+      "start_sec": 319.17,
+      "end_sec": 328.62,
+      "display": "ここで条件を見てほしいの。比べたのは、返事が出そろうまで約4.4秒、10回に9回はその時間に収まる、っていう速さの地点よ。",
+      "caption_phrases": [
+        "ここで条件を",
+        "見てほしいの。",
+        "比べたのは、",
+        "返事が出そろうまで",
+        "約4.4秒、",
+        "10回に9回は",
+        "その時間に収まる、",
+        "っていう速さの",
+        "地点よ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "速さの地点? 勝負の場所が、いくつもあるのだ?",
+      "news_index": 2,
+      "start_sec": 328.77,
+      "end_sec": 332.43,
+      "caption_phrases": [
+        "速さの地点? ",
+        "勝負の場所が、",
+        "いくつもあるのだ?"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "あるの。返事を急がせるほどチップはさばける量が減るから、急ぐか、まとめてたくさん運ぶか、の綱引きね。",
+      "news_index": 2,
+      "start_sec": 332.58,
+      "end_sec": 339.22,
+      "caption_phrases": [
+        "あるの。",
+        "返事を急がせるほど",
+        "チップはさばける",
+        "量が減るから、",
+        "急ぐか、",
+        "まとめてたくさん",
+        "運ぶか、の綱引きね。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "宅配便なのだ! 一個ずつ特急で届けるか、トラック満杯でまとめて運ぶか、なのだ。",
+      "news_index": 2,
+      "start_sec": 339.37,
+      "end_sec": 345.43,
+      "caption_phrases": [
+        "宅配便なのだ! ",
+        "一個ずつ特急で",
+        "届けるか、",
+        "トラック満杯で",
+        "まとめて",
+        "運ぶか、なのだ。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい例え。で、待ち時間をゆるめていくと差がどんどん縮むって、グラフを読み解いた報道が伝えてるの。",
+      "news_index": 2,
+      "start_sec": 345.58,
+      "end_sec": 351.99,
+      "caption_phrases": [
+        "いい例え。",
+        "で、待ち時間を",
+        "ゆるめていくと",
+        "差がどんどん縮むって、",
+        "グラフを読み解いた",
+        "報道が伝えてるの。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、縮むのだ!?",
+      "news_index": 2,
+      "start_sec": 352.14,
+      "end_sec": 353.75
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "約8秒の地点だと約3.2倍、約13秒だと約1.4倍。目いっぱい運ぶと、どちらも1メガワットあたり毎秒約5,600万トークンで並ぶそうよ。",
+      "news_index": 2,
+      "start_sec": 353.9,
+      "end_sec": 364.23,
+      "caption_phrases": [
+        "約8秒の地点だと",
+        "約3.2倍、",
+        "約13秒だと",
+        "約1.4倍。",
+        "目いっぱい運ぶと、",
+        "どちらも",
+        "1メガワットあたり",
+        "毎秒約5,600万",
+        "トークンで並ぶそうよ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "17倍って、一番得意な場所だけを切り取った数字だったのだ。",
+      "news_index": 2,
+      "start_sec": 364.38,
+      "end_sec": 368.96,
+      "caption_phrases": [
+        "17倍って、",
+        "一番得意な場所だけを",
+        "切り取った",
+        "数字だったのだ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。ただ急ぎの地点で強いのは本物の強みで、満杯の量に届くのも、ハラペーニョのほうがずっと短い待ち時間だったって。",
+      "news_index": 2,
+      "start_sec": 369.11,
+      "end_sec": 377.42,
+      "display": "そういうこと。ただ急ぎの地点で強いのは本物の強みで、満杯の量に届くのも、Jalapeñoのほうがずっと短い待ち時間だったって。",
+      "caption_phrases": [
+        "そういうこと。",
+        "ただ急ぎの地点で",
+        "強いのは",
+        "本物の強みで、",
+        "満杯の量に届くのも、",
+        "Jalapeñoのほうが",
+        "ずっと短い",
+        "待ち時間だったって。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "それと、この結果は誰が測ったのだ?",
+      "news_index": 2,
+      "start_sec": 377.57,
+      "end_sec": 380.32,
+      "caption_phrases": [
+        "それと、",
+        "この結果は",
+        "誰が測ったのだ?"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "出したのはオープンエーアイ自身よ。セミアナリシスの場に正式な先行版として提出した形で、第三者が測り直したとは書かれてないわ。",
+      "news_index": 2,
+      "start_sec": 380.47,
+      "end_sec": 389.48,
+      "display": "出したのはOpenAI自身よ。SemiAnalysisの場に正式な先行版として提出した形で、第三者が測り直したとは書かれてないわ。",
+      "caption_phrases": [
+        "出したのは",
+        "OpenAI自身よ。",
+        "SemiAnalysisの場に",
+        "正式な先行版として",
+        "提出した形で、",
+        "第三者が",
+        "測り直したとは",
+        "書かれてないわ。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "家で測った身長を、保健室に持っていった感じなのだ。",
+      "news_index": 2,
+      "start_sec": 389.63,
+      "end_sec": 393.24,
+      "caption_phrases": [
+        "家で測った身長を、",
+        "保健室に",
+        "持っていった",
+        "感じなのだ。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "言い方は厳しいけど、近いわね。チップ一枚の定格は700ワット。ただ、550ワット以下だったという実測値は八月に公表した別の三モデルでのテストの話で、今回のエージェントエックスの電力あたりの数字は、セミアナリシスの電力モデルで換算したものよ。",
+      "news_index": 2,
+      "start_sec": 393.39,
+      "end_sec": 410.15,
+      "display": "言い方は厳しいけど、近いわね。チップ一枚の定格は700ワット。ただ、550ワット以下だったという実測値は8月に公表した別の3モデルでのテストの話で、今回のAgentXの電力あたりの数字は、SemiAnalysisの電力モデルで換算したものよ。",
+      "caption_phrases": [
+        "言い方は厳しいけど、",
+        "近いわね。",
+        "チップ一枚の定格は",
+        "700ワット。",
+        "ただ、550ワット以下",
+        "だったという実測値は",
+        "8月に公表した",
+        "別の3モデルでの",
+        "テストの話で、",
+        "今回のAgentXの",
+        "電力あたりの数字は、",
+        "SemiAnalysisの",
+        "電力モデルで",
+        "換算したものよ。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "700ワットって、ドライヤーくらいなのだ?",
+      "news_index": 2,
+      "start_sec": 410.3,
+      "end_sec": 413.29,
+      "caption_phrases": [
+        "700ワットって、",
+        "ドライヤーくらいなのだ?"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "強めのドライヤーで1,200ワット前後だから、その半分ちょっとね。要するに、急ぎの仕事を少ない電気でこなすのが、ハラペーニョの売りってこと。",
+      "news_index": 2,
+      "start_sec": 413.44,
+      "end_sec": 422.14,
+      "caption_phrases": [
+        "強めのドライヤーで",
+        "1,200ワット前後だから、",
+        "その半分ちょっとね。",
+        "要するに、",
+        "急ぎの仕事を",
+        "少ない電気で",
+        "こなすのが、",
+        "ハラペーニョの",
+        "売りってこと。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、分けて考えましょう。",
+      "news_index": 3,
+      "start_sec": 422.22,
+      "end_sec": 426.61,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "分けて考えましょう。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクのスマホのチャットジーピーティーが、明日から速くなるのだ?",
+      "news_index": 3,
+      "start_sec": 426.76,
+      "end_sec": 430.9,
+      "display": "ボクのスマホのChatGPTが、明日から速くなるのだ?",
+      "caption_phrases": [
+        "ボクのスマホの",
+        "ChatGPTが、",
+        "明日から",
+        "速くなるのだ?"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "明日からは変わらないわ。社内のデータセンターに入れ始めるのが2026年の年末までの予定で、本格的な量産は2027年からと報じられてるの。",
+      "news_index": 3,
+      "start_sec": 431.05,
+      "end_sec": 440.86,
+      "caption_phrases": [
+        "明日からは",
+        "変わらないわ。",
+        "社内のデータセンターに",
+        "入れ始めるのが",
+        "2026年の",
+        "年末までの予定で、",
+        "本格的な量産は",
+        "2027年からと",
+        "報じられてるの。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "また窓の外から見学なのだ……。",
+      "news_index": 3,
+      "start_sec": 441.01,
+      "end_sec": 444.2,
+      "caption_phrases": [
+        "また窓の外から",
+        "見学なのだ……。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "でも、効いてくる道筋ははっきりしてるの。さっきのギガワットの話を思い出して。",
+      "news_index": 3,
+      "start_sec": 444.35,
+      "end_sec": 449.36,
+      "caption_phrases": [
+        "でも、効いてくる",
+        "道筋ははっきりしてるの。",
+        "さっきの",
+        "ギガワットの話を",
+        "思い出して。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "チップの数じゃなくて、電気の量で数えるってやつなのだ?",
+      "news_index": 3,
+      "start_sec": 449.51,
+      "end_sec": 453.53,
+      "caption_phrases": [
+        "チップの数じゃなくて、",
+        "電気の量で",
+        "数えるってやつなのだ?"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。今のデータセンターは、電力会社から引ける電気の量が上限で、チップを買うお金があっても電気が足りなきゃ置けないのよ。",
+      "news_index": 3,
+      "start_sec": 453.68,
+      "end_sec": 461.63,
+      "caption_phrases": [
+        "そう。今の",
+        "データセンターは、",
+        "電力会社から",
+        "引ける電気の量が上限で、",
+        "チップを買う",
+        "お金があっても",
+        "電気が足りなきゃ",
+        "置けないのよ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "コンセントの数が決まってる部屋で、家電を増やせないのと同じなのだ。",
+      "news_index": 3,
+      "start_sec": 461.78,
+      "end_sec": 466.46,
+      "caption_phrases": [
+        "コンセントの数が",
+        "決まってる部屋で、",
+        "家電を増やせないのと",
+        "同じなのだ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その通り。だから電力がボトルネックの事業者では、同じ1メガワットで出せる言葉の量が、受け入れられる利用量や売上の上限を大きく左右するの。",
+      "news_index": 3,
+      "start_sec": 466.61,
+      "end_sec": 475.86,
+      "caption_phrases": [
+        "その通り。",
+        "だから電力が",
+        "ボトルネックの事業者では、",
+        "同じ1メガワットで",
+        "出せる言葉の量が、",
+        "受け入れられる",
+        "利用量や売上の",
+        "上限を大きく",
+        "左右するの。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "同じコンセントで、たくさんしゃべれる方が儲かるのだ!",
+      "news_index": 3,
+      "start_sec": 476.01,
+      "end_sec": 479.97,
+      "caption_phrases": [
+        "同じコンセントで、",
+        "たくさんしゃべれる方が",
+        "儲かるのだ!"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも急ぎの返事が得意なのは、エージェントみたいに、AIが何十回も考えては動く使い方と相性がいいわ。",
+      "news_index": 3,
+      "start_sec": 480.12,
+      "end_sec": 487.39,
+      "caption_phrases": [
+        "しかも急ぎの",
+        "返事が得意なのは、",
+        "エージェントみたいに、",
+        "AIが何十回も",
+        "考えては動く",
+        "使い方と",
+        "相性がいいわ。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "一回ずつの待ち時間が短いと、全部の用事が早く終わるのだ。",
+      "news_index": 3,
+      "start_sec": 487.54,
+      "end_sec": 492.26,
+      "caption_phrases": [
+        "一回ずつの",
+        "待ち時間が短いと、",
+        "全部の用事が",
+        "早く終わるのだ。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "使う人にとっては、返事が速くなったり、同じ値段で使える量が増えたり、って形で届く可能性があるわね。",
+      "news_index": 3,
+      "start_sec": 492.41,
+      "end_sec": 499.87,
+      "caption_phrases": [
+        "使う人にとっては、",
+        "返事が速くなったり、",
+        "同じ値段で",
+        "使える量が増えたり、",
+        "って形で届く可能性が",
+        "あるわね。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "お値段も下がるのだ?",
+      "news_index": 3,
+      "start_sec": 500.02,
+      "end_sec": 501.72
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこは約束されてないわ。チップの代金や運用まで含めた費用で見ると、ヴェラ ルービンと大差ないって分析もあるの。",
+      "news_index": 3,
+      "start_sec": 501.87,
+      "end_sec": 509.39,
+      "display": "そこは約束されてないわ。チップの代金や運用まで含めた費用で見ると、Vera Rubinと大差ないって分析もあるの。",
+      "caption_phrases": [
+        "そこは約束されてないわ。",
+        "チップの代金や",
+        "運用まで含めた",
+        "費用で見ると、",
+        "Vera Rubinと",
+        "大差ないって",
+        "分析もあるの。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、17倍なのに、お財布は互角なのだ!?",
+      "news_index": 3,
+      "start_sec": 509.54,
+      "end_sec": 513.08,
+      "caption_phrases": [
+        "えっ、17倍なのに、",
+        "お財布は",
+        "互角なのだ!?"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "17倍は一つの地点の話だからね。ただ、ブロードコムの取り分がエヌビディアより少ない分、安く仕入れられるとも言われてるわ。",
+      "news_index": 3,
+      "start_sec": 513.23,
+      "end_sec": 521.15,
+      "display": "17倍は一つの地点の話だからね。ただ、Broadcomの取り分がNVIDIAより少ない分、安く仕入れられるとも言われてるわ。",
+      "caption_phrases": [
+        "17倍は一つの地点の",
+        "話だからね。",
+        "ただ、Broadcomの",
+        "取り分が",
+        "NVIDIAより",
+        "少ない分、",
+        "安く仕入れられるとも",
+        "言われてるわ。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、エヌビディアは困っちゃうのだ?",
+      "news_index": 3,
+      "start_sec": 521.3,
+      "end_sec": 523.9,
+      "display": "じゃあ、NVIDIAは困っちゃうのだ?",
+      "caption_phrases": [
+        "じゃあ、NVIDIAは",
+        "困っちゃうのだ?"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "すぐには困らないわ。でも大口のお客さんの一つが自前の選択肢を持つと、値段の交渉で強く出られるの。",
+      "news_index": 3,
+      "start_sec": 524.05,
+      "end_sec": 531.42,
+      "caption_phrases": [
+        "すぐには困らないわ。",
+        "でも大口の",
+        "お客さんの一つが",
+        "自前の選択肢を持つと、",
+        "値段の交渉で",
+        "強く出られるの。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "お米屋さんに、うち田んぼ始めたんで、って言える感じなのだ。",
+      "news_index": 3,
+      "start_sec": 531.57,
+      "end_sec": 536.34,
+      "caption_phrases": [
+        "お米屋さんに、",
+        "うち田んぼ始めたんで、",
+        "って言える",
+        "感じなのだ。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい例えね。グーグルは十年ほど前から自前のティーピーユーを使ってるし、アマゾンにもトレイニアムっていう自前のチップがあるの。",
+      "news_index": 3,
+      "start_sec": 536.49,
+      "end_sec": 544.04,
+      "display": "いい例えね。Googleは10年ほど前から自前のTPUを使ってるし、AmazonにもTrainiumっていう自前のチップがあるの。",
+      "caption_phrases": [
+        "いい例えね。",
+        "Googleは",
+        "10年ほど前から",
+        "自前のTPUを",
+        "使ってるし、",
+        "Amazonにも",
+        "Trainiumっていう",
+        "自前のチップが",
+        "あるの。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "みんな、自分ちの田んぼを持ち始めてるのだ。",
+      "news_index": 3,
+      "start_sec": 544.19,
+      "end_sec": 547.31,
+      "caption_phrases": [
+        "みんな、自分ちの",
+        "田んぼを",
+        "持ち始めてるのだ。"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。エヌビディア一強の値付けに、大口のお客さんが対抗カードを持ち始めた、って構図ね。",
+      "news_index": 3,
+      "start_sec": 547.46,
+      "end_sec": 553.52,
+      "display": "そう。NVIDIA一強の値付けに、大口のお客さんが対抗カードを持ち始めた、って構図ね。",
+      "caption_phrases": [
+        "そう。NVIDIA一強の",
+        "値付けに、",
+        "大口のお客さんが",
+        "対抗カードを",
+        "持ち始めた、",
+        "って構図ね。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクたちの生活だと、すぐ変わるのは何もないのだ?",
+      "news_index": 3,
+      "start_sec": 553.67,
+      "end_sec": 557.46,
+      "caption_phrases": [
+        "ボクたちの生活だと、",
+        "すぐ変わるのは",
+        "何もないのだ?"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "すぐの話じゃなくて、数年かけてAIの答えを速く安く出せるかどうかの土台の話よ。エヌビディアの株が入った投資信託を持ってる人は、ニュースとして気にしておくくらいね。",
+      "news_index": 3,
+      "start_sec": 557.61,
+      "end_sec": 568.23,
+      "display": "すぐの話じゃなくて、数年かけてAIの答えを速く安く出せるかどうかの土台の話よ。NVIDIAの株が入った投資信託を持ってる人は、ニュースとして気にしておくくらいね。",
+      "caption_phrases": [
+        "すぐの話じゃなくて、",
+        "数年かけて",
+        "AIの答えを",
+        "速く安く出せるか",
+        "どうかの土台の話よ。",
+        "NVIDIAの株が入った",
+        "投資信託を持ってる人は、",
+        "ニュースとして",
+        "気にしておくくらいね。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 568.31,
+      "end_sec": 571.74,
+      "caption_phrases": [
+        "最後に、これから",
+        "何を見ておけばいいか。",
+        "四つあるわ。"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "手のひらに唐辛子の絵を描いて、メモするのだ!",
+      "news_index": 4,
+      "start_sec": 571.89,
+      "end_sec": 575.08,
+      "caption_phrases": [
+        "手のひらに",
+        "唐辛子の絵を描いて、",
+        "メモするのだ!"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は第三者の測り直し。今回はオープンエーアイの提出だから、外の人が同じ結果を出せるかね。",
+      "news_index": 4,
+      "start_sec": 575.23,
+      "end_sec": 581.89,
+      "display": "一つ目は第三者の測り直し。今回はOpenAIの提出だから、外の人が同じ結果を出せるかね。",
+      "caption_phrases": [
+        "一つ目は",
+        "第三者の測り直し。",
+        "今回は",
+        "OpenAIの提出だから、",
+        "外の人が",
+        "同じ結果を出せるかね。"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "二つ目は何なのだ?",
+      "news_index": 4,
+      "start_sec": 582.04,
+      "end_sec": 583.62
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目は、ほかのモデルや急がない仕事での成績。17倍が出た急ぎの地点以外で、どれだけ差が残るかよ。",
+      "news_index": 4,
+      "start_sec": 583.77,
+      "end_sec": 590.84,
+      "caption_phrases": [
+        "二つ目は、",
+        "ほかのモデルや",
+        "急がない仕事での成績。",
+        "17倍が出た",
+        "急ぎの地点以外で、",
+        "どれだけ差が",
+        "残るかよ。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "三つ目は?",
+      "news_index": 4,
+      "start_sec": 590.99,
+      "end_sec": 592.08
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三つ目は年末の配備と、2027年の量産が予定どおり進むか。次の世代も開発中だと伝えられてるわ。",
+      "news_index": 4,
+      "start_sec": 592.23,
+      "end_sec": 599.8,
+      "caption_phrases": [
+        "三つ目は",
+        "年末の配備と、",
+        "2027年の量産が",
+        "予定どおり進むか。",
+        "次の世代も",
+        "開発中だと",
+        "伝えられてるわ。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "四つ目は、エヌビディアの反応なのだ?",
+      "news_index": 4,
+      "start_sec": 599.95,
+      "end_sec": 602.78,
+      "display": "四つ目は、NVIDIAの反応なのだ?",
+      "caption_phrases": [
+        "四つ目は、",
+        "NVIDIAの反応なのだ?"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "正解。今のところ17倍への公式な反論は見当たらないから、次の発表でどんな数字を出してくるかね。",
+      "news_index": 4,
+      "start_sec": 602.93,
+      "end_sec": 609.92,
+      "caption_phrases": [
+        "正解。今のところ",
+        "17倍への",
+        "公式な反論は",
+        "見当たらないから、",
+        "次の発表で",
+        "どんな数字を",
+        "出してくるかね。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "横綱が、黙ってるわけないのだ。",
+      "news_index": 4,
+      "start_sec": 610.07,
+      "end_sec": 612.47,
+      "caption_phrases": [
+        "横綱が、",
+        "黙ってるわけないのだ。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今夜は、オープンエーアイ初の自前チップ、ハラペーニョが、エヌビディアの最新機に電気あたり最大17倍をつけた話だったのだ。",
+      "news_index": 5,
+      "start_sec": 612.55,
+      "end_sec": 621.03,
+      "display": "今夜は、OpenAI初の自前チップ、Jalapeñoが、NVIDIAの最新機に電気あたり最大17倍をつけた話だったのだ。",
+      "caption_phrases": [
+        "今夜は、",
+        "OpenAI初の自前チップ、",
+        "Jalapeñoが、",
+        "NVIDIAの最新機に",
+        "電気あたり",
+        "最大17倍を",
+        "つけた話だったのだ。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね。17倍は返事を急ぐ地点での最大値で待ち時間をゆるめると差は縮み、測ったのは自己提出、本格量産は2027年からよ。",
+      "news_index": 5,
+      "start_sec": 621.18,
+      "end_sec": 630.86,
+      "caption_phrases": [
+        "まとめるわね。",
+        "17倍は返事を急ぐ",
+        "地点での最大値で",
+        "待ち時間を",
+        "ゆるめると",
+        "差は縮み、",
+        "測ったのは自己提出、",
+        "本格量産は",
+        "2027年からよ。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "唐辛子の八百屋さんと、宅配便の特急と、コンセントの数。明日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 631.01,
+      "end_sec": 637.98,
+      "caption_phrases": [
+        "唐辛子の八百屋さんと、",
+        "宅配便の特急と、",
+        "コンセントの数。",
+        "明日の雑談で",
+        "言うのだ!"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "八百屋さんは違うって言ったでしょ。聴いてくれてるかた、今夜もお疲れさま、気になる人はセミアナリシスの結果ページをのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 638.13,
+      "end_sec": 645.69,
+      "display": "八百屋さんは違うって言ったでしょ。聴いてくれてるかた、今夜もお疲れさま、気になる人はSemiAnalysisの結果ページをのぞいてみてね。",
+      "caption_phrases": [
+        "八百屋さんは違うって",
+        "言ったでしょ。",
+        "聴いてくれてるかた、",
+        "今夜もお疲れさま、",
+        "気になる人は",
+        "SemiAnalysisの",
+        "結果ページを",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また大きなニュースがあったら、夜便で掘るのだ。おやすみなのだ!",
+      "news_index": 5,
+      "start_sec": 645.84,
+      "end_sec": 649.92,
+      "caption_phrases": [
+        "また大きな",
+        "ニュースがあったら、",
+        "夜便で掘るのだ。",
+        "おやすみなのだ!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 650.62,
+      "end_sec": 658.92
+    }
+  ],
+  "wall_time_sec": 15.68,
+  "audio_url": "/audio/ai/20261216_170845.mp3?v=1797409760"
+}

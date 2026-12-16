@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 07:03:42 +0900</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 07:02:16 +0900</pubDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:29:25 +0900</lastBuildDate>
+    <pubDate>Wed, 16 Dec 2026 17:08:45 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>OpenAIの自作AIチップがNVIDIAに挑む 〜Jalapeño、電力あたり最大17倍の条件〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261216_170845</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261216_170845</guid>
+      <pubDate>Wed, 16 Dec 2026 17:08:45 +0900</pubDate>
+      <description>オープンエーアイが初めて自前で作ったAIの推論チップ、ハラペーニョを深掘り。背景では、エヌビディア頼みの事情、2025年十月のブロードコムとの10ギガワット提携、六月の発表と約九か月の開発を整理。技術では、セミアナリシスのエージェントエックスで、メタのミューズ スパーク公開版を動かし、1メガワットあたり毎秒約2,210万トークンとヴェラ ルービンの約17倍を出した中身と、待ち時間をゆるめると差が約3.2倍、約1.4倍と縮む点、オープンエーアイ自身の提出だった点を確認。含意では、電力枠が売上の上限になる仕組み、総費用では互角という見方、TPUやトレイニアムと並ぶ自前チップの流れを話し、展望では第三者の測り直しや量産時期など四つの注目点を挙げた。</description>
+      <content:encoded><![CDATA[オープンエーアイが初めて自前で作ったAIの推論チップ、ハラペーニョを深掘り。背景では、エヌビディア頼みの事情、2025年十月のブロードコムとの10ギガワット提携、六月の発表と約九か月の開発を整理。技術では、セミアナリシスのエージェントエックスで、メタのミューズ スパーク公開版を動かし、1メガワットあたり毎秒約2,210万トークンとヴェラ ルービンの約17倍を出した中身と、待ち時間をゆるめると差が約3.2倍、約1.4倍と縮む点、オープンエーアイ自身の提出だった点を確認。含意では、電力枠が売上の上限になる仕組み、総費用では互角という見方、TPUやトレイニアムと並ぶ自前チップの流れを話し、展望では第三者の測り直しや量産時期など四つの注目点を挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261216_170845.mp3?v=1797409760" length="10543899" type="audio/mpeg"/>
+      <itunes:title>OpenAIの自作AIチップがNVIDIAに挑む 〜Jalapeño、電力あたり最大17倍の条件〜</itunes:title>
+      <itunes:summary>オープンエーアイが初めて自前で作ったAIの推論チップ、ハラペーニョを深掘り。背景では、エヌビディア頼みの事情、2025年十月のブロードコムとの10ギガワット提携、六月の発表と約九か月の開発を整理。技術では、セミアナリシスのエージェントエックスで、メタのミューズ スパーク公開版を動かし、1メガワットあたり毎秒約2,210万トークンとヴェラ ルービンの約17倍を出した中身と、待ち時間をゆるめると差が約3.2倍、約1.4倍と縮む点、オープンエーアイ自身の提出だった点を確認。含意では、電力枠が売上の上限になる仕組み、総費用では互角という見方、TPUやトレイニアムと並ぶ自前チップの流れを話し、展望では第三者の測り直しや量産時期など四つの注目点を挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261216_170845.jpg"/>
+      <itunes:duration>10:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>半額のフグと五兆円の検索窓 〜国産AIの道具と、押し入れのビデオテープ〜</title>
       <link>https://news.tabinomichi.jp/radio/20261216_051015</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>今朝のテック朝便は五本立て。グーグルが宇宙に打ち上げたAIサーバーから俳句が届いた話、キオクシアが約2.2兆円の純利益で初の配当を出す話と、SSDの値段への影響。手元でAIを動かすエヌビディアの新チップを積んだ、94万円台からのノートパソコン。オープンエーアイが高額プランの作業枠を2倍にした、ライバルとの競争の裏側。そしてクロードがマウスの脳の手術で治療法を選び、機械の異常に気付いて人間の指示を断って止まった、という報告まで。翌日の雑談で使える話を、ずんだもんと四国めたんが噛み砕きながらサクッとまとめる回です。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261031_050542.jpg"/>
       <itunes:duration>8:31</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>勇者と魔王の二重奏 〜G線の上で交わる頭脳戦〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261031_050155</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261031_050155</guid>
-      <pubDate>Sat, 31 Oct 2026 07:02:11 +0900</pubDate>
-      <description>今回は2008年にあかべぇそふとつぅから発売された『G線上の魔王』をじっくり掘り下げる回。ずんだもんが題名を山手線の親戚と勘違いするところから始まり、バッハとシューベルトに由来するタイトルの話、学園では明るいクラシック好きなのに裏では義父の片腕という主人公・浅井京介の二面性、魔王を追ってきた自称勇者の転校生・宇佐美ハルの頭脳派ぶりへと話が進む。全67トラックのBGMでは、剣の舞のアレンジが『半スベリ』になっているような曲名の遊びでつむぎが大暴走。るーすぼーいと有葉のコンビ、発売延期、美少女ゲームアワード2008大賞、全年齢の英語版まで語りつつ、魔王の正体や結末には一切触れない、ネタバレなしの名作紹介回です。</description>
-      <content:encoded><![CDATA[今回は2008年にあかべぇそふとつぅから発売された『G線上の魔王』をじっくり掘り下げる回。ずんだもんが題名を山手線の親戚と勘違いするところから始まり、バッハとシューベルトに由来するタイトルの話、学園では明るいクラシック好きなのに裏では義父の片腕という主人公・浅井京介の二面性、魔王を追ってきた自称勇者の転校生・宇佐美ハルの頭脳派ぶりへと話が進む。全67トラックのBGMでは、剣の舞のアレンジが『半スベリ』になっているような曲名の遊びでつむぎが大暴走。るーすぼーいと有葉のコンビ、発売延期、美少女ゲームアワード2008大賞、全年齢の英語版まで語りつつ、魔王の正体や結末には一切触れない、ネタバレなしの名作紹介回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/indie/20261031_050155.mp3?v=1793397804" length="7313492" type="audio/mpeg"/>
-      <itunes:title>勇者と魔王の二重奏 〜G線の上で交わる頭脳戦〜</itunes:title>
-      <itunes:summary>今回は2008年にあかべぇそふとつぅから発売された『G線上の魔王』をじっくり掘り下げる回。ずんだもんが題名を山手線の親戚と勘違いするところから始まり、バッハとシューベルトに由来するタイトルの話、学園では明るいクラシック好きなのに裏では義父の片腕という主人公・浅井京介の二面性、魔王を追ってきた自称勇者の転校生・宇佐美ハルの頭脳派ぶりへと話が進む。全67トラックのBGMでは、剣の舞のアレンジが『半スベリ』になっているような曲名の遊びでつむぎが大暴走。るーすぼーいと有葉のコンビ、発売延期、美少女ゲームアワード2008大賞、全年齢の英語版まで語りつつ、魔王の正体や結末には一切触れない、ネタバレなしの名作紹介回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261031_050155.jpg"/>
-      <itunes:duration>7:37</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
