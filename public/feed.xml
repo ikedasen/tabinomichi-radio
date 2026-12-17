@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 07:03:36 +0900</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 07:01:59 +0900</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:33:45 +0900</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 17:09:52 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>米4州がOpenAI・Anthropicなど9社を訴える 〜安全確認まで新型AIの開発停止、計算力の1割を安全研究に〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261217_170952</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261217_170952</guid>
+      <pubDate>Thu, 17 Dec 2026 17:09:52 +0900</pubDate>
+      <description>アメリカのロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州が、OpenAIやAnthropicなど米中のAI企業9社を連邦地裁に訴えた件を深く掘り下げました。背景では、共和党系と民主党系の州が組んだこと、7月のHugging Face侵入や11月のカリフォルニア州の提訴から続く流れ、動きの鈍い連邦に代わって州が動いた理由を整理。中身では、1940年代の核の時代へのたとえ、安全確認までの学習と公開の一時停止、外の評価役や計算力の1割を安全研究に回す求め、異常に危険な活動という法的な主張を噛み砕きました。含意では普段のチャットへの影響、新モデルの遅れ、米中の競争、各社の反応を、展望では裁判所の判断や国のルールづくりなど4つの注目点を話しました。</description>
+      <content:encoded><![CDATA[アメリカのロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州が、OpenAIやAnthropicなど米中のAI企業9社を連邦地裁に訴えた件を深く掘り下げました。背景では、共和党系と民主党系の州が組んだこと、7月のHugging Face侵入や11月のカリフォルニア州の提訴から続く流れ、動きの鈍い連邦に代わって州が動いた理由を整理。中身では、1940年代の核の時代へのたとえ、安全確認までの学習と公開の一時停止、外の評価役や計算力の1割を安全研究に回す求め、異常に危険な活動という法的な主張を噛み砕きました。含意では普段のチャットへの影響、新モデルの遅れ、米中の競争、各社の反応を、展望では裁判所の判断や国のルールづくりなど4つの注目点を話しました。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261217_170952.mp3?v=1797496420" length="11292882" type="audio/mpeg"/>
+      <itunes:title>米4州がOpenAI・Anthropicなど9社を訴える 〜安全確認まで新型AIの開発停止、計算力の1割を安全研究に〜</itunes:title>
+      <itunes:summary>アメリカのロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州が、OpenAIやAnthropicなど米中のAI企業9社を連邦地裁に訴えた件を深く掘り下げました。背景では、共和党系と民主党系の州が組んだこと、7月のHugging Face侵入や11月のカリフォルニア州の提訴から続く流れ、動きの鈍い連邦に代わって州が動いた理由を整理。中身では、1940年代の核の時代へのたとえ、安全確認までの学習と公開の一時停止、外の評価役や計算力の1割を安全研究に回す求め、異常に危険な活動という法的な主張を噛み砕きました。含意では普段のチャットへの影響、新モデルの遅れ、米中の競争、各社の反応を、展望では裁判所の判断や国のルールづくりなど4つの注目点を話しました。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261217_170952.jpg"/>
+      <itunes:duration>11:45</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>隣の机と鼻歌の朝 〜無料になったパソコンのお手伝いさんと、50万円の作業机〜</title>
       <link>https://news.tabinomichi.jp/radio/20261217_051109</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>テック朝便は四本立て。アンソロピックのクロード コードが、有名ゲームのそっくりさん作りを断るようになった話から始まり、チャットジーピーティーとコーデックスの使える量が十二月からひとまとめになるかもという、AIのお財布の話へ。後半は、オープンエーアイが発表した、電気が足りない日にデータセンター側が使う量を減らすグリッド プロテクターズの取り組みと、アップルが作っているとされる首振り画面の卓上ロボットの発売がずれ込むかもという報道を紹介。AIに何を頼めて、どこまで使えるのか、線引きが少しずつ見えてきた朝の雑談回です。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261103_050522.jpg"/>
       <itunes:duration>7:07</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>見えない目印と割れる値札 〜文章に潜む透かしと、公園を買うチップ屋さん〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261102_050701</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261102_050701</guid>
-      <pubDate>Mon, 02 Nov 2026 07:01:28 +0900</pubDate>
-      <description>今朝のテック朝便は五本立て。クロードの文章に入る見えない透かしが旧モデルにも広がる話と、校正や翻訳でも目印が残るという注意点から出発。秋葉原のエスエスディーは同じモデルでも容量で値動きが真っ二つ、サムスンが中国で出した四十万円を超える折りたたみスマホも紹介します。後半はアマゾンの決算から、売上1兆ドルの構想と巨額の設備投資、メモリ高騰とのつながりを整理。ラストはエヌビディアによるハギングフェイス買収に、アメリカの司法省が関心を寄せている話を、公園のたとえで噛み砕きます。通勤や通学の合間に気軽に聴ける回です。</description>
-      <content:encoded><![CDATA[今朝のテック朝便は五本立て。クロードの文章に入る見えない透かしが旧モデルにも広がる話と、校正や翻訳でも目印が残るという注意点から出発。秋葉原のエスエスディーは同じモデルでも容量で値動きが真っ二つ、サムスンが中国で出した四十万円を超える折りたたみスマホも紹介します。後半はアマゾンの決算から、売上1兆ドルの構想と巨額の設備投資、メモリ高騰とのつながりを整理。ラストはエヌビディアによるハギングフェイス買収に、アメリカの司法省が関心を寄せている話を、公園のたとえで噛み砕きます。通勤や通学の合間に気軽に聴ける回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261102_050701.mp3?v=1793570557" length="8731210" type="audio/mpeg"/>
-      <itunes:title>見えない目印と割れる値札 〜文章に潜む透かしと、公園を買うチップ屋さん〜</itunes:title>
-      <itunes:summary>今朝のテック朝便は五本立て。クロードの文章に入る見えない透かしが旧モデルにも広がる話と、校正や翻訳でも目印が残るという注意点から出発。秋葉原のエスエスディーは同じモデルでも容量で値動きが真っ二つ、サムスンが中国で出した四十万円を超える折りたたみスマホも紹介します。後半はアマゾンの決算から、売上1兆ドルの構想と巨額の設備投資、メモリ高騰とのつながりを整理。ラストはエヌビディアによるハギングフェイス買収に、アメリカの司法省が関心を寄せている話を、公園のたとえで噛み砕きます。通勤や通学の合間に気軽に聴ける回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261102_050701.jpg"/>
-      <itunes:duration>9:05</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
