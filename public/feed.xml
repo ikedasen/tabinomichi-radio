@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 17:33:45 +0900</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 17:09:52 +0900</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:45:48 +0900</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 02:35:15 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>シマウマのしまは隠れるためじゃなかった? 〜アブが着陸に失敗する白黒の仕掛け〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261218_023515</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261218_023515</guid>
+      <pubDate>Fri, 18 Dec 2026 02:35:15 +0900</pubDate>
+      <description>シマウマのしま模様は何のため? ずんだもんの「草むらに隠れるため」という予想から出発し、ライオンの目ではしまが約50メートルより遠いと見分けにくいという研究で隠れる説を崩しました。解説では、5つの説を比べた研究がアブの多そうな場所としまの濃さの一致を示したこと、イギリスの牧場でアブがシマウマに近づくのに減速できず着陸に失敗していたこと、しまのコートを着た馬でも同じ結果になったことを紹介。錯覚説や偏光説が実験で否定され、細くくっきりしたしまが暗いかたまりを消すという考えが有力な段階だと整理しました。広がりでは、愛知県で黒毛和種に白いしまを描いた「シマウシ」実験とイグ・ノーベル賞、シマウマの皮膚が黒いこと、種類ごとのしまの太さの謎も取り上げました。</description>
+      <content:encoded><![CDATA[シマウマのしま模様は何のため? ずんだもんの「草むらに隠れるため」という予想から出発し、ライオンの目ではしまが約50メートルより遠いと見分けにくいという研究で隠れる説を崩しました。解説では、5つの説を比べた研究がアブの多そうな場所としまの濃さの一致を示したこと、イギリスの牧場でアブがシマウマに近づくのに減速できず着陸に失敗していたこと、しまのコートを着た馬でも同じ結果になったことを紹介。錯覚説や偏光説が実験で否定され、細くくっきりしたしまが暗いかたまりを消すという考えが有力な段階だと整理しました。広がりでは、愛知県で黒毛和種に白いしまを描いた「シマウシ」実験とイグ・ノーベル賞、シマウマの皮膚が黒いこと、種類ごとのしまの太さの謎も取り上げました。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261218_023515.mp3?v=1797529547" length="11415344" type="audio/mpeg"/>
+      <itunes:title>シマウマのしまは隠れるためじゃなかった? 〜アブが着陸に失敗する白黒の仕掛け〜</itunes:title>
+      <itunes:summary>シマウマのしま模様は何のため? ずんだもんの「草むらに隠れるため」という予想から出発し、ライオンの目ではしまが約50メートルより遠いと見分けにくいという研究で隠れる説を崩しました。解説では、5つの説を比べた研究がアブの多そうな場所としまの濃さの一致を示したこと、イギリスの牧場でアブがシマウマに近づくのに減速できず着陸に失敗していたこと、しまのコートを着た馬でも同じ結果になったことを紹介。錯覚説や偏光説が実験で否定され、細くくっきりしたしまが暗いかたまりを消すという考えが有力な段階だと整理しました。広がりでは、愛知県で黒毛和種に白いしまを描いた「シマウシ」実験とイグ・ノーベル賞、シマウマの皮膚が黒いこと、種類ごとのしまの太さの謎も取り上げました。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261218_023515.jpg"/>
+      <itunes:duration>11:53</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>米4州がOpenAI・Anthropicなど9社を訴える 〜安全確認まで新型AIの開発停止、計算力の1割を安全研究に〜</title>
       <link>https://news.tabinomichi.jp/radio/20261217_170952</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>テックの話題を軽く流す朝便。チャットジーピーティーが新しい画像モデルで動くGIFを作れるようになった話、アップルが新CEOのジョン・ターナスさん体制で初めての決算を出して、7〜9月期として過去最高を更新した話、クロードの月200ドルのプランがウルトラに改名されて5時間ごとの上限が外れた話、AIエディタのカーソルで配られたクロード コードの偽物の拡張機能に、パソコンの合鍵を仕込む仕掛けが入っていた話、そしてサウジの石油会社アラムコが、国のAI企業ヒューメインの株を49%取得した話をお届け。パラパラ漫画から石油マネーまで、今のテック業界の空気をつかめる回。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261105_050454.jpg"/>
       <itunes:duration>7:29</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>線引きの朝 〜そっくりゲームお断りと、電気を譲るデータセンター〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261103_050522</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261103_050522</guid>
-      <pubDate>Tue, 03 Nov 2026 07:02:27 +0900</pubDate>
-      <description>テック朝便は四本立て。アンソロピックのクロード コードが、有名ゲームのそっくりさん作りを断るようになった話から始まり、チャットジーピーティーとコーデックスの使える量が十二月からひとまとめになるかもという、AIのお財布の話へ。後半は、オープンエーアイが発表した、電気が足りない日にデータセンター側が使う量を減らすグリッド プロテクターズの取り組みと、アップルが作っているとされる首振り画面の卓上ロボットの発売がずれ込むかもという報道を紹介。AIに何を頼めて、どこまで使えるのか、線引きが少しずつ見えてきた朝の雑談回です。</description>
-      <content:encoded><![CDATA[テック朝便は四本立て。アンソロピックのクロード コードが、有名ゲームのそっくりさん作りを断るようになった話から始まり、チャットジーピーティーとコーデックスの使える量が十二月からひとまとめになるかもという、AIのお財布の話へ。後半は、オープンエーアイが発表した、電気が足りない日にデータセンター側が使う量を減らすグリッド プロテクターズの取り組みと、アップルが作っているとされる首振り画面の卓上ロボットの発売がずれ込むかもという報道を紹介。AIに何を頼めて、どこまで使えるのか、線引きが少しずつ見えてきた朝の雑談回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261103_050522.mp3?v=1793657013" length="6844124" type="audio/mpeg"/>
-      <itunes:title>線引きの朝 〜そっくりゲームお断りと、電気を譲るデータセンター〜</itunes:title>
-      <itunes:summary>テック朝便は四本立て。アンソロピックのクロード コードが、有名ゲームのそっくりさん作りを断るようになった話から始まり、チャットジーピーティーとコーデックスの使える量が十二月からひとまとめになるかもという、AIのお財布の話へ。後半は、オープンエーアイが発表した、電気が足りない日にデータセンター側が使う量を減らすグリッド プロテクターズの取り組みと、アップルが作っているとされる首振り画面の卓上ロボットの発売がずれ込むかもという報道を紹介。AIに何を頼めて、どこまで使えるのか、線引きが少しずつ見えてきた朝の雑談回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261103_050522.jpg"/>
-      <itunes:duration>7:07</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
