@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 21:20:37 +0900</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 20:52:33 +0900</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:03:14 +0900</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 07:01:47 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,36 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>先輩の目と科学の宿題 〜見ながら話すAIと、AIが出した数万件の予想〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261219_051219</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261219_051219</guid>
+      <pubDate>Sat, 19 Dec 2026 07:01:47 +0900</pubDate>
+      <description>朝の通勤にサクッと聴けるテックの雑談回。一本目はオープンエーアイの声のAI、ジーピーティー ライブ イッテンニ。カメラの映像を見ながら同時に話せるようになり、家具の組み立ても横で見てくれる先輩に。二本目はソニーやソフトバンク、ホンダなどが出資するノエトラの国産AI、2260億パラメーターのモデルとその使える条件。三本目はアドビがフォトショップとライトルームに入れた、生成AIをまとめて止めるスイッチ。四本目は台湾のホンハイの子会社で報じられた、エヌビディアのチップの横流し疑惑を手短に。ラストはアンソロピックが公開した、AIが出した生物学の予想集と最大1億ドルの助成金。それぞれ、ボクたちの生活にどう効くのかまで話した回です。</description>
+      <content:encoded><![CDATA[朝の通勤にサクッと聴けるテックの雑談回。一本目はオープンエーアイの声のAI、ジーピーティー ライブ イッテンニ。カメラの映像を見ながら同時に話せるようになり、家具の組み立ても横で見てくれる先輩に。二本目はソニーやソフトバンク、ホンダなどが出資するノエトラの国産AI、2260億パラメーターのモデルとその使える条件。三本目はアドビがフォトショップとライトルームに入れた、生成AIをまとめて止めるスイッチ。四本目は台湾のホンハイの子会社で報じられた、エヌビディアのチップの横流し疑惑を手短に。ラストはアンソロピックが公開した、AIが出した生物学の予想集と最大1億ドルの助成金。それぞれ、ボクたちの生活にどう効くのかまで話した回です。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261219_051219.mp3?v=1797631378" length="8065819" type="audio/mpeg"/>
+      <itunes:title>先輩の目と科学の宿題 〜見ながら話すAIと、AIが出した数万件の予想〜</itunes:title>
+      <itunes:summary>朝の通勤にサクッと聴けるテックの雑談回。一本目はオープンエーアイの声のAI、ジーピーティー ライブ イッテンニ。カメラの映像を見ながら同時に話せるようになり、家具の組み立ても横で見てくれる先輩に。二本目はソニーやソフトバンク、ホンダなどが出資するノエトラの国産AI、2260億パラメーターのモデルとその使える条件。三本目はアドビがフォトショップとライトルームに入れた、生成AIをまとめて止めるスイッチ。四本目は台湾のホンハイの子会社で報じられた、エヌビディアのチップの横流し疑惑を手短に。ラストはアンソロピックが公開した、AIが出した生物学の予想集と最大1億ドルの助成金。それぞれ、ボクたちの生活にどう効くのかまで話した回です。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261219_051219.jpg"/>
+      <itunes:duration>8:24</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Googleの新AIが前の版を5週間で追い抜く 〜Gemini Helium、同じ値段で大型並みの55点、費用は約3分の1〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261219_050655</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261219_050655</guid>
+      <pubDate>Sat, 19 Dec 2026 07:01:47 +0900</pubDate>
+      <description>グーグルが十二月十八日に出した速くて安いAI、ジェミニ ヘリウムを深掘り。背景では、元素の名前で並ぶジェミニの顔ぶれと、十一月十二日に出たハイドロジェンが約五週間で追い抜かれた経緯、ライバルの動きを整理。中身では、総合指数で大型のオーパス 5.5と並ぶ55点を約3分の1の費用で出したこと、ただし安さの一番手は別にいること、同じ料金のまま書く量を四割以上減らしたこと、長い資料の読み取りの伸び、大型のネオンが計画しヘリウムが何体も働く子分役の設計を解説。含意では、誰がどこで使えるか、得をする人、知ったかぶりの割合の増加と外の採点の割れを話し、展望では見ておくべき四つの点をまとめた。</description>
+      <content:encoded><![CDATA[グーグルが十二月十八日に出した速くて安いAI、ジェミニ ヘリウムを深掘り。背景では、元素の名前で並ぶジェミニの顔ぶれと、十一月十二日に出たハイドロジェンが約五週間で追い抜かれた経緯、ライバルの動きを整理。中身では、総合指数で大型のオーパス 5.5と並ぶ55点を約3分の1の費用で出したこと、ただし安さの一番手は別にいること、同じ料金のまま書く量を四割以上減らしたこと、長い資料の読み取りの伸び、大型のネオンが計画しヘリウムが何体も働く子分役の設計を解説。含意では、誰がどこで使えるか、得をする人、知ったかぶりの割合の増加と外の採点の割れを話し、展望では見ておくべき四つの点をまとめた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261219_050655.mp3?v=1797631389" length="9804529" type="audio/mpeg"/>
+      <itunes:title>Googleの新AIが前の版を5週間で追い抜く 〜Gemini Helium、同じ値段で大型並みの55点、費用は約3分の1〜</itunes:title>
+      <itunes:summary>グーグルが十二月十八日に出した速くて安いAI、ジェミニ ヘリウムを深掘り。背景では、元素の名前で並ぶジェミニの顔ぶれと、十一月十二日に出たハイドロジェンが約五週間で追い抜かれた経緯、ライバルの動きを整理。中身では、総合指数で大型のオーパス 5.5と並ぶ55点を約3分の1の費用で出したこと、ただし安さの一番手は別にいること、同じ料金のまま書く量を四割以上減らしたこと、長い資料の読み取りの伸び、大型のネオンが計画しヘリウムが何体も働く子分役の設計を解説。含意では、誰がどこで使えるか、得をする人、知ったかぶりの割合の増加と外の採点の割れを話し、展望では見ておくべき四つの点をまとめた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261219_050655.jpg"/>
+      <itunes:duration>10:12</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>OpenAIの最新AIが暗号の難問に新しい解き方 〜清華大の研究者が月200ドルのプランで、楕円曲線への攻撃法〜</title>
       <link>https://news.tabinomichi.jp/radio/20261218_205233</link>
@@ -1496,36 +1526,6 @@
       <itunes:summary>オープンエーアイが評価額1.25兆ドル、日本円で約190兆円で新たに約110億ドルを集めたという報道をじっくり掘り下げた回。背景では、三月に1,220億ドルを集めて評価額8,520億ドルになった経緯と、上場を先送りして非公開のまま資金を集める理由を整理。中身では、当初は1.4兆ドルの評価で300億ドル以上を狙っていたのに、AI株売りやアンソロピックの上場が重なるなか、目標を下げたと報じられた点、値札は上がっても財布は思ったほど膨らまなかった構図を噛み砕いた。含意では、計算資源の争奪がデータセンター用地やグラフィックボードの値段にまで波及している話、個人の積立投資や毎月のAI利用料への影響を考えた。展望では、残りの資金集めの行方、エヌビディアの決算、成長から儲けへ移る投資家の目線を見どころに挙げた。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261107_170517.jpg"/>
       <itunes:duration>12:04</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>任せる係と高い倉庫の朝 〜働き続けるAIの同僚と、値下がらないHDD〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261107_050544</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261107_050544</guid>
-      <pubDate>Sat, 07 Nov 2026 07:01:55 +0900</pubDate>
-      <description>旅の道ラジオ朝便のテックニュース回。パープレキシティが出した、仕事を担当者として持ち続けるAIエージェント「チームメイツ」の話から始まり、メタによるAIプログラミング道具の会社コンダクターの買収と、すぐに終わるネット版の行方、秋葉原で値上がり前より約3割高いままのNAS向けHDDの相場、オープンエーアイ社長グレッグ・ブロックマンさんの「2027年には上場の準備ができているかも」発言、そして誰でもダウンロードできるAIのハッキング能力が鍵付きのAIに迫ったという評価まで、五本をサクッと雑談でまとめる回。最後は二段階認証のすすめで締めくくり。</description>
-      <content:encoded><![CDATA[旅の道ラジオ朝便のテックニュース回。パープレキシティが出した、仕事を担当者として持ち続けるAIエージェント「チームメイツ」の話から始まり、メタによるAIプログラミング道具の会社コンダクターの買収と、すぐに終わるネット版の行方、秋葉原で値上がり前より約3割高いままのNAS向けHDDの相場、オープンエーアイ社長グレッグ・ブロックマンさんの「2027年には上場の準備ができているかも」発言、そして誰でもダウンロードできるAIのハッキング能力が鍵付きのAIに迫ったという評価まで、五本をサクッと雑談でまとめる回。最後は二段階認証のすすめで締めくくり。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261107_050544.mp3?v=1794002581" length="6912670" type="audio/mpeg"/>
-      <itunes:title>任せる係と高い倉庫の朝 〜働き続けるAIの同僚と、値下がらないHDD〜</itunes:title>
-      <itunes:summary>旅の道ラジオ朝便のテックニュース回。パープレキシティが出した、仕事を担当者として持ち続けるAIエージェント「チームメイツ」の話から始まり、メタによるAIプログラミング道具の会社コンダクターの買収と、すぐに終わるネット版の行方、秋葉原で値上がり前より約3割高いままのNAS向けHDDの相場、オープンエーアイ社長グレッグ・ブロックマンさんの「2027年には上場の準備ができているかも」発言、そして誰でもダウンロードできるAIのハッキング能力が鍵付きのAIに迫ったという評価まで、五本をサクッと雑談でまとめる回。最後は二段階認証のすすめで締めくくり。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261107_050544.jpg"/>
-      <itunes:duration>7:11</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>読む係と仕舞う係の朝 〜家計簿を開くAIと、20年ぶりに巻き直すテープ〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261106_050500</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261106_050500</guid>
-      <pubDate>Fri, 06 Nov 2026 07:01:44 +0900</pubDate>
-      <description>旅の道ラジオ朝便、テックの話題をサクッとまとめる回。一本目は、アンソロピックがクロードに銀行口座やカードを読み取り専用でつなぐ家計簿機能をアメリカで始めた話。二本目は、プリファード ネットワークスがスマホでも動く翻訳専門AIを四つのサイズで公開した国産AIの話。三本目は、エーエムディーが過去最高の決算を出した一方でゲーム部門が大きく落ち込んだ主役交代劇。四本目は、初代スイッチのゲームカードを支えてきた台湾のマクロニクスがロムの生産から手を引く話。ラストは、AIでデータが増えすぎて、富士フイルムが磁気テープの製造能力を大きく増やす意外な復活劇。お財布からパソコンパーツ、データの倉庫まで、AIがどこに首を突っ込んでいるかを気軽に聴ける回です。</description>
-      <content:encoded><![CDATA[旅の道ラジオ朝便、テックの話題をサクッとまとめる回。一本目は、アンソロピックがクロードに銀行口座やカードを読み取り専用でつなぐ家計簿機能をアメリカで始めた話。二本目は、プリファード ネットワークスがスマホでも動く翻訳専門AIを四つのサイズで公開した国産AIの話。三本目は、エーエムディーが過去最高の決算を出した一方でゲーム部門が大きく落ち込んだ主役交代劇。四本目は、初代スイッチのゲームカードを支えてきた台湾のマクロニクスがロムの生産から手を引く話。ラストは、AIでデータが増えすぎて、富士フイルムが磁気テープの製造能力を大きく増やす意外な復活劇。お財布からパソコンパーツ、データの倉庫まで、AIがどこに首を突っ込んでいるかを気軽に聴ける回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261106_050500.mp3?v=1793916171" length="7776591" type="audio/mpeg"/>
-      <itunes:title>読む係と仕舞う係の朝 〜家計簿を開くAIと、20年ぶりに巻き直すテープ〜</itunes:title>
-      <itunes:summary>旅の道ラジオ朝便、テックの話題をサクッとまとめる回。一本目は、アンソロピックがクロードに銀行口座やカードを読み取り専用でつなぐ家計簿機能をアメリカで始めた話。二本目は、プリファード ネットワークスがスマホでも動く翻訳専門AIを四つのサイズで公開した国産AIの話。三本目は、エーエムディーが過去最高の決算を出した一方でゲーム部門が大きく落ち込んだ主役交代劇。四本目は、初代スイッチのゲームカードを支えてきた台湾のマクロニクスがロムの生産から手を引く話。ラストは、AIでデータが増えすぎて、富士フイルムが磁気テープの製造能力を大きく増やす意外な復活劇。お財布からパソコンパーツ、データの倉庫まで、AIがどこに首を突っ込んでいるかを気軽に聴ける回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261106_050500.jpg"/>
-      <itunes:duration>8:05</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

@@ -1,0 +1,1785 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-19T05:06:55+09:00",
+  "title": "Googleの新AIが前の版を5週間で追い抜く 〜Gemini Helium、同じ値段で大型並みの55点、費用は約3分の1〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 612.72,
+  "script_hash": "sha256:a527a4e931d908e5efe6d611ad420eb6a80ca370dd8863372d90e99fe3dc28b5",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.05
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "おはようございます、旅の道ラジオ朝便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 5.05,
+      "end_sec": 10.26,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テック深掘り回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 今朝は1本がっつりいくのだ!",
+      "news_index": 0,
+      "start_sec": 10.41,
+      "end_sec": 14.13,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー!",
+        " 今朝は1本",
+        "がっつりいくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝の主役は、グーグルが十二月十八日に出した新しいAI、ジェミニ ヘリウムよ。",
+      "news_index": 0,
+      "start_sec": 14.28,
+      "end_sec": 19.95,
+      "display": "今朝の主役は、Googleが12月18日に出した新しいAI、Gemini Heliumよ。",
+      "caption_phrases": [
+        "今朝の主役は、",
+        "Googleが",
+        "12月18日に",
+        "出した新しいAI、",
+        "Gemini Heliumよ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ヘリウム? 吸うと声が高くなる、パーティーのあのガスなのだ?",
+      "news_index": 0,
+      "start_sec": 20.1,
+      "end_sec": 24.4
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "吸わないで。名前は元素から取ってて、中身は速くて安い、働き者のAIよ。",
+      "news_index": 0,
+      "start_sec": 24.55,
+      "end_sec": 30.06,
+      "caption_phrases": [
+        "吸わないで。",
+        "名前は元素から",
+        "取ってて、",
+        "中身は速くて安い、",
+        "働き者のAIよ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "働き者なのだ。で、なんで朝から深掘りなのだ?",
+      "news_index": 0,
+      "start_sec": 30.21,
+      "end_sec": 33.99,
+      "caption_phrases": [
+        "働き者なのだ。",
+        "で、なんで",
+        "朝から深掘りなのだ?"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "前の版のハイドロジェンが出てから、たった五週間ほどで追い抜いたの。しかも値段は同じままでね。",
+      "news_index": 0,
+      "start_sec": 34.14,
+      "end_sec": 40.06,
+      "display": "前の版のHydrogenが出てから、たった5週間ほどで追い抜いたの。しかも値段は同じままでね。",
+      "caption_phrases": [
+        "前の版のHydrogenが",
+        "出てから、",
+        "たった5週間ほどで",
+        "追い抜いたの。",
+        "しかも値段は",
+        "同じままでね。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "五週間!? ボクのスマホケースより早く、型落ちなのだ!",
+      "news_index": 0,
+      "start_sec": 40.21,
+      "end_sec": 44.16,
+      "display": "5週間!? ボクのスマホケースより早く、型落ちなのだ!"
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "通勤のお供に、AIの安さ競争の今を、順番にほどいていくわね。",
+      "news_index": 0,
+      "start_sec": 44.31,
+      "end_sec": 49.15,
+      "caption_phrases": [
+        "通勤のお供に、",
+        "AIの安さ競争の今を、",
+        "順番にほどいていくわね。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。ジェミニはグーグルのAIの名前で、これまでは数字の世代と、フラッシュやプロみたいな格で呼んでたの。",
+      "news_index": 1,
+      "start_sec": 49.23,
+      "end_sec": 56.38,
+      "display": "まず背景から。GeminiはGoogleのAIの名前で、これまでは数字の世代と、FlashやProみたいな格で呼んでたの。",
+      "caption_phrases": [
+        "まず背景から。",
+        "GeminiはGoogleの",
+        "AIの名前で、",
+        "これまでは",
+        "数字の世代と、",
+        "FlashやProみたいな",
+        "格で呼んでたの。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "フラッシュ? カメラのピカッてやつなのだ?",
+      "news_index": 1,
+      "start_sec": 56.53,
+      "end_sec": 59.55
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "速くて軽い版って意味ね。それが今年の九月に始まったジェミニ フォーから、元素の名前に変わったのよ。",
+      "news_index": 1,
+      "start_sec": 59.7,
+      "end_sec": 65.83,
+      "display": "速くて軽い版って意味ね。それが今年の9月に始まったGemini 4から、元素の名前に変わったのよ。",
+      "caption_phrases": [
+        "速くて軽い版って",
+        "意味ね。",
+        "それが今年の9月に",
+        "始まった",
+        "Gemini 4から、",
+        "元素の名前に",
+        "変わったのよ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "理科の周期表なのだ! すいへーりーべー、なのだ!",
+      "news_index": 1,
+      "start_sec": 65.98,
+      "end_sec": 69.31
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう、その水素がハイドロジェン。十一月十二日に出た、速くて安い係よ。",
+      "news_index": 1,
+      "start_sec": 69.46,
+      "end_sec": 74.95,
+      "display": "そう、その水素がHydrogen。11月12日に出た、速くて安い係よ。",
+      "caption_phrases": [
+        "そう、その水素が",
+        "Hydrogen。",
+        "11月12日に出た、",
+        "速くて安い係よ。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "水素が一番乗りなのだ。ほかの元素も出てきたのだ?",
+      "news_index": 1,
+      "start_sec": 75.1,
+      "end_sec": 78.68,
+      "caption_phrases": [
+        "水素が一番乗りなのだ。",
+        "ほかの元素も",
+        "出てきたのだ?"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "炭素のカーボンに、大きめのアルゴン。十一月十八日には、大型のネオンも出たと報じられてるわ。",
+      "news_index": 1,
+      "start_sec": 78.83,
+      "end_sec": 85.35,
+      "display": "炭素のCarbonに、大きめのArgon。11月18日には、大型のNeonも出たと報じられてるわ。"
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "炭素にアルゴンにネオン、ボクの頭が化学室になってきたのだ。",
+      "news_index": 1,
+      "start_sec": 85.5,
+      "end_sec": 90.62,
+      "caption_phrases": [
+        "炭素にアルゴンに",
+        "ネオン、",
+        "ボクの頭が",
+        "化学室になってきたのだ。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "整理すると、ネオンが今の大型の頭脳役、ハイドロジェンやヘリウムが軽くて速い働き手ね。",
+      "news_index": 1,
+      "start_sec": 90.77,
+      "end_sec": 96.96,
+      "display": "整理すると、Neonが今の大型の頭脳役、HydrogenやHeliumが軽くて速い働き手ね。",
+      "caption_phrases": [
+        "整理すると、",
+        "Neonが今の",
+        "大型の頭脳役、",
+        "HydrogenやHeliumが",
+        "軽くて速い",
+        "働き手ね。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、十二月十八日に、二番の元素のヘリウムが来たのだ。",
+      "news_index": 1,
+      "start_sec": 97.11,
+      "end_sec": 101.38,
+      "display": "で、12月18日に、2番の元素のHeliumが来たのだ。",
+      "caption_phrases": [
+        "で、12月18日に、",
+        "2番の元素の",
+        "Heliumが来たのだ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ええ。しかも今回から名前の四が取れて、ただのジェミニ ヘリウムになったの。",
+      "news_index": 1,
+      "start_sec": 101.53,
+      "end_sec": 106.23,
+      "display": "ええ。しかも今回から名前の4が取れて、ただのGemini Heliumになったの。",
+      "caption_phrases": [
+        "ええ。しかも今回から",
+        "名前の4が取れて、",
+        "ただのGemini Heliumに",
+        "なったの。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "世代の数字を捨てたのだ? 学年なしで、名前だけで呼ぶクラスなのだ?",
+      "news_index": 1,
+      "start_sec": 106.38,
+      "end_sec": 111.41
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "いい例えね。グーグル専門のニュースサイトによると、今のモデル全部の名前を簡単にする整理の一つらしいわ。",
+      "news_index": 1,
+      "start_sec": 111.56,
+      "end_sec": 118.74,
+      "display": "いい例えね。Google専門のニュースサイトによると、今のモデル全部の名前を簡単にする整理の一つらしいわ。",
+      "caption_phrases": [
+        "いい例えね。",
+        "Google専門の",
+        "ニュースサイトによると、",
+        "今のモデル全部の",
+        "名前を簡単にする",
+        "整理の一つらしいわ。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、前のハイドロジェンは、どうなっちゃうのだ?",
+      "news_index": 1,
+      "start_sec": 118.89,
+      "end_sec": 122.15,
+      "display": "じゃあ、前のHydrogenは、どうなっちゃうのだ?",
+      "caption_phrases": [
+        "じゃあ、",
+        "前のHydrogenは、",
+        "どうなっちゃうのだ?"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "グーグル系ニュースサイトのナイントゥファイブグーグルは、ヘリウムが一か月前に出たハイドロジェンを置き換えると報じてるわ。グーグル自身は、引退の日付は出してないけどね。",
+      "news_index": 1,
+      "start_sec": 122.3,
+      "end_sec": 132.77,
+      "display": "Google系ニュースサイトの9to5Googleは、Heliumが1か月前に出たHydrogenを置き換えると報じてるわ。Google自身は、引退の日付は出してないけどね。",
+      "caption_phrases": [
+        "Google系",
+        "ニュースサイトの",
+        "9to5Googleは、",
+        "Heliumが",
+        "1か月前に出た",
+        "Hydrogenを",
+        "置き換えると報じてるわ。",
+        "Google自身は、",
+        "引退の日付は",
+        "出してないけどね。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "入学して五週間で、後輩に席を取られたのだ……。",
+      "news_index": 1,
+      "start_sec": 132.92,
+      "end_sec": 137.48,
+      "display": "入学して5週間で、後輩に席を取られたのだ……。",
+      "caption_phrases": [
+        "入学して5週間で、",
+        "後輩に席を",
+        "取られたのだ……。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "しかもハイドロジェン自身も、登場したとき、約四週間前に出た大型のアルゴンを点数で抜いてたの。抜いた側が、すぐ抜かれる番ってわけ。",
+      "news_index": 1,
+      "start_sec": 137.63,
+      "end_sec": 146.62,
+      "display": "しかもHydrogen自身も、登場したとき、約4週間前に出た大型のArgonを点数で抜いてたの。抜いた側が、すぐ抜かれる番ってわけ。",
+      "caption_phrases": [
+        "しかもHydrogen自身も、",
+        "登場したとき、",
+        "約4週間前に出た",
+        "大型のArgonを",
+        "点数で抜いてたの。",
+        "抜いた側が、",
+        "すぐ抜かれる番ってわけ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "下克上の、おかわりなのだ!",
+      "news_index": 1,
+      "start_sec": 146.77,
+      "end_sec": 148.77,
+      "caption_phrases": [
+        "下克上の、",
+        "おかわりなのだ!"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "どうして今かというと、ライバルも速いからよ。オープンエーアイは十二月十一日に、ジーピーティー ロクテンサン アストラを出したばかり。",
+      "news_index": 1,
+      "start_sec": 148.92,
+      "end_sec": 156.84,
+      "display": "どうして今かというと、ライバルも速いからよ。OpenAIは12月11日に、GPT-6.3 Astraを出したばかり。",
+      "caption_phrases": [
+        "どうして今かというと、",
+        "ライバルも速いからよ。",
+        "OpenAIは12月11日に、",
+        "GPT-6.3 Astraを",
+        "出したばかり。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、この番組で深掘りした、目と耳がついたやつなのだ!",
+      "news_index": 1,
+      "start_sec": 156.99,
+      "end_sec": 160.97,
+      "caption_phrases": [
+        "あ、この番組で",
+        "深掘りした、",
+        "目と耳がついた",
+        "やつなのだ!"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アンソロピックにも大型のクロード オーパス ゴーテンゴがいるわ。一番手争いとは別に、安い働き手の枠でも、取り合いが起きてるのよ。",
+      "news_index": 1,
+      "start_sec": 161.12,
+      "end_sec": 169.25,
+      "display": "Anthropicにも大型のClaude Opus 5.5がいるわ。1番手争いとは別に、安い働き手の枠でも、取り合いが起きてるのよ。",
+      "caption_phrases": [
+        "Anthropicにも",
+        "大型のClaude Opus 5.5が",
+        "いるわ。",
+        "1番手争いとは別に、",
+        "安い働き手の枠でも、",
+        "取り合いが起きてるのよ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。まず性能だけど、アーティフィシャル アナリシスっていう調査会社が出してる、AIの総合点の指数があるの。",
+      "news_index": 2,
+      "start_sec": 169.33,
+      "end_sec": 177.05,
+      "display": "ここからは中身ね。まず性能だけど、Artificial Analysisっていう調査会社が出してる、AIの総合点の指数があるの。",
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "まず性能だけど、",
+        "Artificial Analysisっていう",
+        "調査会社が出してる、",
+        "AIの総合点の",
+        "指数があるの。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "総合点? AIの通知表なのだ?",
+      "news_index": 2,
+      "start_sec": 177.2,
+      "end_sec": 180.31
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、いろんなテストを束ねた通知表ね。ヘリウムは一番考える設定で55点、前のハイドロジェンは50点よ。",
+      "news_index": 2,
+      "start_sec": 180.46,
+      "end_sec": 187.95,
+      "caption_phrases": [
+        "そう、いろんなテストを",
+        "束ねた通知表ね。",
+        "ヘリウムは",
+        "一番考える設定で",
+        "55点、",
+        "前のハイドロジェンは",
+        "50点よ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "5点アップなのだ。それって、すごいのだ?",
+      "news_index": 2,
+      "start_sec": 188.1,
+      "end_sec": 191.02,
+      "caption_phrases": [
+        "5点アップなのだ。",
+        "それって、",
+        "すごいのだ?"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "比べる相手がすごいの。アンソロピックの大型、オーパス ゴーテンゴの最大設定も、同じ55点なのよ。",
+      "news_index": 2,
+      "start_sec": 191.17,
+      "end_sec": 197.86,
+      "display": "比べる相手がすごいの。Anthropicの大型、Opus 5.5の最大設定も、同じ55点なのよ。",
+      "caption_phrases": [
+        "比べる相手が",
+        "すごいの。",
+        "Anthropicの大型、",
+        "Opus 5.5の最大設定も、",
+        "同じ55点なのよ。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、軽い係が、大型のエースに並んだのだ!?",
+      "news_index": 2,
+      "start_sec": 198.01,
+      "end_sec": 201.63,
+      "caption_phrases": [
+        "えっ、軽い係が、",
+        "大型のエースに",
+        "並んだのだ!?"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "この通知表の上ではね。決定的なのはお値段で、この指数のテストにかかった費用が、ヘリウムは1問あたり3.8ドル、オーパスは11.99ドルよ。",
+      "news_index": 2,
+      "start_sec": 201.78,
+      "end_sec": 212.21,
+      "display": "この通知表の上ではね。決定的なのはお値段で、この指数のテストにかかった費用が、Heliumは1問あたり3.8ドル、Opusは11.99ドルよ。",
+      "caption_phrases": [
+        "この通知表の上ではね。",
+        "決定的なのは",
+        "お値段で、",
+        "この指数の",
+        "テストにかかった",
+        "費用が、",
+        "Heliumは",
+        "1問あたり3.8ドル、",
+        "Opusは11.99ドルよ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "約3分の1なのだ! 同じ点数が取れて、月謝が3分の1の塾なのだ!",
+      "news_index": 2,
+      "start_sec": 212.36,
+      "end_sec": 218.27
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ公平に言うと、オープンエーアイのロクテンニ ソルは54点で1.14ドル。もっと安いの。",
+      "news_index": 2,
+      "start_sec": 218.42,
+      "end_sec": 224.49,
+      "display": "ただ公平に言うと、OpenAIのGPT-6.2 Solは54点で1.14ドル。もっと安いの。",
+      "caption_phrases": [
+        "ただ公平に言うと、",
+        "OpenAIの",
+        "GPT-6.2 Solは",
+        "54点で1.14ドル。",
+        "もっと安いの。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、ソルのほうが安いのだ!? ヘリウムの一人勝ちじゃないのだ?",
+      "news_index": 2,
+      "start_sec": 224.64,
+      "end_sec": 228.86,
+      "display": "えっ、Solのほうが安いのだ!? Heliumの一人勝ちじゃないのだ?"
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、安さの一番手は別にいるの。ヘリウムの売りは、この値段の帯で、総合点がとても高いところね。",
+      "news_index": 2,
+      "start_sec": 229.01,
+      "end_sec": 235.73,
+      "display": "そう、安さの1番手は別にいるの。Heliumの売りは、この値段の帯で、総合点がとても高いところね。",
+      "caption_phrases": [
+        "そう、安さの1番手は",
+        "別にいるの。",
+        "Heliumの売りは、",
+        "この値段の帯で、",
+        "総合点が",
+        "とても高いところね。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "安い順と点数順は、別のランキングってことなのだ。",
+      "news_index": 2,
+      "start_sec": 235.88,
+      "end_sec": 239.77,
+      "caption_phrases": [
+        "安い順と点数順は、",
+        "別のランキングって",
+        "ことなのだ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次はトークン。AIが読み書きする文字の小さな単位で、料金はこの数で決まるの。",
+      "news_index": 2,
+      "start_sec": 239.92,
+      "end_sec": 245.34,
+      "caption_phrases": [
+        "次はトークン。",
+        "AIが読み書きする",
+        "文字の小さな単位で、",
+        "料金はこの数で決まるの。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "文字の切れ端に、値札が付いてるのだ?",
+      "news_index": 2,
+      "start_sec": 245.49,
+      "end_sec": 248.32,
+      "caption_phrases": [
+        "文字の切れ端に、",
+        "値札が付いてるのだ?"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。ヘリウムは読ませる側が100万トークンで1.5ドル、書かせる側が7.5ドルで、ハイドロジェンとまったく同じよ。",
+      "news_index": 2,
+      "start_sec": 248.47,
+      "end_sec": 255.88,
+      "display": "そう。Heliumは読ませる側が100万トークンで1.5ドル、書かせる側が7.5ドルで、Hydrogenとまったく同じよ。",
+      "caption_phrases": [
+        "そう。Heliumは",
+        "読ませる側が",
+        "100万トークンで",
+        "1.5ドル、",
+        "書かせる側が",
+        "7.5ドルで、",
+        "Hydrogenと",
+        "まったく同じよ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "値札はそのままで、中身だけ新しくなったのだ。",
+      "news_index": 2,
+      "start_sec": 256.03,
+      "end_sec": 259.38,
+      "caption_phrases": [
+        "値札はそのままで、",
+        "中身だけ",
+        "新しくなったのだ。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "しかも、同じ点数に届くまでに書く量を、四割以上減らしたとグーグルは言ってるわ。",
+      "news_index": 2,
+      "start_sec": 259.53,
+      "end_sec": 264.91,
+      "display": "しかも、同じ点数に届くまでに書く量を、4割以上減らしたとGoogleは言ってるわ。",
+      "caption_phrases": [
+        "しかも、同じ点数に",
+        "届くまでに",
+        "書く量を、",
+        "4割以上減らしたと",
+        "Googleは言ってるわ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "作文の字数が減ると、お会計も減るのだ!",
+      "news_index": 2,
+      "start_sec": 265.06,
+      "end_sec": 268.17,
+      "caption_phrases": [
+        "作文の字数が減ると、",
+        "お会計も減るのだ!"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その通り。グーグルの試算だと、普段のプログラミングで、費用が二割から三割下がるそうよ。",
+      "news_index": 2,
+      "start_sec": 268.32,
+      "end_sec": 274.28,
+      "display": "その通り。Googleの試算だと、普段のプログラミングで、費用が2割から3割下がるそうよ。",
+      "caption_phrases": [
+        "その通り。",
+        "Googleの試算だと、",
+        "普段のプログラミングで、",
+        "費用が2割から3割",
+        "下がるそうよ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "一度に読める量は、どれくらいなのだ?",
+      "news_index": 2,
+      "start_sec": 274.43,
+      "end_sec": 277.19,
+      "caption_phrases": [
+        "一度に読める量は、",
+        "どれくらいなのだ?"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "コンテキスト、ようは一度に机に広げられる資料の量が、100万トークン。分厚い本でも何冊分も一気に読めるわ。",
+      "news_index": 2,
+      "start_sec": 277.34,
+      "end_sec": 284.8,
+      "caption_phrases": [
+        "コンテキスト、",
+        "ようは一度に",
+        "机に広げられる",
+        "資料の量が、",
+        "100万トークン。",
+        "分厚い本でも",
+        "何冊分も",
+        "一気に読めるわ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "でも、そんな長い資料、最後までちゃんと覚えてるのだ?",
+      "news_index": 2,
+      "start_sec": 284.95,
+      "end_sec": 288.75,
+      "caption_phrases": [
+        "でも、そんな長い資料、",
+        "最後までちゃんと",
+        "覚えてるのだ?"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこが今回大きく伸びたところ。長い資料の中のつながりをたどるテストで、ハイドロジェンの58.5点が86.8点になったの。",
+      "news_index": 2,
+      "start_sec": 288.9,
+      "end_sec": 297.78,
+      "display": "そこが今回大きく伸びたところ。長い資料の中のつながりをたどるテストで、Hydrogenの58.5点が86.8点になったの。",
+      "caption_phrases": [
+        "そこが今回",
+        "大きく伸びたところ。",
+        "長い資料の中の",
+        "つながりをたどる",
+        "テストで、",
+        "Hydrogenの58.5点が",
+        "86.8点になったの。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "30点近く上がったのだ! 教科書の最後のページで、最初のページを思い出せるやつなのだ!",
+      "news_index": 2,
+      "start_sec": 297.93,
+      "end_sec": 303.97
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まさにそれ。グーグルの表だと、エージェントの仕事をこなすテストでも、ライバルの中型より上の点が並んでるわ。",
+      "news_index": 2,
+      "start_sec": 304.12,
+      "end_sec": 310.86,
+      "display": "まさにそれ。Googleの表だと、エージェントの仕事をこなすテストでも、ライバルの中型より上の点が並んでるわ。",
+      "caption_phrases": [
+        "まさにそれ。",
+        "Googleの表だと、",
+        "エージェントの仕事を",
+        "こなすテストでも、",
+        "ライバルの中型より",
+        "上の点が並んでるわ。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "エージェントって、用事を自分で進めてくれるAIだっけ?",
+      "news_index": 2,
+      "start_sec": 311.01,
+      "end_sec": 314.88,
+      "caption_phrases": [
+        "エージェントって、",
+        "用事を自分で",
+        "進めてくれるAIだっけ?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "正解。で、ここからが設計の肝、子分役の話よ。",
+      "news_index": 2,
+      "start_sec": 315.03,
+      "end_sec": 319.32,
+      "caption_phrases": [
+        "正解。で、ここからが",
+        "設計の肝、",
+        "子分役の話よ。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "子分!? ヘリウムは、誰かの手下なのだ?",
+      "news_index": 2,
+      "start_sec": 319.47,
+      "end_sec": 322.53,
+      "display": "子分!? Heliumは、誰かの手下なのだ?"
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "大型のネオンが親分として計画を立てて、ヘリウムが何体も同時に、調べものやコード書きを分担するの。",
+      "news_index": 2,
+      "start_sec": 322.68,
+      "end_sec": 329.38,
+      "display": "大型のNeonが親分として計画を立てて、Heliumが何体も同時に、調べものやコード書きを分担するの。",
+      "caption_phrases": [
+        "大型のNeonが",
+        "親分として",
+        "計画を立てて、",
+        "Heliumが",
+        "何体も同時に、",
+        "調べものや",
+        "コード書きを",
+        "分担するの。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "親分一人に、子分がわらわら、なのだ!",
+      "news_index": 2,
+      "start_sec": 329.53,
+      "end_sec": 332.87,
+      "caption_phrases": [
+        "親分一人に、",
+        "子分がわらわら、",
+        "なのだ!"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "グーグルの実演では、ネオンが25体のヘリウムを同時に走らせて、ゲームのバグを探させたそうよ。",
+      "news_index": 2,
+      "start_sec": 333.02,
+      "end_sec": 339.23,
+      "display": "Googleの実演では、Neonが25体のHeliumを同時に走らせて、ゲームのバグを探させたそうよ。",
+      "caption_phrases": [
+        "Googleの実演では、",
+        "Neonが25体の",
+        "Heliumを",
+        "同時に走らせて、",
+        "ゲームのバグを",
+        "探させたそうよ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "25人で一斉に宝探しなのだ! 見つけたバグは、どうなるのだ?",
+      "news_index": 2,
+      "start_sec": 339.38,
+      "end_sec": 344.61
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ネオンが集めて、優先順位をつけて直すの。要するに、考えるのは高い頭脳、手を動かすのは安い手足、って分業ね。",
+      "news_index": 2,
+      "start_sec": 344.76,
+      "end_sec": 353.37,
+      "display": "Neonが集めて、優先順位をつけて直すの。要するに、考えるのは高い頭脳、手を動かすのは安い手足、って分業ね。",
+      "caption_phrases": [
+        "Neonが集めて、",
+        "優先順位を",
+        "つけて直すの。",
+        "要するに、",
+        "考えるのは",
+        "高い頭脳、",
+        "手を動かすのは",
+        "安い手足、",
+        "って分業ね。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それと、開発者向けのエーピーアイでは、考える深さを五段階で選べるの。一番浅い設定は、速さ優先の大量処理向けに、今回また用意されたわ。",
+      "news_index": 2,
+      "start_sec": 353.45,
+      "end_sec": 363.46,
+      "display": "それと、開発者向けのAPIでは、考える深さを5段階で選べるの。一番浅い設定は、速さ優先の大量処理向けに、今回また用意されたわ。",
+      "caption_phrases": [
+        "それと、",
+        "開発者向けのAPIでは、",
+        "考える深さを",
+        "5段階で選べるの。",
+        "一番浅い設定は、",
+        "速さ優先の",
+        "大量処理向けに、",
+        "今回また",
+        "用意されたわ。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "早炊きモードと、じっくり炊きモードの炊飯器なのだ!",
+      "news_index": 2,
+      "start_sec": 363.61,
+      "end_sec": 367.33,
+      "caption_phrases": [
+        "早炊きモードと、",
+        "じっくり炊きモードの",
+        "炊飯器なのだ!"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "例えはうまいけど、浅い設定ほど間違いが増えるから注意が必要よ。この話は後でまたするわ。",
+      "news_index": 2,
+      "start_sec": 367.48,
+      "end_sec": 373.7,
+      "caption_phrases": [
+        "例えはうまいけど、",
+        "浅い設定ほど",
+        "間違いが増えるから",
+        "注意が必要よ。",
+        "この話は",
+        "後でまたするわ。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、分けて考えましょう。",
+      "news_index": 3,
+      "start_sec": 373.78,
+      "end_sec": 378.17,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "分けて考えましょう。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "ボクのスマホのジェミニにも、今日からヘリウムが来るのだ?",
+      "news_index": 3,
+      "start_sec": 378.32,
+      "end_sec": 382.09,
+      "display": "ボクのスマホのGeminiにも、今日からHeliumが来るのだ?",
+      "caption_phrases": [
+        "ボクのスマホの",
+        "Geminiにも、",
+        "今日からHeliumが",
+        "来るのだ?"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アプリでは、有料のプロとウルトラの人に配られてて、無料の人は、質問に合うときに自動で選ばれる形よ。",
+      "news_index": 3,
+      "start_sec": 382.24,
+      "end_sec": 389.13,
+      "display": "アプリでは、有料のProとUltraの人に配られてて、無料の人は、質問に合うときに自動で選ばれる形よ。",
+      "caption_phrases": [
+        "アプリでは、",
+        "有料のProと",
+        "Ultraの人に",
+        "配られてて、",
+        "無料の人は、",
+        "質問に合うときに",
+        "自動で選ばれる形よ。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "無料のボクにも、くじ引きで回ってくるのだ!",
+      "news_index": 3,
+      "start_sec": 389.28,
+      "end_sec": 392.47,
+      "caption_phrases": [
+        "無料のボクにも、",
+        "くじ引きで",
+        "回ってくるのだ!"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "くじじゃなくて、自動の振り分けね。検索のAIモードで使えるのは、今は有料の人だけよ。",
+      "news_index": 3,
+      "start_sec": 392.62,
+      "end_sec": 398.47,
+      "caption_phrases": [
+        "くじじゃなくて、",
+        "自動の振り分けね。",
+        "検索のAIモードで",
+        "使えるのは、",
+        "今は有料の人だけよ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "アプリを作ってる人は、どこで使えるのだ?",
+      "news_index": 3,
+      "start_sec": 398.62,
+      "end_sec": 401.62,
+      "caption_phrases": [
+        "アプリを作ってる人は、",
+        "どこで使えるのだ?"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "開発者向けのエーピーアイとエーアイ スタジオで、無料の枠からも使えるわ。グーグルのプログラミングの道具、アンチグラビティにも入ってるの。",
+      "news_index": 3,
+      "start_sec": 401.77,
+      "end_sec": 409.99,
+      "display": "開発者向けのAPIとAI Studioで、無料の枠からも使えるわ。Googleのプログラミングの道具、Antigravityにも入ってるの。",
+      "caption_phrases": [
+        "開発者向けのAPIと",
+        "AI Studioで、",
+        "無料の枠からも使えるわ。",
+        "Googleの",
+        "プログラミングの道具、",
+        "Antigravityにも",
+        "入ってるの。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "反重力!? プログラムが宙に浮くのだ!?",
+      "news_index": 3,
+      "start_sec": 410.14,
+      "end_sec": 413.14
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "浮かないわよ、道具の名前なの。そこでネオンと並んで動く子分役が、まさに想定の使い方なの。",
+      "news_index": 3,
+      "start_sec": 413.29,
+      "end_sec": 419.56,
+      "display": "浮かないわよ、道具の名前なの。そこでNeonと並んで動く子分役が、まさに想定の使い方なの。",
+      "caption_phrases": [
+        "浮かないわよ、",
+        "道具の名前なの。",
+        "そこでNeonと並んで",
+        "動く子分役が、",
+        "まさに想定の",
+        "使い方なの。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、一番うれしいのは誰なのだ?",
+      "news_index": 3,
+      "start_sec": 419.71,
+      "end_sec": 422.61,
+      "caption_phrases": [
+        "じゃあ、一番うれしいのは",
+        "誰なのだ?"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIをたくさん回して商売してる会社ね。問い合わせの対応や書類の仕分けみたいに、同じ作業を何万回もする仕事よ。",
+      "news_index": 3,
+      "start_sec": 422.76,
+      "end_sec": 430.57,
+      "caption_phrases": [
+        "AIをたくさん回して",
+        "商売してる会社ね。",
+        "問い合わせの対応や",
+        "書類の仕分けみたいに、",
+        "同じ作業を",
+        "何万回もする仕事よ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "一回あたりがちょっと安いだけでも、何万回なら大差なのだ!",
+      "news_index": 3,
+      "start_sec": 430.72,
+      "end_sec": 434.83,
+      "caption_phrases": [
+        "一回あたりが",
+        "ちょっと安いだけでも、",
+        "何万回なら",
+        "大差なのだ!"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう、だから二割、三割の差が効くの。その分、アプリの値段が据え置かれたり、無料の枠が広がったりする可能性はあるわね。",
+      "news_index": 3,
+      "start_sec": 434.98,
+      "end_sec": 443.58,
+      "caption_phrases": [
+        "そう、だから",
+        "二割、三割の",
+        "差が効くの。",
+        "その分、",
+        "アプリの値段が",
+        "据え置かれたり、",
+        "無料の枠が",
+        "広がったりする",
+        "可能性はあるわね。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "プログラミングを勉強してる学生さんは、どうなのだ?",
+      "news_index": 3,
+      "start_sec": 443.73,
+      "end_sec": 447.42,
+      "caption_phrases": [
+        "プログラミングを",
+        "勉強してる",
+        "学生さんは、",
+        "どうなのだ?"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "無料の枠でも、かなり賢い相棒を試せるのは大きいわ。ただ、答えをうのみにしないのが条件ね。",
+      "news_index": 3,
+      "start_sec": 447.57,
+      "end_sec": 454.18,
+      "caption_phrases": [
+        "無料の枠でも、",
+        "かなり賢い",
+        "相棒を試せるのは",
+        "大きいわ。",
+        "ただ、",
+        "答えをうのみに",
+        "しないのが",
+        "条件ね。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "なんでなのだ? 点数、高いんでしょ?",
+      "news_index": 3,
+      "start_sec": 454.33,
+      "end_sec": 457.34
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこが一番の注意点。物知りテストで、知らないのに答えてしまう割合が、ハイドロジェンの8パーセントから18パーセントに増えたの。",
+      "news_index": 3,
+      "start_sec": 457.49,
+      "end_sec": 465.81,
+      "display": "そこが一番の注意点。物知りテストで、知らないのに答えてしまう割合が、Hydrogenの8パーセントから18パーセントに増えたの。",
+      "caption_phrases": [
+        "そこが一番の注意点。",
+        "物知りテストで、",
+        "知らないのに",
+        "答えてしまう割合が、",
+        "Hydrogenの",
+        "8パーセントから",
+        "18パーセントに",
+        "増えたの。"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "倍以上なのだ!? 賢くなったのに、知ったかぶりが増えたのだ!?",
+      "news_index": 3,
+      "start_sec": 465.96,
+      "end_sec": 470.27
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それも一番考える設定での数字で、浅い設定だともっと増えるそうよ。ただ、オーパスやソルよりは、まだ低い数字なの。",
+      "news_index": 3,
+      "start_sec": 470.42,
+      "end_sec": 478.46,
+      "display": "それも一番考える設定での数字で、浅い設定だともっと増えるそうよ。ただ、OpusやSolよりは、まだ低い数字なの。",
+      "caption_phrases": [
+        "それも一番考える",
+        "設定での数字で、",
+        "浅い設定だと",
+        "もっと増えるそうよ。",
+        "ただ、",
+        "OpusやSolよりは、",
+        "まだ低い数字なの。"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ライバルよりは正直だけど、前の自分よりは口が軽くなった、ってことなのだ。",
+      "news_index": 3,
+      "start_sec": 478.61,
+      "end_sec": 484.13,
+      "caption_phrases": [
+        "ライバルよりは正直だけど、",
+        "前の自分よりは",
+        "口が軽くなった、",
+        "ってことなのだ。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "うまくまとめたわね。それに、外の採点では、評価が割れてるの。",
+      "news_index": 3,
+      "start_sec": 484.28,
+      "end_sec": 488.5,
+      "caption_phrases": [
+        "うまくまとめたわね。",
+        "それに、外の採点では、",
+        "評価が割れてるの。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "割れてるって、別の通知表があるのだ?",
+      "news_index": 3,
+      "start_sec": 488.65,
+      "end_sec": 491.56,
+      "caption_phrases": [
+        "割れてるって、",
+        "別の通知表があるのだ?"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ヴァルズ エーアイっていう評価サイトの総合では、ヘリウムは36モデル中10位で、ハイドロジェンより下なの。",
+      "news_index": 3,
+      "start_sec": 491.71,
+      "end_sec": 498.22,
+      "display": "Vals AIっていう評価サイトの総合では、Heliumは36モデル中10位で、Hydrogenより下なの。",
+      "caption_phrases": [
+        "Vals AIっていう",
+        "評価サイトの総合では、",
+        "Heliumは",
+        "36モデル中10位で、",
+        "Hydrogenより下なの。"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、後輩のほうが、点数低いのだ!?",
+      "news_index": 3,
+      "start_sec": 498.37,
+      "end_sec": 501.33,
+      "caption_phrases": [
+        "えっ、後輩のほうが、",
+        "点数低いのだ!?"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこではね。代わりに、1問にかかる時間は約9分で、ハイドロジェンの約32分から大きく縮んでるわ。",
+      "news_index": 3,
+      "start_sec": 501.48,
+      "end_sec": 508.46,
+      "display": "そこではね。代わりに、1問にかかる時間は約9分で、Hydrogenの約32分から大きく縮んでるわ。",
+      "caption_phrases": [
+        "そこではね。",
+        "代わりに、",
+        "1問にかかる時間は",
+        "約9分で、",
+        "Hydrogenの",
+        "約32分から",
+        "大きく縮んでるわ。"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "満点を狙うより、速く終わらせる係ってことなのだ。",
+      "news_index": 3,
+      "start_sec": 508.61,
+      "end_sec": 512.22,
+      "caption_phrases": [
+        "満点を狙うより、",
+        "速く終わらせる",
+        "係ってことなのだ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう。要するに、何でも任せる万能選手じゃなく、たくさん速く回す仕事向けの選手ね。",
+      "news_index": 3,
+      "start_sec": 512.37,
+      "end_sec": 518.57,
+      "caption_phrases": [
+        "そう。要するに、",
+        "何でも任せる",
+        "万能選手じゃなく、",
+        "たくさん速く回す",
+        "仕事向けの選手ね。"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいかというと、四つあるわ。",
+      "news_index": 4,
+      "start_sec": 518.65,
+      "end_sec": 522.52,
+      "display": "最後に、これから何を見ておけばいいかというと、4つあるわ。",
+      "caption_phrases": [
+        "最後に、",
+        "これから何を",
+        "見ておけばいいかというと、",
+        "4つあるわ。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "手帳に四マス、書いたのだ!",
+      "news_index": 4,
+      "start_sec": 522.67,
+      "end_sec": 524.76,
+      "display": "手帳に4マス、書いたのだ!",
+      "caption_phrases": [
+        "手帳に4マス、",
+        "書いたのだ!"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は外の検証。今回の点数の多くはグーグルの自己申告で、外の採点はまだ出そろってないの。",
+      "news_index": 4,
+      "start_sec": 524.91,
+      "end_sec": 531.53,
+      "display": "1つ目は外の検証。今回の点数の多くはGoogleの自己申告で、外の採点はまだ出そろってないの。",
+      "caption_phrases": [
+        "1つ目は外の検証。",
+        "今回の点数の多くは",
+        "Googleの自己申告で、",
+        "外の採点は",
+        "まだ出そろってないの。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "自分で書いた通知表じゃなくて、先生の通知表待ちなのだ。",
+      "news_index": 4,
+      "start_sec": 531.68,
+      "end_sec": 535.92,
+      "caption_phrases": [
+        "自分で書いた",
+        "通知表じゃなくて、",
+        "先生の通知表待ちなのだ。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目はハイドロジェンの扱い。今のところ、いつまで使えるかの発表はないわ。",
+      "news_index": 4,
+      "start_sec": 536.07,
+      "end_sec": 541.05,
+      "display": "2つ目はHydrogenの扱い。今のところ、いつまで使えるかの発表はないわ。",
+      "caption_phrases": [
+        "2つ目はHydrogenの扱い。",
+        "今のところ、",
+        "いつまで使えるかの",
+        "発表はないわ。"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "使ってる会社は、引っ越しの準備が要るかもなのだ。",
+      "news_index": 4,
+      "start_sec": 541.2,
+      "end_sec": 544.59,
+      "caption_phrases": [
+        "使ってる会社は、",
+        "引っ越しの準備が",
+        "要るかもなのだ。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "三つ目はライバルの返し。オープンエーアイやアンソロピックが、安い働き手の枠で、値下げや新版を出すかしらね。",
+      "news_index": 4,
+      "start_sec": 544.74,
+      "end_sec": 552.12,
+      "display": "3つ目はライバルの返し。OpenAIやAnthropicが、安い働き手の枠で、値下げや新版を出すかしらね。",
+      "caption_phrases": [
+        "3つ目はライバルの返し。",
+        "OpenAIや",
+        "Anthropicが、",
+        "安い働き手の枠で、",
+        "値下げや新版を",
+        "出すかしらね。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "安売り合戦の、おかわりなのだ。四つ目は?",
+      "news_index": 4,
+      "start_sec": 552.27,
+      "end_sec": 556.06,
+      "display": "安売り合戦の、おかわりなのだ。4つ目は?",
+      "caption_phrases": [
+        "安売り合戦の、",
+        "おかわりなのだ。",
+        "4つ目は?"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つ目は知ったかぶりの対策。点数が上がっても、間違いの割合が増えたままだと、仕事では使いにくいもの。",
+      "news_index": 4,
+      "start_sec": 556.21,
+      "end_sec": 563.2,
+      "display": "4つ目は知ったかぶりの対策。点数が上がっても、間違いの割合が増えたままだと、仕事では使いにくいもの。",
+      "caption_phrases": [
+        "4つ目は",
+        "知ったかぶりの対策。",
+        "点数が上がっても、",
+        "間違いの割合が",
+        "増えたままだと、",
+        "仕事では",
+        "使いにくいもの。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "結局、競争の軸が、一番賢いかだけじゃなく、同じ賢さをどれだけ安く速く出せるかにも広がってきたってことね。",
+      "news_index": 4,
+      "start_sec": 563.28,
+      "end_sec": 571.11,
+      "caption_phrases": [
+        "結局、競争の軸が、",
+        "一番賢いかだけじゃなく、",
+        "同じ賢さを",
+        "どれだけ安く",
+        "速く出せるかにも",
+        "広がってきた",
+        "ってことね。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今朝は、グーグルの新しいAI、ジェミニ ヘリウムが、五週間ほどで前の版を追い抜いた話だったのだ。",
+      "news_index": 5,
+      "start_sec": 571.26,
+      "end_sec": 578.12,
+      "display": "今朝は、Googleの新しいAI、Gemini Heliumが、5週間ほどで前の版を追い抜いた話だったのだ。",
+      "caption_phrases": [
+        "今朝は、",
+        "Googleの新しいAI、",
+        "Gemini Heliumが、",
+        "5週間ほどで",
+        "前の版を追い抜いた",
+        "話だったのだ。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね。値段はハイドロジェンと同じで、総合点は大型のオーパスと並ぶ55点、費用は約3分の1だけど、知ったかぶりの割合は増えて外の採点も割れてるわ。",
+      "news_index": 5,
+      "start_sec": 578.27,
+      "end_sec": 589.12,
+      "display": "まとめるわね。値段はHydrogenと同じで、総合点は大型のOpusと並ぶ55点、費用は約3分の1だけど、知ったかぶりの割合は増えて外の採点も割れてるわ。",
+      "caption_phrases": [
+        "まとめるわね。",
+        "値段はHydrogenと同じで、",
+        "総合点は",
+        "大型のOpusと並ぶ",
+        "55点、",
+        "費用は約3分の1だけど、",
+        "知ったかぶりの",
+        "割合は増えて",
+        "外の採点も",
+        "割れてるわ。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "周期表の二番と、親分と25人の子分と、早炊きの炊飯器。今日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 589.27,
+      "end_sec": 595.91,
+      "display": "周期表の2番と、親分と25人の子分と、早炊きの炊飯器。今日の雑談で言うのだ!",
+      "caption_phrases": [
+        "周期表の2番と、",
+        "親分と25人の子分と、",
+        "早炊きの炊飯器。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "早炊きは間違いに注意、まで添えてね。聴いてくれてるかたはいってらっしゃい、気になる人はグーグルの発表をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 596.06,
+      "end_sec": 603.72,
+      "display": "早炊きは間違いに注意、まで添えてね。聴いてくれてるかたはいってらっしゃい、気になる人はGoogleの発表をのぞいてみてね。",
+      "caption_phrases": [
+        "早炊きは間違いに",
+        "注意、まで添えてね。",
+        "聴いてくれてるかたは",
+        "いってらっしゃい、",
+        "気になる人は",
+        "Googleの発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 604.42,
+      "end_sec": 612.72
+    }
+  ],
+  "wall_time_sec": 17.67,
+  "audio_url": "/audio/ai/20261219_050655.mp3?v=1797631389"
+}
