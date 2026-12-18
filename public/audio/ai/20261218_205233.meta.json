@@ -1,0 +1,1940 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-18T20:52:33+09:00",
+  "title": "OpenAIの最新AIが暗号の難問に新しい解き方 〜清華大の研究者が月200ドルのプランで、楕円曲線への攻撃法〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 745.35,
+  "script_hash": "sha256:1912e454675c6fe74f0c6aed89b26da04fd2c79869940062e0c9c75a7e7369ec",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 6.34
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便、テック深掘り回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 6.34,
+      "end_sec": 11.16,
+      "caption_phrases": [
+        "こんばんは、",
+        "旅の道ラジオ夜便、",
+        "テック深掘り回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ずんだもんなのだ! 今夜も一本、じっくりいくのだ。",
+      "news_index": 0,
+      "start_sec": 11.31,
+      "end_sec": 14.7,
+      "caption_phrases": [
+        "ずんだもんなのだ! ",
+        "今夜も一本、",
+        "じっくりいくのだ。"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役は、中国の清華大学の若手研究者が、オープンエーアイのAIと組んで、暗号の難問に新しい解き方を出したって話よ。",
+      "news_index": 0,
+      "start_sec": 14.85,
+      "end_sec": 23.76,
+      "display": "今夜の主役は、中国の清華大学の若手研究者が、OpenAIのAIと組んで、暗号の難問に新しい解き方を出したって話よ。",
+      "caption_phrases": [
+        "今夜の主役は、",
+        "中国の清華大学の",
+        "若手研究者が、",
+        "OpenAIのAIと組んで、",
+        "暗号の難問に",
+        "新しい解き方を",
+        "出したって話よ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "暗号!? ボクのスマホのパスワードが、ばれちゃうのだ!?",
+      "news_index": 0,
+      "start_sec": 23.91,
+      "end_sec": 27.56,
+      "caption_phrases": [
+        "暗号!? ボクのスマホの",
+        "パスワードが、",
+        "ばれちゃうのだ!?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "今すぐそうはならないわ、そこも今夜ほどいていくの。AIが最初の新しい解き方を出すまで、約10時間だったと本人は書いてるわ。",
+      "news_index": 0,
+      "start_sec": 27.71,
+      "end_sec": 35.86,
+      "caption_phrases": [
+        "今すぐそうはならないわ、",
+        "そこも今夜ほどいていくの。",
+        "AIが最初の新しい解き方を",
+        "出すまで、",
+        "約10時間だったと",
+        "本人は書いてるわ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "10時間って、ボクが夏休みの宿題を放置してる時間より、ずっと短いのだ。",
+      "news_index": 0,
+      "start_sec": 36.01,
+      "end_sec": 41.67,
+      "caption_phrases": [
+        "10時間って、",
+        "ボクが夏休みの宿題を",
+        "放置してる時間より、",
+        "ずっと短いのだ。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "比べる相手がおかしいけど、まあいいわ。まずは背景からね。",
+      "news_index": 0,
+      "start_sec": 41.82,
+      "end_sec": 45.76,
+      "caption_phrases": [
+        "比べる相手がおかしいけど、",
+        "まあいいわ。",
+        "まずは背景からね。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ネットで買い物するときに出る鍵のマーク、あれが暗号で守られてるって話、前にもしたわよね。",
+      "news_index": 1,
+      "start_sec": 45.84,
+      "end_sec": 51.67,
+      "caption_phrases": [
+        "ネットで買い物する",
+        "ときに出る鍵のマーク、",
+        "あれが暗号で",
+        "守られてるって話、",
+        "前にもしたわよね。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "したのだ! オープンエーアイとアンソロピックが、暗号の弱点を見つけたって回なのだ。",
+      "news_index": 1,
+      "start_sec": 51.82,
+      "end_sec": 57.07,
+      "display": "したのだ! OpenAIとAnthropicが、暗号の弱点を見つけたって回なのだ。",
+      "caption_phrases": [
+        "したのだ! OpenAIと",
+        "Anthropicが、",
+        "暗号の弱点を",
+        "見つけたって回なのだ。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう、あれは会社が方式を伏せたまま出した声明だったの。今回は別の話で、一人の研究者が論文の下書きを中身ごと公開したのよ。",
+      "news_index": 1,
+      "start_sec": 57.22,
+      "end_sec": 66.81,
+      "caption_phrases": [
+        "そう、あれは会社が",
+        "方式を伏せたまま",
+        "出した声明だったの。",
+        "今回は別の話で、",
+        "一人の研究者が",
+        "論文の下書きを",
+        "中身ごと公開したのよ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今度は中身が見えるほうなのだ。で、どんな暗号の話なのだ?",
+      "news_index": 1,
+      "start_sec": 66.96,
+      "end_sec": 71.43,
+      "caption_phrases": [
+        "今度は中身が",
+        "見えるほうなのだ。",
+        "で、どんな暗号の",
+        "話なのだ?"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "楕円曲線暗号っていう方式よ。ビットコインのお財布の鍵や、ウェブの鍵マークの多くに使われてるの。",
+      "news_index": 1,
+      "start_sec": 71.58,
+      "end_sec": 78.19,
+      "caption_phrases": [
+        "楕円曲線暗号っていう",
+        "方式よ。",
+        "ビットコインの",
+        "お財布の鍵や、",
+        "ウェブの鍵マークの",
+        "多くに使われてるの。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "だえん、きょくせん? その曲線で、なんで鍵がかかるのだ?",
+      "news_index": 1,
+      "start_sec": 78.34,
+      "end_sec": 82.82
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "土台にあるのが、離散対数問題っていう計算なの。進める方向は一瞬、戻す方向はとんでもなく大変な、一方通行の計算ね。",
+      "news_index": 1,
+      "start_sec": 82.97,
+      "end_sec": 91.92,
+      "caption_phrases": [
+        "土台にあるのが、",
+        "離散対数問題って",
+        "いう計算なの。",
+        "進める方向は一瞬、",
+        "戻す方向は",
+        "とんでもなく大変な、",
+        "一方通行の計算ね。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "りさんたいすう!? 名前だけで、ボクの頭がフリーズしたのだ!",
+      "news_index": 1,
+      "start_sec": 92.07,
+      "end_sec": 96.07
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "噛み砕くわね。時計の針を同じ歩幅で何回か進めた結果だけ見せて、何回進めたか当てて、ってクイズよ。",
+      "news_index": 1,
+      "start_sec": 96.22,
+      "end_sec": 103.55,
+      "caption_phrases": [
+        "噛み砕くわね。",
+        "時計の針を",
+        "同じ歩幅で",
+        "何回か進めた",
+        "結果だけ見せて、",
+        "何回進めたか当てて、",
+        "ってクイズよ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "そんなの、数えればいいじゃん。",
+      "news_index": 1,
+      "start_sec": 103.7,
+      "end_sec": 106.02,
+      "caption_phrases": [
+        "そんなの、",
+        "数えればいいじゃん。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "目盛りの数が、宇宙の原子の数に迫るくらいある時計なのよ。一つずつ数えてたら、宇宙が終わっても終わらないわ。",
+      "news_index": 1,
+      "start_sec": 106.17,
+      "end_sec": 113.26,
+      "caption_phrases": [
+        "目盛りの数が、",
+        "宇宙の原子の数に",
+        "迫るくらいある",
+        "時計なのよ。",
+        "一つずつ数えてたら、",
+        "宇宙が終わっても",
+        "終わらないわ。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "それは数える気が失せるのだ……。",
+      "news_index": 1,
+      "start_sec": 113.41,
+      "end_sec": 115.82,
+      "caption_phrases": [
+        "それは数える気が",
+        "失せるのだ……。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "つまり、進めるのは簡単、当てるのは絶望的。その差が、鍵の強さになってるってこと。",
+      "news_index": 1,
+      "start_sec": 115.97,
+      "end_sec": 121.74,
+      "caption_phrases": [
+        "つまり、",
+        "進めるのは簡単、",
+        "当てるのは絶望的。",
+        "その差が、",
+        "鍵の強さに",
+        "なってるってこと。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、これまでの一番有名な当て方は、どれくらい速いのだ?",
+      "news_index": 1,
+      "start_sec": 121.89,
+      "end_sec": 126.24,
+      "caption_phrases": [
+        "で、これまでの",
+        "一番有名な当て方は、",
+        "どれくらい速いのだ?"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "楕円曲線では長いあいだ、ポラードのローっていう方法が代表的な攻撃だったの。256ビットの鍵だと、約2の128乗回の計算が要るわ。",
+      "news_index": 1,
+      "start_sec": 126.39,
+      "end_sec": 137.05,
+      "caption_phrases": [
+        "楕円曲線では",
+        "長いあいだ、",
+        "ポラードのローって",
+        "いう方法が",
+        "代表的な攻撃",
+        "だったの。",
+        "256ビットの鍵だと、",
+        "約2の128乗回の",
+        "計算が要るわ。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "2を128回かけるのだ? ボクの電卓、桁が足りなくて泣いてるのだ。",
+      "news_index": 1,
+      "start_sec": 137.2,
+      "end_sec": 143.57,
+      "caption_phrases": [
+        "2を128回かけるのだ? ",
+        "ボクの電卓、",
+        "桁が足りなくて",
+        "泣いてるのだ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "39桁にもなる数よ。世界中のパソコンを集めても、現実には届かない量ね。",
+      "news_index": 1,
+      "start_sec": 143.72,
+      "end_sec": 149.52,
+      "caption_phrases": [
+        "39桁にもなる数よ。",
+        "世界中のパソコンを",
+        "集めても、",
+        "現実には",
+        "届かない量ね。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "普通の数を使う暗号で効いた近道が、楕円曲線にはほとんど効かなかったの。だから、鍵が短くても強い暗号として広まったのよ。",
+      "news_index": 1,
+      "start_sec": 149.6,
+      "end_sec": 158.63,
+      "caption_phrases": [
+        "普通の数を使う暗号で",
+        "効いた近道が、",
+        "楕円曲線には",
+        "ほとんど効かなかったの。",
+        "だから、鍵が短くても",
+        "強い暗号として",
+        "広まったのよ。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "小さいのに頑丈な、ちっちゃい金庫なのだ。",
+      "news_index": 1,
+      "start_sec": 158.78,
+      "end_sec": 161.7,
+      "caption_phrases": [
+        "小さいのに頑丈な、",
+        "ちっちゃい金庫なのだ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "そこに出てきたのが今回の研究よ。清華大学の博士研究員が、十二月十六日付けで、37ページの論文の下書きをネットに公開したの。",
+      "news_index": 1,
+      "start_sec": 161.85,
+      "end_sec": 171.5,
+      "display": "そこに出てきたのが今回の研究よ。清華大学の博士研究員が、12月16日付けで、37ページの論文の下書きをネットに公開したの。",
+      "caption_phrases": [
+        "そこに出てきたのが",
+        "今回の研究よ。",
+        "清華大学の博士研究員が、",
+        "12月16日付けで、",
+        "37ページの",
+        "論文の下書きを",
+        "ネットに公開したの。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "論文ってことは、もう偉い先生たちのお墨付きなのだ?",
+      "news_index": 1,
+      "start_sec": 171.65,
+      "end_sec": 175.71,
+      "caption_phrases": [
+        "論文ってことは、",
+        "もう偉い先生たちの",
+        "お墨付きなのだ?"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まだよ、専門家の審査を通してない、出したての下書き。味見前の焼きたてパンだってことは、今夜ずっと覚えておいてね。",
+      "news_index": 1,
+      "start_sec": 175.86,
+      "end_sec": 183.49,
+      "caption_phrases": [
+        "まだよ、",
+        "専門家の審査を通してない、",
+        "出したての下書き。",
+        "味見前の",
+        "焼きたてパンだって",
+        "ことは、",
+        "今夜ずっと",
+        "覚えておいてね。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。使ったのは、オープンエーアイの主力のAI、ジーピーティー ロクテンサン アストラよ。",
+      "news_index": 2,
+      "start_sec": 183.57,
+      "end_sec": 189.76,
+      "display": "ここからは中身ね。使ったのは、OpenAIの主力のAI、GPT-6.3 Astraよ。",
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "使ったのは、",
+        "OpenAIの主力のAI、",
+        "GPT-6.3 Astraよ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、前にこの番組で深掘りした、目と耳がついたやつなのだ!",
+      "news_index": 2,
+      "start_sec": 189.91,
+      "end_sec": 194.31,
+      "caption_phrases": [
+        "あ、前にこの番組で",
+        "深掘りした、",
+        "目と耳がついたやつなのだ!"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう、十二月十一日に出た新しい版ね。それを、プログラミングを手伝うAIの道具、コーデックスの中で動かしたの。",
+      "news_index": 2,
+      "start_sec": 194.46,
+      "end_sec": 202.71,
+      "display": "そう、12月11日に出た新しい版ね。それを、プログラミングを手伝うAIの道具、Codexの中で動かしたの。",
+      "caption_phrases": [
+        "そう、12月11日に出た",
+        "新しい版ね。",
+        "それを、",
+        "プログラミングを手伝う",
+        "AIの道具、",
+        "Codexの中で",
+        "動かしたの。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今回は止まらずに作業を続けるモードにして、サブエージェントを32体走らせたそうよ。",
+      "news_index": 2,
+      "start_sec": 202.79,
+      "end_sec": 208.32,
+      "caption_phrases": [
+        "今回は止まらずに",
+        "作業を続ける",
+        "モードにして、",
+        "サブエージェントを",
+        "32体走らせたそうよ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "32体!? ボクの分身が32人いたら、宿題が一瞬で終わるのだ!",
+      "news_index": 2,
+      "start_sec": 208.47,
+      "end_sec": 213.7,
+      "caption_phrases": [
+        "32体!? ボクの分身が",
+        "32人いたら、",
+        "宿題が一瞬で",
+        "終わるのだ!"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "分身が全員寝てたら、何も進まないけどね。サブエージェントは、親のAIから仕事を分けてもらって、手分けして考える子分のAIよ。",
+      "news_index": 2,
+      "start_sec": 213.85,
+      "end_sec": 222.4,
+      "caption_phrases": [
+        "分身が全員寝てたら、",
+        "何も進まないけどね。",
+        "サブエージェントは、",
+        "親のAIから",
+        "仕事を分けてもらって、",
+        "手分けして考える",
+        "子分のAIよ。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも一度に頭に置ける量は50万トークン、トークンは言葉の細切れの単位ね。分厚い本を何冊も机に広げたまま考えられる量よ。",
+      "news_index": 2,
+      "start_sec": 222.48,
+      "end_sec": 231.36,
+      "caption_phrases": [
+        "しかも一度に",
+        "頭に置ける量は",
+        "50万トークン、",
+        "トークンは言葉の",
+        "細切れの単位ね。",
+        "分厚い本を",
+        "何冊も机に広げたまま",
+        "考えられる量よ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "お金はどれくらいかかったのだ? スパコンを借りたのだ?",
+      "news_index": 2,
+      "start_sec": 231.51,
+      "end_sec": 235.24,
+      "caption_phrases": [
+        "お金はどれくらい",
+        "かかったのだ? ",
+        "スパコンを借りたのだ?"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "使ったのは、チャットジーピーティーの月200ドルのプロのプランだと報じられてるわ。特別な機械は使ってないの。",
+      "news_index": 2,
+      "start_sec": 235.39,
+      "end_sec": 241.95,
+      "display": "使ったのは、ChatGPTの月200ドルのプロのプランだと報じられてるわ。特別な機械は使ってないの。",
+      "caption_phrases": [
+        "使ったのは、",
+        "ChatGPTの月200ドルの",
+        "プロのプランだと",
+        "報じられてるわ。",
+        "特別な機械は",
+        "使ってないの。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "で、AIには、暗号を解いて、ってお願いしたのだ?",
+      "news_index": 2,
+      "start_sec": 242.1,
+      "end_sec": 246.43,
+      "caption_phrases": [
+        "で、AIには、",
+        "暗号を解いて、って",
+        "お願いしたのだ?"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "もっと細かいわ。これまでの攻撃の定番だった、ある近道を使わずに解く方法を探して、って指示したの。",
+      "news_index": 2,
+      "start_sec": 246.58,
+      "end_sec": 253.68,
+      "caption_phrases": [
+        "もっと細かいわ。",
+        "これまでの攻撃の",
+        "定番だった、",
+        "ある近道を使わずに",
+        "解く方法を",
+        "探して、って",
+        "指示したの。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "近道を使わないで、近道を探すのだ? 頭がこんがらがるのだ。",
+      "news_index": 2,
+      "start_sec": 253.83,
+      "end_sec": 259.79,
+      "caption_phrases": [
+        "近道を使わないで、",
+        "近道を探すのだ? ",
+        "頭がこんがらがるのだ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "研究者は、その定番の近道はもう行き止まりだと見てたの。だから、別の道を探させたわけ。",
+      "news_index": 2,
+      "start_sec": 259.94,
+      "end_sec": 266.14,
+      "caption_phrases": [
+        "研究者は、",
+        "その定番の近道は",
+        "もう行き止まりだと",
+        "見てたの。",
+        "だから、",
+        "別の道を探させたわけ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "本人も、行き止まりを知ってたことが、人間の専門家としていちばんの貢献だったと思う、って書いてるわ。",
+      "news_index": 2,
+      "start_sec": 266.22,
+      "end_sec": 272.75,
+      "caption_phrases": [
+        "本人も、",
+        "行き止まりを",
+        "知ってたことが、",
+        "人間の専門家として",
+        "いちばんの貢献だったと",
+        "思う、って書いてるわ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、人間の仕事、それだけなのだ!?",
+      "news_index": 2,
+      "start_sec": 272.9,
+      "end_sec": 275.81,
+      "caption_phrases": [
+        "えっ、人間の仕事、",
+        "それだけなのだ!?"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "本人の言い方ではね。そうしたら約10時間で、まったく新しい解き方が出てきたそうよ。",
+      "news_index": 2,
+      "start_sec": 275.96,
+      "end_sec": 281.49,
+      "caption_phrases": [
+        "本人の言い方ではね。",
+        "そうしたら約10時間で、",
+        "まったく新しい",
+        "解き方が出てきたそうよ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ報道だと、最初の10時間で出たのは、有限体っていう別の数の世界の解き方よ。楕円曲線の結果は、そのあとなの。",
+      "news_index": 2,
+      "start_sec": 281.57,
+      "end_sec": 289.55,
+      "caption_phrases": [
+        "ただ報道だと、",
+        "最初の10時間で",
+        "出たのは、",
+        "有限体っていう",
+        "別の数の世界の解き方よ。",
+        "楕円曲線の結果は、",
+        "そのあとなの。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ゆうげんたい? 体力に限りがあるって、ボクのことなのだ?",
+      "news_index": 2,
+      "start_sec": 289.7,
+      "end_sec": 294.87,
+      "caption_phrases": [
+        "ゆうげんたい? ",
+        "体力に限りがあるって、",
+        "ボクのことなのだ?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "体力の話じゃないわ。数が決まった個数しかなくて、ぐるっと一周する数の世界、さっきの時計の文字盤みたいなものよ。",
+      "news_index": 2,
+      "start_sec": 295.02,
+      "end_sec": 302.61,
+      "caption_phrases": [
+        "体力の話じゃないわ。",
+        "数が決まった",
+        "個数しかなくて、",
+        "ぐるっと一周する",
+        "数の世界、",
+        "さっきの時計の",
+        "文字盤みたいなものよ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その数時間後には、標数2の有限体なら、多項式時間で解ける方法も出てきたの。",
+      "news_index": 2,
+      "start_sec": 302.69,
+      "end_sec": 308.23,
+      "caption_phrases": [
+        "その数時間後には、",
+        "標数2の有限体なら、",
+        "多項式時間で",
+        "解ける方法も",
+        "出てきたの。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ひょうすうに、たこうしきじかん!? 今夜一番の呪文なのだ!",
+      "news_index": 2,
+      "start_sec": 308.38,
+      "end_sec": 312.31,
+      "caption_phrases": [
+        "ひょうすうに、",
+        "たこうしきじかん!? ",
+        "今夜一番の呪文なのだ!"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "標数2は、ゼロと一で回る特別な時計の世界、くらいの理解でいいわ。多項式時間は、問題が大きくなったときの計算量の増え方が、入力サイズの何乗かに収まるってことよ。定数や次数しだいでは、実際の計算が速いとは限らないわ。",
+      "news_index": 2,
+      "start_sec": 312.46,
+      "end_sec": 328.8,
+      "caption_phrases": [
+        "標数2は、",
+        "ゼロと一で回る",
+        "特別な時計の世界、",
+        "くらいの理解でいいわ。",
+        "多項式時間は、",
+        "問題が大きく",
+        "なったときの",
+        "計算量の",
+        "増え方が、",
+        "入力サイズの",
+        "何乗かに収まるってことよ。",
+        "定数や次数しだいでは、",
+        "実際の計算が",
+        "速いとは限らないわ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その時計の世界の暗号は、理屈の上では解けるってこと。ただ、それに頼ってる主流の暗号は、ほぼ無いと報じられてるわ。",
+      "news_index": 2,
+      "start_sec": 328.88,
+      "end_sec": 336.44,
+      "caption_phrases": [
+        "その時計の世界の",
+        "暗号は、",
+        "理屈の上では",
+        "解けるってこと。",
+        "ただ、",
+        "それに頼ってる",
+        "主流の暗号は、",
+        "ほぼ無いと",
+        "報じられてるわ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "ふう、誰も住んでない島の鍵が開いた、くらいの話なのだ。",
+      "news_index": 2,
+      "start_sec": 336.59,
+      "end_sec": 340.88,
+      "caption_phrases": [
+        "ふう、",
+        "誰も住んでない島の",
+        "鍵が開いた、",
+        "くらいの話なのだ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。で、いよいよ本命の楕円曲線よ。",
+      "news_index": 2,
+      "start_sec": 341.03,
+      "end_sec": 344.71,
+      "caption_phrases": [
+        "いい例えね。",
+        "で、いよいよ",
+        "本命の楕円曲線よ。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "論文は、楕円曲線の離散対数を、エル二分の一っていう速さの階級で解ける、と主張してるの。",
+      "news_index": 2,
+      "start_sec": 344.79,
+      "end_sec": 351.25,
+      "display": "論文は、楕円曲線の離散対数を、L1/2っていう速さの階級で解ける、と主張してるの。",
+      "caption_phrases": [
+        "論文は、",
+        "楕円曲線の",
+        "離散対数を、",
+        "L1/2っていう",
+        "速さの階級で",
+        "解ける、と主張してるの。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "エルにぶんのいち? 服のサイズの、エムとかエルの話なのだ?",
+      "news_index": 2,
+      "start_sec": 351.4,
+      "end_sec": 356.65,
+      "caption_phrases": [
+        "エルにぶんのいち? ",
+        "服のサイズの、",
+        "エムとかエルの",
+        "話なのだ?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "服じゃないわ、計算の増え方の階級よ。鍵が長くなるほど、ポラードのローとの差が開いていく、一段速い階級なの。",
+      "news_index": 2,
+      "start_sec": 356.8,
+      "end_sec": 364.45,
+      "caption_phrases": [
+        "服じゃないわ、",
+        "計算の増え方の階級よ。",
+        "鍵が長くなるほど、",
+        "ポラードのローとの",
+        "差が開いていく、",
+        "一段速い階級なの。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "研究者は、一般の楕円曲線でこの階級の解き方を公開したのは初めて、と書いてるわ。それ以前にも準指数時間の別方式は出てたけど、L二分の一の速さには届いていなかったの。",
+      "news_index": 2,
+      "start_sec": 364.53,
+      "end_sec": 377.03,
+      "display": "研究者は、一般の楕円曲線でこの階級の解き方を公開したのは初めて、と書いてるわ。それ以前にも準指数時間の別方式は出てたけど、L1/2の速さには届いていなかったの。",
+      "caption_phrases": [
+        "研究者は、",
+        "一般の楕円曲線で",
+        "この階級の解き方を",
+        "公開したのは",
+        "初めて、と書いてるわ。",
+        "それ以前にも",
+        "準指数時間の",
+        "別方式は出てたけど、",
+        "L1/2の速さには",
+        "届いていなかったの。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "一番乗りの旗は立てたけど、審判がまだ見てないのだ。",
+      "news_index": 2,
+      "start_sec": 377.18,
+      "end_sec": 381.39,
+      "caption_phrases": [
+        "一番乗りの",
+        "旗は立てたけど、",
+        "審判がまだ",
+        "見てないのだ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "そう。しかも階級が上でも、今の鍵の長さでは、まだ遅いのよ。",
+      "news_index": 2,
+      "start_sec": 381.54,
+      "end_sec": 385.96,
+      "caption_phrases": [
+        "そう。しかも",
+        "階級が上でも、",
+        "今の鍵の長さでは、",
+        "まだ遅いのよ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、速い階級なのに遅いのだ!?",
+      "news_index": 2,
+      "start_sec": 386.11,
+      "end_sec": 388.78,
+      "caption_phrases": [
+        "えっ、",
+        "速い階級なのに",
+        "遅いのだ!?"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "本人のざっくりした見積もりだと、256ビットの鍵で約2の151乗回。ポラードのローは約2の128乗回だから、今はむしろ遅いの。",
+      "news_index": 2,
+      "start_sec": 388.93,
+      "end_sec": 398.67,
+      "caption_phrases": [
+        "本人の",
+        "ざっくりした",
+        "見積もりだと、",
+        "256ビットの鍵で",
+        "約2の151乗回。",
+        "ポラードのローは",
+        "約2の128乗回だから、",
+        "今はむしろ遅いの。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "151と128なら、23しか違わないじゃん。ちょっとの差なのだ。",
+      "news_index": 2,
+      "start_sec": 398.82,
+      "end_sec": 405.43,
+      "caption_phrases": [
+        "151と128なら、",
+        "23しか違わないじゃん。",
+        "ちょっとの差なのだ。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "これは先頭の項だけを使った粗い比較で、2の23乗、約840万倍よ。実際の計算量には省かれた項もあるから、840万倍で確定って意味じゃないわ。",
+      "news_index": 2,
+      "start_sec": 405.58,
+      "end_sec": 416.85,
+      "caption_phrases": [
+        "これは先頭の項だけを",
+        "使った粗い比較で、",
+        "2の23乗、",
+        "約840万倍よ。",
+        "実際の計算量には",
+        "省かれた項もあるから、",
+        "840万倍で",
+        "確定って意味じゃないわ。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "840万倍!? 新幹線をやめて、カタツムリに乗り換えたようなものなのだ!",
+      "news_index": 2,
+      "start_sec": 417.0,
+      "end_sec": 422.44,
+      "caption_phrases": [
+        "840万倍!? ",
+        "新幹線をやめて、",
+        "カタツムリに",
+        "乗り換えたようなものなのだ!"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "カタツムリでも足りないくらいね。要するに、考え方は新しいけど、今使われてる鍵には、まだ全然届かないってこと。",
+      "news_index": 2,
+      "start_sec": 422.59,
+      "end_sec": 430.39,
+      "caption_phrases": [
+        "カタツムリでも",
+        "足りないくらいね。",
+        "要するに、",
+        "考え方は新しいけど、",
+        "今使われてる鍵には、",
+        "まだ全然",
+        "届かないってこと。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "そもそも、その解き方が合ってるかは、どうやって確かめたのだ?",
+      "news_index": 2,
+      "start_sec": 430.54,
+      "end_sec": 434.83,
+      "caption_phrases": [
+        "そもそも、",
+        "その解き方が合ってるかは、",
+        "どうやって確かめたのだ?"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "リーンっていう、証明が正しいかをコンピューターに一行ずつ確かめさせる道具を使ったの。一つ目の定理は、リーンで確認済みと報じられてるわ。",
+      "news_index": 2,
+      "start_sec": 434.98,
+      "end_sec": 443.86,
+      "display": "Leanっていう、証明が正しいかをコンピューターに一行ずつ確かめさせる道具を使ったの。一つ目の定理は、Leanで確認済みと報じられてるわ。",
+      "caption_phrases": [
+        "Leanっていう、",
+        "証明が正しいかを",
+        "コンピューターに",
+        "一行ずつ",
+        "確かめさせる",
+        "道具を使ったの。",
+        "一つ目の定理は、",
+        "Leanで確認済みと",
+        "報じられてるわ。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "でも、具体的な数字まで入った二つ目の定理は、一部しか確かめてないそうよ。論文には、人間が確かめて理解まで済んだ部分はまだ無い、とまで書いてあるの。",
+      "news_index": 2,
+      "start_sec": 443.94,
+      "end_sec": 454.39,
+      "caption_phrases": [
+        "でも、",
+        "具体的な数字まで入った",
+        "二つ目の定理は、",
+        "一部しか",
+        "確かめてないそうよ。",
+        "論文には、",
+        "人間が確かめて",
+        "理解まで済んだ部分は",
+        "まだ無い、",
+        "とまで書いてあるの。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "書いた本人も、全部はわかってないのだ!?",
+      "news_index": 2,
+      "start_sec": 454.54,
+      "end_sec": 457.55,
+      "caption_phrases": [
+        "書いた本人も、",
+        "全部はわかってないのだ!?"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そういうこと。中身はAIが組んで、人間の確認はこれからって段階よ。",
+      "news_index": 2,
+      "start_sec": 457.7,
+      "end_sec": 462.66,
+      "caption_phrases": [
+        "そういうこと。",
+        "中身はAIが組んで、",
+        "人間の確認は",
+        "これからって段階よ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "途中で、何か事件はなかったのだ?",
+      "news_index": 2,
+      "start_sec": 462.81,
+      "end_sec": 465.6,
+      "caption_phrases": [
+        "途中で、何か事件は",
+        "なかったのだ?"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "hisohiso",
+      "text": "あったわ。十二月十五日の朝、作業の途中で、オープンエーアイのアカウントが止められたと本人が書いてるの。",
+      "news_index": 2,
+      "start_sec": 465.75,
+      "end_sec": 473.67,
+      "display": "あったわ。12月15日の朝、作業の途中で、OpenAIのアカウントが止められたと本人が書いてるの。",
+      "caption_phrases": [
+        "あったわ。",
+        "12月15日の朝、",
+        "作業の途中で、",
+        "OpenAIのアカウントが",
+        "止められたと",
+        "本人が書いてるの。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、追い出されたのだ!?",
+      "news_index": 2,
+      "start_sec": 473.82,
+      "end_sec": 475.68,
+      "caption_phrases": [
+        "えっ、",
+        "追い出されたのだ!?"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "オープンエーアイは、表では何も説明してないわ。暗号を破る研究に最先端のAIを使わせない方針ができたらしい、と見る専門家もいて、本人は別のアカウントで続けたそうよ。",
+      "news_index": 2,
+      "start_sec": 475.83,
+      "end_sec": 487.42,
+      "display": "OpenAIは、表では何も説明してないわ。暗号を破る研究に最先端のAIを使わせない方針ができたらしい、と見る専門家もいて、本人は別のアカウントで続けたそうよ。",
+      "caption_phrases": [
+        "OpenAIは、",
+        "表では何も説明してないわ。",
+        "暗号を破る研究に",
+        "最先端のAIを",
+        "使わせない方針が",
+        "できたらしい、と",
+        "見る専門家もいて、",
+        "本人は別のアカウントで",
+        "続けたそうよ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "ここからが本題。これが私たちにどう関わるか、分けて考えましょう。",
+      "news_index": 3,
+      "start_sec": 487.5,
+      "end_sec": 491.89,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "分けて考えましょう。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクのスマホの鍵マークは、明日も大丈夫なのだ?",
+      "news_index": 3,
+      "start_sec": 492.04,
+      "end_sec": 495.72,
+      "caption_phrases": [
+        "ボクのスマホの",
+        "鍵マークは、",
+        "明日も大丈夫なのだ?"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "大丈夫よ。今の鍵ではむしろ遅いし審査もまだだから、今日パスワードを全部変える話じゃないわ。",
+      "news_index": 3,
+      "start_sec": 495.87,
+      "end_sec": 501.95,
+      "caption_phrases": [
+        "大丈夫よ。",
+        "今の鍵ではむしろ遅いし",
+        "審査もまだだから、",
+        "今日パスワードを",
+        "全部変える話じゃないわ。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただ、影響ゼロとも言えないの。一番ざわついたのは、ビットコインを持ってる人たちよ。",
+      "news_index": 3,
+      "start_sec": 502.03,
+      "end_sec": 507.77,
+      "caption_phrases": [
+        "ただ、",
+        "影響ゼロとも言えないの。",
+        "一番ざわついたのは、",
+        "ビットコインを持ってる",
+        "人たちよ。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "ビットコインって、楕円曲線の鍵でお財布を守ってるんだっけ?",
+      "news_index": 3,
+      "start_sec": 507.92,
+      "end_sec": 512.68,
+      "caption_phrases": [
+        "ビットコインって、",
+        "楕円曲線の鍵で",
+        "お財布を守ってるんだっけ?"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、さっきの256ビットの楕円曲線ね。アメリカのテキサス大学の研究者、スコット アーロンソンさんは、今この瞬間に危ないわけじゃない、と書いてるわ。",
+      "news_index": 3,
+      "start_sec": 512.83,
+      "end_sec": 522.98,
+      "caption_phrases": [
+        "そう、さっきの",
+        "256ビットの",
+        "楕円曲線ね。",
+        "アメリカの",
+        "テキサス大学の研究者、",
+        "スコット アーロンソンさんは、",
+        "今この瞬間に",
+        "危ないわけじゃない、と",
+        "書いてるわ。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "shock",
+      "text": "でも同じ人が、あと少し改良されたら話が変わる、とも書いてるの。その日、ビットコインの値段が3.5パーセント下がったことにも触れてるわ。",
+      "news_index": 3,
+      "start_sec": 523.06,
+      "end_sec": 531.67,
+      "caption_phrases": [
+        "でも同じ人が、",
+        "あと少し改良されたら",
+        "話が変わる、とも",
+        "書いてるの。",
+        "その日、",
+        "ビットコインの値段が",
+        "3.5パーセント下がった",
+        "ことにも",
+        "触れてるわ。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "論文が出た日に、値段も下がってたのだ!? ボクのおやつ代より、ずっと敏感なのだ。",
+      "news_index": 3,
+      "start_sec": 531.82,
+      "end_sec": 539.29,
+      "caption_phrases": [
+        "論文が出た日に、",
+        "値段も下がってたのだ!? ",
+        "ボクのおやつ代より、",
+        "ずっと敏感なのだ。"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "暗号の専門家のアルフレッド メネゼスさんは、パニックになる必要はない、と話したと報じられてるわ。ただ、主張が正しければ、まだ大きく速くできる余地がある、とも言ってるの。",
+      "news_index": 3,
+      "start_sec": 539.44,
+      "end_sec": 550.11,
+      "caption_phrases": [
+        "暗号の専門家の",
+        "アルフレッド メネゼスさんは、",
+        "パニックになる",
+        "必要はない、と",
+        "話したと",
+        "報じられてるわ。",
+        "ただ、",
+        "主張が正しければ、",
+        "まだ大きく速くできる",
+        "余地がある、とも",
+        "言ってるの。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "落ち着けって言われながら、改良の余地ありって言われたら、ボクは落ち着けないのだ。",
+      "news_index": 3,
+      "start_sec": 550.26,
+      "end_sec": 555.48,
+      "caption_phrases": [
+        "落ち着けって",
+        "言われながら、",
+        "改良の余地ありって",
+        "言われたら、",
+        "ボクは落ち着けないのだ。"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "その感覚は正しいわ。つまり、今日は安全、でも安全の余白が少し削れた、って話ね。",
+      "news_index": 3,
+      "start_sec": 555.63,
+      "end_sec": 561.93,
+      "caption_phrases": [
+        "その感覚は正しいわ。",
+        "つまり、",
+        "今日は安全、",
+        "でも安全の余白が",
+        "少し削れた、って話ね。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "研究の世界では、月200ドルのプランで、一人の研究者が10時間で新しい数学を引き出した、ってことのほうが大きいかも。大きな研究室じゃなくても、数学の最前線に手が届き始めたのよ。",
+      "news_index": 3,
+      "start_sec": 562.01,
+      "end_sec": 575.25,
+      "caption_phrases": [
+        "研究の世界では、",
+        "月200ドルのプランで、",
+        "一人の研究者が",
+        "10時間で新しい数学を",
+        "引き出した、",
+        "ってことのほうが",
+        "大きいかも。",
+        "大きな研究室じゃなくても、",
+        "数学の最前線に",
+        "手が届き始めたのよ。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "学生のボクでも、大発見できるかもなのだ!",
+      "news_index": 3,
+      "start_sec": 575.4,
+      "end_sec": 578.91,
+      "caption_phrases": [
+        "学生のボクでも、",
+        "大発見できるかもなのだ!"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "行き止まりを知ってたのは、何年も勉強した専門家だってことを忘れないでね。AIに地図を渡せるのは、地図を描けるくらい詳しい人よ。",
+      "news_index": 3,
+      "start_sec": 579.06,
+      "end_sec": 587.52,
+      "caption_phrases": [
+        "行き止まりを",
+        "知ってたのは、",
+        "何年も勉強した",
+        "専門家だってことを",
+        "忘れないでね。",
+        "AIに地図を渡せるのは、",
+        "地図を描けるくらい",
+        "詳しい人よ。"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "システムを作るエンジニアの人には、暗号を差し替えやすい作りが大事になるわ。研究者本人も、当面はもっと長い鍵に、将来は耐量子暗号に移して、と勧めてるの。",
+      "news_index": 3,
+      "start_sec": 587.6,
+      "end_sec": 598.54,
+      "caption_phrases": [
+        "システムを作る",
+        "エンジニアの人には、",
+        "暗号を差し替えやすい",
+        "作りが大事になるわ。",
+        "研究者本人も、",
+        "当面はもっと長い鍵に、",
+        "将来は耐量子暗号に",
+        "移して、と",
+        "勧めてるの。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "たいりょうしあんごう? 体の量を測る暗号なのだ?",
+      "news_index": 3,
+      "start_sec": 598.69,
+      "end_sec": 603.15,
+      "caption_phrases": [
+        "たいりょうしあんごう? ",
+        "体の量を測る暗号なのだ?"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "体重計じゃないわ。量子コンピューターが来ても破られにくいように、まったく別の難しい問題を土台にした、新しい暗号よ。",
+      "news_index": 3,
+      "start_sec": 603.3,
+      "end_sec": 611.26,
+      "caption_phrases": [
+        "体重計じゃないわ。",
+        "量子コンピューターが",
+        "来ても",
+        "破られにくいように、",
+        "まったく別の",
+        "難しい問題を土台にした、",
+        "新しい暗号よ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIの会社の側には、どう効くのだ?",
+      "news_index": 3,
+      "start_sec": 611.41,
+      "end_sec": 614.38,
+      "caption_phrases": [
+        "AIの会社の側には、",
+        "どう効くのだ?"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "守る側の研究にも攻める側の研究にもなるから、どこまで使わせるかの線引きが難しいの。今回のアカウント停止は、その線引きがもう始まってる合図かもしれないわ。",
+      "news_index": 3,
+      "start_sec": 614.53,
+      "end_sec": 625.62,
+      "caption_phrases": [
+        "守る側の研究にも",
+        "攻める側の研究にも",
+        "なるから、",
+        "どこまで使わせるかの",
+        "線引きが難しいの。",
+        "今回のアカウント停止は、",
+        "その線引きが",
+        "もう始まってる",
+        "合図かもしれないわ。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "包丁は料理にも使えるけど、使い方しだいって話なのだ。",
+      "news_index": 3,
+      "start_sec": 625.77,
+      "end_sec": 630.34,
+      "caption_phrases": [
+        "包丁は料理にも",
+        "使えるけど、",
+        "使い方しだいって",
+        "話なのだ。"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。要するに、すぐ生活が変わる話じゃなくて、暗号の引っ越しを早める話よ。",
+      "news_index": 3,
+      "start_sec": 630.49,
+      "end_sec": 636.53,
+      "caption_phrases": [
+        "そういうこと。",
+        "要するに、",
+        "すぐ生活が",
+        "変わる話じゃなくて、",
+        "暗号の引っ越しを",
+        "早める話よ。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 636.61,
+      "end_sec": 640.05,
+      "caption_phrases": [
+        "最後に、",
+        "これから何を",
+        "見ておけばいいか。",
+        "四つあるわ。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ノートの端っこに、四つマスを書いたのだ!",
+      "news_index": 4,
+      "start_sec": 640.2,
+      "end_sec": 643.02,
+      "caption_phrases": [
+        "ノートの端っこに、",
+        "四つマスを",
+        "書いたのだ!"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は専門家の検証。暗号の研究者たちが論文を読み込んで、本当に正しいかを確かめる番よ。",
+      "news_index": 4,
+      "start_sec": 643.17,
+      "end_sec": 649.94,
+      "caption_phrases": [
+        "一つ目は専門家の検証。",
+        "暗号の研究者たちが",
+        "論文を読み込んで、",
+        "本当に正しいかを",
+        "確かめる番よ。"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "焼きたてパンの、味見の時間なのだ。二つ目は?",
+      "news_index": 4,
+      "start_sec": 650.09,
+      "end_sec": 653.71,
+      "caption_phrases": [
+        "焼きたてパンの、",
+        "味見の時間なのだ。",
+        "二つ目は?"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "二つ目は改良よ。翌日には、エル二分の一・二まで定数を縮めた別のプレプリントも公開されたわ。ただし、こちらも専門家の審査前よ。",
+      "news_index": 4,
+      "start_sec": 653.86,
+      "end_sec": 663.58,
+      "display": "二つ目は改良よ。翌日には、L1/2.2まで定数を縮めた別のプレプリントも公開されたわ。ただし、こちらも専門家の審査前よ。",
+      "caption_phrases": [
+        "二つ目は改良よ。",
+        "翌日には、",
+        "L1/2.2まで",
+        "定数を縮めた",
+        "別のプレプリントも",
+        "公開されたわ。",
+        "ただし、",
+        "こちらも",
+        "専門家の審査前よ。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "省かれた定数や実装コストまで含む実際の計算量が、ポラードのローを下回るかが分かれ目ね。三つ目は、オープンエーアイがアカウント停止の理由や方針を説明するかよ。",
+      "news_index": 4,
+      "start_sec": 663.66,
+      "end_sec": 674.6,
+      "display": "省かれた定数や実装コストまで含む実際の計算量が、ポラードのローを下回るかが分かれ目ね。三つ目は、OpenAIがアカウント停止の理由や方針を説明するかよ。",
+      "caption_phrases": [
+        "省かれた定数や",
+        "実装コストまで含む",
+        "実際の計算量が、",
+        "ポラードのローを",
+        "下回るかが分かれ目ね。",
+        "三つ目は、",
+        "OpenAIが",
+        "アカウント停止の",
+        "理由や方針を",
+        "説明するかよ。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "カタツムリが新幹線を抜く日が来るか、なのだ。四つ目は?",
+      "news_index": 4,
+      "start_sec": 674.75,
+      "end_sec": 679.18,
+      "caption_phrases": [
+        "カタツムリが",
+        "新幹線を抜く",
+        "日が来るか、なのだ。",
+        "四つ目は?"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ビットコインの切り替えの動きよ。量子に強い署名方式と、ビットコインへの組み込み方、新しい出力形式を含む提案一式を、2027年一月末までにまとめる目標なの。",
+      "news_index": 4,
+      "start_sec": 679.33,
+      "end_sec": 691.11,
+      "display": "ビットコインの切り替えの動きよ。量子に強い署名方式と、ビットコインへの組み込み方、新しい出力形式を含む提案一式を、2027年1月末までにまとめる目標なの。",
+      "caption_phrases": [
+        "ビットコインの",
+        "切り替えの動きよ。",
+        "量子に強い署名方式と、",
+        "ビットコインへの",
+        "組み込み方、",
+        "新しい出力形式を含む",
+        "提案一式を、",
+        "2027年1月末までに",
+        "まとめる目標なの。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "金庫の付け替え工事の、日程表なのだ。",
+      "news_index": 4,
+      "start_sec": 691.26,
+      "end_sec": 694.24,
+      "caption_phrases": [
+        "金庫の付け替え工事の、",
+        "日程表なのだ。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今夜は、清華大学の研究者がジーピーティー ロクテンサン アストラと組んで、暗号の難問に新しい解き方を出した話だったのだ。",
+      "news_index": 5,
+      "start_sec": 694.32,
+      "end_sec": 704.78,
+      "display": "今夜は、清華大学の研究者がGPT-6.3 Astraと組んで、暗号の難問に新しい解き方を出した話だったのだ。",
+      "caption_phrases": [
+        "今夜は、",
+        "清華大学の研究者が",
+        "GPT-6.3 Astraと組んで、",
+        "暗号の難問に",
+        "新しい解き方を出した",
+        "話だったのだ。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね、楕円曲線への新しい攻撃法の主張だけど、今の256ビットの鍵では、先頭項だけの粗い比較でも約840万倍遅くて、検証もこれからよ。それでも、暗号の引っ越しを急ぐ理由は一つ増えたわ。",
+      "news_index": 5,
+      "start_sec": 704.93,
+      "end_sec": 719.82,
+      "caption_phrases": [
+        "まとめるわね、",
+        "楕円曲線への",
+        "新しい攻撃法の主張だけど、",
+        "今の256ビットの鍵では、",
+        "先頭項だけの",
+        "粗い比較でも",
+        "約840万倍遅くて、",
+        "検証もこれからよ。",
+        "それでも、",
+        "暗号の引っ越しを",
+        "急ぐ理由は",
+        "一つ増えたわ。"
+      ]
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "一方通行の時計と、焼きたてパンと、カタツムリ。明日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 719.97,
+      "end_sec": 726.14,
+      "caption_phrases": [
+        "一方通行の時計と、",
+        "焼きたてパンと、",
+        "カタツムリ。",
+        "明日の雑談で",
+        "言うのだ!"
+      ]
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "カタツムリがいつか速くなるかも、まで添えてね。聴いてくれてるかた、今夜もお疲れさま、気になる人はアーロンソンさんのブログをのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 726.29,
+      "end_sec": 734.98,
+      "caption_phrases": [
+        "カタツムリが",
+        "いつか速くなるかも、",
+        "まで添えてね。",
+        "聴いてくれてるかた、",
+        "今夜もお疲れさま、",
+        "気になる人は",
+        "アーロンソンさんの",
+        "ブログを",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 109,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "おやすみなのだー!",
+      "news_index": 5,
+      "start_sec": 735.13,
+      "end_sec": 736.35
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 737.05,
+      "end_sec": 745.35
+    }
+  ],
+  "wall_time_sec": 18.08,
+  "audio_url": "/audio/ai/20261218_205233.mp3?v=1797596430"
+}

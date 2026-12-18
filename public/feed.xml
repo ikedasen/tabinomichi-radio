@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 07:03:53 +0900</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 07:02:35 +0900</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:20:37 +0900</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 20:52:33 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>OpenAIの最新AIが暗号の難問に新しい解き方 〜清華大の研究者が月200ドルのプランで、楕円曲線への攻撃法〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261218_205233</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261218_205233</guid>
+      <pubDate>Fri, 18 Dec 2026 20:52:33 +0900</pubDate>
+      <description>中国の清華大学の博士研究員が、オープンエーアイのGPT-6.3 AstraをCodexで動かし、暗号の土台である離散対数問題に新しい解き方を出した話を深掘り。背景では、時計のクイズに例えて離散対数問題を噛み砕き、ビットコインやウェブの鍵を守る楕円曲線暗号と、これまでの代表的な攻撃ポラードのローを整理。技術では、32体のサブエージェントと月200ドルのプラン、人間が行き止まりを教えた役割分担、有限体や標数2での結果、楕円曲線でL[1/2]を主張した中身、今の256ビット鍵では約840万倍遅い点、Leanでの検証状況とアカウント停止を紹介。含意では一般の人、ビットコイン、研究者、エンジニア、AI会社それぞれへの影響を、展望では検証、改良、説明、切り替えの四つの注目点を語った。</description>
+      <content:encoded><![CDATA[中国の清華大学の博士研究員が、オープンエーアイのGPT-6.3 AstraをCodexで動かし、暗号の土台である離散対数問題に新しい解き方を出した話を深掘り。背景では、時計のクイズに例えて離散対数問題を噛み砕き、ビットコインやウェブの鍵を守る楕円曲線暗号と、これまでの代表的な攻撃ポラードのローを整理。技術では、32体のサブエージェントと月200ドルのプラン、人間が行き止まりを教えた役割分担、有限体や標数2での結果、楕円曲線でL[1/2]を主張した中身、今の256ビット鍵では約840万倍遅い点、Leanでの検証状況とアカウント停止を紹介。含意では一般の人、ビットコイン、研究者、エンジニア、AI会社それぞれへの影響を、展望では検証、改良、説明、切り替えの四つの注目点を語った。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261218_205233.mp3?v=1797596430" length="11926926" type="audio/mpeg"/>
+      <itunes:title>OpenAIの最新AIが暗号の難問に新しい解き方 〜清華大の研究者が月200ドルのプランで、楕円曲線への攻撃法〜</itunes:title>
+      <itunes:summary>中国の清華大学の博士研究員が、オープンエーアイのGPT-6.3 AstraをCodexで動かし、暗号の土台である離散対数問題に新しい解き方を出した話を深掘り。背景では、時計のクイズに例えて離散対数問題を噛み砕き、ビットコインやウェブの鍵を守る楕円曲線暗号と、これまでの代表的な攻撃ポラードのローを整理。技術では、32体のサブエージェントと月200ドルのプラン、人間が行き止まりを教えた役割分担、有限体や標数2での結果、楕円曲線でL[1/2]を主張した中身、今の256ビット鍵では約840万倍遅い点、Leanでの検証状況とアカウント停止を紹介。含意では一般の人、ビットコイン、研究者、エンジニア、AI会社それぞれへの影響を、展望では検証、改良、説明、切り替えの四つの注目点を語った。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261218_205233.jpg"/>
+      <itunes:duration>12:25</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>聞き取り役と給食の予約 〜どこでも声で打てるAIと、約6割引きの倉庫〜</title>
       <link>https://news.tabinomichi.jp/radio/20261218_050531</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>旅の道ラジオ朝便、テックの話題をサクッとまとめる回。一本目は、アンソロピックがクロードに銀行口座やカードを読み取り専用でつなぐ家計簿機能をアメリカで始めた話。二本目は、プリファード ネットワークスがスマホでも動く翻訳専門AIを四つのサイズで公開した国産AIの話。三本目は、エーエムディーが過去最高の決算を出した一方でゲーム部門が大きく落ち込んだ主役交代劇。四本目は、初代スイッチのゲームカードを支えてきた台湾のマクロニクスがロムの生産から手を引く話。ラストは、AIでデータが増えすぎて、富士フイルムが磁気テープの製造能力を大きく増やす意外な復活劇。お財布からパソコンパーツ、データの倉庫まで、AIがどこに首を突っ込んでいるかを気軽に聴ける回です。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261106_050500.jpg"/>
       <itunes:duration>8:05</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>「ん」で始まる言葉が無いのは発音しにくいからではない 〜しっぽとして生まれた音の話〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261106_023515</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261106_023515</guid>
-      <pubDate>Fri, 06 Nov 2026 02:35:15 +0900</pubDate>
-      <description>しりとりで「ん」が負けになるのは、「ん」で始まる言葉が無いから。でもそれは発音しにくいからなのか? 問いのパートでは、ンジャメナやンゴロンゴロのように「ん」で始まる地名が実在すること、そして「っ」や伸ばす音で始まる言葉も辞書に無いことから、「ん」だけの問題ではないと確かめた。解説では、「ん」が前の音にくっついて初めて音節になる特殊拍で、後ろの音によってmにもnにもなるしっぽのような音であること、奈良時代の日本語は子音と母音のセットしか無く、万葉仮名に「ん」の字すら無かったこと、漢字の読みと音便から語の途中や終わりにだけ生まれ、1つの音として定着したのは室町時代末とされることを話した。広がりでは、平安時代に梅を「むめ」と書いた例、ローマ字のアポストロフィ、子どもが特殊拍を覚えるのが遅いことなどに触れた。</description>
-      <content:encoded><![CDATA[しりとりで「ん」が負けになるのは、「ん」で始まる言葉が無いから。でもそれは発音しにくいからなのか? 問いのパートでは、ンジャメナやンゴロンゴロのように「ん」で始まる地名が実在すること、そして「っ」や伸ばす音で始まる言葉も辞書に無いことから、「ん」だけの問題ではないと確かめた。解説では、「ん」が前の音にくっついて初めて音節になる特殊拍で、後ろの音によってmにもnにもなるしっぽのような音であること、奈良時代の日本語は子音と母音のセットしか無く、万葉仮名に「ん」の字すら無かったこと、漢字の読みと音便から語の途中や終わりにだけ生まれ、1つの音として定着したのは室町時代末とされることを話した。広がりでは、平安時代に梅を「むめ」と書いた例、ローマ字のアポストロフィ、子どもが特殊拍を覚えるのが遅いことなどに触れた。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261106_023515.mp3?v=1793900527" length="11266968" type="audio/mpeg"/>
-      <itunes:title>「ん」で始まる言葉が無いのは発音しにくいからではない 〜しっぽとして生まれた音の話〜</itunes:title>
-      <itunes:summary>しりとりで「ん」が負けになるのは、「ん」で始まる言葉が無いから。でもそれは発音しにくいからなのか? 問いのパートでは、ンジャメナやンゴロンゴロのように「ん」で始まる地名が実在すること、そして「っ」や伸ばす音で始まる言葉も辞書に無いことから、「ん」だけの問題ではないと確かめた。解説では、「ん」が前の音にくっついて初めて音節になる特殊拍で、後ろの音によってmにもnにもなるしっぽのような音であること、奈良時代の日本語は子音と母音のセットしか無く、万葉仮名に「ん」の字すら無かったこと、漢字の読みと音便から語の途中や終わりにだけ生まれ、1つの音として定着したのは室町時代末とされることを話した。広がりでは、平安時代に梅を「むめ」と書いた例、ローマ字のアポストロフィ、子どもが特殊拍を覚えるのが遅いことなどに触れた。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261106_023515.jpg"/>
-      <itunes:duration>11:44</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
