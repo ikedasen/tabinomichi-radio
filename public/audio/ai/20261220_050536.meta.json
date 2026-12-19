@@ -1,0 +1,1315 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-20T05:05:36+09:00",
+  "title": "筒抜けの日記と中古の作業机 〜広告になるAIとの会話と、20台に1台のお下がりメモリ〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 493.37,
+  "script_hash": "sha256:b2bea1dc53e978434ca4c82e05cd2796537f9d87b91acdbb29ef04733ab90b76",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 6.47
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "おはようございます、旅の道ラジオ朝便、テックの話題の回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 6.47,
+      "end_sec": 12.28,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックの話題の回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 日曜の朝も、テックの話をサクッと五本いくのだ!",
+      "news_index": 0,
+      "start_sec": 12.43,
+      "end_sec": 17.71,
+      "display": "ボク、ずんだもんなのだー! 日曜の朝も、テックの話をサクッと5本いくのだ!",
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "日曜の朝も、",
+        "テックの話を",
+        "サクッと5本",
+        "いくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝のラインナップはこちら。AIとの会話が広告に使われる話、スマホの中古メモリ、AIの判断を人が追えてない調査、証明つきの言語、それに引き抜きのブレーキね。",
+      "news_index": 0,
+      "start_sec": 17.86,
+      "end_sec": 28.96,
+      "caption_phrases": [
+        "今朝のラインナップはこちら。",
+        "AIとの会話が",
+        "広告に使われる話、",
+        "スマホの中古メモリ、",
+        "AIの判断を",
+        "人が追えてない調査、",
+        "証明つきの言語、",
+        "それに引き抜きの",
+        "ブレーキね。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "五本!? ボクの朝ごはんより品数が多いのだ!",
+      "news_index": 0,
+      "start_sec": 29.11,
+      "end_sec": 32.38,
+      "display": "5本!? ボクの朝ごはんより品数が多いのだ!",
+      "caption_phrases": [
+        "5本!? ",
+        "ボクの朝ごはんより",
+        "品数が多いのだ!"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "あなたの朝ごはん、パン一枚でしょ。軽めのものから行くわね。",
+      "news_index": 0,
+      "start_sec": 32.53,
+      "end_sec": 36.58,
+      "display": "あなたの朝ごはん、パン1枚でしょ。軽めのものから行くわね。",
+      "caption_phrases": [
+        "あなたの朝ごはん、",
+        "パン1枚でしょ。",
+        "軽めのものから",
+        "行くわね。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。メタが十二月十八日に、AIのエージェント、ミューズとの会話の中身を、フェイスブックやインスタの広告に使う仕組みを発表したの。",
+      "news_index": 1,
+      "start_sec": 36.66,
+      "end_sec": 46.07,
+      "display": "1本目。Metaが12月18日に、AIのエージェント、ミューズとの会話の中身を、Facebookやインスタの広告に使う仕組みを発表したの。",
+      "caption_phrases": [
+        "1本目。",
+        "Metaが12月18日に、",
+        "AIのエージェント、",
+        "ミューズとの",
+        "会話の中身を、",
+        "Facebookや",
+        "インスタの広告に",
+        "使う仕組みを",
+        "発表したの。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、ミューズって、前にメガネに入ってた子なのだ!",
+      "news_index": 1,
+      "start_sec": 46.22,
+      "end_sec": 49.87,
+      "caption_phrases": [
+        "あ、ミューズって、",
+        "前にメガネに",
+        "入ってた子なのだ!"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、そのミューズ。新しくインタレスト、ようは興味っていう機能ができて、会話の要約をメタのほかのアプリに渡すのよ。",
+      "news_index": 1,
+      "start_sec": 50.02,
+      "end_sec": 57.58,
+      "display": "そう、そのミューズ。新しくインタレスト、ようは興味っていう機能ができて、会話の要約をMetaのほかのアプリに渡すのよ。",
+      "caption_phrases": [
+        "そう、そのミューズ。",
+        "新しくインタレスト、",
+        "ようは興味っていう",
+        "機能ができて、",
+        "会話の要約を",
+        "Metaのほかのアプリに",
+        "渡すのよ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "要約って、ボクとミューズのおしゃべりを、まとめノートにするってこと?",
+      "news_index": 1,
+      "start_sec": 57.73,
+      "end_sec": 62.4,
+      "caption_phrases": [
+        "要約って、",
+        "ボクとミューズの",
+        "おしゃべりを、",
+        "まとめノートに",
+        "するってこと?"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そういうこと。ハイキングの話をしてたら、山道の動画や登山用品の広告が増える、って例が出てるわ。",
+      "news_index": 1,
+      "start_sec": 62.55,
+      "end_sec": 69.7
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、ないしょ話のつもりが、広告屋さんに筒抜けなのだ!",
+      "news_index": 1,
+      "start_sec": 69.85,
+      "end_sec": 74.02,
+      "caption_phrases": [
+        "えっ、ないしょ話の",
+        "つもりが、",
+        "広告屋さんに",
+        "筒抜けなのだ!"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "筒抜けは言いすぎ。宗教や性的指向みたいなデリケートな話は要約に入れないし、中身は自分で見て直せるって。",
+      "news_index": 1,
+      "start_sec": 74.17,
+      "end_sec": 81.51,
+      "caption_phrases": [
+        "筒抜けは言いすぎ。",
+        "宗教や性的指向みたいな",
+        "デリケートな話は",
+        "要約に入れないし、",
+        "中身は自分で",
+        "見て直せるって。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "じゃあ、ボクの要約に、ずんだ餅が大好きって書き足しておくのだ。",
+      "news_index": 1,
+      "start_sec": 81.66,
+      "end_sec": 86.74,
+      "caption_phrases": [
+        "じゃあ、ボクの要約に、",
+        "ずんだ餅が大好きって",
+        "書き足しておくのだ。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "書き足さなくても、毎回その話しかしてないじゃない。で、注意点は、新しく使い始める人は最初からオンになってることね。",
+      "news_index": 1,
+      "start_sec": 86.89,
+      "end_sec": 95.03,
+      "caption_phrases": [
+        "書き足さなくても、",
+        "毎回その話しか",
+        "してないじゃない。",
+        "で、注意点は、",
+        "新しく使い始める人は",
+        "最初からオンに",
+        "なってることね。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "最初からオン? 嫌な人はどうするのだ?",
+      "news_index": 1,
+      "start_sec": 95.18,
+      "end_sec": 98.36,
+      "caption_phrases": [
+        "最初からオン? ",
+        "嫌な人はどうするのだ?"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "設定で自分でオフにするの。ただ、オフで止まるのは新しい会話からの共有で、もう集めた分は使われる可能性があるわ。",
+      "news_index": 1,
+      "start_sec": 98.51,
+      "end_sec": 106.4,
+      "caption_phrases": [
+        "設定で自分でオフにするの。",
+        "ただ、オフで止まるのは",
+        "新しい会話からの共有で、",
+        "もう集めた分は",
+        "使われる可能性があるわ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "出しちゃった手紙は、取り戻せないってことなのだ……。",
+      "news_index": 1,
+      "start_sec": 106.55,
+      "end_sec": 111.19,
+      "caption_phrases": [
+        "出しちゃった手紙は、",
+        "取り戻せないって",
+        "ことなのだ……。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "いい例えね。それと、実際に広告へ使い始めるのは、2027年3月31日以降で、それより前には始めないって言ってるわ。",
+      "news_index": 1,
+      "start_sec": 111.34,
+      "end_sec": 120.89,
+      "caption_phrases": [
+        "いい例えね。",
+        "それと、実際に広告へ",
+        "使い始めるのは、",
+        "2027年3月31日以降で、",
+        "それより前には",
+        "始めないって",
+        "言ってるわ。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "じゃあ、今のうちに設定を見直せばいいのだ!",
+      "news_index": 1,
+      "start_sec": 121.04,
+      "end_sec": 124.23,
+      "caption_phrases": [
+        "じゃあ、今のうちに",
+        "設定を見直せばいいのだ!"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "要するに、AIとのおしゃべりも広告の材料になる時代ってこと。使ってる人は、設定の画面を一回のぞいておきなさい。",
+      "news_index": 1,
+      "start_sec": 124.38,
+      "end_sec": 132.56,
+      "caption_phrases": [
+        "要するに、",
+        "AIとのおしゃべりも",
+        "広告の材料になる",
+        "時代ってこと。",
+        "使ってる人は、",
+        "設定の画面を",
+        "一回のぞいておきなさい。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目はスマホの部品の話。調査会社のカウンターポイントが十二月十四日に、中古のメモリを積んだ新品のスマホが増えるって予想を出したの。",
+      "news_index": 2,
+      "start_sec": 132.64,
+      "end_sec": 141.66,
+      "display": "2本目はスマホの部品の話。調査会社のCounterpointが12月14日に、中古のメモリを積んだ新品のスマホが増えるって予想を出したの。",
+      "caption_phrases": [
+        "2本目はスマホの部品の話。",
+        "調査会社の",
+        "Counterpointが",
+        "12月14日に、",
+        "中古のメモリを積んだ",
+        "新品のスマホが",
+        "増えるって",
+        "予想を出したの。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、新品なのに中身が中古!?",
+      "news_index": 2,
+      "start_sec": 141.81,
+      "end_sec": 144.44,
+      "caption_phrases": [
+        "えっ、新品なのに",
+        "中身が中古!?"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "メモリには、作業机みたいに使うディーラムと、データを保存する部品があるの。この話では、古いスマホの基板から外したチップを選別して、洗浄や検査をしてからもう一回使うのよ。",
+      "news_index": 2,
+      "start_sec": 144.59,
+      "end_sec": 156.26,
+      "display": "メモリには、作業机みたいに使うDRAMと、データを保存する部品があるの。この話では、古いスマホの基板から外したチップを選別して、洗浄や検査をしてからもう一回使うのよ。",
+      "caption_phrases": [
+        "メモリには、",
+        "作業机みたいに使う",
+        "DRAMと、",
+        "データを保存する",
+        "部品があるの。",
+        "この話では、",
+        "古いスマホの基板から",
+        "外したチップを選別して、",
+        "洗浄や検査をしてから",
+        "もう一回使うのよ。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "なんでわざわざ、お下がりの机を使うのだ?",
+      "news_index": 2,
+      "start_sec": 156.41,
+      "end_sec": 160.65,
+      "caption_phrases": [
+        "なんでわざわざ、",
+        "お下がりの机を",
+        "使うのだ?"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "AI向けにメモリが取り合いになって、値段が高いからよ。中古のメモリは、新品の契約価格より4割から6割安いって見積もりなの。",
+      "news_index": 2,
+      "start_sec": 160.8,
+      "end_sec": 169.86,
+      "caption_phrases": [
+        "AI向けにメモリが",
+        "取り合いになって、",
+        "値段が高いからよ。",
+        "中古のメモリは、",
+        "新品の契約価格より",
+        "4割から6割安いって",
+        "見積もりなの。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、前に50万円になった作業机の、しわ寄せなのだ!",
+      "news_index": 2,
+      "start_sec": 170.01,
+      "end_sec": 174.39,
+      "caption_phrases": [
+        "あ、前に",
+        "50万円になった",
+        "作業机の、",
+        "しわ寄せなのだ!"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "鋭いわね。中古メモリ入りのスマホは、2026年の約2,000万台から、2027年は5,000万台以上になる見込みよ。",
+      "news_index": 2,
+      "start_sec": 174.54,
+      "end_sec": 182.97,
+      "caption_phrases": [
+        "鋭いわね。",
+        "中古メモリ入りの",
+        "スマホは、",
+        "2026年の",
+        "約2,000万台から、",
+        "2027年は",
+        "5,000万台以上になる",
+        "見込みよ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "2.5倍!? 世界のスマホの、何台に一台なのだ?",
+      "news_index": 2,
+      "start_sec": 183.12,
+      "end_sec": 187.04,
+      "display": "2.5倍!? 世界のスマホの、何台に1台なのだ?",
+      "caption_phrases": [
+        "2.5倍!? ",
+        "世界のスマホの、",
+        "何台に1台なのだ?"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "出荷全体の4.9%、ざっくり二十台に一台ね。主に安いスマホや、小さめのブランドで使われるって。",
+      "news_index": 2,
+      "start_sec": 187.19,
+      "end_sec": 194.78,
+      "display": "出荷全体の4.9%、ざっくり20台に1台ね。主に安いスマホや、小さめのブランドで使われるって。",
+      "caption_phrases": [
+        "出荷全体の4.9%、",
+        "ざっくり20台に1台ね。",
+        "主に安いスマホや、",
+        "小さめのブランドで",
+        "使われるって。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、ボクが買うスマホが中古メモリかどうか、どうやって見分けるのだ?",
+      "news_index": 2,
+      "start_sec": 194.93,
+      "end_sec": 199.76,
+      "caption_phrases": [
+        "でも、ボクが買うスマホが",
+        "中古メモリかどうか、",
+        "どうやって",
+        "見分けるのだ?"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そこが問題で、ほぼ分からないの。仕様の表に容量や種類は書いてあっても、中古かどうかは書いてないのよ。",
+      "news_index": 2,
+      "start_sec": 199.91,
+      "end_sec": 206.52,
+      "caption_phrases": [
+        "そこが問題で、",
+        "ほぼ分からないの。",
+        "仕様の表に",
+        "容量や種類は",
+        "書いてあっても、",
+        "中古かどうかは",
+        "書いてないのよ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "開けるまで中身が分からない、福袋なのだ……。",
+      "news_index": 2,
+      "start_sec": 206.67,
+      "end_sec": 210.8,
+      "caption_phrases": [
+        "開けるまで",
+        "中身が分からない、",
+        "福袋なのだ……。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、来年の格安スマホは、値段だけじゃなく中身も気にする時代ってこと。調査会社の人も、一時しのぎの手だって言ってるわ。",
+      "news_index": 2,
+      "start_sec": 210.95,
+      "end_sec": 219.26,
+      "caption_phrases": [
+        "要するに、",
+        "来年の格安スマホは、",
+        "値段だけじゃなく",
+        "中身も気にする",
+        "時代ってこと。",
+        "調査会社の人も、",
+        "一時しのぎの手だって",
+        "言ってるわ。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目はちょっと考えさせられる調査。オープンエーアイが十二月十八日に、社内の研究者がAIの判断をどれだけ追えてるか調べた結果を出したの。",
+      "news_index": 3,
+      "start_sec": 219.34,
+      "end_sec": 228.81,
+      "display": "3本目はちょっと考えさせられる調査。OpenAIが12月18日に、社内の研究者がAIの判断をどれだけ追えてるか調べた結果を出したの。",
+      "caption_phrases": [
+        "3本目はちょっと",
+        "考えさせられる調査。",
+        "OpenAIが12月18日に、",
+        "社内の研究者が",
+        "AIの判断を",
+        "どれだけ追えてるか",
+        "調べた結果を",
+        "出したの。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIの判断を追う? 探偵みたいに尾行するのだ?",
+      "news_index": 3,
+      "start_sec": 228.96,
+      "end_sec": 232.89,
+      "caption_phrases": [
+        "AIの判断を追う? ",
+        "探偵みたいに",
+        "尾行するのだ?"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "尾行じゃないわ。研究者は、プログラミングを手伝うAIの道具、コーデックスに実験の作業を任せてるのよ。",
+      "news_index": 3,
+      "start_sec": 233.04,
+      "end_sec": 240.03,
+      "display": "尾行じゃないわ。研究者は、プログラミングを手伝うAIの道具、Codexに実験の作業を任せてるのよ。",
+      "caption_phrases": [
+        "尾行じゃないわ。",
+        "研究者は、",
+        "プログラミングを",
+        "手伝うAIの道具、",
+        "Codexに実験の",
+        "作業を任せてるのよ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "宿題を任せる、ボクとクロードみたいな関係なのだ!",
+      "news_index": 3,
+      "start_sec": 240.18,
+      "end_sec": 244.16,
+      "display": "宿題を任せる、ボクとClaudeみたいな関係なのだ!",
+      "caption_phrases": [
+        "宿題を任せる、",
+        "ボクとClaudeみたいな",
+        "関係なのだ!"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "似てるわね。で、コーデックスが実験のやり方を自分で決めた回数が、四月から十一月で16倍に増えたの。",
+      "news_index": 3,
+      "start_sec": 244.31,
+      "end_sec": 251.54,
+      "display": "似てるわね。で、Codexが実験のやり方を自分で決めた回数が、4月から11月で16倍に増えたの。",
+      "caption_phrases": [
+        "似てるわね。",
+        "で、Codexが",
+        "実験のやり方を",
+        "自分で決めた回数が、",
+        "4月から11月で",
+        "16倍に増えたの。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "16倍!? ボクのおやつが16倍になったら、お腹が破裂するのだ!",
+      "news_index": 3,
+      "start_sec": 251.69,
+      "end_sec": 256.51,
+      "caption_phrases": [
+        "16倍!? ",
+        "ボクのおやつが",
+        "16倍になったら、",
+        "お腹が破裂するのだ!"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "例えが物騒よ。しかも大事な判断のうち、最後の報告で触れてたのは半分弱だけだったわ。",
+      "news_index": 3,
+      "start_sec": 256.66,
+      "end_sec": 262.7,
+      "caption_phrases": [
+        "例えが物騒よ。",
+        "しかも大事な判断のうち、",
+        "最後の報告で",
+        "触れてたのは",
+        "半分弱だけだったわ。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、半分は黙ってやってたってこと!?",
+      "news_index": 3,
+      "start_sec": 262.85,
+      "end_sec": 265.65,
+      "caption_phrases": [
+        "えっ、半分は",
+        "黙ってやってたってこと!?"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこで研究者94人に、自分の作業で何が起きたかクイズを出したの。一番大事な判断の正答率は51%、当てずっぽうでも33%取れる問題でね。",
+      "news_index": 3,
+      "start_sec": 265.8,
+      "end_sec": 277.3,
+      "caption_phrases": [
+        "そこで研究者94人に、",
+        "自分の作業で",
+        "何が起きたか",
+        "クイズを出したの。",
+        "一番大事な判断の",
+        "正答率は51%、",
+        "当てずっぽうでも",
+        "33%取れる問題でね。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "三択を適当に答えるのと、そんなに変わらないのだ?",
+      "news_index": 3,
+      "start_sec": 277.45,
+      "end_sec": 281.37,
+      "caption_phrases": [
+        "三択を適当に",
+        "答えるのと、",
+        "そんなに変わらないのだ?"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "少しは上だけど、分かったつもりで追えてない、ってことね。宿題を任せて、答えだけ写してる状態に近いわ。",
+      "news_index": 3,
+      "start_sec": 281.52,
+      "end_sec": 288.85,
+      "caption_phrases": [
+        "少しは上だけど、",
+        "分かったつもりで",
+        "追えてない、って",
+        "ことね。",
+        "宿題を任せて、",
+        "答えだけ写してる",
+        "状態に近いわ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "うっ、耳が痛いのだ……。",
+      "news_index": 3,
+      "start_sec": 289.0,
+      "end_sec": 291.43
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、人がAIを見張ってるはずが、実はよく見えてないって話。私たちも、AIに任せた仕事の中身は、ときどき確かめる癖をつけたほうがいいわね。",
+      "news_index": 3,
+      "start_sec": 291.58,
+      "end_sec": 301.6,
+      "caption_phrases": [
+        "要するに、",
+        "人がAIを",
+        "見張ってるはずが、",
+        "実はよく",
+        "見えてないって話。",
+        "私たちも、",
+        "AIに任せた",
+        "仕事の中身は、",
+        "ときどき確かめる",
+        "癖をつけたほうが",
+        "いいわね。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目はプログラミングの話。アンソロピックが十二月十七日に、ラトルっていう新しいプログラミング言語を、試作版で公開したの。",
+      "news_index": 4,
+      "start_sec": 301.68,
+      "end_sec": 310.13,
+      "display": "4本目はプログラミングの話。Anthropicが12月17日に、ラトルっていう新しいプログラミング言語を、試作版で公開したの。",
+      "caption_phrases": [
+        "4本目は",
+        "プログラミングの話。",
+        "Anthropicが",
+        "12月17日に、",
+        "ラトルっていう",
+        "新しいプログラミング",
+        "言語を、",
+        "試作版で公開したの。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ラトル? 赤ちゃんのガラガラのことなのだ!",
+      "news_index": 4,
+      "start_sec": 310.28,
+      "end_sec": 312.98,
+      "caption_phrases": [
+        "ラトル? 赤ちゃんの",
+        "ガラガラのことなのだ!"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "よく知ってるわね、英語ではそうよ。売りは、プログラムが決められた仕様どおりに動くことを、数学みたいに証明できるところなの。",
+      "news_index": 4,
+      "start_sec": 313.13,
+      "end_sec": 321.07,
+      "caption_phrases": [
+        "よく知ってるわね、",
+        "英語ではそうよ。",
+        "売りは、プログラムが",
+        "決められた仕様どおりに",
+        "動くことを、",
+        "数学みたいに",
+        "証明できるところなの。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "証明? 算数の宿題の、途中の式を書くやつなのだ?",
+      "news_index": 4,
+      "start_sec": 321.22,
+      "end_sec": 325.62,
+      "caption_phrases": [
+        "証明? 算数の宿題の、",
+        "途中の式を",
+        "書くやつなのだ?"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "近いわ。しかもその証明が、コンピューターが実際に読む、一番下の機械語まで届くのがポイントね。",
+      "news_index": 4,
+      "start_sec": 325.77,
+      "end_sec": 332.47,
+      "caption_phrases": [
+        "近いわ。",
+        "しかもその証明が、",
+        "コンピューターが",
+        "実際に読む、",
+        "一番下の機械語まで",
+        "届くのがポイントね。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "きかいご……ボクの頭が、ガラガラ鳴ってるのだ。",
+      "news_index": 4,
+      "start_sec": 332.62,
+      "end_sec": 336.8,
+      "caption_phrases": [
+        "きかいご……",
+        "ボクの頭が、",
+        "ガラガラ鳴ってるのだ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "機械語は、人が書いたプログラムを、パソコンの頭脳がそのまま読める形に直したもの。ラトルでは、コンパイラーの途中表現から機械語へ直す部分が、もとの意味を保つことまで証明するの。",
+      "news_index": 4,
+      "start_sec": 336.95,
+      "end_sec": 348.46,
+      "caption_phrases": [
+        "機械語は、",
+        "人が書いたプログラムを、",
+        "パソコンの頭脳が",
+        "そのまま読める形に",
+        "直したもの。",
+        "ラトルでは、",
+        "コンパイラーの",
+        "途中表現から",
+        "機械語へ直す部分が、",
+        "もとの意味を",
+        "保つことまで",
+        "証明するの。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "で、お披露目では何を見せたのだ? すごいやつ?",
+      "news_index": 4,
+      "start_sec": 348.61,
+      "end_sec": 352.42,
+      "caption_phrases": [
+        "で、お披露目では",
+        "何を見せたのだ? ",
+        "すごいやつ?"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "パソコンの頭脳の仕組みを数式でまるごと再現して、その上でリナックスを起動したの。昔のゲームのドゥームまで動かしたわ。",
+      "news_index": 4,
+      "start_sec": 352.57,
+      "end_sec": 360.4,
+      "display": "パソコンの頭脳の仕組みを数式でまるごと再現して、その上でLinuxを起動したの。昔のゲームのDOOMまで動かしたわ。",
+      "caption_phrases": [
+        "パソコンの頭脳の",
+        "仕組みを数式で",
+        "まるごと再現して、",
+        "その上でLinuxを",
+        "起動したの。",
+        "昔のゲームの",
+        "DOOMまで動かしたわ。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、数式の中でゲームが動くのだ!?",
+      "news_index": 4,
+      "start_sec": 360.55,
+      "end_sec": 363.47,
+      "caption_phrases": [
+        "えっ、数式の中で",
+        "ゲームが動くのだ!?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただ、本番での利用は想定してないし、知られた穴もあるって会社自身が言ってるの。この先続けるかも決まってないわ。",
+      "news_index": 4,
+      "start_sec": 363.62,
+      "end_sec": 371.25,
+      "caption_phrases": [
+        "ただ、本番での利用は",
+        "想定してないし、",
+        "知られた穴も",
+        "あるって会社自身が",
+        "言ってるの。",
+        "この先続けるかも",
+        "決まってないわ。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、ボクたちの生活には関係ないのだ?",
+      "news_index": 4,
+      "start_sec": 371.4,
+      "end_sec": 374.75,
+      "caption_phrases": [
+        "じゃあ、ボクたちの",
+        "生活には",
+        "関係ないのだ?"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今すぐはね。要するに、AIが書いたプログラムを、人が全部読まなくても信じられるようにする土台づくり、って話よ。",
+      "news_index": 4,
+      "start_sec": 374.9,
+      "end_sec": 382.58,
+      "caption_phrases": [
+        "今すぐはね。",
+        "要するに、",
+        "AIが書いたプログラムを、",
+        "人が全部読まなくても",
+        "信じられるようにする",
+        "土台づくり、って話よ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "さっきの、AIの判断が追えない話への答えの一つなのだ!",
+      "news_index": 4,
+      "start_sec": 382.73,
+      "end_sec": 387.03,
+      "caption_phrases": [
+        "さっきの、",
+        "AIの判断が",
+        "追えない話への",
+        "答えの一つなのだ!"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラストは少しまじめな話を手短に。アメリカで独占を取り締まる連邦取引委員会と司法省が、十二月十七日に共同の声明を出したの。",
+      "news_index": 5,
+      "start_sec": 387.18,
+      "end_sec": 396.5,
+      "display": "ラストは少しまじめな話を手短に。アメリカで独占を取り締まる連邦取引委員会と司法省が、12月17日に共同の声明を出したの。",
+      "caption_phrases": [
+        "ラストは少し",
+        "まじめな話を手短に。",
+        "アメリカで",
+        "独占を取り締まる",
+        "連邦取引委員会と",
+        "司法省が、",
+        "12月17日に",
+        "共同の声明を",
+        "出したの。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "独占を取り締まる? 給食のおかわりを独り占めする子を、見張る係なのだ?",
+      "news_index": 5,
+      "start_sec": 396.65,
+      "end_sec": 402.25,
+      "caption_phrases": [
+        "独占を取り締まる? ",
+        "給食のおかわりを",
+        "独り占めする子を、",
+        "見張る係なのだ?"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "規模は違うけど、だいたいそれ。対象はリバース アクイハイア、ようは会社を買う代わりに、社長や社員をごっそり引き抜いて、技術の使用料を払うやり方よ。",
+      "news_index": 5,
+      "start_sec": 402.4,
+      "end_sec": 412.31,
+      "caption_phrases": [
+        "規模は違うけど、",
+        "だいたいそれ。",
+        "対象は",
+        "リバース アクイハイア、",
+        "ようは会社を",
+        "買う代わりに、",
+        "社長や社員を",
+        "ごっそり引き抜いて、",
+        "技術の使用料を",
+        "払うやり方よ。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、お店は残して、店員さんだけ全員連れていくのだ!?",
+      "news_index": 5,
+      "start_sec": 412.46,
+      "end_sec": 416.62,
+      "caption_phrases": [
+        "えっ、お店は残して、",
+        "店員さんだけ",
+        "全員連れていくのだ!?"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "会社を丸ごと買わない形で、事前届け出がないまま進んだ取引を、当局は複数確認してるの。マイクロソフトがインフレクションっていうAIの会社から人を迎えて、技術ライセンスに約6億5,000万ドルを払った例が有名ね。",
+      "news_index": 5,
+      "start_sec": 416.77,
+      "end_sec": 431.04,
+      "display": "会社を丸ごと買わない形で、事前届け出がないまま進んだ取引を、当局は複数確認してるの。MicrosoftがインフレクションっていうのAIの会社から人を迎えて、技術ライセンスに約6億5,000万ドルを払った例が有名ね。",
+      "caption_phrases": [
+        "会社を丸ごと",
+        "買わない形で、",
+        "事前届け出がないまま",
+        "進んだ取引を、",
+        "当局は",
+        "複数確認してるの。",
+        "Microsoftが",
+        "インフレクションっていうの",
+        "AIの会社から",
+        "人を迎えて、",
+        "技術ライセンスに",
+        "約6億5,000万ドルを",
+        "払った例が有名ね。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "6億5,000万ドル!? ボクのお小遣いを何万年貯めたら届くのだ!",
+      "news_index": 5,
+      "start_sec": 431.19,
+      "end_sec": 435.73,
+      "caption_phrases": [
+        "6億5,000万ドル!? ",
+        "ボクのお小遣いを",
+        "何万年貯めたら",
+        "届くのだ!"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "数えるだけ無駄よ。当局は、人と技術をセットで取る取引は資産取得に当たり得て、金額など法律の基準を満たす場合は、前もって届け出が必要だって立場を示したわけ。",
+      "news_index": 5,
+      "start_sec": 435.88,
+      "end_sec": 446.69,
+      "caption_phrases": [
+        "数えるだけ無駄よ。",
+        "当局は、",
+        "人と技術を",
+        "セットで取る取引は",
+        "資産取得に当たり得て、",
+        "金額など",
+        "法律の基準を",
+        "満たす場合は、",
+        "前もって届け出が",
+        "必要だって",
+        "立場を示したわけ。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、ボクたちに何か関係あるのだ?",
+      "news_index": 5,
+      "start_sec": 446.84,
+      "end_sec": 449.93,
+      "caption_phrases": [
+        "それって、ボクたちに",
+        "何か関係あるのだ?"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "大きなIT企業が、小さなAIの会社を吸い込んでいく近道に、ブレーキがかかったってこと。AIのサービスが数社に固まりにくくなるかは、これからね。",
+      "news_index": 5,
+      "start_sec": 450.08,
+      "end_sec": 459.73,
+      "caption_phrases": [
+        "大きなIT企業が、",
+        "小さなAIの会社を",
+        "吸い込んでいく近道に、",
+        "ブレーキが",
+        "かかったってこと。",
+        "AIのサービスが数社に",
+        "固まりにくくなるかは、",
+        "これからね。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今朝は、広告になるおしゃべりと、中古の作業机と、追えないAIと、ガラガラの言語と、店員さんの引き抜きの話だったのだ!",
+      "news_index": 0,
+      "start_sec": 459.88,
+      "end_sec": 468.58,
+      "caption_phrases": [
+        "今朝は、",
+        "広告になるおしゃべりと、",
+        "中古の作業机と、",
+        "追えないAIと、",
+        "ガラガラの言語と、",
+        "店員さんの引き抜きの",
+        "話だったのだ!"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "まとめ方は雑だけど、合ってるわ。気になったのがあったら、各社の発表をのぞいてみてね。",
+      "news_index": 0,
+      "start_sec": 468.73,
+      "end_sec": 474.52,
+      "caption_phrases": [
+        "まとめ方は雑だけど、",
+        "合ってるわ。",
+        "気になったのが",
+        "あったら、各社の発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクは今日、ミューズの設定画面を見に行くのだ!",
+      "news_index": 0,
+      "start_sec": 474.67,
+      "end_sec": 478.42,
+      "caption_phrases": [
+        "ボクは今日、",
+        "ミューズの設定画面を",
+        "見に行くのだ!"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "聴いてくれてるかた、いってらっしゃい。また明日のテック朝便で会いましょう。",
+      "news_index": 0,
+      "start_sec": 478.57,
+      "end_sec": 483.09,
+      "caption_phrases": [
+        "聴いてくれてるかた、",
+        "いってらっしゃい。",
+        "また明日の",
+        "テック朝便で",
+        "会いましょう。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "またねなのだー!",
+      "news_index": 0,
+      "start_sec": 483.24,
+      "end_sec": 484.37
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 485.07,
+      "end_sec": 493.37
+    }
+  ],
+  "wall_time_sec": 12.69,
+  "audio_url": "/audio/ai/20261220_050536.mp3?v=1797717789"
+}
