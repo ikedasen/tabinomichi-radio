@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 07:03:15 +0900</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 07:01:58 +0900</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:38:47 +0900</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 17:06:25 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Anthropicが次のClaudeに「LLMの事前学習研究」を断らせる 〜公開モデルのLLM研究力はOpus 5.5を大幅には超えさせない方針、社内研究モデルは今回の制限対象外〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261220_170625</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261220_170625</guid>
+      <pubDate>Sun, 20 Dec 2026 17:06:25 +0900</pubDate>
+      <description>アンソロピックが次のクロード オーパスで、大規模言語モデルの事前学習まわりの研究の手伝いを断ると発表した件をじっくり掘り下げた。背景では、発表したマキャンドリッシュ氏の役割と、AIが次のAIを作る自己改善への心配、オープンエーアイ社内で研究判断が16倍に増えた調査を紹介。技術面では、断る五つの分野と対象外の仕事、制限がかかったときの通知と前の世代への切り替え、研究開発の力をオーパス5.5を大きく超えさせない学習方針、社内の研究用モデルは制限なしという非対称を解説。含意では、普段使いへの影響の有無、研究者や小さな新興企業への打撃、ブレーキか囲い込みかという論点を整理した。展望では、ディープマインドのナンダ氏の退社と監視の残り時間、これから見るべき四つの点を挙げた。</description>
+      <content:encoded><![CDATA[アンソロピックが次のクロード オーパスで、大規模言語モデルの事前学習まわりの研究の手伝いを断ると発表した件をじっくり掘り下げた。背景では、発表したマキャンドリッシュ氏の役割と、AIが次のAIを作る自己改善への心配、オープンエーアイ社内で研究判断が16倍に増えた調査を紹介。技術面では、断る五つの分野と対象外の仕事、制限がかかったときの通知と前の世代への切り替え、研究開発の力をオーパス5.5を大きく超えさせない学習方針、社内の研究用モデルは制限なしという非対称を解説。含意では、普段使いへの影響の有無、研究者や小さな新興企業への打撃、ブレーキか囲い込みかという論点を整理した。展望では、ディープマインドのナンダ氏の退社と監視の残り時間、これから見るべき四つの点を挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261220_170625.mp3?v=1797755922" length="10460307" type="audio/mpeg"/>
+      <itunes:title>Anthropicが次のClaudeに「LLMの事前学習研究」を断らせる 〜公開モデルのLLM研究力はOpus 5.5を大幅には超えさせない方針、社内研究モデルは今回の制限対象外〜</itunes:title>
+      <itunes:summary>アンソロピックが次のクロード オーパスで、大規模言語モデルの事前学習まわりの研究の手伝いを断ると発表した件をじっくり掘り下げた。背景では、発表したマキャンドリッシュ氏の役割と、AIが次のAIを作る自己改善への心配、オープンエーアイ社内で研究判断が16倍に増えた調査を紹介。技術面では、断る五つの分野と対象外の仕事、制限がかかったときの通知と前の世代への切り替え、研究開発の力をオーパス5.5を大きく超えさせない学習方針、社内の研究用モデルは制限なしという非対称を解説。含意では、普段使いへの影響の有無、研究者や小さな新興企業への打撃、ブレーキか囲い込みかという論点を整理した。展望では、ディープマインドのナンダ氏の退社と監視の残り時間、これから見るべき四つの点を挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261220_170625.jpg"/>
+      <itunes:duration>10:53</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>筒抜けの日記と中古の作業机 〜広告になるAIとの会話と、20台に1台のお下がりメモリ〜</title>
       <link>https://news.tabinomichi.jp/radio/20261220_050536</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>株安と中間選挙後の逆風が吹く週に、アンソロピックが感謝祭前の上場計画を崩していない件をじっくり掘り下げました。背景では、五月の評価額9,650億ドル、十月の上場書類公開と値段欄の空白、ナスダック100の6.4%急落、データセンター規制の住民投票を整理。中身では、報じられた評価額1.25兆〜1.75兆ドルと調達額800億〜1,000億ドルの意味、ロードショーと控えめな値付けの理由、年換算売上の伸び、メーターが報告したAI開発の約2倍の加速と黒塗りの問題を解説。含意ではクロードを使う人、投資家、エンジニア、データセンターの近くに住む人それぞれへの影響を、展望では値段の幅、十月の売上、規制の反応という三つの注目点を話しました。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261108_170528.jpg"/>
       <itunes:duration>11:28</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>顔と値札と空き地の朝 〜しゃべり出すAIと、128万円のグラボ〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261108_050542</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261108_050542</guid>
-      <pubDate>Sun, 08 Nov 2026 07:01:59 +0900</pubDate>
-      <description>日曜の朝に、テックの話題を五本サクッとまとめる回。メタのAIエージェント、ミューズに声でしゃべる機能と表情の動くアバターが付いた話、秋葉原でグラボの最上位が128万円台の値札になっても買い手が途絶えない話、データセンターの会社クルーソーがワイオミング州の建設予定地をグーグルに売った話、アメリカが許可した中国のチップ取引先に住所が空っぽの会社が混ざっていたという報道、そしてグーグルの動画AIが15秒に伸びて三割安くなった話。ずんだもんの勘違いと四国めたんのツッコミで、それぞれ暮らしにどう響くかまで軽く噛み砕きます。</description>
-      <content:encoded><![CDATA[日曜の朝に、テックの話題を五本サクッとまとめる回。メタのAIエージェント、ミューズに声でしゃべる機能と表情の動くアバターが付いた話、秋葉原でグラボの最上位が128万円台の値札になっても買い手が途絶えない話、データセンターの会社クルーソーがワイオミング州の建設予定地をグーグルに売った話、アメリカが許可した中国のチップ取引先に住所が空っぽの会社が混ざっていたという報道、そしてグーグルの動画AIが15秒に伸びて三割安くなった話。ずんだもんの勘違いと四国めたんのツッコミで、それぞれ暮らしにどう響くかまで軽く噛み砕きます。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261108_050542.mp3?v=1794088987" length="8427772" type="audio/mpeg"/>
-      <itunes:title>顔と値札と空き地の朝 〜しゃべり出すAIと、128万円のグラボ〜</itunes:title>
-      <itunes:summary>日曜の朝に、テックの話題を五本サクッとまとめる回。メタのAIエージェント、ミューズに声でしゃべる機能と表情の動くアバターが付いた話、秋葉原でグラボの最上位が128万円台の値札になっても買い手が途絶えない話、データセンターの会社クルーソーがワイオミング州の建設予定地をグーグルに売った話、アメリカが許可した中国のチップ取引先に住所が空っぽの会社が混ざっていたという報道、そしてグーグルの動画AIが15秒に伸びて三割安くなった話。ずんだもんの勘違いと四国めたんのツッコミで、それぞれ暮らしにどう響くかまで軽く噛み砕きます。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261108_050542.jpg"/>
-      <itunes:duration>8:46</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

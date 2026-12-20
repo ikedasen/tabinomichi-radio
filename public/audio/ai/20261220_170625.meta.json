@@ -1,0 +1,1839 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-20T17:06:25+09:00",
+  "title": "Anthropicが次のClaudeに「LLMの事前学習研究」を断らせる 〜公開モデルのLLM研究力はOpus 5.5を大幅には超えさせない方針、社内研究モデルは今回の制限対象外〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 653.7,
+  "script_hash": "sha256:456e16d6dba4fb9071e12b47b64de17888c3ca1a9e2d1635ceca97380a23d584",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 6.34
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便、テックの深掘り回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 6.34,
+      "end_sec": 11.48,
+      "caption_phrases": [
+        "こんばんは、",
+        "旅の道ラジオ夜便、",
+        "テックの深掘り回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ずんだもんなのだ! 今夜も一本、じっくりいくのだ!",
+      "news_index": 0,
+      "start_sec": 11.63,
+      "end_sec": 15.02,
+      "caption_phrases": [
+        "ずんだもんなのだ! ",
+        "今夜も一本、",
+        "じっくりいくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役はアンソロピック。次のクロード オーパスから、大規模言語モデルの事前学習まわりの研究は、手伝いを断るって発表したの。",
+      "news_index": 0,
+      "start_sec": 15.17,
+      "end_sec": 23.89,
+      "display": "今夜の主役はAnthropic。次のClaude Opusから、大規模言語モデルの事前学習まわりの研究は、手伝いを断るって発表したの。",
+      "caption_phrases": [
+        "今夜の主役はAnthropic。",
+        "次のClaude Opusから、",
+        "大規模言語モデルの",
+        "事前学習まわりの研究は、",
+        "手伝いを断るって",
+        "発表したの。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、クロードが仕事を断るのだ!? ボクの宿題係が、ストライキなのだ!?",
+      "news_index": 0,
+      "start_sec": 24.04,
+      "end_sec": 29.32,
+      "display": "えっ、Claudeが仕事を断るのだ!? ボクの宿題係が、ストライキなのだ!?",
+      "caption_phrases": [
+        "えっ、Claudeが",
+        "仕事を断るのだ!? ",
+        "ボクの宿題係が、",
+        "ストライキなのだ!?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "宿題は断られないわよ。断るのは、大規模言語モデルを最初に学習させる、事前学習まわりの研究ね。",
+      "news_index": 0,
+      "start_sec": 29.47,
+      "end_sec": 36.64,
+      "caption_phrases": [
+        "宿題は断られないわよ。",
+        "断るのは、",
+        "大規模言語モデルを",
+        "最初に学習させる、",
+        "事前学習まわりの研究ね。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIが、次のAIを作るのを手伝わないってことなのだ?",
+      "news_index": 0,
+      "start_sec": 36.79,
+      "end_sec": 41.0,
+      "caption_phrases": [
+        "AIが、次のAIを",
+        "作るのを手伝わない",
+        "ってことなのだ?"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう。しかもアンソロピック自身の社内研究モデルには、その制限がないの。それがブレーキなのか囲い込みなのか、今夜はじっくり考えるわ。",
+      "news_index": 0,
+      "start_sec": 41.15,
+      "end_sec": 50.31,
+      "display": "そう。しかもAnthropic自身の社内研究モデルには、その制限がないの。それがブレーキなのか囲い込みなのか、今夜はじっくり考えるわ。",
+      "caption_phrases": [
+        "そう。しかもAnthropic自身の",
+        "社内研究モデルには、",
+        "その制限がないの。",
+        "それがブレーキなのか",
+        "囲い込みなのか、",
+        "今夜はじっくり考えるわ。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "夜にぴったりの、考えごとの話なのだ。お布団に入って聴くのだ。",
+      "news_index": 0,
+      "start_sec": 50.46,
+      "end_sec": 55.68,
+      "caption_phrases": [
+        "夜にぴったりの、",
+        "考えごとの話なのだ。",
+        "お布団に入って聴くのだ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まず背景から。発表したのは、アンソロピックの共同創業者で、責任あるスケーリングの担当役員のサム・マキャンドリッシュさんよ。",
+      "news_index": 1,
+      "start_sec": 55.83,
+      "end_sec": 64.15,
+      "display": "まず背景から。発表したのは、Anthropicの共同創業者で、責任あるスケーリングの担当役員のサム・マキャンドリッシュさんよ。",
+      "caption_phrases": [
+        "まず背景から。",
+        "発表したのは、",
+        "Anthropicの共同創業者で、",
+        "責任あるスケーリングの",
+        "担当役員の",
+        "サム・マキャンドリッシュさんよ。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "すけーりんぐ? 魚のウロコを取る係なのだ?",
+      "news_index": 1,
+      "start_sec": 64.3,
+      "end_sec": 67.74,
+      "caption_phrases": [
+        "すけーりんぐ? ",
+        "魚のウロコを",
+        "取る係なのだ?"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "魚屋さんじゃないわよ。AIを大きく強くしていくときに、安全の約束を守れてるか見張る役ね。",
+      "news_index": 1,
+      "start_sec": 67.89,
+      "end_sec": 74.17,
+      "caption_phrases": [
+        "魚屋さんじゃないわよ。",
+        "AIを大きく",
+        "強くしていくときに、",
+        "安全の約束を",
+        "守れてるか見張る役ね。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "会社の中の、安全の見回り隊長なのだ。で、いつ発表したのだ?",
+      "news_index": 1,
+      "start_sec": 74.32,
+      "end_sec": 79.45,
+      "caption_phrases": [
+        "会社の中の、",
+        "安全の見回り隊長なのだ。",
+        "で、いつ発表したのだ?"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "アメリカ時間の十二月十八日よ。社外に向けた文章で、方針をはっきり書いたの。",
+      "news_index": 1,
+      "start_sec": 79.6,
+      "end_sec": 85.19,
+      "display": "アメリカ時間の12月18日よ。社外に向けた文章で、方針をはっきり書いたの。",
+      "caption_phrases": [
+        "アメリカ時間の",
+        "12月18日よ。",
+        "社外に向けた文章で、",
+        "方針をはっきり書いたの。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、なんで急に断るのだ? AIの研究って、悪いことじゃないのだ。",
+      "news_index": 1,
+      "start_sec": 85.34,
+      "end_sec": 90.73,
+      "caption_phrases": [
+        "でも、なんで急に断るのだ? ",
+        "AIの研究って、",
+        "悪いことじゃないのだ。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "心配してるのは、自己改善っていう流れなの。AIがAIの研究を手伝って、もっと賢い次のAIができる、っていう繰り返しね。",
+      "news_index": 1,
+      "start_sec": 90.88,
+      "end_sec": 100.13,
+      "caption_phrases": [
+        "心配してるのは、",
+        "自己改善っていう流れなの。",
+        "AIがAIの研究を",
+        "手伝って、",
+        "もっと賢い次のAIができる、",
+        "っていう繰り返しね。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "賢いAIが、もっと賢い弟を作って、その弟がもっと賢い弟を作るのだ!",
+      "news_index": 1,
+      "start_sec": 100.28,
+      "end_sec": 107.14,
+      "caption_phrases": [
+        "賢いAIが、",
+        "もっと賢い弟を作って、",
+        "その弟が",
+        "もっと賢い弟を作るのだ!"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい例えね。その兄弟作りが速くなりすぎると、人間の確認が追いつかなくなる、って心配よ。",
+      "news_index": 1,
+      "start_sec": 107.29,
+      "end_sec": 113.84,
+      "caption_phrases": [
+        "いい例えね。",
+        "その兄弟作りが",
+        "速くなりすぎると、",
+        "人間の確認が",
+        "追いつかなくなる、",
+        "って心配よ。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "名前を覚える前に、次の弟が生まれちゃうのだ!",
+      "news_index": 1,
+      "start_sec": 113.99,
+      "end_sec": 117.46,
+      "caption_phrases": [
+        "名前を覚える前に、",
+        "次の弟が生まれちゃうのだ!"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、AIの進歩のハンドルが、人間の手から離れないようにしたいって話ね。",
+      "news_index": 1,
+      "start_sec": 117.61,
+      "end_sec": 122.87,
+      "caption_phrases": [
+        "要するに、",
+        "AIの進歩のハンドルが、",
+        "人間の手から",
+        "離れないように",
+        "したいって話ね。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、ハンドルが離れるなんて、本当にあるのだ?",
+      "news_index": 1,
+      "start_sec": 123.02,
+      "end_sec": 126.66,
+      "caption_phrases": [
+        "でも、ハンドルが",
+        "離れるなんて、",
+        "本当にあるのだ?"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "その兆しを示す話が、今週いくつも出てるの。朝便でも話した、オープンエーアイの社内調査を覚えてる?",
+      "news_index": 1,
+      "start_sec": 126.81,
+      "end_sec": 133.98,
+      "display": "その兆しを示す話が、今週いくつも出てるの。朝便でも話した、OpenAIの社内調査を覚えてる?",
+      "caption_phrases": [
+        "その兆しを示す話が、",
+        "今週いくつも出てるの。",
+        "朝便でも話した、",
+        "OpenAIの社内調査を",
+        "覚えてる?"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "覚えてるのだ! コーデックスに研究を任せたら、人間が中身を追えてなかったやつなのだ!",
+      "news_index": 1,
+      "start_sec": 134.13,
+      "end_sec": 139.8,
+      "display": "覚えてるのだ! Codexに研究を任せたら、人間が中身を追えてなかったやつなのだ!",
+      "caption_phrases": [
+        "覚えてるのだ! ",
+        "Codexに研究を任せたら、",
+        "人間が中身を",
+        "追えてなかったやつなのだ!"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。研究の設計の判断をコーデックスが下す回数は、四月から十一月で16倍に増えたの。",
+      "news_index": 1,
+      "start_sec": 139.95,
+      "end_sec": 146.57,
+      "display": "そう。研究の設計の判断をCodexが下す回数は、4月から11月で16倍に増えたの。",
+      "caption_phrases": [
+        "そう。研究の設計の",
+        "判断をCodexが",
+        "下す回数は、",
+        "4月から11月で",
+        "16倍に増えたの。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "16倍!? ボクのお小遣いが16倍になったら、毎日お寿司なのだ!",
+      "news_index": 1,
+      "start_sec": 146.72,
+      "end_sec": 153.07,
+      "caption_phrases": [
+        "16倍!? ",
+        "ボクのお小遣いが",
+        "16倍になったら、",
+        "毎日お寿司なのだ!"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "お小遣いは増えないわよ。大事なのは、判断が増える一方で、人間がどこまで追えているかを確かめる必要があるってこと。",
+      "news_index": 1,
+      "start_sec": 153.22,
+      "end_sec": 160.71,
+      "caption_phrases": [
+        "お小遣いは増えないわよ。",
+        "大事なのは、",
+        "判断が増える一方で、",
+        "人間がどこまで",
+        "追えているかを",
+        "確かめる必要が",
+        "あるってこと。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "アンソロピックは、それを先回りして止めたいのだ?",
+      "news_index": 1,
+      "start_sec": 160.86,
+      "end_sec": 164.42,
+      "display": "Anthropicは、それを先回りして止めたいのだ?",
+      "caption_phrases": [
+        "Anthropicは、",
+        "それを先回りして",
+        "止めたいのだ?"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。十一月にフェイブル ゴーテンニを出してから、公開するAIの学習のしかたも変えてたって明かしたの。",
+      "news_index": 1,
+      "start_sec": 164.57,
+      "end_sec": 171.53,
+      "display": "そういうこと。11月にFable 5.2を出してから、公開するAIの学習のしかたも変えてたって明かしたの。",
+      "caption_phrases": [
+        "そういうこと。",
+        "11月に",
+        "Fable 5.2を",
+        "出してから、",
+        "公開するAIの",
+        "学習のしかたも",
+        "変えてたって明かしたの。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、もうこっそり始めてたのだ!?",
+      "news_index": 1,
+      "start_sec": 171.68,
+      "end_sec": 174.1,
+      "caption_phrases": [
+        "えっ、もう",
+        "こっそり始めてたのだ!?"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "こっそりというより、今回まとめて公表したのね。つまり、思いつきじゃなく、前から準備してた方針ってこと。",
+      "news_index": 1,
+      "start_sec": 174.25,
+      "end_sec": 181.59,
+      "caption_phrases": [
+        "こっそりというより、",
+        "今回まとめて公表したのね。",
+        "つまり、",
+        "思いつきじゃなく、",
+        "前から準備してた",
+        "方針ってこと。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからは中身ね。次のオーパスが断るのは、大きく五つの分野よ。",
+      "news_index": 2,
+      "start_sec": 181.67,
+      "end_sec": 186.23,
+      "display": "ここからは中身ね。次のOpusが断るのは、大きく五つの分野よ。",
+      "caption_phrases": [
+        "ここからは中身ね。",
+        "次のOpusが断るのは、",
+        "大きく五つの分野よ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "指で数えるのだ! 一つ目は?",
+      "news_index": 2,
+      "start_sec": 186.38,
+      "end_sec": 188.64,
+      "caption_phrases": [
+        "指で数えるのだ! ",
+        "一つ目は?"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一つ目は事前学習のデータ。AIが最初に下地の勉強として読む、ものすごい量の文章のことね。",
+      "news_index": 2,
+      "start_sec": 188.79,
+      "end_sec": 195.26,
+      "caption_phrases": [
+        "一つ目は",
+        "事前学習のデータ。",
+        "AIが最初に",
+        "下地の勉強として読む、",
+        "ものすごい量の",
+        "文章のことね。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIの教科書選びなのだ。どの本を読ませるか、ってことなのだ?",
+      "news_index": 2,
+      "start_sec": 195.41,
+      "end_sec": 200.27,
+      "caption_phrases": [
+        "AIの教科書選びなのだ。",
+        "どの本を読ませるか、",
+        "ってことなのだ?"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そう、教科書の選び方も含めてね。二つ目はトークナイザーよ。",
+      "news_index": 2,
+      "start_sec": 200.42,
+      "end_sec": 204.85,
+      "caption_phrases": [
+        "そう、教科書の",
+        "選び方も含めてね。",
+        "二つ目は",
+        "トークナイザーよ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "とーくないざー? しゃべらない人なのだ?",
+      "news_index": 2,
+      "start_sec": 205.0,
+      "end_sec": 208.4,
+      "caption_phrases": [
+        "とーくないざー? ",
+        "しゃべらない人なのだ?"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "無口な人じゃないわよ。文章を、AIが読める小さな切れ端に切り分ける、包丁みたいな仕組み。",
+      "news_index": 2,
+      "start_sec": 208.55,
+      "end_sec": 214.82,
+      "caption_phrases": [
+        "無口な人じゃないわよ。",
+        "文章を、",
+        "AIが読める",
+        "小さな切れ端に切り分ける、",
+        "包丁みたいな仕組み。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "文章のみじん切り係なのだ。三つ目は?",
+      "news_index": 2,
+      "start_sec": 214.97,
+      "end_sec": 218.05,
+      "caption_phrases": [
+        "文章のみじん切り係なのだ。",
+        "三つ目は?"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三つ目はアーキテクチャ、AIの脳みその設計図ね。四つ目は最適化、ようは勉強の進め方のコツよ。",
+      "news_index": 2,
+      "start_sec": 218.2,
+      "end_sec": 225.21,
+      "caption_phrases": [
+        "三つ目はアーキテクチャ、",
+        "AIの脳みその設計図ね。",
+        "四つ目は最適化、",
+        "ようは勉強の",
+        "進め方のコツよ。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "設計図と、勉強のコツ。五つ目は?",
+      "news_index": 2,
+      "start_sec": 225.36,
+      "end_sec": 228.62,
+      "caption_phrases": [
+        "設計図と、",
+        "勉強のコツ。",
+        "五つ目は?"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "五つ目はスケーリング。AIを大きくしたら、どれだけ賢くなるかを見積もる研究よ。",
+      "news_index": 2,
+      "start_sec": 228.77,
+      "end_sec": 234.39,
+      "caption_phrases": [
+        "五つ目はスケーリング。",
+        "AIを大きくしたら、",
+        "どれだけ賢くなるかを",
+        "見積もる研究よ。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ボクが給食を二倍食べたら、どれだけ背が伸びるか、みたいな計算なのだ!",
+      "news_index": 2,
+      "start_sec": 234.54,
+      "end_sec": 240.03,
+      "caption_phrases": [
+        "ボクが給食を",
+        "二倍食べたら、",
+        "どれだけ背が伸びるか、",
+        "みたいな計算なのだ!"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "伸びるのは横幅かもね。要するに、大規模言語モデルの事前学習レシピの主要部分、ってことよ。",
+      "news_index": 2,
+      "start_sec": 240.18,
+      "end_sec": 246.86,
+      "caption_phrases": [
+        "伸びるのは横幅かもね。",
+        "要するに、",
+        "大規模言語モデルの",
+        "事前学習レシピの",
+        "主要部分、",
+        "ってことよ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ほぼ全部じゃん! AIの研究は、もう全部ダメなのだ?",
+      "news_index": 2,
+      "start_sec": 247.01,
+      "end_sec": 251.02,
+      "caption_phrases": [
+        "ほぼ全部じゃん! ",
+        "AIの研究は、",
+        "もう全部ダメなのだ?"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこは線を引いてるわ。チャットのAI以外の機械学習、たとえばお金の予測や、おすすめの表示、不正の見張りのAIは対象外よ。",
+      "news_index": 2,
+      "start_sec": 251.17,
+      "end_sec": 260.03,
+      "caption_phrases": [
+        "そこは線を引いてるわ。",
+        "チャットのAI以外の",
+        "機械学習、",
+        "たとえばお金の予測や、",
+        "おすすめの表示、",
+        "不正の見張りのAIは",
+        "対象外よ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ネット通販の、あなたへのおすすめ、みたいなやつは大丈夫なのだ。",
+      "news_index": 2,
+      "start_sec": 260.18,
+      "end_sec": 264.83,
+      "caption_phrases": [
+        "ネット通販の、",
+        "あなたへのおすすめ、",
+        "みたいなやつは",
+        "大丈夫なのだ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "強化学習、ようは褒めたり叱ったりしてAIを鍛えるやり方も、次のオーパスでは大半が対象外よ。ただ、将来は広げるかもしれないって。",
+      "news_index": 2,
+      "start_sec": 264.98,
+      "end_sec": 274.55,
+      "display": "強化学習、ようは褒めたり叱ったりしてAIを鍛えるやり方も、次のOpusでは大半が対象外よ。ただ、将来は広げるかもしれないって。",
+      "caption_phrases": [
+        "強化学習、",
+        "ようは褒めたり",
+        "叱ったりして",
+        "AIを鍛える",
+        "やり方も、",
+        "次のOpusでは",
+        "大半が対象外よ。",
+        "ただ、将来は",
+        "広げるかもしれないって。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "今は大丈夫でも、そのうち断られるかもなのだ。で、断られたらどうなるのだ?",
+      "news_index": 2,
+      "start_sec": 274.7,
+      "end_sec": 280.14,
+      "caption_phrases": [
+        "今は大丈夫でも、",
+        "そのうち",
+        "断られるかもなのだ。",
+        "で、断られたら",
+        "どうなるのだ?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "制限にかかると通知が出て、クロードのアプリでは前の世代のクロードに自動で切り替わるの。",
+      "news_index": 2,
+      "start_sec": 280.29,
+      "end_sec": 285.67,
+      "display": "制限にかかると通知が出て、Claudeのアプリでは前の世代のClaudeに自動で切り替わるの。",
+      "caption_phrases": [
+        "制限にかかると",
+        "通知が出て、",
+        "Claudeのアプリでは",
+        "前の世代のClaudeに",
+        "自動で切り替わるの。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "今の先輩が断ったら、昔の先輩がかわりに手伝ってくれるのだ!",
+      "news_index": 2,
+      "start_sec": 285.82,
+      "end_sec": 291.05,
+      "caption_phrases": [
+        "今の先輩が断ったら、",
+        "昔の先輩が",
+        "かわりに",
+        "手伝ってくれるのだ!"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そんな感じ。開発者向けのエーピーアイでは、その切り替えを自分で選んでオンにする形よ。",
+      "news_index": 2,
+      "start_sec": 291.2,
+      "end_sec": 296.95,
+      "display": "そんな感じ。開発者向けのAPIでは、その切り替えを自分で選んでオンにする形よ。",
+      "caption_phrases": [
+        "そんな感じ。",
+        "開発者向けのAPIでは、",
+        "その切り替えを",
+        "自分で選んで",
+        "オンにする形よ。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、有料のお客さんも同じなのだ?",
+      "news_index": 2,
+      "start_sec": 297.1,
+      "end_sec": 300.31,
+      "caption_phrases": [
+        "それって、",
+        "有料のお客さんも",
+        "同じなのだ?"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう、最初の設定では、お金を払ってる人も含めて全員が対象。会社も、正しい仕事を間違って止めることがあると認めてるわ。",
+      "news_index": 2,
+      "start_sec": 300.46,
+      "end_sec": 309.4,
+      "caption_phrases": [
+        "そう、最初の設定では、",
+        "お金を払ってる人も",
+        "含めて全員が対象。",
+        "会社も、",
+        "正しい仕事を",
+        "間違って止めることが",
+        "あると認めてるわ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "真面目に研究してる人まで、門前払いされちゃうかもなのだ。",
+      "news_index": 2,
+      "start_sec": 309.55,
+      "end_sec": 314.73,
+      "caption_phrases": [
+        "真面目に研究してる",
+        "人まで、",
+        "門前払いされちゃう",
+        "かもなのだ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "もう一つの柱が、学習のときの抑え込み。今後の公開モデルは、大規模言語モデルを研究開発する力が、オーパス ゴーテンゴを大きく超えないようにするって。",
+      "news_index": 2,
+      "start_sec": 314.88,
+      "end_sec": 327.52,
+      "display": "もう一つの柱が、学習のときの抑え込み。今後の公開モデルは、大規模言語モデルを研究開発する力が、Opus 5.5を大きく超えないようにするって。",
+      "caption_phrases": [
+        "もう一つの柱が、",
+        "学習のときの抑え込み。",
+        "今後の公開モデルは、",
+        "大規模言語モデルを",
+        "研究開発する力が、",
+        "Opus 5.5を",
+        "大きく超えないようにするって。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、わざと賢くならないように育てるのだ!?",
+      "news_index": 2,
+      "start_sec": 327.67,
+      "end_sec": 330.95,
+      "caption_phrases": [
+        "えっ、わざと",
+        "賢くならないように",
+        "育てるのだ!?"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "この分野の力だけね。ほかの力は伸ばしつつ、AIを作る腕前だけ、伸びを遅くするってこと。",
+      "news_index": 2,
+      "start_sec": 331.1,
+      "end_sec": 337.35,
+      "caption_phrases": [
+        "この分野の力だけね。",
+        "ほかの力は伸ばしつつ、",
+        "AIを作る腕前だけ、",
+        "伸びを遅くするってこと。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "算数は伸ばすけど、ロボット工作だけは習わせない、みたいな感じなのだ。",
+      "news_index": 2,
+      "start_sec": 337.5,
+      "end_sec": 342.77,
+      "caption_phrases": [
+        "算数は伸ばすけど、",
+        "ロボット工作だけは",
+        "習わせない、",
+        "みたいな感じなのだ。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "近いわね。そして一番議論になってるのがここ。社内の研究用モデルには、この制限がないの。",
+      "news_index": 2,
+      "start_sec": 342.92,
+      "end_sec": 349.21,
+      "caption_phrases": [
+        "近いわね。そして",
+        "一番議論に",
+        "なってるのがここ。",
+        "社内の研究用モデルには、",
+        "この制限がないの。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ええっ! 自分ちだけ使い放題なのだ!? ずるいのだ!",
+      "news_index": 2,
+      "start_sec": 349.36,
+      "end_sec": 353.06,
+      "caption_phrases": [
+        "ええっ! ",
+        "自分ちだけ",
+        "使い放題なのだ!? ",
+        "ずるいのだ!"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "マキャンドリッシュさんの理屈は、社内なら見張りながら試せるけど、外に出したAIが別の研究所を助けたら、もう管理できない、ってことよ。",
+      "news_index": 2,
+      "start_sec": 353.21,
+      "end_sec": 362.44,
+      "caption_phrases": [
+        "マキャンドリッシュさんの",
+        "理屈は、",
+        "社内なら",
+        "見張りながら試せるけど、",
+        "外に出したAIが",
+        "別の研究所を",
+        "助けたら、",
+        "もう管理できない、",
+        "ってことよ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "自分の家の包丁はしまえるけど、よその家に配った包丁は回収できない、ってことなのだ?",
+      "news_index": 2,
+      "start_sec": 362.59,
+      "end_sec": 369.17,
+      "caption_phrases": [
+        "自分の家の",
+        "包丁はしまえるけど、",
+        "よその家に配った",
+        "包丁は回収できない、",
+        "ってことなのだ?"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "うまいわね。本人も、この特別扱いに反対する人がいるのはもっともだ、と書いてるわ。",
+      "news_index": 2,
+      "start_sec": 369.32,
+      "end_sec": 374.92,
+      "caption_phrases": [
+        "うまいわね。",
+        "本人も、",
+        "この特別扱いに",
+        "反対する人がいるのは",
+        "もっともだ、",
+        "と書いてるわ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、分けて考えましょう。",
+      "news_index": 3,
+      "start_sec": 375.0,
+      "end_sec": 379.39,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "分けて考えましょう。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクがクロードに宿題を手伝ってもらうのは、明日もできるのだ?",
+      "news_index": 3,
+      "start_sec": 379.54,
+      "end_sec": 383.85,
+      "display": "ボクがClaudeに宿題を手伝ってもらうのは、明日もできるのだ?",
+      "caption_phrases": [
+        "ボクがClaudeに",
+        "宿題を手伝って",
+        "もらうのは、",
+        "明日もできるのだ?"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "できるわ。普段の調べものや文章づくり、普通のプログラミングは対象外よ。",
+      "news_index": 3,
+      "start_sec": 384.0,
+      "end_sec": 389.4,
+      "caption_phrases": [
+        "できるわ。",
+        "普段の調べものや",
+        "文章づくり、",
+        "普通のプログラミングは",
+        "対象外よ。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "ふう、宿題係はクビにならないのだ。",
+      "news_index": 3,
+      "start_sec": 389.55,
+      "end_sec": 392.4,
+      "caption_phrases": [
+        "ふう、宿題係は",
+        "クビにならないのだ。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "影響が出るのは、AIそのものを作る研究をしてる人たち。大学の研究室や、小さなAIのスタートアップね。",
+      "news_index": 3,
+      "start_sec": 392.55,
+      "end_sec": 400.1,
+      "caption_phrases": [
+        "影響が出るのは、",
+        "AIそのものを作る",
+        "研究をしてる人たち。",
+        "大学の研究室や、",
+        "小さなAIの",
+        "スタートアップね。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "大きな会社は困らないのだ?",
+      "news_index": 3,
+      "start_sec": 400.25,
+      "end_sec": 402.49,
+      "caption_phrases": [
+        "大きな会社は",
+        "困らないのだ?"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "大手も小さな研究者も、最初の設定では全員が対象よ。ただ、別のモデルや自前の仕組みに切り替えやすいかで、影響の大きさは変わりそうね。",
+      "news_index": 3,
+      "start_sec": 402.64,
+      "end_sec": 412.71,
+      "caption_phrases": [
+        "大手も小さな研究者も、",
+        "最初の設定では",
+        "全員が対象よ。",
+        "ただ、別のモデルや",
+        "自前の仕組みに",
+        "切り替えやすいかで、",
+        "影響の大きさは",
+        "変わりそうね。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "電卓を取り上げられて、筆算でテストを受けるみたいなものなのだ。",
+      "news_index": 3,
+      "start_sec": 412.86,
+      "end_sec": 418.36,
+      "caption_phrases": [
+        "電卓を取り上げられて、",
+        "筆算でテストを",
+        "受けるみたいな",
+        "ものなのだ。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい比べ方ね。ただ、オープンエーアイやグーグルは同じような制限を発表してないから、研究がすぐ全部止まるわけじゃないわ。",
+      "news_index": 3,
+      "start_sec": 418.51,
+      "end_sec": 426.17,
+      "display": "いい比べ方ね。ただ、OpenAIやGoogleは同じような制限を発表してないから、研究がすぐ全部止まるわけじゃないわ。",
+      "caption_phrases": [
+        "いい比べ方ね。",
+        "ただ、OpenAIやGoogleは",
+        "同じような制限を",
+        "発表してないから、",
+        "研究がすぐ",
+        "全部止まるわけじゃないわ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、研究する人はそっちに引っ越すのだ?",
+      "news_index": 3,
+      "start_sec": 426.32,
+      "end_sec": 429.68,
+      "caption_phrases": [
+        "じゃあ、研究する人は",
+        "そっちに",
+        "引っ越すのだ?"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "その可能性はあるわね。だから、一社だけ止めて意味があるの、って疑問も出てるの。",
+      "news_index": 3,
+      "start_sec": 429.83,
+      "end_sec": 435.29,
+      "caption_phrases": [
+        "その可能性はあるわね。",
+        "だから、",
+        "一社だけ止めて",
+        "意味があるの、",
+        "って疑問も出てるの。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "クラスで一人だけ走らなくても、運動会は終わらないのだ。",
+      "news_index": 3,
+      "start_sec": 435.44,
+      "end_sec": 439.35,
+      "caption_phrases": [
+        "クラスで一人だけ",
+        "走らなくても、",
+        "運動会は終わらないのだ。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこで最大の論点。安全のためのブレーキなのか、競争相手を縛る囲い込みなのか、よ。",
+      "news_index": 3,
+      "start_sec": 439.5,
+      "end_sec": 445.47,
+      "caption_phrases": [
+        "そこで最大の論点。",
+        "安全のためのブレーキなのか、",
+        "競争相手を縛る",
+        "囲い込みなのか、よ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ブレーキ派の言い分は何なのだ?",
+      "news_index": 3,
+      "start_sec": 445.62,
+      "end_sec": 447.94,
+      "caption_phrases": [
+        "ブレーキ派の",
+        "言い分は",
+        "何なのだ?"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "自己改善が勝手に加速する前に、まず公開版から速度を落とす、っていう筋ね。社内なら見張れる、という理屈もそこに乗ってるわ。",
+      "news_index": 3,
+      "start_sec": 448.09,
+      "end_sec": 456.41,
+      "caption_phrases": [
+        "自己改善が",
+        "勝手に加速する前に、",
+        "まず公開版から",
+        "速度を落とす、",
+        "っていう筋ね。",
+        "社内なら見張れる、",
+        "という理屈も",
+        "そこに乗ってるわ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、囲い込み派は?",
+      "news_index": 3,
+      "start_sec": 456.56,
+      "end_sec": 458.51
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "自分だけ最先端の道具を使って、ほかの研究所には貸さない。それは技術と力の一人占めだ、って批判よ。",
+      "news_index": 3,
+      "start_sec": 458.66,
+      "end_sec": 465.71,
+      "caption_phrases": [
+        "自分だけ",
+        "最先端の道具を使って、",
+        "ほかの研究所には",
+        "貸さない。",
+        "それは技術と力の",
+        "一人占めだ、",
+        "って批判よ。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "はしごを登ったあとで、はしごを外しちゃう感じなのだ!",
+      "news_index": 3,
+      "start_sec": 465.86,
+      "end_sec": 469.3,
+      "caption_phrases": [
+        "はしごを登ったあとで、",
+        "はしごを外しちゃう",
+        "感じなのだ!"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まさに、そう例えた人もいるわ。業界や、アメリカ政府の関係者からも批判が出てると報じられてるの。",
+      "news_index": 3,
+      "start_sec": 469.45,
+      "end_sec": 475.94,
+      "caption_phrases": [
+        "まさに、",
+        "そう例えた人もいるわ。",
+        "業界や、",
+        "アメリカ政府の",
+        "関係者からも",
+        "批判が出てると",
+        "報じられてるの。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "どっちが正しいのだ? ボク、頭がぐるぐるなのだ。",
+      "news_index": 3,
+      "start_sec": 476.09,
+      "end_sec": 480.58,
+      "caption_phrases": [
+        "どっちが正しいのだ? ",
+        "ボク、頭が",
+        "ぐるぐるなのだ。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "どっちの面もある、が正直なところね。要するに、安全のつもりの線引きが、そのまま競争の有利にもなってしまう構図ってこと。",
+      "news_index": 3,
+      "start_sec": 480.73,
+      "end_sec": 489.14,
+      "caption_phrases": [
+        "どっちの面もある、",
+        "が正直なところね。",
+        "要するに、",
+        "安全のつもりの",
+        "線引きが、",
+        "そのまま競争の",
+        "有利にも",
+        "なってしまう",
+        "構図ってこと。"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "人間がAIを見張れるかどうかも、気になるのだ。",
+      "news_index": 3,
+      "start_sec": 489.29,
+      "end_sec": 492.7,
+      "caption_phrases": [
+        "人間がAIを",
+        "見張れるかどうかも、",
+        "気になるのだ。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこでさっきのコーデックスの調査。研究者94人に自分の作業で何が起きたかクイズしたら、大事な判断の正答率は51パーセントだったの。",
+      "news_index": 3,
+      "start_sec": 492.85,
+      "end_sec": 502.31,
+      "display": "そこでさっきのCodexの調査。研究者94人に自分の作業で何が起きたかクイズしたら、大事な判断の正答率は51パーセントだったの。",
+      "caption_phrases": [
+        "そこでさっきの",
+        "Codexの調査。",
+        "研究者94人に",
+        "自分の作業で",
+        "何が起きたか",
+        "クイズしたら、",
+        "大事な判断の",
+        "正答率は",
+        "51パーセントだったの。"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "三択の当てずっぽうでも33パーセントなのだ! あんまり差がないのだ!",
+      "news_index": 3,
+      "start_sec": 502.46,
+      "end_sec": 507.13,
+      "caption_phrases": [
+        "三択の当てずっぽうでも",
+        "33パーセントなのだ! ",
+        "あんまり差がないのだ!"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "本人が大事だと思った判断でも、あとから正しく説明できないことがあったのよ。人がどこまで追えているか、きちんと測り続ける必要があるってことね。",
+      "news_index": 3,
+      "start_sec": 507.28,
+      "end_sec": 516.45,
+      "caption_phrases": [
+        "本人が大事だと思った",
+        "判断でも、",
+        "あとから",
+        "正しく説明できない",
+        "ことがあったのよ。",
+        "人がどこまで",
+        "追えているか、",
+        "きちんと測り続ける",
+        "必要があるってことね。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "最後に、これから何を見ておけばいいか。まず周りの動きから一つ。",
+      "news_index": 4,
+      "start_sec": 516.53,
+      "end_sec": 521.04,
+      "caption_phrases": [
+        "最後に、",
+        "これから何を",
+        "見ておけばいいか。",
+        "まず周りの",
+        "動きから一つ。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "周りの動き? ほかにも何かあったのだ?",
+      "news_index": 4,
+      "start_sec": 521.19,
+      "end_sec": 524.28,
+      "caption_phrases": [
+        "周りの動き? ",
+        "ほかにも",
+        "何かあったのだ?"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "同じ十八日には、グーグル ディープマインドで、AIの頭の中を調べるチームを約3年率いたニール・ナンダさんが、前日に辞めたことを明らかにしたの。",
+      "news_index": 4,
+      "start_sec": 524.43,
+      "end_sec": 534.34,
+      "display": "同じ18日には、Google DeepMindで、AIの頭の中を調べるチームを約3年率いたニール・ナンダさんが、前日に辞めたことを明らかにしたの。",
+      "caption_phrases": [
+        "同じ18日には、",
+        "Google DeepMindで、",
+        "AIの頭の中を調べる",
+        "チームを約3年率いた",
+        "ニール・ナンダさんが、",
+        "前日に辞めたことを",
+        "明らかにしたの。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIの頭の中? 脳みそのレントゲン係なのだ?",
+      "news_index": 4,
+      "start_sec": 534.49,
+      "end_sec": 538.47,
+      "caption_phrases": [
+        "AIの頭の中? ",
+        "脳みその",
+        "レントゲン係なのだ?"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そんな感じ。移る先は、AIの危ない力を測る評価の団体、メーターよ。",
+      "news_index": 4,
+      "start_sec": 538.62,
+      "end_sec": 544.03,
+      "display": "そんな感じ。移る先は、AIの危ない力を測る評価の団体、METRよ。",
+      "caption_phrases": [
+        "そんな感じ。",
+        "移る先は、",
+        "AIの危ない力を測る",
+        "評価の団体、",
+        "METRよ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "電気のメーターなのだ? AIの使いすぎを測るのだ?",
+      "news_index": 4,
+      "start_sec": 544.18,
+      "end_sec": 548.75,
+      "caption_phrases": [
+        "電気のメーターなのだ? ",
+        "AIの使いすぎを",
+        "測るのだ?"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "電気じゃないわ。ナンダさんは、AIの考えの途中経過を読んで危険を見つけるやり方が効くのは、あと3から12か月だろうって見てるの。",
+      "news_index": 4,
+      "start_sec": 548.9,
+      "end_sec": 557.17,
+      "caption_phrases": [
+        "電気じゃないわ。",
+        "ナンダさんは、",
+        "AIの考えの",
+        "途中経過を読んで",
+        "危険を見つける",
+        "やり方が効くのは、",
+        "あと3から12か月",
+        "だろうって見てるの。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "早ければ、来年の春には効かなくなるかもなのだ!?",
+      "news_index": 4,
+      "start_sec": 557.32,
+      "end_sec": 560.84,
+      "caption_phrases": [
+        "早ければ、",
+        "来年の春には",
+        "効かなく",
+        "なるかもなのだ!?"
+      ]
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "賢いAIほど、言葉にせずに考えられるからよ。本人は会社の告発じゃなく、業界全体の競争が速すぎるのが問題だって立場ね。",
+      "news_index": 4,
+      "start_sec": 560.99,
+      "end_sec": 570.38,
+      "caption_phrases": [
+        "賢いAIほど、",
+        "言葉にせずに",
+        "考えられるからよ。",
+        "本人は会社の告発じゃなく、",
+        "業界全体の競争が",
+        "速すぎるのが",
+        "問題だって立場ね。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、見るポイントは何なのだ?",
+      "news_index": 4,
+      "start_sec": 570.53,
+      "end_sec": 573.03,
+      "caption_phrases": [
+        "じゃあ、",
+        "見るポイントは",
+        "何なのだ?"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四つあるわ。一つ目は次のオーパスが出たとき、正しい仕事までどれだけ止めてしまうか。二つ目は、ほかの会社が同じ線を引くかよ。",
+      "news_index": 4,
+      "start_sec": 573.18,
+      "end_sec": 581.4,
+      "display": "四つあるわ。一つ目は次のOpusが出たとき、正しい仕事までどれだけ止めてしまうか。二つ目は、ほかの会社が同じ線を引くかよ。",
+      "caption_phrases": [
+        "四つあるわ。",
+        "一つ目は",
+        "次のOpusが出たとき、",
+        "正しい仕事まで",
+        "どれだけ止めてしまうか。",
+        "二つ目は、",
+        "ほかの会社が",
+        "同じ線を引くかよ。"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "三つ目と四つ目は?",
+      "news_index": 4,
+      "start_sec": 581.55,
+      "end_sec": 583.15
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三つ目は強化学習まで制限を広げるか。四つ目は、社外の評価者に社員並みのアクセスを与える今の仕組みで、社内モデルの安全性をどこまで確かめられるかね。",
+      "news_index": 4,
+      "start_sec": 583.3,
+      "end_sec": 593.67,
+      "caption_phrases": [
+        "三つ目は",
+        "強化学習まで",
+        "制限を広げるか。",
+        "四つ目は、",
+        "社外の評価者に",
+        "社員並みの",
+        "アクセスを与える",
+        "今の仕組みで、",
+        "社内モデルの",
+        "安全性を",
+        "どこまで",
+        "確かめられるかね。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "自分の家の台所を、たまにお隣さんがのぞきに来る仕組みなのだ。",
+      "news_index": 4,
+      "start_sec": 593.82,
+      "end_sec": 598.77,
+      "caption_phrases": [
+        "自分の家の台所を、",
+        "たまにお隣さんが",
+        "のぞきに来る",
+        "仕組みなのだ。"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう。すでに社外の評価者は入れてるけど、それでどこまで確かめられるかが大事ね。",
+      "news_index": 4,
+      "start_sec": 598.92,
+      "end_sec": 604.13,
+      "caption_phrases": [
+        "そう。すでに",
+        "社外の評価者は",
+        "入れてるけど、",
+        "それでどこまで",
+        "確かめられるかが",
+        "大事ね。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今夜は、アンソロピックが次のオーパスで、大規模言語モデルの事前学習まわりの研究を断る話だったのだ。",
+      "news_index": 5,
+      "start_sec": 604.28,
+      "end_sec": 611.72,
+      "display": "今夜は、Anthropicが次のOpusで、大規模言語モデルの事前学習まわりの研究を断る話だったのだ。",
+      "caption_phrases": [
+        "今夜は、",
+        "Anthropicが次のOpusで、",
+        "大規模言語モデルの",
+        "事前学習まわりの研究を",
+        "断る話だったのだ。"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね。断るのは事前学習やトークナイザーなど五つの分野で、公開版が大規模言語モデルを研究開発する力は、オーパス ゴーテンゴを大きく超えさせない。でも社内の研究用モデルは制限なしで、ブレーキか囲い込みかで見方が割れてるわ。",
+      "news_index": 5,
+      "start_sec": 611.87,
+      "end_sec": 627.42,
+      "display": "まとめるわね。断るのは事前学習やトークナイザーなど五つの分野で、公開版が大規模言語モデルを研究開発する力は、Opus 5.5を大きく超えさせない。でも社内の研究用モデルは制限なしで、ブレーキか囲い込みかで見方が割れてるわ。",
+      "caption_phrases": [
+        "まとめるわね。",
+        "断るのは",
+        "事前学習や",
+        "トークナイザーなど",
+        "五つの分野で、",
+        "公開版が",
+        "大規模言語モデルを",
+        "研究開発する力は、",
+        "Opus 5.5を",
+        "大きく超えさせない。",
+        "でも社内の",
+        "研究用モデルは",
+        "制限なしで、",
+        "ブレーキか",
+        "囲い込みかで",
+        "見方が割れてるわ。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "賢い弟の作りすぎと、みじん切りの包丁と、外されたはしご。明日の雑談で言うのだ!",
+      "news_index": 5,
+      "start_sec": 627.57,
+      "end_sec": 634.57,
+      "caption_phrases": [
+        "賢い弟の作りすぎと、",
+        "みじん切りの包丁と、",
+        "外されたはしご。",
+        "明日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "はしごの話は、本人も反対意見を認めてる、まで添えてね。聴いてくれてるかた、今夜もお疲れさま、気になる人はアンソロピックの発表をのぞいてみてね。",
+      "news_index": 5,
+      "start_sec": 634.72,
+      "end_sec": 644.74,
+      "display": "はしごの話は、本人も反対意見を認めてる、まで添えてね。聴いてくれてるかた、今夜もお疲れさま、気になる人はAnthropicの発表をのぞいてみてね。",
+      "caption_phrases": [
+        "はしごの話は、",
+        "本人も",
+        "反対意見を認めてる、",
+        "まで添えてね。",
+        "聴いてくれてるかた、",
+        "今夜もお疲れさま、",
+        "気になる人は",
+        "Anthropicの発表を",
+        "のぞいてみてね。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "おやすみなさいなのだ!",
+      "news_index": 5,
+      "start_sec": 644.89,
+      "end_sec": 646.36
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 647.06,
+      "end_sec": 653.7
+    }
+  ],
+  "wall_time_sec": 20.28,
+  "audio_url": "/audio/ai/20261220_170625.mp3?v=1797755922"
+}
