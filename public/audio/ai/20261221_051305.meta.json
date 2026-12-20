@@ -1,0 +1,1397 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-21T05:13:05+09:00",
+  "title": "代筆屋さんと限度額 〜メールに住むAIと、一年で倍になった倉庫〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 509.66,
+  "script_hash": "sha256:836350f891e612b1619817a94db95f51682d85f96563281960a0434dbcb44d03",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.56
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "welcome",
+      "text": "おはようございます、旅の道ラジオ朝便、テックニュースの回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 5.56,
+      "end_sec": 10.77,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックニュースの回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 月曜の朝から、テックの話をサクッといくのだ!",
+      "news_index": 0,
+      "start_sec": 10.92,
+      "end_sec": 15.99,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "月曜の朝から、",
+        "テックの話を",
+        "サクッといくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は五本。メールの中で働くAI、ロボットの共通の差し込み口、オープンエーアイの借金の話からいくわ。",
+      "news_index": 0,
+      "start_sec": 16.14,
+      "end_sec": 23.47,
+      "display": "今朝は5本。メールの中で働くAI、ロボットの共通の差し込み口、OpenAIの借金の話からいくわ。",
+      "caption_phrases": [
+        "今朝は5本。",
+        "メールの中で",
+        "働くAI、",
+        "ロボットの共通の",
+        "差し込み口、",
+        "OpenAIの借金の",
+        "話からいくわ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "借金!? 朝からお金の話は、胃にくるのだ……。",
+      "news_index": 0,
+      "start_sec": 23.62,
+      "end_sec": 27.25,
+      "caption_phrases": [
+        "借金!? 朝から",
+        "お金の話は、",
+        "胃にくるのだ……。"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "後半はイギリス議会とアンソロピックのにらみ合いと、ハードディスクのお値段。最後はお財布の話で締めるわね。",
+      "news_index": 0,
+      "start_sec": 27.4,
+      "end_sec": 34.31,
+      "display": "後半はイギリス議会とAnthropicのにらみ合いと、ハードディスクのお値段。最後はお財布の話で締めるわね。",
+      "caption_phrases": [
+        "後半はイギリス議会と",
+        "Anthropicの",
+        "にらみ合いと、",
+        "ハードディスクのお値段。",
+        "最後はお財布の話で",
+        "締めるわね。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "お財布の話は最後なのだ! 楽しみはとっておくのだ!",
+      "news_index": 0,
+      "start_sec": 34.46,
+      "end_sec": 38.12,
+      "caption_phrases": [
+        "お財布の話は",
+        "最後なのだ! ",
+        "楽しみはとっておくのだ!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。アンソロピックのクロード フォー アウトルックが、試験版を卒業して正式版になったの。",
+      "news_index": 1,
+      "start_sec": 38.27,
+      "end_sec": 44.5,
+      "display": "1本目。AnthropicのClaude for Outlookが、試験版を卒業して正式版になったの。",
+      "caption_phrases": [
+        "1本目。",
+        "Anthropicの",
+        "Claude for Outlookが、",
+        "試験版を卒業して",
+        "正式版になったの。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "アウトルック? 外を見張る、見張り台なのだ?",
+      "news_index": 1,
+      "start_sec": 44.65,
+      "end_sec": 48.09,
+      "caption_phrases": [
+        "アウトルック? ",
+        "外を見張る、",
+        "見張り台なのだ?"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "見張り台じゃないわよ。マイクロソフトのメールと予定表のアプリね、会社でよく使われてるやつ。",
+      "news_index": 1,
+      "start_sec": 48.24,
+      "end_sec": 53.94,
+      "display": "見張り台じゃないわよ。Microsoftのメールと予定表のアプリね、会社でよく使われてるやつ。",
+      "caption_phrases": [
+        "見張り台じゃないわよ。",
+        "Microsoftのメールと",
+        "予定表のアプリね、",
+        "会社でよく",
+        "使われてるやつ。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、大人が毎朝にらめっこしてる、あのアプリなのだ!",
+      "news_index": 1,
+      "start_sec": 54.09,
+      "end_sec": 57.8,
+      "caption_phrases": [
+        "あ、大人が毎朝",
+        "にらめっこしてる、",
+        "あのアプリなのだ!"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それ。画面の横にクロードが座って、未読メールの整理や要約、返信の下書き、空き時間の確認までしてくれるのよ。",
+      "news_index": 1,
+      "start_sec": 57.95,
+      "end_sec": 65.53,
+      "display": "それ。画面の横にClaudeが座って、未読メールの整理や要約、返信の下書き、空き時間の確認までしてくれるのよ。",
+      "caption_phrases": [
+        "それ。画面の横に",
+        "Claudeが座って、",
+        "未読メールの",
+        "整理や要約、",
+        "返信の下書き、",
+        "空き時間の確認まで",
+        "してくれるのよ。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、返信まで!? 遅刻のごめんなさいメールも、書いてくれるってこと?",
+      "news_index": 1,
+      "start_sec": 65.68,
+      "end_sec": 70.5,
+      "caption_phrases": [
+        "えっ、返信まで!? ",
+        "遅刻のごめんなさい",
+        "メールも、",
+        "書いてくれるってこと?"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "下書きまでね。送るボタンを押すのは、あなたの責任よ。",
+      "news_index": 1,
+      "start_sec": 70.65,
+      "end_sec": 74.28,
+      "caption_phrases": [
+        "下書きまでね。",
+        "送るボタンを押すのは、",
+        "あなたの責任よ。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ちぇっ。で、前と比べて何が便利になったのだ?",
+      "news_index": 1,
+      "start_sec": 74.43,
+      "end_sec": 78.12,
+      "caption_phrases": [
+        "ちぇっ。",
+        "で、前と比べて",
+        "何が便利に",
+        "なったのだ?"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "地味にいいのが、文体が堅すぎる、みたいな直しの指示を覚えて、次のメールにも効かせる機能。使うほど自分の文面に寄っていくらしいわ。",
+      "news_index": 1,
+      "start_sec": 78.27,
+      "end_sec": 86.77,
+      "caption_phrases": [
+        "地味にいいのが、",
+        "文体が堅すぎる、",
+        "みたいな直しの指示を",
+        "覚えて、",
+        "次のメールにも",
+        "効かせる機能。",
+        "使うほど",
+        "自分の文面に",
+        "寄っていくらしいわ。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクの口ぐせを覚えてくれる、専属の代筆屋さんなのだ!",
+      "news_index": 1,
+      "start_sec": 86.92,
+      "end_sec": 91.4,
+      "caption_phrases": [
+        "ボクの口ぐせを",
+        "覚えてくれる、",
+        "専属の代筆屋さんなのだ!"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "これでエクセル、パワーポイント、ワードと合わせて、オフィスの四つのアプリが正式版でそろったの。",
+      "news_index": 1,
+      "start_sec": 91.55,
+      "end_sec": 97.81,
+      "display": "これでExcel、PowerPoint、Wordと合わせて、オフィスの4つのアプリが正式版でそろったの。",
+      "caption_phrases": [
+        "これでExcel、",
+        "PowerPoint、",
+        "Wordと合わせて、",
+        "オフィスの4つの",
+        "アプリが正式版で",
+        "そろったの。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクの無料のクロードでも、使えるのだ?",
+      "news_index": 1,
+      "start_sec": 97.96,
+      "end_sec": 100.87,
+      "display": "ボクの無料のClaudeでも、使えるのだ?",
+      "caption_phrases": [
+        "ボクの無料の",
+        "Claudeでも、",
+        "使えるのだ?"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "残念、プロやマックス、ウルトラ、それに会社向けのチームとエンタープライズを含む有料プランだけ。無料プランは対象外ね。",
+      "news_index": 1,
+      "start_sec": 101.02,
+      "end_sec": 109.34,
+      "display": "残念、ProやMax、Ultra、それに会社向けのTeamとEnterpriseを含む有料プランだけ。無料プランは対象外ね。",
+      "caption_phrases": [
+        "残念、ProやMax、",
+        "Ultra、",
+        "それに会社向けの",
+        "TeamとEnterpriseを",
+        "含む有料プランだけ。",
+        "無料プランは",
+        "対象外ね。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "ボクのお小遣いでは、代筆屋さんは雇えないのだ……。",
+      "news_index": 1,
+      "start_sec": 109.49,
+      "end_sec": 113.78,
+      "caption_phrases": [
+        "ボクのお小遣いでは、",
+        "代筆屋さんは",
+        "雇えないのだ……。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、チャットの画面を開きに行かなくても、仕事のアプリの中にAIが先に座ってる時代ってこと。メールに追われてる社会人ほど、朝の仕分けが楽になる話だわ。",
+      "news_index": 1,
+      "start_sec": 113.93,
+      "end_sec": 124.49,
+      "caption_phrases": [
+        "要するに、",
+        "チャットの画面を",
+        "開きに行かなくても、",
+        "仕事のアプリの中に",
+        "AIが先に座ってる",
+        "時代ってこと。",
+        "メールに追われてる",
+        "社会人ほど、",
+        "朝の仕分けが",
+        "楽になる話だわ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "働く人の朝ごはんが、ちょっとゆっくりになるのだ。次いくのだ!",
+      "news_index": 1,
+      "start_sec": 124.64,
+      "end_sec": 128.99,
+      "caption_phrases": [
+        "働く人の朝ごはんが、",
+        "ちょっとゆっくりに",
+        "なるのだ。",
+        "次いくのだ!"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目。チップの設計図の会社アームと、アンソロピックが十二月十六日に、AIと機械をつなぐ共通の規格を広げるって発表したの。",
+      "news_index": 2,
+      "start_sec": 129.14,
+      "end_sec": 138.0,
+      "display": "2本目。チップの設計図の会社Armと、Anthropicが12月16日に、AIと機械をつなぐ共通の規格を広げるって発表したの。",
+      "caption_phrases": [
+        "2本目。",
+        "チップの設計図の",
+        "会社Armと、",
+        "Anthropicが",
+        "12月16日に、",
+        "AIと機械をつなぐ",
+        "共通の規格を",
+        "広げるって",
+        "発表したの。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "アーム? 腕の会社なのだ? ロボットの腕を作ってるのだ?",
+      "news_index": 2,
+      "start_sec": 138.15,
+      "end_sec": 142.54,
+      "display": "Arm? 腕の会社なのだ? ロボットの腕を作ってるのだ?",
+      "caption_phrases": [
+        "Arm? ",
+        "腕の会社なのだ? ",
+        "ロボットの腕を",
+        "作ってるのだ?"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "腕は作ってないわよ。スマホのチップの、頭の中の設計図を作ってる会社ね。",
+      "news_index": 2,
+      "start_sec": 142.69,
+      "end_sec": 147.79,
+      "caption_phrases": [
+        "腕は作ってないわよ。",
+        "スマホのチップの、",
+        "頭の中の設計図を",
+        "作ってる会社ね。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、ボクのスマホの中にも、アームさんが住んでるかもしれないのだ!?",
+      "news_index": 2,
+      "start_sec": 147.94,
+      "end_sec": 152.42,
+      "display": "えっ、ボクのスマホの中にも、Armさんが住んでるかもしれないのだ!?",
+      "caption_phrases": [
+        "えっ、ボクの",
+        "スマホの中にも、",
+        "Armさんが住んでる",
+        "かもしれないのだ!?"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "規格の名前はモデル ハードウェア スタンダード。AIのエージェント、ようは自分で段取りして作業するAIが、メーカーの違う機械を見つけて命令を送れるようにする約束ごとよ。",
+      "news_index": 2,
+      "start_sec": 152.57,
+      "end_sec": 163.37,
+      "display": "規格の名前はModel Hardware Standard。AIのエージェント、ようは自分で段取りして作業するAIが、メーカーの違う機械を見つけて命令を送れるようにする約束ごとよ。",
+      "caption_phrases": [
+        "規格の名前は",
+        "Model Hardware Standard。",
+        "AIのエージェント、",
+        "ようは自分で",
+        "段取りして作業する",
+        "AIが、",
+        "メーカーの違う",
+        "機械を見つけて",
+        "命令を送れるようにする",
+        "約束ごとよ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "約束ごと? 機械同士の、あいさつの仕方を決めるってこと?",
+      "news_index": 2,
+      "start_sec": 163.52,
+      "end_sec": 167.97,
+      "caption_phrases": [
+        "約束ごと? ",
+        "機械同士の、",
+        "あいさつの仕方を",
+        "決めるってこと?"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい線いってる。例えるなら、AIのためのユーエスビー。差し込み口の形がそろえば、どこのメーカーの機械でもつながるでしょ。",
+      "news_index": 2,
+      "start_sec": 168.12,
+      "end_sec": 176.07,
+      "display": "いい線いってる。例えるなら、AIのためのUSB。差し込み口の形がそろえば、どこのメーカーの機械でもつながるでしょ。",
+      "caption_phrases": [
+        "いい線いってる。",
+        "例えるなら、",
+        "AIのためのUSB。",
+        "差し込み口の形が",
+        "そろえば、",
+        "どこのメーカーの",
+        "機械でもつながるでしょ。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、充電ケーブルが全部同じになったら、旅行の荷物が減るやつなのだ!",
+      "news_index": 2,
+      "start_sec": 176.22,
+      "end_sec": 181.29,
+      "caption_phrases": [
+        "あ、充電ケーブルが",
+        "全部同じになったら、",
+        "旅行の荷物が",
+        "減るやつなのだ!"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まさにそれ。もとはアンソロピックと研究所が科学研究向けに共同開発して、今年の八月に研究プレビューが公開されたの。今回、それをロボットや工場の機械へさらに広げるわけ。",
+      "news_index": 2,
+      "start_sec": 181.44,
+      "end_sec": 192.96,
+      "display": "まさにそれ。もとはAnthropicと研究所が科学研究向けに共同開発して、今年の8月に研究プレビューが公開されたの。今回、それをロボットや工場の機械へさらに広げるわけ。",
+      "caption_phrases": [
+        "まさにそれ。",
+        "もとはAnthropicと",
+        "研究所が",
+        "科学研究向けに",
+        "共同開発して、",
+        "今年の8月に",
+        "研究プレビューが",
+        "公開されたの。",
+        "今回、それを",
+        "ロボットや",
+        "工場の機械へ",
+        "さらに広げるわけ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "顕微鏡から工場って、出世が早すぎるのだ!",
+      "news_index": 2,
+      "start_sec": 193.11,
+      "end_sec": 196.48,
+      "caption_phrases": [
+        "顕微鏡から工場って、",
+        "出世が早すぎるのだ!"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "協力するのは、ロボットの腕を作るユニバーサル ロボットや、チップを作るインフィニオンなんかね。",
+      "news_index": 2,
+      "start_sec": 196.63,
+      "end_sec": 202.24,
+      "display": "協力するのは、ロボットの腕を作るUniversal Robotsや、チップを作るInfineonなんかね。",
+      "caption_phrases": [
+        "協力するのは、",
+        "ロボットの腕を作る",
+        "Universal Robotsや、",
+        "チップを作る",
+        "Infineonなんかね。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kanashimi",
+      "text": "でもAIが工場の機械を勝手に動かしたら、ちょっと怖いのだ……。",
+      "news_index": 2,
+      "start_sec": 202.39,
+      "end_sec": 206.99,
+      "caption_phrases": [
+        "でもAIが工場の",
+        "機械を勝手に",
+        "動かしたら、",
+        "ちょっと怖いのだ……。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこは、どの命令を許すかを使う側が決めて、安全の上限は機械の側で守らせる仕組みよ。ただ、何週間、ときには何か月もかかる接続の手間を、何時間か何分に縮めるって話は、まだ研究プレビューで試している段階ね。",
+      "news_index": 2,
+      "start_sec": 207.14,
+      "end_sec": 222.55,
+      "caption_phrases": [
+        "そこは、どの命令を",
+        "許すかを",
+        "使う側が決めて、",
+        "安全の上限は",
+        "機械の側で",
+        "守らせる仕組みよ。",
+        "ただ、何週間、",
+        "ときには",
+        "何か月もかかる",
+        "接続の手間を、",
+        "何時間か何分に",
+        "縮めるって話は、",
+        "まだ研究プレビューで",
+        "試している段階ね。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "本物の工場でうまくいくかは、これからのお楽しみなのだ。",
+      "news_index": 2,
+      "start_sec": 222.7,
+      "end_sec": 227.0,
+      "caption_phrases": [
+        "本物の工場で",
+        "うまくいくかは、",
+        "これからのお楽しみなのだ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、AIが画面の中から出て、現実の機械を触り始めるための下準備。研究機器から工場のロボットまで広げているけど、この先どこまで届くかはまだ分からないわ。",
+      "news_index": 2,
+      "start_sec": 227.15,
+      "end_sec": 238.05,
+      "caption_phrases": [
+        "要するに、",
+        "AIが画面の",
+        "中から出て、",
+        "現実の機械を",
+        "触り始めるための下準備。",
+        "研究機器から",
+        "工場のロボットまで",
+        "広げているけど、",
+        "この先どこまで",
+        "届くかは",
+        "まだ分からないわ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "いつか、うちの洗濯機ともおしゃべりできるといいのだ。次なのだ!",
+      "news_index": 2,
+      "start_sec": 238.2,
+      "end_sec": 242.47,
+      "caption_phrases": [
+        "いつか、うちの",
+        "洗濯機とも",
+        "おしゃべりできると",
+        "いいのだ。",
+        "次なのだ!"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目はお金の話。オープンエーアイが銀行に、借りられる枠を増やしてって頼んだら、一部の銀行が渋ってるって、ロイターが十二月十六日に報じたの。",
+      "news_index": 3,
+      "start_sec": 242.62,
+      "end_sec": 252.55,
+      "display": "3本目はお金の話。OpenAIが銀行に、借りられる枠を増やしてって頼んだら、一部の銀行が渋ってるって、Reutersが12月16日に報じたの。",
+      "caption_phrases": [
+        "3本目はお金の話。",
+        "OpenAIが銀行に、",
+        "借りられる枠を",
+        "増やしてって頼んだら、",
+        "一部の銀行が",
+        "渋ってるって、",
+        "Reutersが",
+        "12月16日に",
+        "報じたの。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "借りられる枠? 借金に、枠なんてあるのだ?",
+      "news_index": 3,
+      "start_sec": 252.7,
+      "end_sec": 256.39,
+      "caption_phrases": [
+        "借りられる枠? ",
+        "借金に、枠なんて",
+        "あるのだ?"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "融資枠っていってね、ようは、ここまでなら必要なときにいつでも借りられる限度額。クレジットカードの利用枠の、でっかい版よ。",
+      "news_index": 3,
+      "start_sec": 256.54,
+      "end_sec": 264.44,
+      "caption_phrases": [
+        "融資枠っていってね、",
+        "ようは、ここまでなら",
+        "必要なときに",
+        "いつでも",
+        "借りられる限度額。",
+        "クレジットカードの",
+        "利用枠の、",
+        "でっかい版よ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、大人の財布に入ってる、魔法のカードの仲間なのだ!",
+      "news_index": 3,
+      "start_sec": 264.59,
+      "end_sec": 268.69,
+      "caption_phrases": [
+        "あ、大人の財布に",
+        "入ってる、",
+        "魔法のカードの",
+        "仲間なのだ!"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "魔法じゃないわよ、あとで全部返すの。今の枠は約52億ドルで、ジェーピーモルガンやゴールドマン サックスみたいな大手が並んでて、まだ一度も使ってないらしいわ。",
+      "news_index": 3,
+      "start_sec": 268.84,
+      "end_sec": 278.92,
+      "display": "魔法じゃないわよ、あとで全部返すの。今の枠は約52億ドルで、JPMorganやGoldman Sachsみたいな大手が並んでて、まだ一度も使ってないらしいわ。",
+      "caption_phrases": [
+        "魔法じゃないわよ、",
+        "あとで全部返すの。",
+        "今の枠は約52億ドルで、",
+        "JPMorganや",
+        "Goldman Sachsみたいな",
+        "大手が並んでて、",
+        "まだ一度も",
+        "使ってないらしいわ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "使ってないのに、もっと増やしたいのだ? どういうことなのだ?",
+      "news_index": 3,
+      "start_sec": 279.07,
+      "end_sec": 283.23,
+      "caption_phrases": [
+        "使ってないのに、",
+        "もっと増やしたいのだ? ",
+        "どういうことなのだ?"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "上場、ようは株を誰でも買えるようにする前に、手元を厚くしておきたいんでしょうね。でも銀行側は、黒字になるまでどれだけかかるのかを気にしてるの。",
+      "news_index": 3,
+      "start_sec": 283.38,
+      "end_sec": 293.04,
+      "caption_phrases": [
+        "上場、ようは株を",
+        "誰でも買えるように",
+        "する前に、",
+        "手元を厚く",
+        "しておきたい",
+        "んでしょうね。",
+        "でも銀行側は、",
+        "黒字になるまで",
+        "どれだけかかるのかを",
+        "気にしてるの。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "そんなに出ていくお金が多いのだ!?",
+      "news_index": 3,
+      "start_sec": 293.19,
+      "end_sec": 295.54,
+      "caption_phrases": [
+        "そんなに出ていく",
+        "お金が多いのだ!?"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ジ インフォメーションの報道だと、2026年に手元から減る現金は約450億ドル。前の見込みの250億ドルから、ぐっと増えたのよ。",
+      "news_index": 3,
+      "start_sec": 295.69,
+      "end_sec": 305.07,
+      "display": "The Informationの報道だと、2026年に手元から減る現金は約450億ドル。前の見込みの250億ドルから、ぐっと増えたのよ。",
+      "caption_phrases": [
+        "The Informationの",
+        "報道だと、",
+        "2026年に",
+        "手元から減る現金は",
+        "約450億ドル。",
+        "前の見込みの",
+        "250億ドルから、",
+        "ぐっと増えたのよ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "450億ドル!? ボクのお年玉、億年単位で貯めないと届かないのだ!",
+      "news_index": 3,
+      "start_sec": 305.22,
+      "end_sec": 310.35,
+      "caption_phrases": [
+        "450億ドル!? ",
+        "ボクのお年玉、",
+        "億年単位で",
+        "貯めないと",
+        "届かないのだ!"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "計算する気も失せる数字ね。要するに、成長を信じてどんどん貸す空気から、本当に返せるのって一回立ち止まる空気に変わってきたって話。",
+      "news_index": 3,
+      "start_sec": 310.5,
+      "end_sec": 319.65,
+      "caption_phrases": [
+        "計算する気も",
+        "失せる数字ね。",
+        "要するに、",
+        "成長を信じて",
+        "どんどん貸す空気から、",
+        "本当に返せるのって",
+        "一回立ち止まる空気に",
+        "変わってきたって話。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、ボクが使ってるチャットジーピーティーにも関係あるのだ?",
+      "news_index": 3,
+      "start_sec": 319.8,
+      "end_sec": 324.19,
+      "display": "それって、ボクが使ってるChatGPTにも関係あるのだ?",
+      "caption_phrases": [
+        "それって、",
+        "ボクが使ってる",
+        "ChatGPTにも",
+        "関係あるのだ?"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "明日すぐ変わるわけじゃないわ。ただ、会社が巨額の投資を続けるためのお金を、どう集めるかには関わる話ね。",
+      "news_index": 3,
+      "start_sec": 324.34,
+      "end_sec": 331.31,
+      "caption_phrases": [
+        "明日すぐ",
+        "変わるわけじゃないわ。",
+        "ただ、会社が",
+        "巨額の投資を",
+        "続けるための",
+        "お金を、",
+        "どう集めるかには",
+        "関わる話ね。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "タダのお昼ごはんは、いつまでも続かないのだ……。次いくのだ。",
+      "news_index": 3,
+      "start_sec": 331.46,
+      "end_sec": 337.36,
+      "caption_phrases": [
+        "タダのお昼ごはんは、",
+        "いつまでも",
+        "続かないのだ……。",
+        "次いくのだ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目は少しまじめな話を手短に。イギリス議会の委員会が、アンソロピックに、黒塗りじゃない報告書を見せてって、もう一度求めてるの。",
+      "news_index": 4,
+      "start_sec": 337.51,
+      "end_sec": 346.44,
+      "display": "4本目は少しまじめな話を手短に。イギリス議会の委員会が、Anthropicに、黒塗りじゃない報告書を見せてって、もう一度求めてるの。",
+      "caption_phrases": [
+        "4本目は少し",
+        "まじめな話を手短に。",
+        "イギリス議会の委員会が、",
+        "Anthropicに、",
+        "黒塗りじゃない報告書を",
+        "見せてって、",
+        "もう一度求めてるの。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "黒塗り? 海苔を貼った報告書なのだ?",
+      "news_index": 4,
+      "start_sec": 346.59,
+      "end_sec": 349.54,
+      "caption_phrases": [
+        "黒塗り? ",
+        "海苔を貼った",
+        "報告書なのだ?"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "おにぎりじゃないわよ。外の評価団体メーターが、AIの利用でアンソロピックのAI研究開発がどれだけ速まっているかを十一週間調べた報告書を十一月に出したんだけど、大事なところが大きく塗りつぶされてたの。",
+      "news_index": 4,
+      "start_sec": 349.69,
+      "end_sec": 363.09,
+      "display": "おにぎりじゃないわよ。外の評価団体METRが、AIの利用でAnthropicのAI研究開発がどれだけ速まっているかを11週間調べた報告書を11月に出したんだけど、大事なところが大きく塗りつぶされてたの。",
+      "caption_phrases": [
+        "おにぎりじゃないわよ。",
+        "外の評価団体METRが、",
+        "AIの利用で",
+        "Anthropicの",
+        "AI研究開発が",
+        "どれだけ速まっているかを",
+        "11週間調べた",
+        "報告書を",
+        "11月に",
+        "出したんだけど、",
+        "大事なところが",
+        "大きく塗りつぶされてたの。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、テストの答案を、見せる前に塗りつぶしたってことなのだ!?",
+      "news_index": 4,
+      "start_sec": 363.24,
+      "end_sec": 367.55,
+      "caption_phrases": [
+        "えっ、テストの答案を、",
+        "見せる前に",
+        "塗りつぶしたって",
+        "ことなのだ!?"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "アンソロピックは、黒塗り部分がほかの会社のAI開発を速めるおそれがあり、安全上も商売上もリスクがあるって説明して、十二月四日と十一日に二度断ってるわ。委員長のリアム・バーンさんは、議会がちゃんと監督できるかの試金石だって位置づけてるの。",
+      "news_index": 4,
+      "start_sec": 367.7,
+      "end_sec": 384.98,
+      "display": "Anthropicは、黒塗り部分がほかの会社のAI開発を速めるおそれがあり、安全上も商売上もリスクがあるって説明して、12月4日と11日に二度断ってるわ。委員長のリアム・バーンさんは、議会がちゃんと監督できるかの試金石だって位置づけてるの。",
+      "caption_phrases": [
+        "Anthropicは、",
+        "黒塗り部分が",
+        "ほかの会社の",
+        "AI開発を",
+        "速めるおそれがあり、",
+        "安全上も",
+        "商売上も",
+        "リスクがあるって説明して、",
+        "12月4日と11日に",
+        "二度断ってるわ。",
+        "委員長の",
+        "リアム・バーンさんは、",
+        "議会がちゃんと",
+        "監督できるかの",
+        "試金石だって",
+        "位置づけてるの。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "安全が売りの会社が、中身は見せないのだ。ちょっと皮肉なのだ。",
+      "news_index": 4,
+      "start_sec": 385.13,
+      "end_sec": 390.04,
+      "caption_phrases": [
+        "安全が売りの会社が、",
+        "中身は見せないのだ。",
+        "ちょっと皮肉なのだ。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこが論点ね。来年の二月には、委員会に呼んで直接話を聞くつもりとも報じられてるわ。",
+      "news_index": 4,
+      "start_sec": 390.19,
+      "end_sec": 396.18,
+      "display": "そこが論点ね。来年の2月には、委員会に呼んで直接話を聞くつもりとも報じられてるわ。",
+      "caption_phrases": [
+        "そこが論点ね。",
+        "来年の2月には、",
+        "委員会に呼んで",
+        "直接話を聞くつもりとも",
+        "報じられてるわ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクたちには、どう関係あるのだ?",
+      "news_index": 4,
+      "start_sec": 396.33,
+      "end_sec": 398.9,
+      "caption_phrases": [
+        "ボクたちには、",
+        "どう関係あるのだ?"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "AIの安全を会社の自己申告で済ませるか、国が中身まで見るか、そのルール作りの押し合いってとこ。続きを気にしておけば十分よ。",
+      "news_index": 4,
+      "start_sec": 399.05,
+      "end_sec": 408.01,
+      "caption_phrases": [
+        "AIの安全を",
+        "会社の自己申告で",
+        "済ませるか、",
+        "国が中身まで見るか、",
+        "そのルール作りの",
+        "押し合いってとこ。",
+        "続きを気にして",
+        "おけば十分よ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "重い話はここまでなのだ。お待ちかねの、お財布なのだ!",
+      "news_index": 4,
+      "start_sec": 408.16,
+      "end_sec": 412.11,
+      "caption_phrases": [
+        "重い話は",
+        "ここまでなのだ。",
+        "お待ちかねの、",
+        "お財布なのだ!"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラストはハードディスク。秋葉原の値段の調査によると、東芝のエヌ サンビャクっていう24テラバイトのハードディスクが、店頭で13万9,900円だったの。",
+      "news_index": 5,
+      "start_sec": 412.26,
+      "end_sec": 422.03,
+      "display": "ラストはハードディスク。秋葉原の値段の調査によると、東芝のN300っていう24テラバイトのハードディスクが、店頭で13万9,900円だったの。",
+      "caption_phrases": [
+        "ラストは",
+        "ハードディスク。",
+        "秋葉原の",
+        "値段の調査によると、",
+        "東芝のN300っていう",
+        "24テラバイトの",
+        "ハードディスクが、",
+        "店頭で",
+        "13万9,900円だったの。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ハードディスクって、前にも出てきた、データをしまうクルクルの倉庫だっけ?",
+      "news_index": 5,
+      "start_sec": 422.18,
+      "end_sec": 427.16,
+      "caption_phrases": [
+        "ハードディスクって、",
+        "前にも出てきた、",
+        "データをしまう",
+        "クルクルの倉庫だっけ?"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "覚えてたわね。写真や動画をたっぷり置いておく、大容量の倉庫よ。しかも前の週より1万円安くなってるの。",
+      "news_index": 5,
+      "start_sec": 427.31,
+      "end_sec": 434.67,
+      "caption_phrases": [
+        "覚えてたわね。",
+        "写真や動画を",
+        "たっぷり置いておく、",
+        "大容量の倉庫よ。",
+        "しかも前の週より",
+        "1万円安くなってるの。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "やったー、値下がりなのだ! 今が買いどきなのだ!",
+      "news_index": 5,
+      "start_sec": 434.82,
+      "end_sec": 437.95,
+      "caption_phrases": [
+        "やったー、",
+        "値下がりなのだ! ",
+        "今が買いどきなのだ!"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ちょっと待って。同じ品、去年の十一月に発売された直後の調査だと、最安で7万4,800円だったのよ。",
+      "news_index": 5,
+      "start_sec": 438.1,
+      "end_sec": 445.69,
+      "display": "ちょっと待って。同じ品、去年の11月に発売された直後の調査だと、最安で7万4,800円だったのよ。",
+      "caption_phrases": [
+        "ちょっと待って。",
+        "同じ品、",
+        "去年の11月に",
+        "発売された直後の",
+        "調査だと、",
+        "最安で",
+        "7万4,800円だったのよ。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、一年でほぼ倍!? 値下がりで喜んでたのに!",
+      "news_index": 5,
+      "start_sec": 445.84,
+      "end_sec": 449.69,
+      "caption_phrases": [
+        "えっ、一年で",
+        "ほぼ倍!? ",
+        "値下がりで",
+        "喜んでたのに!"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "下がったと言っても、高い山の上で少し降りただけね。ウエスタンデジタルの12テラバイトなんて、一週間で7万3,800円から8万2,980円に上がってるわ。",
+      "news_index": 5,
+      "start_sec": 449.84,
+      "end_sec": 460.81,
+      "display": "下がったと言っても、高い山の上で少し降りただけね。Western Digitalの12テラバイトなんて、1週間で7万3,800円から8万2,980円に上がってるわ。",
+      "caption_phrases": [
+        "下がったと言っても、",
+        "高い山の上で",
+        "少し降りただけね。",
+        "Western Digitalの",
+        "12テラバイトなんて、",
+        "1週間で",
+        "7万3,800円から",
+        "8万2,980円に",
+        "上がってるわ。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "上がったり下がったり、ジェットコースターなのだ……目が回るのだ。",
+      "news_index": 5,
+      "start_sec": 460.96,
+      "end_sec": 466.03,
+      "caption_phrases": [
+        "上がったり下がったり、",
+        "ジェットコースターなのだ……",
+        "目が回るのだ。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "要するに、写真の置き場を増やしたい人は、値下がりの数字だけで飛びつかないで、去年の値段と比べてから決めるのが正解ね。",
+      "news_index": 5,
+      "start_sec": 466.18,
+      "end_sec": 474.21,
+      "caption_phrases": [
+        "要するに、",
+        "写真の置き場を",
+        "増やしたい人は、",
+        "値下がりの数字だけで",
+        "飛びつかないで、",
+        "去年の値段と",
+        "比べてから",
+        "決めるのが正解ね。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクの思い出の写真は、まだスマホの中で我慢してもらうのだ。",
+      "news_index": 5,
+      "start_sec": 474.36,
+      "end_sec": 478.83,
+      "caption_phrases": [
+        "ボクの思い出の写真は、",
+        "まだスマホの中で",
+        "我慢してもらうのだ。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は、メールに住むクロード、機械の共通の差し込み口、オープンエーアイの財布事情、黒塗りの報告書、それにハードディスクのお値段だったわ。",
+      "news_index": 0,
+      "start_sec": 478.98,
+      "end_sec": 487.9,
+      "display": "今朝は、メールに住むClaude、機械の共通の差し込み口、OpenAIの財布事情、黒塗りの報告書、それにハードディスクのお値段だったわ。",
+      "caption_phrases": [
+        "今朝は、メールに住む",
+        "Claude、",
+        "機械の共通の",
+        "差し込み口、",
+        "OpenAIの財布事情、",
+        "黒塗りの報告書、",
+        "それにハードディスクの",
+        "お値段だったわ。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "代筆屋さんと、機械のユーエスビーと、魔法じゃないカード。今日の雑談で使うのだ!",
+      "news_index": 0,
+      "start_sec": 488.05,
+      "end_sec": 493.64,
+      "display": "代筆屋さんと、機械のUSBと、魔法じゃないカード。今日の雑談で使うのだ!",
+      "caption_phrases": [
+        "代筆屋さんと、",
+        "機械のUSBと、",
+        "魔法じゃないカード。",
+        "今日の雑談で",
+        "使うのだ!"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "カードは魔法じゃないって、ちゃんと添えてね。聴いてくれてるかた、いってらっしゃい。",
+      "news_index": 0,
+      "start_sec": 493.79,
+      "end_sec": 498.46,
+      "caption_phrases": [
+        "カードは魔法じゃないって、",
+        "ちゃんと添えてね。",
+        "聴いてくれてるかた、",
+        "いってらっしゃい。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kamera",
+      "text": "また明日の朝便で会うのだー!",
+      "news_index": 0,
+      "start_sec": 498.61,
+      "end_sec": 500.66,
+      "caption_phrases": [
+        "また明日の朝便で",
+        "会うのだー!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 501.36,
+      "end_sec": 509.66
+    }
+  ],
+  "wall_time_sec": 13.93,
+  "audio_url": "/audio/ai/20261221_051305.mp3?v=1797804161"
+}
