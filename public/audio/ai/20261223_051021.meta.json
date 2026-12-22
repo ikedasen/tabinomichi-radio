@@ -1,0 +1,1434 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-23T05:10:21+09:00",
+  "title": "六年が二日と草原の発電所 〜ポーカーを作るAIと、高くなる安いスマホ〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 543.91,
+  "script_hash": "sha256:974a0cf706dc2093771ec243e700d4da96f02e46b234999306f217b7aaf60229",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 8.19
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "welcome",
+      "text": "おはようございます、旅の道ラジオ朝便、今朝はテックニュースの回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 8.19,
+      "end_sec": 13.97,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "今朝はテックニュースの回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 今日もテックの話、サクッといくのだ!",
+      "news_index": 0,
+      "start_sec": 14.12,
+      "end_sec": 18.46,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "今日もテックの話、",
+        "サクッといくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今朝は五本。AIが二日でポーカーのソフトを作った話、グーグルの消えたブログ、安いスマホの値上がり、中国の巨大なデータセンター、ニューヨーク州の新しい法律よ。",
+      "news_index": 0,
+      "start_sec": 18.61,
+      "end_sec": 29.69,
+      "display": "今朝は5本。AIが2日でポーカーのソフトを作った話、Googleの消えたブログ、安いスマホの値上がり、中国の巨大なデータセンター、ニューヨーク州の新しい法律よ。",
+      "caption_phrases": [
+        "今朝は5本。",
+        "AIが2日で",
+        "ポーカーのソフトを",
+        "作った話、",
+        "Googleの消えたブログ、",
+        "安いスマホの値上がり、",
+        "中国の巨大な",
+        "データセンター、",
+        "ニューヨーク州の",
+        "新しい法律よ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "消えるものが多すぎるのだ! ブログもスマホも消えちゃうのだ!?",
+      "news_index": 0,
+      "start_sec": 29.84,
+      "end_sec": 33.67,
+      "caption_phrases": [
+        "消えるものが多すぎるのだ! ",
+        "ブログもスマホも",
+        "消えちゃうのだ!?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "朝から物騒に聞こえるわね。大丈夫、一個ずつ噛み砕くから。",
+      "news_index": 0,
+      "start_sec": 33.82,
+      "end_sec": 38.15,
+      "caption_phrases": [
+        "朝から物騒に",
+        "聞こえるわね。",
+        "大丈夫、",
+        "一個ずつ噛み砕くから。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "じゃあ一本目、いくのだー!",
+      "news_index": 0,
+      "start_sec": 38.3,
+      "end_sec": 40.2,
+      "display": "じゃあ1本目、いくのだー!",
+      "caption_phrases": [
+        "じゃあ1本目、",
+        "いくのだー!"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。オープンエーアイの研究者、ノーム・ブラウンさんが十二月二十一日に、招待制で提供される新モデル、ジーピーティー エイダがポーカーのソフトを作ったって投稿したの。",
+      "news_index": 1,
+      "start_sec": 40.35,
+      "end_sec": 51.61,
+      "display": "1本目。OpenAIの研究者、ノーム・ブラウンさんが12月21日に、招待制で提供される新モデル、GPT エイダがポーカーのソフトを作ったって投稿したの。",
+      "caption_phrases": [
+        "1本目。",
+        "OpenAIの研究者、",
+        "ノーム・ブラウンさんが",
+        "12月21日に、",
+        "招待制で",
+        "提供される新モデル、",
+        "GPT エイダが",
+        "ポーカーのソフトを",
+        "作ったって",
+        "投稿したの。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ポーカー? トランプで、顔に出さずに勝負するやつなのだ?",
+      "news_index": 1,
+      "start_sec": 51.76,
+      "end_sec": 55.92,
+      "caption_phrases": [
+        "ポーカー? ",
+        "トランプで、",
+        "顔に出さずに",
+        "勝負するやつなのだ?"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、テキサス ホールデムっていう、一対一で賭け金の上限がないルールね。ブラウンさんは昔、人間のプロに勝つポーカーのAIを作った研究者なの。",
+      "news_index": 1,
+      "start_sec": 56.07,
+      "end_sec": 65.57,
+      "display": "そう、テキサス ホールデムっていう、1対1で賭け金の上限がないルールね。ブラウンさんは昔、人間のプロに勝つポーカーのAIを作った研究者なの。",
+      "caption_phrases": [
+        "そう、",
+        "テキサス ホールデムっていう、",
+        "1対1で",
+        "賭け金の上限がないルールね。",
+        "ブラウンさんは",
+        "昔、人間のプロに勝つ",
+        "ポーカーのAIを作った",
+        "研究者なの。"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、ポーカーの道を極めた人なのだ! で、エイダは何をしたのだ?",
+      "news_index": 1,
+      "start_sec": 65.72,
+      "end_sec": 70.54,
+      "caption_phrases": [
+        "あ、ポーカーの道を",
+        "極めた人なのだ! ",
+        "で、エイダは",
+        "何をしたのだ?"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "細かい指示なしで、強いポーカーのソフトを48時間で作ったそうよ。本人いわく、博士課程の六年で作ったものより強いって。",
+      "news_index": 1,
+      "start_sec": 70.69,
+      "end_sec": 78.9,
+      "display": "細かい指示なしで、強いポーカーのソフトを48時間で作ったそうよ。本人いわく、博士課程の6年で作ったものより強いって。",
+      "caption_phrases": [
+        "細かい指示なしで、",
+        "強いポーカーのソフトを",
+        "48時間で作ったそうよ。",
+        "本人いわく、",
+        "博士課程の6年で",
+        "作ったものより強いって。"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "六年が二日!? ボクの夏休みの宿題、エイダに頼めば初日で終わるのだ!",
+      "news_index": 1,
+      "start_sec": 79.05,
+      "end_sec": 84.31,
+      "display": "6年が2日!? ボクの夏休みの宿題、エイダに頼めば初日で終わるのだ!",
+      "caption_phrases": [
+        "6年が2日!? ",
+        "ボクの夏休みの宿題、",
+        "エイダに頼めば",
+        "初日で終わるのだ!"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "宿題は自分でやりなさい。面白いのは、ブラウンさんが昔あきらめた、賭け金の大きさを自動で決めるアイデアを、AIが形にしたところよ。",
+      "news_index": 1,
+      "start_sec": 84.46,
+      "end_sec": 93.23,
+      "caption_phrases": [
+        "宿題は自分でやりなさい。",
+        "面白いのは、",
+        "ブラウンさんが昔あきらめた、",
+        "賭け金の大きさを",
+        "自動で決めるアイデアを、",
+        "AIが形にしたところよ。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "賭け金の大きさって、そんなに難しいのだ?",
+      "news_index": 1,
+      "start_sec": 93.38,
+      "end_sec": 96.69,
+      "caption_phrases": [
+        "賭け金の大きさって、",
+        "そんなに難しいのだ?"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "いくら賭けるか、選び方がほぼ無限にあるの。おにぎりの具を、世界中の食材から一個だけ選べって言われるようなものね。",
+      "news_index": 1,
+      "start_sec": 96.84,
+      "end_sec": 104.52,
+      "caption_phrases": [
+        "いくら賭けるか、",
+        "選び方がほぼ無限にあるの。",
+        "おにぎりの具を、",
+        "世界中の食材から",
+        "一個だけ選べって",
+        "言われるようなものね。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "ボクならずんだ一択なのだ。悩まないのだ。",
+      "news_index": 1,
+      "start_sec": 104.67,
+      "end_sec": 107.6,
+      "caption_phrases": [
+        "ボクならずんだ一択なのだ。",
+        "悩まないのだ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "あなたはそうでしょうね。要するに、AIが道具として使われる側から、研究の宿題を自分で解く側に回り始めたって話。",
+      "news_index": 1,
+      "start_sec": 107.75,
+      "end_sec": 115.9,
+      "caption_phrases": [
+        "あなたはそうでしょうね。",
+        "要するに、",
+        "AIが道具として使われる側から、",
+        "研究の宿題を",
+        "自分で解く側に",
+        "回り始めたって話。"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、本当に強いのか、誰が確かめるのだ?",
+      "news_index": 1,
+      "start_sec": 116.05,
+      "end_sec": 119.66,
+      "caption_phrases": [
+        "でも、本当に強いのか、",
+        "誰が確かめるのだ?"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこが注意点ね。今はブラウンさんの投稿だけで外の検証はこれからだし、同じくらい強いソフトを数週間のうちに公開する予定だそうよ。",
+      "news_index": 1,
+      "start_sec": 119.81,
+      "end_sec": 129.07,
+      "caption_phrases": [
+        "そこが注意点ね。",
+        "今はブラウンさんの投稿だけで",
+        "外の検証はこれからだし、",
+        "同じくらい強いソフトを",
+        "数週間のうちに",
+        "公開する予定だそうよ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "公開されたら、ボクもこっそり練習相手にしてもらうのだ。",
+      "news_index": 1,
+      "start_sec": 129.22,
+      "end_sec": 133.46,
+      "caption_phrases": [
+        "公開されたら、",
+        "ボクもこっそり",
+        "練習相手にしてもらうのだ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "私たちへの影響でいうと、研究が速くなって、新しい技術が届くまでの時間が縮むかもってところね。次いきましょ。",
+      "news_index": 1,
+      "start_sec": 133.61,
+      "end_sec": 141.22,
+      "caption_phrases": [
+        "私たちへの影響でいうと、",
+        "研究が速くなって、",
+        "新しい技術が届くまでの",
+        "時間が縮むかもってところね。",
+        "次いきましょ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目はグーグル。十二月十五日に、グーグル クラウドの社員が書いたブログが、すぐに消されたの。",
+      "news_index": 2,
+      "start_sec": 141.3,
+      "end_sec": 147.46,
+      "display": "2本目はGoogle。12月15日に、Google Cloudの社員が書いたブログが、すぐに消されたの。",
+      "caption_phrases": [
+        "2本目はGoogle。",
+        "12月15日に、",
+        "Google Cloudの",
+        "社員が書いたブログが、",
+        "すぐに消されたの。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ブログが消えた!? 書いた人、職員室に呼び出されたのだ!?",
+      "news_index": 2,
+      "start_sec": 147.61,
+      "end_sec": 151.71,
+      "caption_phrases": [
+        "ブログが消えた!? ",
+        "書いた人、",
+        "職員室に",
+        "呼び出されたのだ!?"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "近いかもね。中身が、AIの検索のせいで、元のサイトをクリックする人がずっと少なくなった、って認める内容だったのよ。",
+      "news_index": 2,
+      "start_sec": 151.86,
+      "end_sec": 159.86,
+      "caption_phrases": [
+        "近いかもね。",
+        "中身が、",
+        "AIの検索のせいで、",
+        "元のサイトを",
+        "クリックする人が",
+        "ずっと少なくなった、",
+        "って認める内容だったのよ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "AIの検索? 普通の検索と何が違うのだ?",
+      "news_index": 2,
+      "start_sec": 160.01,
+      "end_sec": 163.98,
+      "caption_phrases": [
+        "AIの検索? ",
+        "普通の検索と",
+        "何が違うのだ?"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前の検索は、青いリンクを並べて、読みたい人をサイトに送ってたでしょ。AIの検索は、中身を読んで、答えを一つにまとめて出すの。",
+      "news_index": 2,
+      "start_sec": 164.13,
+      "end_sec": 172.86,
+      "caption_phrases": [
+        "前の検索は、",
+        "青いリンクを並べて、",
+        "読みたい人を",
+        "サイトに送ってたでしょ。",
+        "AIの検索は、",
+        "中身を読んで、",
+        "答えを一つにまとめて出すの。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、答えだけ教えてくれる、親切な友だちなのだ!",
+      "news_index": 2,
+      "start_sec": 173.01,
+      "end_sec": 176.82,
+      "caption_phrases": [
+        "あ、答えだけ教えてくれる、",
+        "親切な友だちなのだ!"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "でもその友だちがお店の場所を教えないから、お店にお客さんが来なくなるの。ブログには、サイトとクローラー、ようは情報を集めて回るロボットとの昔からの約束が、壊れかけてるとまで書いてあったわ。",
+      "news_index": 2,
+      "start_sec": 176.97,
+      "end_sec": 189.72,
+      "caption_phrases": [
+        "でもその友だちが",
+        "お店の場所を教えないから、",
+        "お店にお客さんが",
+        "来なくなるの。",
+        "ブログには、",
+        "サイトとクローラー、",
+        "ようは情報を",
+        "集めて回るロボットとの",
+        "昔からの約束が、",
+        "壊れかけてるとまで",
+        "書いてあったわ。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "約束が壊れた!? それ、グーグルが自分で言っちゃったのだ!?",
+      "news_index": 2,
+      "start_sec": 189.87,
+      "end_sec": 193.91,
+      "display": "約束が壊れた!? それ、Googleが自分で言っちゃったのだ!?",
+      "caption_phrases": [
+        "約束が壊れた!? ",
+        "それ、Googleが",
+        "自分で言っちゃったのだ!?"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこが問題なのよ。検索のチームは前から、検索全体からサイトへ送るクリックの総数は、前年と比べてだいたい安定しているって説明してたから。",
+      "news_index": 2,
+      "start_sec": 194.06,
+      "end_sec": 204.04
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "検索チームとクラウドの言い方が、食い違っちゃったのだ。",
+      "news_index": 2,
+      "start_sec": 204.19,
+      "end_sec": 208.42,
+      "caption_phrases": [
+        "検索チームと",
+        "クラウドの言い方が、",
+        "食い違っちゃったのだ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "グーグルは、書き方が広すぎた、編集のミスでしたって謝ったわ。ただ、クリックが減った話そのものは否定してないと報じられてるわ。",
+      "news_index": 2,
+      "start_sec": 208.57,
+      "end_sec": 216.61,
+      "display": "Googleは、書き方が広すぎた、編集のミスでしたって謝ったわ。ただ、クリックが減った話そのものは否定してないと報じられてるわ。",
+      "caption_phrases": [
+        "Googleは、",
+        "書き方が広すぎた、",
+        "編集のミスでしたって",
+        "謝ったわ。",
+        "ただ、クリックが",
+        "減った話そのものは",
+        "否定してないと",
+        "報じられてるわ。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、ボクたちには何が変わるのだ?",
+      "news_index": 2,
+      "start_sec": 216.76,
+      "end_sec": 219.36,
+      "caption_phrases": [
+        "で、ボクたちには",
+        "何が変わるのだ?"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ニュースやお店のサイトは、見てもらえないと広告のお金が入らないの。要するに、無料で読めるサイトが減ったり、有料に切り替わったりするかもって話。",
+      "news_index": 2,
+      "start_sec": 219.51,
+      "end_sec": 228.74,
+      "caption_phrases": [
+        "ニュースやお店のサイトは、",
+        "見てもらえないと",
+        "広告のお金が入らないの。",
+        "要するに、",
+        "無料で読める",
+        "サイトが減ったり、",
+        "有料に切り替わったり",
+        "するかもって話。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "タダで読める攻略サイトがなくなったら、ボク泣くのだ……。",
+      "news_index": 2,
+      "start_sec": 228.89,
+      "end_sec": 233.53,
+      "caption_phrases": [
+        "タダで読める",
+        "攻略サイトが",
+        "なくなったら、",
+        "ボク泣くのだ……。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "だから気に入ったサイトは、たまに直接のぞきに行ってあげてね。次はお財布の話よ。",
+      "news_index": 2,
+      "start_sec": 233.68,
+      "end_sec": 239.23,
+      "caption_phrases": [
+        "だから気に入ったサイトは、",
+        "たまに直接",
+        "のぞきに行ってあげてね。",
+        "次はお財布の話よ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目。安いスマホが、どんどん高くなってるって話。",
+      "news_index": 3,
+      "start_sec": 239.31,
+      "end_sec": 242.95,
+      "display": "3本目。安いスマホが、どんどん高くなってるって話。",
+      "caption_phrases": [
+        "3本目。",
+        "安いスマホが、",
+        "どんどん高くなってるって話。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "安いのに高い? なぞなぞなのだ?",
+      "news_index": 3,
+      "start_sec": 243.1,
+      "end_sec": 245.79,
+      "caption_phrases": [
+        "安いのに高い? ",
+        "なぞなぞなのだ?"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "なぞなぞじゃないわよ。原因はメモリ。作業机みたいなラムと、写真やアプリをしまう保存用の部品ね。",
+      "news_index": 3,
+      "start_sec": 245.94,
+      "end_sec": 252.82,
+      "display": "なぞなぞじゃないわよ。原因はメモリ。作業机みたいなRAMと、写真やアプリをしまう保存用の部品ね。",
+      "caption_phrases": [
+        "なぞなぞじゃないわよ。",
+        "原因はメモリ。",
+        "作業机みたいなRAMと、",
+        "写真やアプリを",
+        "しまう保存用の部品ね。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、前に50万円になってた、あの作業机の仲間なのだ!",
+      "news_index": 3,
+      "start_sec": 252.97,
+      "end_sec": 257.41,
+      "caption_phrases": [
+        "あ、前に50万円になってた、",
+        "あの作業机の仲間なのだ!"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それよ、AIのデータセンターがメモリを大量に買うから、足りなくなってるの。調査会社オムディアによると、安いスマホでは、メモリが部品代の約6割を占めてるそうよ。",
+      "news_index": 3,
+      "start_sec": 257.56,
+      "end_sec": 268.08,
+      "display": "それよ、AIのデータセンターがメモリを大量に買うから、足りなくなってるの。調査会社Omdiaによると、安いスマホでは、メモリが部品代の約6割を占めてるそうよ。",
+      "caption_phrases": [
+        "それよ、",
+        "AIのデータセンターが",
+        "メモリを大量に買うから、",
+        "足りなくなってるの。",
+        "調査会社Omdiaによると、",
+        "安いスマホでは、",
+        "メモリが部品代の",
+        "約6割を占めてるそうよ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "6割!? カレーを作ったら、材料費の6割がスプーン代だったみたいなものなのだ!",
+      "news_index": 3,
+      "start_sec": 268.23,
+      "end_sec": 273.82,
+      "caption_phrases": [
+        "6割!? ",
+        "カレーを作ったら、",
+        "材料費の6割が",
+        "スプーン代だった",
+        "みたいなものなのだ!"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "変な例えだけど、言いたいことは合ってるわ。ほかの部品で埋め合わせる余地が小さいから、値上げしたり、安い機種から手を引いたりする会社が出てるの。",
+      "news_index": 3,
+      "start_sec": 273.97,
+      "end_sec": 283.29,
+      "caption_phrases": [
+        "変な例えだけど、",
+        "言いたいことは合ってるわ。",
+        "ほかの部品で",
+        "埋め合わせる余地が小さいから、",
+        "値上げしたり、",
+        "安い機種から",
+        "手を引いたりする",
+        "会社が出てるの。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "実際に、もう値上げしてるのだ?",
+      "news_index": 3,
+      "start_sec": 283.44,
+      "end_sec": 285.82,
+      "caption_phrases": [
+        "実際に、",
+        "もう値上げしてるのだ?"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "エンガジェットの報道だと、サムスンの一番安い5Gの機種が、一月は200ドルだったのに、八月に50ドル、その二か月後にさらに20ドル上がって、270ドルですって。",
+      "news_index": 3,
+      "start_sec": 285.97,
+      "end_sec": 296.94,
+      "display": "Engadgetの報道だと、Samsungの一番安い5Gの機種が、1月は200ドルだったのに、8月に50ドル、その2か月後にさらに20ドル上がって、270ドルですって。",
+      "caption_phrases": [
+        "Engadgetの報道だと、",
+        "Samsungの一番安い",
+        "5Gの機種が、",
+        "1月は200ドルだったのに、",
+        "8月に50ドル、",
+        "その2か月後に",
+        "さらに20ドル上がって、",
+        "270ドルですって。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "同じスマホが、一年もたたずに70ドルも値上がりなのだ!?",
+      "news_index": 3,
+      "start_sec": 297.09,
+      "end_sec": 301.1,
+      "caption_phrases": [
+        "同じスマホが、",
+        "一年もたたずに",
+        "70ドルも値上がりなのだ!?"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "グーグルの安いほうのピクセルも、十月に100ドル上がったの。カウンターポイントは、直近の三か月で世界のスマホ市場が前の年より20パーセント縮んだって言ってるわ。",
+      "news_index": 3,
+      "start_sec": 301.25,
+      "end_sec": 312.1,
+      "display": "Googleの安いほうのPixelも、10月に100ドル上がったの。Counterpointは、直近の3か月で世界のスマホ市場が前の年より20パーセント縮んだって言ってるわ。",
+      "caption_phrases": [
+        "Googleの安いほうのPixelも、",
+        "10月に100ドル上がったの。",
+        "Counterpointは、",
+        "直近の3か月で",
+        "世界のスマホ市場が",
+        "前の年より20パーセント",
+        "縮んだって言ってるわ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "みんな、買うのを我慢してるのだ……。",
+      "news_index": 3,
+      "start_sec": 312.25,
+      "end_sec": 315.17,
+      "caption_phrases": [
+        "みんな、",
+        "買うのを我慢してるのだ……。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも200ドル未満のスマホの世界出荷台数は、2025年から2030年までに約4割減る見通しよ。",
+      "news_index": 3,
+      "start_sec": 315.32,
+      "end_sec": 322.52,
+      "caption_phrases": [
+        "しかも200ドル未満の",
+        "スマホの世界出荷台数は、",
+        "2025年から2030年までに",
+        "約4割減る見通しよ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "それって、ボクたちにどう関係あるのだ?",
+      "news_index": 3,
+      "start_sec": 322.67,
+      "end_sec": 325.62,
+      "caption_phrases": [
+        "それって、",
+        "ボクたちにどう",
+        "関係あるのだ?"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、安いスマホほど値上げや品ぞろえの縮小が進むかもって話。一番困るのは、お金に余裕のない人なのよね。",
+      "news_index": 3,
+      "start_sec": 325.77,
+      "end_sec": 333.55,
+      "caption_phrases": [
+        "要するに、",
+        "安いスマホほど",
+        "値上げや品ぞろえの縮小が",
+        "進むかもって話。",
+        "一番困るのは、",
+        "お金に余裕のない人なのよね。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクのスマホ、大事に使うのだ。ケースも、ちゃんと付けるのだ。",
+      "news_index": 3,
+      "start_sec": 333.7,
+      "end_sec": 338.37,
+      "caption_phrases": [
+        "ボクのスマホ、",
+        "大事に使うのだ。",
+        "ケースも、",
+        "ちゃんと付けるのだ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "えらいじゃない。次は中国の、電気の話よ。",
+      "news_index": 3,
+      "start_sec": 338.52,
+      "end_sec": 341.92,
+      "caption_phrases": [
+        "えらいじゃない。",
+        "次は中国の、",
+        "電気の話よ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目は中国。内モンゴル自治区で、AIのデータセンターの計画が約34ギガワットぶんまで積み上がってるって、半導体の調査会社セミアナリシスが分析したの。",
+      "news_index": 4,
+      "start_sec": 342.0,
+      "end_sec": 352.82,
+      "display": "4本目は中国。内モンゴル自治区で、AIのデータセンターの計画が約34ギガワットぶんまで積み上がってるって、半導体の調査会社SemiAnalysisが分析したの。",
+      "caption_phrases": [
+        "4本目は中国。",
+        "内モンゴル自治区で、",
+        "AIのデータセンターの計画が",
+        "約34ギガワットぶんまで",
+        "積み上がってるって、",
+        "半導体の調査会社",
+        "SemiAnalysisが",
+        "分析したの。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "データセンター? ギガワット? 単語が二つとも難しいのだ。",
+      "news_index": 4,
+      "start_sec": 352.97,
+      "end_sec": 358.45,
+      "caption_phrases": [
+        "データセンター? ",
+        "ギガワット? ",
+        "単語が二つとも",
+        "難しいのだ。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "データセンターは、AIを動かすコンピューターがずらっと並んだ巨大な倉庫ね。ギガワットは電力の大きさの単位で、1ギガワットは大きな原子力発電所一基の出力くらいよ。",
+      "news_index": 4,
+      "start_sec": 358.6,
+      "end_sec": 369.59,
+      "display": "データセンターは、AIを動かすコンピューターがずらっと並んだ巨大な倉庫ね。ギガワットは電力の大きさの単位で、1ギガワットは大きな原子力発電所1基の出力くらいよ。",
+      "caption_phrases": [
+        "データセンターは、",
+        "AIを動かす",
+        "コンピューターが",
+        "ずらっと並んだ",
+        "巨大な倉庫ね。",
+        "ギガワットは",
+        "電力の大きさの単位で、",
+        "1ギガワットは",
+        "大きな原子力発電所",
+        "1基の出力くらいよ。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "34ギガワット!? 発電所34基ぶんの電気を食べる倉庫なのだ!?",
+      "news_index": 4,
+      "start_sec": 369.74,
+      "end_sec": 375.0,
+      "caption_phrases": [
+        "34ギガワット!? ",
+        "発電所34基ぶんの",
+        "電気を食べる倉庫なのだ!?"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "落ち着いて。34は計画や契約の合計で、実際に整備を終えて引き渡されたのは約4ギガワットだけよ。",
+      "news_index": 4,
+      "start_sec": 375.15,
+      "end_sec": 382.39,
+      "caption_phrases": [
+        "落ち着いて。",
+        "34は計画や契約の合計で、",
+        "実際に整備を終えて",
+        "引き渡されたのは",
+        "約4ギガワットだけよ。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "なんで、わざわざ内モンゴルなのだ? 草原しかないイメージなのだ。",
+      "news_index": 4,
+      "start_sec": 382.54,
+      "end_sec": 387.2,
+      "caption_phrases": [
+        "なんで、",
+        "わざわざ内モンゴルなのだ? ",
+        "草原しかないイメージなのだ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その土地が強みなの。石炭も風も太陽もたっぷりあって、電気代は1キロワット時あたり約0.055ドル、大都市の半分くらいって分析よ。",
+      "news_index": 4,
+      "start_sec": 387.35,
+      "end_sec": 396.65,
+      "caption_phrases": [
+        "その土地が強みなの。",
+        "石炭も風も",
+        "太陽もたっぷりあって、",
+        "電気代は",
+        "1キロワット時あたり",
+        "約0.055ドル、",
+        "大都市の",
+        "半分くらいって",
+        "分析よ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、電気が安いところに、電気を食べる倉庫を建てるのだ!",
+      "news_index": 4,
+      "start_sec": 396.8,
+      "end_sec": 401.06,
+      "caption_phrases": [
+        "あ、電気が安いところに、",
+        "電気を食べる倉庫を",
+        "建てるのだ!"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そういうことよ。アメリカで大きなデータセンターが集まる場所にたとえて、中国のウエスト テキサスって呼ばれてるの。",
+      "news_index": 4,
+      "start_sec": 401.21,
+      "end_sec": 408.05,
+      "display": "そういうことよ。アメリカで大きなデータセンターが集まる場所にたとえて、中国のWest Texasって呼ばれてるの。",
+      "caption_phrases": [
+        "そういうことよ。",
+        "アメリカで",
+        "大きなデータセンターが",
+        "集まる場所にたとえて、",
+        "中国のWest Texasって",
+        "呼ばれてるの。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "草原のカウボーイなのだ。",
+      "news_index": 4,
+      "start_sec": 408.2,
+      "end_sec": 410.16
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "要するに、AIの競争は、チップだけじゃなくて、電気をデータセンターまで届ける設備の確保も勝負になってきたって話。",
+      "news_index": 4,
+      "start_sec": 410.31,
+      "end_sec": 418.44,
+      "caption_phrases": [
+        "要するに、",
+        "AIの競争は、",
+        "チップだけじゃなくて、",
+        "電気をデータセンターまで",
+        "届ける設備の確保も",
+        "勝負になってきたって話。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクたちの生活には、どう効いてくるのだ?",
+      "news_index": 4,
+      "start_sec": 418.59,
+      "end_sec": 421.65,
+      "caption_phrases": [
+        "ボクたちの生活には、",
+        "どう効いてくるのだ?"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "電気を食べるAIが増えると、変電所や送電線の増強が必要になるの。日本でも、データセンターの電気をどう用意するかは他人事じゃないわね。",
+      "news_index": 4,
+      "start_sec": 421.8,
+      "end_sec": 431.15,
+      "caption_phrases": [
+        "電気を食べるAIが増えると、",
+        "変電所や送電線の",
+        "増強が必要になるの。",
+        "日本でも、",
+        "データセンターの電気を",
+        "どう用意するかは",
+        "他人事じゃないわね。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "電気、こまめに消すのだ。ボクの部屋のぶんくらいは。",
+      "news_index": 4,
+      "start_sec": 431.3,
+      "end_sec": 434.84,
+      "caption_phrases": [
+        "電気、",
+        "こまめに消すのだ。",
+        "ボクの部屋のぶんくらいは。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラストは少しまじめな話を手短に。アメリカのニューヨーク州のホークル知事が、十二月十九日に、AIの法律二本に署名したの。",
+      "news_index": 5,
+      "start_sec": 434.99,
+      "end_sec": 443.78,
+      "display": "ラストは少しまじめな話を手短に。アメリカのニューヨーク州のホークル知事が、12月19日に、AIの法律2本に署名したの。",
+      "caption_phrases": [
+        "ラストは少し",
+        "まじめな話を手短に。",
+        "アメリカの",
+        "ニューヨーク州の",
+        "ホークル知事が、",
+        "12月19日に、",
+        "AIの法律2本に",
+        "署名したの。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "二本も? どんな法律なのだ?",
+      "news_index": 5,
+      "start_sec": 443.93,
+      "end_sec": 446.36,
+      "display": "2本も? どんな法律なのだ?",
+      "caption_phrases": [
+        "2本も? ",
+        "どんな法律なのだ?"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目は、文章や絵を作るAIの会社に、勉強に使ったデータのあらましをネットで公開させるもの。締め切りは2027年の一月一日よ。",
+      "news_index": 5,
+      "start_sec": 446.51,
+      "end_sec": 456.23,
+      "display": "1本目は、文章や絵を作るAIの会社に、勉強に使ったデータのあらましをネットで公開させるもの。締め切りは2027年の1月1日よ。",
+      "caption_phrases": [
+        "1本目は、",
+        "文章や絵を作るAIの会社に、",
+        "勉強に使ったデータの",
+        "あらましを",
+        "ネットで公開させるもの。",
+        "締め切りは",
+        "2027年の1月1日よ。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、来週なのだ!? AIの会社、大掃除どころじゃないのだ!",
+      "news_index": 5,
+      "start_sec": 456.38,
+      "end_sec": 460.98,
+      "caption_phrases": [
+        "えっ、",
+        "来週なのだ!? ",
+        "AIの会社、",
+        "大掃除どころじゃないのだ!"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "年末の大掃除と同時進行ね。ただ出すのはあらましだけで、データそのものじゃないの。",
+      "news_index": 5,
+      "start_sec": 461.13,
+      "end_sec": 466.57,
+      "caption_phrases": [
+        "年末の大掃除と",
+        "同時進行ね。",
+        "ただ出すのは",
+        "あらましだけで、",
+        "データそのものじゃないの。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "あらましって、読書感想文の、あらすじだけ書くやつなのだ?",
+      "news_index": 5,
+      "start_sec": 466.72,
+      "end_sec": 471.04,
+      "caption_phrases": [
+        "あらましって、",
+        "読書感想文の、",
+        "あらすじだけ",
+        "書くやつなのだ?"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "近いわ、どんな種類の本を、どこから、どれくらい集めたかを大まかに出す感じ。だから、自分の作品が使われたかを確かめるには弱い、って声もあるの。",
+      "news_index": 5,
+      "start_sec": 471.19,
+      "end_sec": 481.38,
+      "caption_phrases": [
+        "近いわ、",
+        "どんな種類の本を、",
+        "どこから、",
+        "どれくらい集めたかを",
+        "大まかに出す感じ。",
+        "だから、自分の作品が",
+        "使われたかを",
+        "確かめるには弱い、",
+        "って声もあるの。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "二本目は何なのだ?",
+      "news_index": 5,
+      "start_sec": 481.53,
+      "end_sec": 483.17,
+      "display": "2本目は何なのだ?"
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIで作ったり大きく加工したりした画像や動画、音声に、作り方を記録した目印のデータ、ようは電子の荷札を付けさせるもの。こっちは署名から180日後に始まるわ。",
+      "news_index": 5,
+      "start_sec": 483.32,
+      "end_sec": 494.57,
+      "caption_phrases": [
+        "AIで作ったり",
+        "大きく加工したりした",
+        "画像や動画、音声に、",
+        "作り方を記録した",
+        "目印のデータ、",
+        "ようは電子の荷札を",
+        "付けさせるもの。",
+        "こっちは署名から",
+        "180日後に",
+        "始まるわ。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "AIの絵に、名札を付けるのだ!",
+      "news_index": 5,
+      "start_sec": 494.72,
+      "end_sec": 497.18,
+      "caption_phrases": [
+        "AIの絵に、",
+        "名札を付けるのだ!"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、AIで作ったものか見分ける手がかりが増えるって話。ネットの画像を信じていいか迷う場面が、少し減るかもね。",
+      "news_index": 5,
+      "start_sec": 497.33,
+      "end_sec": 505.15,
+      "caption_phrases": [
+        "要するに、",
+        "AIで作ったものか",
+        "見分ける手がかりが",
+        "増えるって話。",
+        "ネットの画像を",
+        "信じていいか迷う場面が、",
+        "少し減るかもね。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今朝は、ポーカーのAI、消えたブログ、高くなるスマホ、草原の発電所、ニューヨークの法律だったのだ!",
+      "news_index": 0,
+      "start_sec": 505.3,
+      "end_sec": 512.52,
+      "caption_phrases": [
+        "今朝は、",
+        "ポーカーのAI、",
+        "消えたブログ、",
+        "高くなるスマホ、",
+        "草原の発電所、",
+        "ニューヨークの法律だったのだ!"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "まとめるわね。AIは研究を速めて検索の形も変える、そのぶんメモリと電気を食べて、ルールづくりが追いかけてる朝だったわ。",
+      "news_index": 0,
+      "start_sec": 512.67,
+      "end_sec": 521.17,
+      "caption_phrases": [
+        "まとめるわね。",
+        "AIは研究を速めて",
+        "検索の形も変える、",
+        "そのぶんメモリと",
+        "電気を食べて、",
+        "ルールづくりが",
+        "追いかけてる朝だったわ。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "六年が二日のポーカーと、スプーン代が6割のスマホ。今日の雑談で言うのだ!",
+      "news_index": 0,
+      "start_sec": 521.32,
+      "end_sec": 527.41,
+      "display": "6年が2日のポーカーと、スプーン代が6割のスマホ。今日の雑談で言うのだ!",
+      "caption_phrases": [
+        "6年が2日のポーカーと、",
+        "スプーン代が6割のスマホ。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "スプーンは例えだって添えてね。聴いてくれてるかた、いってらっしゃい。",
+      "news_index": 0,
+      "start_sec": 527.56,
+      "end_sec": 531.36,
+      "caption_phrases": [
+        "スプーンは",
+        "例えだって添えてね。",
+        "聴いてくれてるかた、",
+        "いってらっしゃい。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日の朝便で会うのだー! いってらっしゃいなのだ!",
+      "news_index": 0,
+      "start_sec": 531.51,
+      "end_sec": 534.91,
+      "caption_phrases": [
+        "また明日の朝便で",
+        "会うのだー! ",
+        "いってらっしゃいなのだ!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 535.61,
+      "end_sec": 543.91
+    }
+  ],
+  "wall_time_sec": 16.41,
+  "audio_url": "/audio/ai/20261223_051021.mp3?v=1797977013"
+}

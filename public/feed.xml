@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 17:16:02 +0900</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 07:02:18 +0900</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:03:49 +0900</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 07:02:16 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,36 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>六年が二日と草原の発電所 〜ポーカーを作るAIと、高くなる安いスマホ〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261223_051021</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261223_051021</guid>
+      <pubDate>Wed, 23 Dec 2026 07:02:16 +0900</pubDate>
+      <description>通勤・通学の合間に聴けるテック朝便。一本目は、オープンエーアイが招待制で提供する新モデル、ジーピーティー エイダが、研究者ノーム・ブラウンさんの博士課程六年ぶんを上回るポーカーのソフトを48時間で作ったという投稿。二本目は、AI検索でサイトへのクリックが大きく減ったと書いたグーグル クラウドのブログが削除され、謝罪に至った話。三本目は、メモリ不足で安いスマホの部品代の約6割がメモリになり、値上げと買い控えが進んでいる話。四本目は、中国・内モンゴルで約34ギガワットに積み上がったデータセンター計画と安い電気。ラストはニューヨーク州のAI学習データの概要公開と、AIで作ったり大きく加工したりした画像や動画、音声の来歴データに関する新しい法律を手短に。</description>
+      <content:encoded><![CDATA[通勤・通学の合間に聴けるテック朝便。一本目は、オープンエーアイが招待制で提供する新モデル、ジーピーティー エイダが、研究者ノーム・ブラウンさんの博士課程六年ぶんを上回るポーカーのソフトを48時間で作ったという投稿。二本目は、AI検索でサイトへのクリックが大きく減ったと書いたグーグル クラウドのブログが削除され、謝罪に至った話。三本目は、メモリ不足で安いスマホの部品代の約6割がメモリになり、値上げと買い控えが進んでいる話。四本目は、中国・内モンゴルで約34ギガワットに積み上がったデータセンター計画と安い電気。ラストはニューヨーク州のAI学習データの概要公開と、AIで作ったり大きく加工したりした画像や動画、音声の来歴データに関する新しい法律を手短に。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261223_051021.mp3?v=1797977013" length="8703625" type="audio/mpeg"/>
+      <itunes:title>六年が二日と草原の発電所 〜ポーカーを作るAIと、高くなる安いスマホ〜</itunes:title>
+      <itunes:summary>通勤・通学の合間に聴けるテック朝便。一本目は、オープンエーアイが招待制で提供する新モデル、ジーピーティー エイダが、研究者ノーム・ブラウンさんの博士課程六年ぶんを上回るポーカーのソフトを48時間で作ったという投稿。二本目は、AI検索でサイトへのクリックが大きく減ったと書いたグーグル クラウドのブログが削除され、謝罪に至った話。三本目は、メモリ不足で安いスマホの部品代の約6割がメモリになり、値上げと買い控えが進んでいる話。四本目は、中国・内モンゴルで約34ギガワットに積み上がったデータセンター計画と安い電気。ラストはニューヨーク州のAI学習データの概要公開と、AIで作ったり大きく加工したりした画像や動画、音声の来歴データに関する新しい法律を手短に。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261223_051021.jpg"/>
+      <itunes:duration>9:03</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>米議会がAIチップの輸出に待った 〜下院331対0、Nvidia密輸疑惑から生まれた3法案〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261223_050713</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261223_050713</guid>
+      <pubDate>Wed, 23 Dec 2026 07:02:16 +0900</pubDate>
+      <description>アメリカの議会が、AIチップの輸出規制を強める法案を上院は異議なし、下院は331対0で可決した話を深掘り。背景では、エヌビディアのフアンCEOが公聴会でチップの密輸を認めたことや、商務長官への与野党の不満、国防の法律から切り出して通した経緯を整理。中身では、最新チップの中国向け禁止と議会への事前通知を定めるAI OVERWATCH法、不正な横流しを確かめる仕組みを義務づけるChip Security法、製造装置で同盟国に足並みをそろえさせるMATCH法、罰金の引き上げを噛み砕いた。含意では、家庭のPCへの影響、日本やオランダの装置メーカーの板挟み、規制の決定権が政権から議会へ移る意味を考え、最後に大統領の署名や同盟国の対応など注目点を挙げた。</description>
+      <content:encoded><![CDATA[アメリカの議会が、AIチップの輸出規制を強める法案を上院は異議なし、下院は331対0で可決した話を深掘り。背景では、エヌビディアのフアンCEOが公聴会でチップの密輸を認めたことや、商務長官への与野党の不満、国防の法律から切り出して通した経緯を整理。中身では、最新チップの中国向け禁止と議会への事前通知を定めるAI OVERWATCH法、不正な横流しを確かめる仕組みを義務づけるChip Security法、製造装置で同盟国に足並みをそろえさせるMATCH法、罰金の引き上げを噛み砕いた。含意では、家庭のPCへの影響、日本やオランダの装置メーカーの板挟み、規制の決定権が政権から議会へ移る意味を考え、最後に大統領の署名や同盟国の対応など注目点を挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261223_050713.mp3?v=1797977024" length="11818256" type="audio/mpeg"/>
+      <itunes:title>米議会がAIチップの輸出に待った 〜下院331対0、Nvidia密輸疑惑から生まれた3法案〜</itunes:title>
+      <itunes:summary>アメリカの議会が、AIチップの輸出規制を強める法案を上院は異議なし、下院は331対0で可決した話を深掘り。背景では、エヌビディアのフアンCEOが公聴会でチップの密輸を認めたことや、商務長官への与野党の不満、国防の法律から切り出して通した経緯を整理。中身では、最新チップの中国向け禁止と議会への事前通知を定めるAI OVERWATCH法、不正な横流しを確かめる仕組みを義務づけるChip Security法、製造装置で同盟国に足並みをそろえさせるMATCH法、罰金の引き上げを噛み砕いた。含意では、家庭のPCへの影響、日本やオランダの装置メーカーの板挟み、規制の決定権が政権から議会へ移る意味を考え、最後に大統領の署名や同盟国の対応など注目点を挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261223_050713.jpg"/>
+      <itunes:duration>12:18</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>会員制の設計士と枝豆の新顔 〜CPUを描くAIと、結婚式を開いたAI〜</title>
       <link>https://news.tabinomichi.jp/radio/20261222_051322</link>
@@ -1496,36 +1526,6 @@
       <itunes:summary>オープンエーアイが十一月十日にベータ版で始めた、チャットジーピーティーの中に企業や店の公式窓口を作れる仕組みを深掘り。背景では、週12億人が買い物の相談にも使うようになった流れと、グーグル ビジネス プロフィールとの違い、二月に始まった広告事業を整理。技術編では、店の名乗り出と本人確認、青いチェック、値段と在庫つきの商品フィード、ショッピファイ連携、店ごとのAI店員、会話の中身を渡さない集計表を噛み砕いた。含意では、買い物客の安心と乗っ取りの心配、小さな店のチャンス、広告とグーグル・アマゾンの縄張りへの影響を考え、展望では日本展開、乗っ取り対策、AIの中立性を見どころに挙げた。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261111_170803.jpg"/>
       <itunes:duration>10:51</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>同僚になるAIの朝 〜会議に出るクロードと、動画で自主練するロボット〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261111_050607</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261111_050607</guid>
-      <pubDate>Thu, 12 Nov 2026 07:01:52 +0900</pubDate>
-      <description>今朝のテック朝便は五本立て。アンソロピックがクロードに表計算・ホワイトボード・会議参加の新しい道具を足して、チャット相手から仕事場そのものへ近づいた話。チャットジーピーティーの中にお店の公式窓口と専用の受付AIができる仕組みと、その注意点。エヌビディアのロボット用AIグルート ツーが、人間の作業動画を見て自分の動きを想像して学ぶ話。グーグルが自前のAIチップを二種類足し、クラウドの陣取りでもシェアを伸ばしている話。そしてディズニーがアドビと組んで、自社作品だけで学ばせる専用AIを作る話まで。AIが道具から同僚へ寄ってきた一週間を、ずんだもんと四国めたんが雑談でつかむ回です。</description>
-      <content:encoded><![CDATA[今朝のテック朝便は五本立て。アンソロピックがクロードに表計算・ホワイトボード・会議参加の新しい道具を足して、チャット相手から仕事場そのものへ近づいた話。チャットジーピーティーの中にお店の公式窓口と専用の受付AIができる仕組みと、その注意点。エヌビディアのロボット用AIグルート ツーが、人間の作業動画を見て自分の動きを想像して学ぶ話。グーグルが自前のAIチップを二種類足し、クラウドの陣取りでもシェアを伸ばしている話。そしてディズニーがアドビと組んで、自社作品だけで学ばせる専用AIを作る話まで。AIが道具から同僚へ寄ってきた一週間を、ずんだもんと四国めたんが雑談でつかむ回です。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261111_050607.mp3?v=1794434585" length="8438221" type="audio/mpeg"/>
-      <itunes:title>同僚になるAIの朝 〜会議に出るクロードと、動画で自主練するロボット〜</itunes:title>
-      <itunes:summary>今朝のテック朝便は五本立て。アンソロピックがクロードに表計算・ホワイトボード・会議参加の新しい道具を足して、チャット相手から仕事場そのものへ近づいた話。チャットジーピーティーの中にお店の公式窓口と専用の受付AIができる仕組みと、その注意点。エヌビディアのロボット用AIグルート ツーが、人間の作業動画を見て自分の動きを想像して学ぶ話。グーグルが自前のAIチップを二種類足し、クラウドの陣取りでもシェアを伸ばしている話。そしてディズニーがアドビと組んで、自社作品だけで学ばせる専用AIを作る話まで。AIが道具から同僚へ寄ってきた一週間を、ずんだもんと四国めたんが雑談でつかむ回です。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261111_050607.jpg"/>
-      <itunes:duration>8:47</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>ゴムが縮むのは分子がバネだからではない 〜温めると縮む、ふしぎな弾性の話〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261111_023549</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261111_023549</guid>
-      <pubDate>Wed, 11 Nov 2026 02:35:49 +0900</pubDate>
-      <description>輪ゴムが元に戻るのは、中にバネのような分子が入っているから——ではない、という回。【問い】では、ゴムを伸ばして唇に当てると温かく、戻すと冷たくなる実験と、おもりをつるしたゴムをドライヤーで温めると縮んでおもりを持ち上げる実験を紹介し、温めると伸びる金属とは逆だと確かめた。【解説】では、ゴムの分子は長いひもで、ぐちゃぐちゃに丸まった並び方の数が圧倒的に多いため、伸ばしてそろえると散らかった状態へ戻ろうとする「エントロピー弾性」だと説明。1,859年のジュールの測定、1,930年代の統計の理論、ひも同士を硫黄の橋でつなぐ加硫と、グッドイヤーやハンコックの特許、冷やすと動けなくなるガラス転移にも触れた。【広がり】では、寒い朝に打ち上げたチャレンジャー号のOリングと、ファインマンの氷水の実験、rubberという名前の由来とされる話を取り上げた。</description>
-      <content:encoded><![CDATA[輪ゴムが元に戻るのは、中にバネのような分子が入っているから——ではない、という回。【問い】では、ゴムを伸ばして唇に当てると温かく、戻すと冷たくなる実験と、おもりをつるしたゴムをドライヤーで温めると縮んでおもりを持ち上げる実験を紹介し、温めると伸びる金属とは逆だと確かめた。【解説】では、ゴムの分子は長いひもで、ぐちゃぐちゃに丸まった並び方の数が圧倒的に多いため、伸ばしてそろえると散らかった状態へ戻ろうとする「エントロピー弾性」だと説明。1,859年のジュールの測定、1,930年代の統計の理論、ひも同士を硫黄の橋でつなぐ加硫と、グッドイヤーやハンコックの特許、冷やすと動けなくなるガラス転移にも触れた。【広がり】では、寒い朝に打ち上げたチャレンジャー号のOリングと、ファインマンの氷水の実験、rubberという名前の由来とされる話を取り上げた。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261111_023549.mp3?v=1794332524" length="11522341" type="audio/mpeg"/>
-      <itunes:title>ゴムが縮むのは分子がバネだからではない 〜温めると縮む、ふしぎな弾性の話〜</itunes:title>
-      <itunes:summary>輪ゴムが元に戻るのは、中にバネのような分子が入っているから——ではない、という回。【問い】では、ゴムを伸ばして唇に当てると温かく、戻すと冷たくなる実験と、おもりをつるしたゴムをドライヤーで温めると縮んでおもりを持ち上げる実験を紹介し、温めると伸びる金属とは逆だと確かめた。【解説】では、ゴムの分子は長いひもで、ぐちゃぐちゃに丸まった並び方の数が圧倒的に多いため、伸ばしてそろえると散らかった状態へ戻ろうとする「エントロピー弾性」だと説明。1,859年のジュールの測定、1,930年代の統計の理論、ひも同士を硫黄の橋でつなぐ加硫と、グッドイヤーやハンコックの特許、冷やすと動けなくなるガラス転移にも触れた。【広がり】では、寒い朝に打ち上げたチャレンジャー号のOリングと、ファインマンの氷水の実験、rubberという名前の由来とされる話を取り上げた。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261111_023549.jpg"/>
-      <itunes:duration>12:00</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
