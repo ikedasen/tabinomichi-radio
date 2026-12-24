@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 07:03:16 +0900</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 07:01:28 +0900</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:52:13 +0900</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 17:09:23 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>OpenAIが招待制の新AIを披露 〜GPT-Ada、コードで作る動画の採点で1,325点〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261224_170923</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261224_170923</guid>
+      <pubDate>Thu, 24 Dec 2026 17:09:23 +0900</pubDate>
+      <description>オープンエーアイが十二月二十一日に始めた招待制の仕組みボイジャーと、その第一弾ジーピーティー エイダを掘り下げた。背景では、使い道ごとの審査や参加企業、アストラから十日後でオーパス ゴーテンロクと同じ日という発表の間合い、サイバー能力がクリティカル基準に達したことを紹介。技術では、絵を直接描かずにブレンダーなどを動かすコードで物理入りの3D動画を作る仕組みと、目隠し投票の採点で1,325点の一位、200体のエージェントが73時間で約1億パラメータのモデルを手で組んだ実験、半導体設計や数学の記録と負けた試験を整理。含意では、一般の人はまだ使えないこと、ゲームの素材づくりや手直しできる映像への影響、先に使える会社との差を話し、展望では外の検証、一般公開、ライバルの動き、アルトマンCEOの連邦機関の提案を挙げた。</description>
+      <content:encoded><![CDATA[オープンエーアイが十二月二十一日に始めた招待制の仕組みボイジャーと、その第一弾ジーピーティー エイダを掘り下げた。背景では、使い道ごとの審査や参加企業、アストラから十日後でオーパス ゴーテンロクと同じ日という発表の間合い、サイバー能力がクリティカル基準に達したことを紹介。技術では、絵を直接描かずにブレンダーなどを動かすコードで物理入りの3D動画を作る仕組みと、目隠し投票の採点で1,325点の一位、200体のエージェントが73時間で約1億パラメータのモデルを手で組んだ実験、半導体設計や数学の記録と負けた試験を整理。含意では、一般の人はまだ使えないこと、ゲームの素材づくりや手直しできる映像への影響、先に使える会社との差を話し、展望では外の検証、一般公開、ライバルの動き、アルトマンCEOの連邦機関の提案を挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261224_170923.mp3?v=1798102326" length="11493502" type="audio/mpeg"/>
+      <itunes:title>OpenAIが招待制の新AIを披露 〜GPT-Ada、コードで作る動画の採点で1,325点〜</itunes:title>
+      <itunes:summary>オープンエーアイが十二月二十一日に始めた招待制の仕組みボイジャーと、その第一弾ジーピーティー エイダを掘り下げた。背景では、使い道ごとの審査や参加企業、アストラから十日後でオーパス ゴーテンロクと同じ日という発表の間合い、サイバー能力がクリティカル基準に達したことを紹介。技術では、絵を直接描かずにブレンダーなどを動かすコードで物理入りの3D動画を作る仕組みと、目隠し投票の採点で1,325点の一位、200体のエージェントが73時間で約1億パラメータのモデルを手で組んだ実験、半導体設計や数学の記録と負けた試験を整理。含意では、一般の人はまだ使えないこと、ゲームの素材づくりや手直しできる映像への影響、先に使える会社との差を話し、展望では外の検証、一般公開、ライバルの動き、アルトマンCEOの連邦機関の提案を挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261224_170923.jpg"/>
+      <itunes:duration>11:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>図書委員と消防士のホース 〜安く長く読むAIと、メッセージで相談する買い物〜</title>
       <link>https://news.tabinomichi.jp/radio/20261224_051417</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>グーグルが十一月十二日に出したAI、Gemini 4 Hydrogenをじっくり掘り下げる深掘り回。背景では、元素の名前が付いたジェミニ フォー三兄弟の役割分担と、前任の3.8 Flashからの世代交代を整理。技術編では、2.5倍の速さ、ターミナルベンチ57%、外部の総合指数で上位のArgonの50に対して51、最も深い設定で54という数字を解説し、最上位のCarbonにはまだ届かない点や、数字ごとにグーグル側の測定と外部の独立評価が混在する注意点にも触れた。含意編では検索や無料アプリへの広がり、前モデルの現行価格から倍になる料金と、そのぶんの性能向上、上位モデルとの使い分けを語り、展望では第三者の検証、ライバルの反応、Argonの記念価格が終わった後の立ち位置を見どころに挙げた。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261113_050635.jpg"/>
       <itunes:duration>11:19</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>鉄筋コンクリートは鉄で補強しているだけではない 〜鉄とコンクリートが仲良くできる2つの相性〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261113_023521</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261113_023521</guid>
-      <pubDate>Fri, 13 Nov 2026 02:35:21 +0900</pubDate>
-      <description>コンクリートに鉄の棒を入れるのは硬い鉄で強くするため、という答えを入口に、それだけでは成り立たない理由を掘り下げた回。問いでは、コンクリートは押す力に強く引っぱる力に弱いこと、床が曲がると下側が引っぱられること、そして違う材料をくっつけると温度による伸び方のずれと鉄の錆が問題になることを整理。解説では、鉄筋とコンクリートの温度による伸び方がほぼ同じであること、コンクリートがつかむ付着、強いアルカリ性が鉄の表面に錆を止める膜を作ること、二酸化炭素による中性化と、かぶりの厚さと年数の関係、塩と錆のふくらみを紹介。広がりでは、ランボーの小舟、庭師モニエの植木鉢の特許、ケーネンの設計理論、琵琶湖疏水の第11号橋、海の砂と塩の規制の歴史をたどった。</description>
-      <content:encoded><![CDATA[コンクリートに鉄の棒を入れるのは硬い鉄で強くするため、という答えを入口に、それだけでは成り立たない理由を掘り下げた回。問いでは、コンクリートは押す力に強く引っぱる力に弱いこと、床が曲がると下側が引っぱられること、そして違う材料をくっつけると温度による伸び方のずれと鉄の錆が問題になることを整理。解説では、鉄筋とコンクリートの温度による伸び方がほぼ同じであること、コンクリートがつかむ付着、強いアルカリ性が鉄の表面に錆を止める膜を作ること、二酸化炭素による中性化と、かぶりの厚さと年数の関係、塩と錆のふくらみを紹介。広がりでは、ランボーの小舟、庭師モニエの植木鉢の特許、ケーネンの設計理論、琵琶湖疏水の第11号橋、海の砂と塩の規制の歴史をたどった。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261113_023521.mp3?v=1794505325" length="11187138" type="audio/mpeg"/>
-      <itunes:title>鉄筋コンクリートは鉄で補強しているだけではない 〜鉄とコンクリートが仲良くできる2つの相性〜</itunes:title>
-      <itunes:summary>コンクリートに鉄の棒を入れるのは硬い鉄で強くするため、という答えを入口に、それだけでは成り立たない理由を掘り下げた回。問いでは、コンクリートは押す力に強く引っぱる力に弱いこと、床が曲がると下側が引っぱられること、そして違う材料をくっつけると温度による伸び方のずれと鉄の錆が問題になることを整理。解説では、鉄筋とコンクリートの温度による伸び方がほぼ同じであること、コンクリートがつかむ付着、強いアルカリ性が鉄の表面に錆を止める膜を作ること、二酸化炭素による中性化と、かぶりの厚さと年数の関係、塩と錆のふくらみを紹介。広がりでは、ランボーの小舟、庭師モニエの植木鉢の特許、ケーネンの設計理論、琵琶湖疏水の第11号橋、海の砂と塩の規制の歴史をたどった。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261113_023521.jpg"/>
-      <itunes:duration>11:39</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
