@@ -7,8 +7,8 @@
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
     <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 17:52:13 +0900</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 17:09:23 +0900</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:50:49 +0900</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 02:37:11 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>振った炭酸が噴き出すのは「圧が上がるから」だけではない 〜泡には「タネ」がいる話〜</title>
+      <link>https://news.tabinomichi.jp/radio/20261225_023711</link>
+      <guid isPermaLink="false">tabinomichi-radio-20261225_023711</guid>
+      <pubDate>Fri, 25 Dec 2026 02:37:11 +0900</pubDate>
+      <description>振ったペットボトルを開けると、なぜ噴き出すのか。【問い】では「振ると圧が上がるから」というよくある答えに対し、振らずに開けても噴かないことや、置いておくと噴きにくくなることから、圧だけでは説明が足りないと整理した。【解説】では、ガスは何もないところでは泡になれず、小さい泡は表面張力で潰されること、開けたてのシャンパンでは約200ナノメートルが境目で、泡のタネの多くはグラスの傷ではなくセルロース繊維であることを紹介。振ると上のすき間のガスが細かい泡として液中に散らばり、開けた瞬間に一斉に育つ仕組みと、京都大学の噴出量の実験を取り上げた。【広がり】では1,031本の缶ビールで缶を叩く効果を確かめた実験、メントスとコーラ、カメルーンのニオス湖の災害とガス抜きの話をした。</description>
+      <content:encoded><![CDATA[振ったペットボトルを開けると、なぜ噴き出すのか。【問い】では「振ると圧が上がるから」というよくある答えに対し、振らずに開けても噴かないことや、置いておくと噴きにくくなることから、圧だけでは説明が足りないと整理した。【解説】では、ガスは何もないところでは泡になれず、小さい泡は表面張力で潰されること、開けたてのシャンパンでは約200ナノメートルが境目で、泡のタネの多くはグラスの傷ではなくセルロース繊維であることを紹介。振ると上のすき間のガスが細かい泡として液中に散らばり、開けた瞬間に一斉に育つ仕組みと、京都大学の噴出量の実験を取り上げた。【広がり】では1,031本の缶ビールで缶を叩く効果を確かめた実験、メントスとコーラ、カメルーンのニオス湖の災害とガス抜きの話をした。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261225_023711.mp3?v=1798134648" length="11852529" type="audio/mpeg"/>
+      <itunes:title>振った炭酸が噴き出すのは「圧が上がるから」だけではない 〜泡には「タネ」がいる話〜</itunes:title>
+      <itunes:summary>振ったペットボトルを開けると、なぜ噴き出すのか。【問い】では「振ると圧が上がるから」というよくある答えに対し、振らずに開けても噴かないことや、置いておくと噴きにくくなることから、圧だけでは説明が足りないと整理した。【解説】では、ガスは何もないところでは泡になれず、小さい泡は表面張力で潰されること、開けたてのシャンパンでは約200ナノメートルが境目で、泡のタネの多くはグラスの傷ではなくセルロース繊維であることを紹介。振ると上のすき間のガスが細かい泡として液中に散らばり、開けた瞬間に一斉に育つ仕組みと、京都大学の噴出量の実験を取り上げた。【広がり】では1,031本の缶ビールで缶を叩く効果を確かめた実験、メントスとコーラ、カメルーンのニオス湖の災害とガス抜きの話をした。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20261225_023711.jpg"/>
+      <itunes:duration>12:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>OpenAIが招待制の新AIを披露 〜GPT-Ada、コードで作る動画の採点で1,325点〜</title>
       <link>https://news.tabinomichi.jp/radio/20261224_170923</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>今朝のテック朝便は五本をサクッと。グーグルのジェミニがアップルのカープレイに直接対応して、運転中に声だけでAIに用事を頼めるようになった話。メモリ高騰の中、マイクロソフトが8ギガのパソコンでもウィンドウズ イレブンを軽くする最適化を進めている話。グーグル ディープマインドの、DNAの一文字の変化が細胞ごとにどう効くかを予測するアルファゲノム ツー。七月から九月のクラウドの市場シェアで、首位のアマゾンが取り分を減らし、AI専門の新しい倉庫屋さんが伸びている話。最後は、AIの考えメモが見えにくくなっているというオープンエーアイの分析。ゲノムとノームを取り違えるずんだもんに、めたんがツッコみながら進める回です。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261113_051052.jpg"/>
       <itunes:duration>8:35</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Googleの「速い方」のAIが上位モデルを追い抜く 〜Gemini 4 Hydrogen、3.8 Flashの現行価格比2倍で指数54〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261113_050635</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261113_050635</guid>
-      <pubDate>Fri, 13 Nov 2026 07:02:08 +0900</pubDate>
-      <description>グーグルが十一月十二日に出したAI、Gemini 4 Hydrogenをじっくり掘り下げる深掘り回。背景では、元素の名前が付いたジェミニ フォー三兄弟の役割分担と、前任の3.8 Flashからの世代交代を整理。技術編では、2.5倍の速さ、ターミナルベンチ57%、外部の総合指数で上位のArgonの50に対して51、最も深い設定で54という数字を解説し、最上位のCarbonにはまだ届かない点や、数字ごとにグーグル側の測定と外部の独立評価が混在する注意点にも触れた。含意編では検索や無料アプリへの広がり、前モデルの現行価格から倍になる料金と、そのぶんの性能向上、上位モデルとの使い分けを語り、展望では第三者の検証、ライバルの反応、Argonの記念価格が終わった後の立ち位置を見どころに挙げた。</description>
-      <content:encoded><![CDATA[グーグルが十一月十二日に出したAI、Gemini 4 Hydrogenをじっくり掘り下げる深掘り回。背景では、元素の名前が付いたジェミニ フォー三兄弟の役割分担と、前任の3.8 Flashからの世代交代を整理。技術編では、2.5倍の速さ、ターミナルベンチ57%、外部の総合指数で上位のArgonの50に対して51、最も深い設定で54という数字を解説し、最上位のCarbonにはまだ届かない点や、数字ごとにグーグル側の測定と外部の独立評価が混在する注意点にも触れた。含意編では検索や無料アプリへの広がり、前モデルの現行価格から倍になる料金と、そのぶんの性能向上、上位モデルとの使い分けを語り、展望では第三者の検証、ライバルの反応、Argonの記念価格が終わった後の立ち位置を見どころに挙げた。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/ai/20261113_050635.mp3?v=1794521006" length="10866981" type="audio/mpeg"/>
-      <itunes:title>Googleの「速い方」のAIが上位モデルを追い抜く 〜Gemini 4 Hydrogen、3.8 Flashの現行価格比2倍で指数54〜</itunes:title>
-      <itunes:summary>グーグルが十一月十二日に出したAI、Gemini 4 Hydrogenをじっくり掘り下げる深掘り回。背景では、元素の名前が付いたジェミニ フォー三兄弟の役割分担と、前任の3.8 Flashからの世代交代を整理。技術編では、2.5倍の速さ、ターミナルベンチ57%、外部の総合指数で上位のArgonの50に対して51、最も深い設定で54という数字を解説し、最上位のCarbonにはまだ届かない点や、数字ごとにグーグル側の測定と外部の独立評価が混在する注意点にも触れた。含意編では検索や無料アプリへの広がり、前モデルの現行価格から倍になる料金と、そのぶんの性能向上、上位モデルとの使い分けを語り、展望では第三者の検証、ライバルの反応、Argonの記念価格が終わった後の立ち位置を見どころに挙げた。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261113_050635.jpg"/>
-      <itunes:duration>11:19</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
