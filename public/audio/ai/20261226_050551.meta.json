@@ -1,0 +1,1268 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-26T05:05:51+09:00",
+  "title": "効果音の素材屋さんと放火魔の消火器 〜文章で音を作るAIと、ひと息ついたメモリ〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 476.71,
+  "script_hash": "sha256:c40c0fa328ceff2373752bd5b18ba36376af60f73c7c723c2ffdf8d5e479346b",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 8.19
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "おはようございます、旅の道ラジオ朝便、テックニュースの回よ。四国めたんです。",
+      "news_index": 0,
+      "start_sec": 8.19,
+      "end_sec": 13.66,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックニュースの回よ。",
+        "四国めたんです。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 十二月二十六日、クリスマスの次の朝なのだ!",
+      "news_index": 0,
+      "start_sec": 13.81,
+      "end_sec": 19.25,
+      "display": "ボク、ずんだもんなのだー! 12月26日、クリスマスの次の朝なのだ!"
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "ケーキの残りを朝ごはんにしてそうな声ね。今朝は四本、軽く流していくわ。",
+      "news_index": 0,
+      "start_sec": 19.4,
+      "end_sec": 24.52,
+      "display": "ケーキの残りを朝ごはんにしてそうな声ね。今朝は4本、軽く流していくわ。",
+      "caption_phrases": [
+        "ケーキの残りを",
+        "朝ごはんにしてそうな声ね。",
+        "今朝は4本、",
+        "軽く流していくわ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "四本! 中身、早く聞きたいのだ!",
+      "news_index": 0,
+      "start_sec": 24.67,
+      "end_sec": 27.38,
+      "display": "4本! 中身、早く聞きたいのだ!"
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "チャットジーピーティーが効果音を作る話、AIの教科書選び、放火魔と消火器、それにメモリの値段よ。",
+      "news_index": 0,
+      "start_sec": 27.53,
+      "end_sec": 34.42,
+      "display": "ChatGPTが効果音を作る話、AIの教科書選び、放火魔と消火器、それにメモリの値段よ。",
+      "caption_phrases": [
+        "ChatGPTが効果音を作る話、",
+        "AIの教科書選び、",
+        "放火魔と消火器、",
+        "それにメモリの値段よ。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "放火魔!? 朝から物騒なのが一個まざってるのだ!",
+      "news_index": 0,
+      "start_sec": 34.57,
+      "end_sec": 37.97
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "安心して、たとえ話だから。じゃあ一本目いくわね。",
+      "news_index": 0,
+      "start_sec": 38.12,
+      "end_sec": 41.56,
+      "caption_phrases": [
+        "安心して、たとえ話だから。",
+        "じゃあ一本目いくわね。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。オープンエーアイが十二月二十三日に、チャットジーピーティーとコーデックスで、音を作れるようにしたの。",
+      "news_index": 1,
+      "start_sec": 41.64,
+      "end_sec": 48.73,
+      "display": "1本目。OpenAIが12月23日に、ChatGPTとCodexで、音を作れるようにしたの。",
+      "caption_phrases": [
+        "1本目。",
+        "OpenAIが12月23日に、",
+        "ChatGPTとCodexで、",
+        "音を作れるようにしたの。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "音? チャットジーピーティーが、鼻歌でも歌ってくれるのだ?",
+      "news_index": 1,
+      "start_sec": 48.88,
+      "end_sec": 53.1,
+      "display": "音? ChatGPTが、鼻歌でも歌ってくれるのだ?"
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "歌は無理なの。作れるのは効果音、雨や街のざわざわみたいな環境音、歌のない曲、それに合成の声のセリフよ。",
+      "news_index": 1,
+      "start_sec": 53.25,
+      "end_sec": 61.01,
+      "caption_phrases": [
+        "歌は無理なの。",
+        "作れるのは効果音、",
+        "雨や街のざわざわみたいな環境音、",
+        "歌のない曲、",
+        "それに合成の声のセリフよ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、ゲームで扉がギーって鳴る、あれなのだ!",
+      "news_index": 1,
+      "start_sec": 61.16,
+      "end_sec": 64.4,
+      "caption_phrases": [
+        "あ、ゲームで",
+        "扉がギーって鳴る、",
+        "あれなのだ!"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まさにそれ。文章で、静かな雨、きしむドア、って頼めば、重ねてステレオで出してくれるのよ。",
+      "news_index": 1,
+      "start_sec": 64.55,
+      "end_sec": 70.7,
+      "caption_phrases": [
+        "まさにそれ。",
+        "文章で、静かな雨、",
+        "きしむドア、って頼めば、",
+        "重ねてステレオで出してくれるのよ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ボクの部屋の音も作れるのだ? ポテチの袋をあける音とか。",
+      "news_index": 1,
+      "start_sec": 70.85,
+      "end_sec": 75.47
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "作れると思うわ。しかも、雨をもっと小さく、ドアは三秒後に、みたいに、あとから言葉で直せるの。",
+      "news_index": 1,
+      "start_sec": 75.62,
+      "end_sec": 82.0,
+      "display": "作れると思うわ。しかも、雨をもっと小さく、ドアは3秒後に、みたいに、あとから言葉で直せるの。",
+      "caption_phrases": [
+        "作れると思うわ。",
+        "しかも、雨をもっと小さく、",
+        "ドアは3秒後に、みたいに、",
+        "あとから言葉で直せるの。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、音の編集ソフトを触らなくていいのだ!?",
+      "news_index": 1,
+      "start_sec": 82.15,
+      "end_sec": 85.46,
+      "caption_phrases": [
+        "えっ、",
+        "音の編集ソフトを",
+        "触らなくていいのだ!?"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこが売りね。ただ、できないことも多くて、歌詞のある歌、特定の歌手っぽい曲、声のそっくりさんは作れないわ。",
+      "news_index": 1,
+      "start_sec": 85.61,
+      "end_sec": 93.04,
+      "caption_phrases": [
+        "そこが売りね。",
+        "ただ、できないことも多くて、",
+        "歌詞のある歌、",
+        "特定の歌手っぽい曲、",
+        "声のそっくりさんは作れないわ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "手持ちの録音を渡して、いい感じにして、もダメなのだ?",
+      "news_index": 1,
+      "start_sec": 93.19,
+      "end_sec": 97.24,
+      "caption_phrases": [
+        "手持ちの録音を渡して、",
+        "いい感じにして、",
+        "もダメなのだ?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それもまだ無理。それに有料プランだけで、考える力が強いワークってモードを選ぶ必要があるの。",
+      "news_index": 1,
+      "start_sec": 97.39,
+      "end_sec": 103.59,
+      "caption_phrases": [
+        "それもまだ無理。",
+        "それに有料プランだけで、",
+        "考える力が強い",
+        "ワークってモードを",
+        "選ぶ必要があるの。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "無料のボクは、また窓の外から聞き耳なのだ……。",
+      "news_index": 1,
+      "start_sec": 103.74,
+      "end_sec": 108.39,
+      "caption_phrases": [
+        "無料のボクは、",
+        "また窓の外から",
+        "聞き耳なのだ……。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "一番安いゴーのプランでも入ってるらしいから、窓はちょっと低めね。ちなみに使える量には上限があるって。",
+      "news_index": 1,
+      "start_sec": 108.54,
+      "end_sec": 115.49,
+      "display": "一番安いGoのプランでも入ってるらしいから、窓はちょっと低めね。ちなみに使える量には上限があるって。",
+      "caption_phrases": [
+        "一番安いGoのプランでも",
+        "入ってるらしいから、",
+        "窓はちょっと低めね。",
+        "ちなみに使える量には",
+        "上限があるって。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "で、これって誰がいちばん得するやつ?",
+      "news_index": 1,
+      "start_sec": 115.64,
+      "end_sec": 118.32,
+      "caption_phrases": [
+        "で、これって",
+        "誰がいちばん得するやつ?"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "動画やアニメ、ゲームを作ってる人たちよ。効果音の素材を探し回る手間が、チャット一つで済むかもしれないって話。",
+      "news_index": 1,
+      "start_sec": 118.47,
+      "end_sec": 125.83,
+      "caption_phrases": [
+        "動画やアニメ、",
+        "ゲームを作ってる人たちよ。",
+        "効果音の素材を",
+        "探し回る手間が、",
+        "チャット一つで",
+        "済むかもしれないって話。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "要するに、効果音の素材屋さんがポケットに入ったのだ!",
+      "news_index": 1,
+      "start_sec": 125.98,
+      "end_sec": 129.77,
+      "caption_phrases": [
+        "要するに、",
+        "効果音の素材屋さんが",
+        "ポケットに入ったのだ!"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "うまいこと言うじゃない。次いくわ。",
+      "news_index": 1,
+      "start_sec": 129.92,
+      "end_sec": 132.02,
+      "caption_phrases": [
+        "うまいこと言うじゃない。",
+        "次いくわ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kamera",
+      "text": "二本目はアンソロピック。クロードの最新の説明書、システムカードに、ちょっと気になる一文があったの。",
+      "news_index": 2,
+      "start_sec": 132.1,
+      "end_sec": 138.47,
+      "display": "2本目はAnthropic。Claudeの最新の説明書、システムカードに、ちょっと気になる一文があったの。",
+      "caption_phrases": [
+        "2本目はAnthropic。",
+        "Claudeの最新の説明書、",
+        "システムカードに、",
+        "ちょっと気になる一文があったの。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "しすてむかーど? クロードの、成績表なのだ?",
+      "news_index": 2,
+      "start_sec": 138.62,
+      "end_sec": 142.23,
+      "display": "しすてむかーど? Claudeの、成績表なのだ?"
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "近いわ、作り方や試験の結果をまとめた取扱説明書ね。その中に、学習に使う文章から外したものの話が出てきたのよ。",
+      "news_index": 2,
+      "start_sec": 142.38,
+      "end_sec": 150.82,
+      "caption_phrases": [
+        "近いわ、",
+        "作り方や試験の結果をまとめた",
+        "取扱説明書ね。",
+        "その中に、",
+        "学習に使う文章から外した",
+        "ものの話が出てきたのよ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "学習って、AIが勉強する本を選ぶ、あれだっけ?",
+      "news_index": 2,
+      "start_sec": 150.97,
+      "end_sec": 155.06,
+      "caption_phrases": [
+        "学習って、",
+        "AIが勉強する本を選ぶ、",
+        "あれだっけ?"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そう。外した中に、クロードをアンソロピックの敵に回しかねない内容、っていう種類があったの。",
+      "news_index": 2,
+      "start_sec": 155.21,
+      "end_sec": 161.53,
+      "display": "そう。外した中に、ClaudeをAnthropicの敵に回しかねない内容、っていう種類があったの。",
+      "caption_phrases": [
+        "そう。",
+        "外した中に、",
+        "ClaudeをAnthropicの",
+        "敵に回しかねない内容、",
+        "っていう種類があったの。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、会社の悪口が書いてある本は、図書室から抜いちゃうのだ!?",
+      "news_index": 2,
+      "start_sec": 161.68,
+      "end_sec": 166.22,
+      "caption_phrases": [
+        "えっ、",
+        "会社の悪口が書いてある本は、",
+        "図書室から",
+        "抜いちゃうのだ!?"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ネットでもまさにそう言われたわ。会社に都合の悪い批判を消してるんじゃないか、って。",
+      "news_index": 2,
+      "start_sec": 166.37,
+      "end_sec": 171.47,
+      "caption_phrases": [
+        "ネットでもまさにそう言われたわ。",
+        "会社に都合の悪い批判を",
+        "消してるんじゃないか、って。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "会社の人の言い分も、聞きたいのだ。",
+      "news_index": 2,
+      "start_sec": 171.62,
+      "end_sec": 174.32,
+      "caption_phrases": [
+        "会社の人の言い分も、",
+        "聞きたいのだ。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "研究者のサミュエル・マークスさんは、狙いは人の批判じゃないって説明してるわ。将来のAIを操る目的で、人が仕込んだAIの文章を外したかったって。",
+      "news_index": 2,
+      "start_sec": 174.47,
+      "end_sec": 184.43,
+      "caption_phrases": [
+        "研究者のサミュエル・マークスさんは、",
+        "狙いは人の批判じゃないって",
+        "説明してるわ。",
+        "将来のAIを操る目的で、",
+        "人が仕込んだAIの文章を",
+        "外したかったって。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "仕込んだ文章? AIに、こっそり悪い癖をつける作戦なのだ?",
+      "news_index": 2,
+      "start_sec": 184.58,
+      "end_sec": 189.3
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "ようは、教科書にこっそり混ぜた毒入りのページね。ただ、ふるいの目が粗かったみたい。",
+      "news_index": 2,
+      "start_sec": 189.45,
+      "end_sec": 194.82,
+      "caption_phrases": [
+        "ようは、教科書に",
+        "こっそり混ぜた",
+        "毒入りのページね。",
+        "ただ、ふるいの目が",
+        "粗かったみたい。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "粗いって、何を間違えて抜いちゃったのだ!?",
+      "news_index": 2,
+      "start_sec": 194.97,
+      "end_sec": 197.89,
+      "caption_phrases": [
+        "粗いって、",
+        "何を間違えて",
+        "抜いちゃったのだ!?"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "AIが従うふりをする現象を調べた、有名な論文の本文よ。中にAIの会話の記録が入ってたのが原因らしいわ。",
+      "news_index": 2,
+      "start_sec": 198.04,
+      "end_sec": 206.11,
+      "caption_phrases": [
+        "AIが従うふりをする現象を",
+        "調べた、有名な論文の本文よ。",
+        "中にAIの会話の記録が",
+        "入ってたのが原因らしいわ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "毒を抜くつもりが、毒の研究ノートまで捨てちゃったのだ。",
+      "news_index": 2,
+      "start_sec": 206.26,
+      "end_sec": 210.92,
+      "caption_phrases": [
+        "毒を抜くつもりが、",
+        "毒の研究ノートまで",
+        "捨てちゃったのだ。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そういうこと。偏りは出ないと見てるけど、それを確かめる実験はまだなのよ。",
+      "news_index": 2,
+      "start_sec": 211.07,
+      "end_sec": 216.17,
+      "caption_phrases": [
+        "そういうこと。",
+        "偏りは出ないと見てるけど、",
+        "それを確かめる実験は",
+        "まだなのよ。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "ボクがクロードに聞く答えも、変わっちゃうのだ?",
+      "news_index": 2,
+      "start_sec": 216.32,
+      "end_sec": 219.47,
+      "display": "ボクがClaudeに聞く答えも、変わっちゃうのだ?",
+      "caption_phrases": [
+        "ボクがClaudeに聞く答えも、",
+        "変わっちゃうのだ?"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今すぐ何かが変わる話じゃないわ。ただ、AIの答えは学習に使った文章にも左右されるから、何を外したかの基準を見せられるかが信用の分かれ目ね。",
+      "news_index": 2,
+      "start_sec": 219.62,
+      "end_sec": 229.39,
+      "caption_phrases": [
+        "今すぐ何かが変わる話じゃないわ。",
+        "ただ、AIの答えは",
+        "学習に使った文章にも",
+        "左右されるから、",
+        "何を外したかの基準を",
+        "見せられるかが",
+        "信用の分かれ目ね。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "要するに、図書室の貸し出し禁止リストを、ちゃんと掲示してほしいって話なのだ!",
+      "news_index": 2,
+      "start_sec": 229.54,
+      "end_sec": 234.72,
+      "caption_phrases": [
+        "要するに、",
+        "図書室の貸し出し禁止リストを、",
+        "ちゃんと掲示して",
+        "ほしいって話なのだ!"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "完璧なまとめ。次は放火魔の話よ。",
+      "news_index": 2,
+      "start_sec": 234.87,
+      "end_sec": 237.8,
+      "caption_phrases": [
+        "完璧なまとめ。",
+        "次は放火魔の話よ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "三本目。マイクロソフトのトップ、サティア・ナデラさんが十二月二十日に、リンクトインに長い文章を出したの。",
+      "news_index": 3,
+      "start_sec": 237.88,
+      "end_sec": 244.91,
+      "display": "3本目。Microsoftのトップ、サティア・ナデラさんが12月20日に、LinkedInに長い文章を出したの。",
+      "caption_phrases": [
+        "3本目。",
+        "Microsoftのトップ、",
+        "サティア・ナデラさんが",
+        "12月20日に、",
+        "LinkedInに長い文章を",
+        "出したの。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "リンクトインって、大人がお仕事の自己紹介を書くエスエヌエスだっけ?",
+      "news_index": 3,
+      "start_sec": 245.06,
+      "end_sec": 249.93,
+      "display": "LinkedInって、大人がお仕事の自己紹介を書くSNSだっけ?",
+      "caption_phrases": [
+        "LinkedInって、",
+        "大人がお仕事の",
+        "自己紹介を書くSNSだっけ?"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、仕事用のエスエヌエスね。きっかけは、アメリカの大手銀行、ジェーピー モルガンのジェイミー・ダイモンさんの一言よ。",
+      "news_index": 3,
+      "start_sec": 250.08,
+      "end_sec": 257.69,
+      "display": "そう、仕事用のSNSね。きっかけは、アメリカの大手銀行、JPMorganのジェイミー・ダイモンさんの一言よ。",
+      "caption_phrases": [
+        "そう、仕事用のSNSね。",
+        "きっかけは、",
+        "アメリカの大手銀行、",
+        "JPMorganの",
+        "ジェイミー・ダイモンさんの",
+        "一言よ。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "で、その人が放火魔って言ったのだ!?",
+      "news_index": 3,
+      "start_sec": 257.84,
+      "end_sec": 260.39,
+      "caption_phrases": [
+        "で、その人が",
+        "放火魔って言ったのだ!?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "AIの会社に守りのお金を払うのは、放火魔から消火器を買うようなもの、ってね。十二月の初めにフィナンシャル タイムズが伝えたの。",
+      "news_index": 3,
+      "start_sec": 260.54,
+      "end_sec": 269.07,
+      "display": "AIの会社に守りのお金を払うのは、放火魔から消火器を買うようなもの、ってね。12月の初めにFinancial Timesが伝えたの。",
+      "caption_phrases": [
+        "AIの会社に守りのお金を払うのは、",
+        "放火魔から消火器を",
+        "買うようなもの、ってね。",
+        "12月の初めに",
+        "Financial Timesが伝えたの。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "火をつけた人が、消火器も売りに来るのだ。商売上手すぎるのだ。",
+      "news_index": 3,
+      "start_sec": 269.22,
+      "end_sec": 274.11,
+      "caption_phrases": [
+        "火をつけた人が、",
+        "消火器も売りに来るのだ。",
+        "商売上手すぎるのだ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "皮肉よね。ナデラさんはその気持ちは分かると受け止めて、AIで攻める側が有利になったのはサイバーの新しい物理法則だって書いてるわ。",
+      "news_index": 3,
+      "start_sec": 274.26,
+      "end_sec": 282.61,
+      "caption_phrases": [
+        "皮肉よね。",
+        "ナデラさんは",
+        "その気持ちは分かると",
+        "受け止めて、",
+        "AIで攻める側が有利になったのは",
+        "サイバーの新しい物理法則だって",
+        "書いてるわ。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "物理法則? リンゴが木から落ちる、あの話なのだ?",
+      "news_index": 3,
+      "start_sec": 282.76,
+      "end_sec": 286.83
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "たとえよ。攻める側は穴を一つ見つければ勝ち、守る側は全部の穴をふさがなきゃいけない、っていう不公平さのこと。",
+      "news_index": 3,
+      "start_sec": 286.98,
+      "end_sec": 294.86,
+      "caption_phrases": [
+        "たとえよ。",
+        "攻める側は穴を一つ見つければ勝ち、",
+        "守る側は全部の穴を",
+        "ふさがなきゃいけない、",
+        "っていう不公平さのこと。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "テストで言うと、相手は一問当たれば満点で、ボクは全問正解しないと赤点なのだ!?",
+      "news_index": 3,
+      "start_sec": 295.01,
+      "end_sec": 300.96,
+      "caption_phrases": [
+        "テストで言うと、",
+        "相手は一問当たれば満点で、",
+        "ボクは全問正解しないと",
+        "赤点なのだ!?"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そのたとえ、分かりやすいわ。昔は国の力が要った攻撃が、AIに頼むだけでできかねない、って心配してるの。",
+      "news_index": 3,
+      "start_sec": 301.11,
+      "end_sec": 308.84,
+      "caption_phrases": [
+        "そのたとえ、分かりやすいわ。",
+        "昔は国の力が要った攻撃が、",
+        "AIに頼むだけで",
+        "できかねない、って",
+        "心配してるの。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、ナデラさんの作戦は?",
+      "news_index": 3,
+      "start_sec": 308.99,
+      "end_sec": 311.28,
+      "caption_phrases": [
+        "じゃあ、",
+        "ナデラさんの作戦は?"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "案は三つあるわ。守る側に高度なAIを先に使わせ、国も攻撃者を取り締まる。主要なAIを束ねた守りを計算費用に近い価格で使えるようにする。それに、ネットワークの分離や修正の高速化で、デジタルの土台そのものを狙われにくくすることよ。",
+      "news_index": 3,
+      "start_sec": 311.43,
+      "end_sec": 327.64,
+      "caption_phrases": [
+        "案は三つあるわ。",
+        "守る側に高度なAIを先に使わせ、",
+        "国も攻撃者を取り締まる。",
+        "主要なAIを束ねた守りを",
+        "計算費用に近い価格で",
+        "使えるようにする。",
+        "それに、ネットワークの分離や",
+        "修正の高速化で、",
+        "デジタルの土台そのものを",
+        "狙われにくくすることよ。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "消火器を原価で配れ、ってことなのだ!",
+      "news_index": 3,
+      "start_sec": 327.79,
+      "end_sec": 330.48,
+      "caption_phrases": [
+        "消火器を原価で",
+        "配れ、ってことなのだ!"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ、新しい製品や値段が出たわけじゃなくて、今は呼びかけの段階ね。マイクロソフト自身もAIを売ってる側なのは、忘れないで。",
+      "news_index": 3,
+      "start_sec": 330.63,
+      "end_sec": 338.88,
+      "display": "ただ、新しい製品や値段が出たわけじゃなくて、今は呼びかけの段階ね。Microsoft自身もAIを売ってる側なのは、忘れないで。",
+      "caption_phrases": [
+        "ただ、新しい製品や値段が",
+        "出たわけじゃなくて、",
+        "今は呼びかけの段階ね。",
+        "Microsoft自身もAIを",
+        "売ってる側なのは、",
+        "忘れないで。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "で、ボクたちには関係ある話なのだ?",
+      "news_index": 3,
+      "start_sec": 339.03,
+      "end_sec": 342.01,
+      "caption_phrases": [
+        "で、ボクたちには",
+        "関係ある話なのだ?"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "攻撃がAIで速くなるほど、穴をふさぐ更新も急ぎになるの。スマホやパソコンの更新のお知らせを後回しにしないのが、一番の自衛ね。",
+      "news_index": 3,
+      "start_sec": 342.16,
+      "end_sec": 351.13,
+      "caption_phrases": [
+        "攻撃がAIで速くなるほど、",
+        "穴をふさぐ更新も",
+        "急ぎになるの。",
+        "スマホやパソコンの",
+        "更新のお知らせを",
+        "後回しにしないのが、",
+        "一番の自衛ね。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "要するに、更新ボタンはボクの消火器なのだ。",
+      "news_index": 3,
+      "start_sec": 351.28,
+      "end_sec": 354.48,
+      "caption_phrases": [
+        "要するに、",
+        "更新ボタンは",
+        "ボクの消火器なのだ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "今朝一番いいこと言ったじゃない。ラストはお財布の話よ。",
+      "news_index": 3,
+      "start_sec": 354.63,
+      "end_sec": 358.47,
+      "caption_phrases": [
+        "今朝一番いいこと言ったじゃない。",
+        "ラストはお財布の話よ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前に、パソコンのメモリの六十四ギガの二枚組が、50万円台になったって話したわよね。",
+      "news_index": 4,
+      "start_sec": 358.55,
+      "end_sec": 364.54,
+      "display": "前に、パソコンのメモリの64ギガの2枚組が、50万円台になったって話したわよね。",
+      "caption_phrases": [
+        "前に、パソコンのメモリの",
+        "64ギガの2枚組が、",
+        "50万円台になったって",
+        "話したわよね。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "覚えてるのだ! ボクのお年玉を何十年分貯めても届かない、あれなのだ!",
+      "news_index": 4,
+      "start_sec": 364.69,
+      "end_sec": 369.63
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "その流れに、ちょっと変化が出てきたの。調査会社のトレンドフォースによると、ディーディーアール ファイブのスポット価格が、十二月の初めから二十二日までで十六パーセント下がったのよ。",
+      "news_index": 4,
+      "start_sec": 369.78,
+      "end_sec": 380.77,
+      "display": "その流れに、ちょっと変化が出てきたの。調査会社のTrendForceによると、DDR5のスポット価格が、12月の初めから22日までで16パーセント下がったのよ。",
+      "caption_phrases": [
+        "その流れに、",
+        "ちょっと変化が出てきたの。",
+        "調査会社のTrendForceによると、",
+        "DDR5のスポット価格が、",
+        "12月の初めから22日までで",
+        "16パーセント下がったのよ。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "すぽっと価格? 観光スポットの入場料なのだ?",
+      "news_index": 4,
+      "start_sec": 380.92,
+      "end_sec": 384.68
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "違うわよ。業者どうしがメモリの部品をその場その場で売り買いする値段で、お店の値段より先に動く天気予報みたいなものね。",
+      "news_index": 4,
+      "start_sec": 384.83,
+      "end_sec": 392.58,
+      "caption_phrases": [
+        "違うわよ。",
+        "業者どうしがメモリの部品を",
+        "その場その場で売り買いする値段で、",
+        "お店の値段より先に動く",
+        "天気予報みたいなものね。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、雨雲が先に見える、あの感じなのだ!",
+      "news_index": 4,
+      "start_sec": 392.73,
+      "end_sec": 396.09,
+      "caption_phrases": [
+        "あ、雨雲が先に見える、",
+        "あの感じなのだ!"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう。で、秋葉原のお店でも、十二月後半はちょっと安いものが出てきたの。",
+      "news_index": 4,
+      "start_sec": 396.24,
+      "end_sec": 401.49,
+      "display": "そう。で、秋葉原のお店でも、12月後半はちょっと安いものが出てきたの。",
+      "caption_phrases": [
+        "そう。",
+        "で、秋葉原のお店でも、",
+        "12月後半は",
+        "ちょっと安いものが出てきたの。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "どれくらい安いの? 教えてほしいのだ!",
+      "news_index": 4,
+      "start_sec": 401.64,
+      "end_sec": 404.38
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ディーディーアール ファイブの二十四ギガの二枚組が、特価で8万9,980円。古い規格のディーディーアール フォーの十六ギガ二枚組は、四週間ぶりに3万円を切ったわ。",
+      "news_index": 4,
+      "start_sec": 404.53,
+      "end_sec": 415.74,
+      "display": "DDR5の24ギガの2枚組が、特価で8万9,980円。古い規格のDDR4の16ギガ2枚組は、4週間ぶりに3万円を切ったわ。",
+      "caption_phrases": [
+        "DDR5の24ギガの2枚組が、",
+        "特価で8万9,980円。",
+        "古い規格のDDR4の",
+        "16ギガ2枚組は、",
+        "4週間ぶりに3万円を切ったわ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "8万円!? 安くなっても、ボクのお小遣いの何年分なのだ!?",
+      "news_index": 4,
+      "start_sec": 415.89,
+      "end_sec": 420.47
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そこは変わらず高いわね。ただ、上がる一方だった流れが少し向きを変えたのは、ニュースよ。",
+      "news_index": 4,
+      "start_sec": 420.62,
+      "end_sec": 426.34,
+      "caption_phrases": [
+        "そこは変わらず高いわね。",
+        "ただ、上がる一方だった流れが",
+        "少し向きを変えたのは、",
+        "ニュースよ。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ、今が買いどきってこと?",
+      "news_index": 4,
+      "start_sec": 426.49,
+      "end_sec": 428.85,
+      "caption_phrases": [
+        "じゃあ、",
+        "今が買いどきってこと?"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "お店の値段は、スポット価格から遅れて動くことが多いの。急ぎじゃないなら、年明けまで値札を眺めるのも手ね。",
+      "news_index": 4,
+      "start_sec": 429.0,
+      "end_sec": 436.18,
+      "caption_phrases": [
+        "お店の値段は、",
+        "スポット価格から",
+        "遅れて動くことが多いの。",
+        "急ぎじゃないなら、",
+        "年明けまで値札を眺めるのも手ね。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "要するに、焦って福袋に飛びつかないで、まず値札チェックなのだ。",
+      "news_index": 4,
+      "start_sec": 436.33,
+      "end_sec": 440.95,
+      "caption_phrases": [
+        "要するに、",
+        "焦って福袋に飛びつかないで、",
+        "まず値札チェックなのだ。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そういうこと。ほかの部品の値動きもあるから、全部安くなるとは思わないでね。",
+      "news_index": 4,
+      "start_sec": 441.1,
+      "end_sec": 446.33,
+      "caption_phrases": [
+        "そういうこと。",
+        "ほかの部品の値動きもあるから、",
+        "全部安くなるとは",
+        "思わないでね。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は、チャットジーピーティーの効果音、クロードの教科書選び、放火魔と消火器、それにメモリの値下がりの兆しだったわ。",
+      "news_index": 0,
+      "start_sec": 446.41,
+      "end_sec": 453.71,
+      "display": "今朝は、ChatGPTの効果音、Claudeの教科書選び、放火魔と消火器、それにメモリの値下がりの兆しだったわ。",
+      "caption_phrases": [
+        "今朝は、ChatGPTの効果音、",
+        "Claudeの教科書選び、",
+        "放火魔と消火器、",
+        "それにメモリの値下がりの兆しだったわ。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "素材屋さんのポケット、貸し出し禁止リスト、更新ボタンの消火器。今日の雑談で言うのだ!",
+      "news_index": 0,
+      "start_sec": 453.86,
+      "end_sec": 460.66,
+      "caption_phrases": [
+        "素材屋さんのポケット、",
+        "貸し出し禁止リスト、",
+        "更新ボタンの消火器。",
+        "今日の雑談で言うのだ!"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "メモリはまだ高いって、ちゃんと添えてね。聴いてくれてるかた、いってらっしゃい。",
+      "news_index": 0,
+      "start_sec": 460.81,
+      "end_sec": 465.49,
+      "caption_phrases": [
+        "メモリはまだ高いって、",
+        "ちゃんと添えてね。",
+        "聴いてくれてるかた、",
+        "いってらっしゃい。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日のテック朝便で会うのだー! いってらっしゃいなのだ!",
+      "news_index": 0,
+      "start_sec": 465.64,
+      "end_sec": 469.37
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 470.07,
+      "end_sec": 476.71
+    }
+  ],
+  "wall_time_sec": 12.09,
+  "audio_url": "/audio/ai/20261226_050551.mp3?v=1798236171"
+}
