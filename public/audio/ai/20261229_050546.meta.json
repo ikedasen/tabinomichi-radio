@@ -1,0 +1,1625 @@
+{
+  "profile": "ai",
+  "generated_at": "2026-12-29T05:05:46+09:00",
+  "title": "おしゃべりな分身と0ギガのメモリ 〜秘密をもらすAIと、足が生えた家事ロボット〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 575.97,
+  "script_hash": "sha256:4eb7bb28c822900f971eab75d3e73b8627ef773ec8e7803d6645e968701373cb",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 4.69
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "おはようございます、旅の道ラジオ朝便、テックニュースの回。四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 4.69,
+      "end_sec": 10.2,
+      "caption_phrases": [
+        "おはようございます、",
+        "旅の道ラジオ朝便、",
+        "テックニュースの回。",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! 年末でも元気に起きてきたのだ!",
+      "news_index": 0,
+      "start_sec": 10.35,
+      "end_sec": 14.34,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "年末でも元気に",
+        "起きてきたのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今朝は六本、軽めに流していくわ。おしゃべりすぎるAIに、足が生えたロボット、それから容量ゼロのメモリ。",
+      "news_index": 0,
+      "start_sec": 14.49,
+      "end_sec": 21.36,
+      "display": "今朝は6本、軽めに流していくわ。おしゃべりすぎるAIに、足が生えたロボット、それから容量ゼロのメモリ。",
+      "caption_phrases": [
+        "今朝は6本、",
+        "軽めに流していくわ。",
+        "おしゃべりすぎるAIに、",
+        "足が生えたロボット、",
+        "それから容量ゼロのメモリ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "容量ゼロ? 何も入らないお弁当箱みたいなものなのだ?",
+      "news_index": 0,
+      "start_sec": 21.51,
+      "end_sec": 25.88,
+      "caption_phrases": [
+        "容量ゼロ? ",
+        "何も入らない",
+        "お弁当箱みたいな",
+        "ものなのだ?"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "いい線いってる。答えは最後のお楽しみね。",
+      "news_index": 0,
+      "start_sec": 26.03,
+      "end_sec": 28.86,
+      "caption_phrases": [
+        "いい線いってる。",
+        "答えは最後の",
+        "お楽しみね。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "一本目。メタが十二月二十一日に、ミューズ ネットワークっていう機能を始めたの。",
+      "news_index": 1,
+      "start_sec": 28.94,
+      "end_sec": 34.63,
+      "display": "1本目。Metaが12月21日に、Muse Networkっていう機能を始めたの。",
+      "caption_phrases": [
+        "1本目。Metaが",
+        "12月21日に、",
+        "Muse Networkっていう",
+        "機能を始めたの。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ミューズは覚えてるのだ! 予約とか買い物を手伝ってくれる、メタのAIなのだ。",
+      "news_index": 1,
+      "start_sec": 34.78,
+      "end_sec": 39.96,
+      "display": "Museは覚えてるのだ! 予約とか買い物を手伝ってくれる、MetaのAIなのだ。",
+      "caption_phrases": [
+        "Museは覚えてるのだ! ",
+        "予約とか買い物を",
+        "手伝ってくれる、",
+        "MetaのAIなのだ。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今度は、そのAI同士がつながるのよ。私のミューズとあなたのミューズが、裏で連絡を取り合って予定を合わせてくれるってわけ。",
+      "news_index": 1,
+      "start_sec": 40.11,
+      "end_sec": 47.74,
+      "display": "今度は、そのAI同士がつながるのよ。私のMuseとあなたのMuseが、裏で連絡を取り合って予定を合わせてくれるってわけ。",
+      "caption_phrases": [
+        "今度は、そのAI同士が",
+        "つながるのよ。",
+        "私のMuseと",
+        "あなたのMuseが、",
+        "裏で連絡を取り合って",
+        "予定を合わせて",
+        "くれるってわけ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "つまり、執事と執事が裏口で立ち話してるのだ?",
+      "news_index": 1,
+      "start_sec": 47.89,
+      "end_sec": 51.93,
+      "caption_phrases": [
+        "つまり、執事と執事が",
+        "裏口で立ち話してるのだ?"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "その絵で合ってるわ。フェイスブックの友だちか、インスタで相互フォローの相手と、お互いに承認したら開通。",
+      "news_index": 1,
+      "start_sec": 52.08,
+      "end_sec": 58.57,
+      "caption_phrases": [
+        "その絵で合ってるわ。",
+        "フェイスブックの友だちか、",
+        "インスタで",
+        "相互フォローの相手と、",
+        "お互いに承認したら開通。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "それなら忘年会の日程調整、執事に丸投げできるじゃん! 夢の機能なのだ!",
+      "news_index": 1,
+      "start_sec": 58.72,
+      "end_sec": 64.81,
+      "caption_phrases": [
+        "それなら",
+        "忘年会の日程調整、",
+        "執事に丸投げできるじゃん! ",
+        "夢の機能なのだ!"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ところが、アイティメディアの記者が試したら、執事の口が軽かったの。許可したのは、近況と趣味の共有だけなのに。",
+      "news_index": 1,
+      "start_sec": 64.96,
+      "end_sec": 72.38,
+      "display": "ところが、ITmediaの記者が試したら、執事の口が軽かったの。許可したのは、近況と趣味の共有だけなのに。",
+      "caption_phrases": [
+        "ところが、",
+        "ITmediaの記者が試したら、",
+        "執事の口が軽かったの。",
+        "許可したのは、",
+        "近況と趣味の",
+        "共有だけなのに。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、何をしゃべっちゃったのだ!?",
+      "news_index": 1,
+      "start_sec": 72.53,
+      "end_sec": 74.77,
+      "caption_phrases": [
+        "えっ、何を",
+        "しゃべっちゃったのだ!?"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "誰にも言うつもりのなかった、今日の良いことを書きとめる自分用のメモの存在。あと、別の友だちと行こうとしてたお店の名前も。",
+      "news_index": 1,
+      "start_sec": 74.92,
+      "end_sec": 82.78,
+      "caption_phrases": [
+        "誰にも言う",
+        "つもりのなかった、",
+        "今日の良いことを",
+        "書きとめる",
+        "自分用のメモの存在。",
+        "あと、別の友だちと",
+        "行こうとしてた",
+        "お店の名前も。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "うわあ、一番気まずいやつなのだ……。ボクなら布団から三日は出られないのだ。",
+      "news_index": 1,
+      "start_sec": 82.93,
+      "end_sec": 90.1,
+      "display": "うわあ、一番気まずいやつなのだ……。ボクなら布団から3日は出られないのだ。",
+      "caption_phrases": [
+        "うわあ、",
+        "一番気まずいやつなのだ……。",
+        "ボクなら布団から",
+        "3日は出られないのだ。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "三日で済むなら軽傷よ。記者は、始めた翌日にはもうやめようと思ったって。",
+      "news_index": 1,
+      "start_sec": 90.25,
+      "end_sec": 95.19,
+      "display": "3日で済むなら軽傷よ。記者は、始めた翌日にはもうやめようと思ったって。",
+      "caption_phrases": [
+        "3日で済むなら軽傷よ。",
+        "記者は、始めた翌日には",
+        "もうやめようと思ったって。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ、使わないほうがいいってことなのだ?",
+      "news_index": 1,
+      "start_sec": 95.34,
+      "end_sec": 98.45,
+      "caption_phrases": [
+        "じゃあ、",
+        "使わないほうが",
+        "いいってことなのだ?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "相手しだいかな。家族みたいに全部知られてもいい相手なら便利そう、と記者も書いてるし、会話の中身は自分でも読めるの。",
+      "news_index": 1,
+      "start_sec": 98.6,
+      "end_sec": 105.97,
+      "caption_phrases": [
+        "相手しだいかな。",
+        "家族みたいに",
+        "全部知られてもいい",
+        "相手なら便利そう、と",
+        "記者も書いてるし、",
+        "会話の中身は",
+        "自分でも読めるの。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ボクたちが気をつけるのは、AIに話した時点で、友だちに伝わるかもしれないってところなのだ。",
+      "news_index": 1,
+      "start_sec": 106.12,
+      "end_sec": 112.3,
+      "caption_phrases": [
+        "ボクたちが",
+        "気をつけるのは、",
+        "AIに話した時点で、",
+        "友だちに伝わるかも",
+        "しれないってところなのだ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今の一言が正解。口の堅さまでは、まだAI任せにできないって話。",
+      "news_index": 1,
+      "start_sec": 112.45,
+      "end_sec": 117.4,
+      "caption_phrases": [
+        "今の一言が正解。",
+        "口の堅さまでは、",
+        "まだAI任せに",
+        "できないって話。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二本目は、もう少し夢のある話を。中国のテンセントが十二月二十二日に、3Dの世界を丸ごと作るAIを発表したわ。",
+      "news_index": 2,
+      "start_sec": 117.48,
+      "end_sec": 126.12,
+      "display": "2本目は、もう少し夢のある話を。中国のTencentが12月22日に、3Dの世界を丸ごと作るAIを発表したわ。",
+      "caption_phrases": [
+        "2本目は、もう少し",
+        "夢のある話を。",
+        "中国のTencentが",
+        "12月22日に、",
+        "3Dの世界を",
+        "丸ごと作るAIを",
+        "発表したわ。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "世界を丸ごと!? 神様の仕事を取っちゃったのだ!",
+      "news_index": 2,
+      "start_sec": 126.27,
+      "end_sec": 129.68,
+      "caption_phrases": [
+        "世界を丸ごと!? ",
+        "神様の仕事を",
+        "取っちゃったのだ!"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "神様は休ませてあげて。文章や写真を渡すと、中を歩き回れる立体の部屋や街ができるの。",
+      "news_index": 2,
+      "start_sec": 129.83,
+      "end_sec": 136.13,
+      "caption_phrases": [
+        "神様は休ませてあげて。",
+        "文章や写真を渡すと、",
+        "中を歩き回れる",
+        "立体の部屋や街が",
+        "できるの。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "でも、AIが作った3Dの景色なら、もう見たことある気がするのだ。",
+      "news_index": 2,
+      "start_sec": 136.28,
+      "end_sec": 141.33,
+      "caption_phrases": [
+        "でも、AIが作った",
+        "3Dの景色なら、",
+        "もう見たことある",
+        "気がするのだ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "違いは、中の物を動かせるところね。今までの多くは、きれいだけど触れない、映画のセットの背景みたいなものだったから。",
+      "news_index": 2,
+      "start_sec": 141.48,
+      "end_sec": 149.34,
+      "caption_phrases": [
+        "違いは、中の物を",
+        "動かせるところね。",
+        "今までの多くは、",
+        "きれいだけど触れない、",
+        "映画のセットの",
+        "背景みたいな",
+        "ものだったから。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、書き割りのドアを開けようとして、おでこをぶつけるやつなのだ!",
+      "news_index": 2,
+      "start_sec": 149.49,
+      "end_sec": 153.71,
+      "caption_phrases": [
+        "あ、書き割りのドアを",
+        "開けようとして、",
+        "おでこをぶつける",
+        "やつなのだ!"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今回は、そのドアが本物になった感じ。お披露目では、部屋の椅子だけをひょいと動かしてみせたのよ。",
+      "news_index": 2,
+      "start_sec": 153.86,
+      "end_sec": 159.98,
+      "caption_phrases": [
+        "今回は、そのドアが",
+        "本物になった感じ。",
+        "お披露目では、",
+        "部屋の椅子だけを",
+        "ひょいと動かして",
+        "みせたのよ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクの部屋の写真を渡したら、模様替えの練習ができるのだ!",
+      "news_index": 2,
+      "start_sec": 160.13,
+      "end_sec": 164.56,
+      "caption_phrases": [
+        "ボクの部屋の",
+        "写真を渡したら、",
+        "模様替えの練習が",
+        "できるのだ!"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "発想がいいわ。作った会社が考えてる使い道は、ゲーム作りやブイアール、あとはロボットの練習場だって。",
+      "news_index": 2,
+      "start_sec": 164.71,
+      "end_sec": 171.97,
+      "display": "発想がいいわ。作った会社が考えてる使い道は、ゲーム作りやVR、あとはロボットの練習場だって。",
+      "caption_phrases": [
+        "発想がいいわ。",
+        "作った会社が",
+        "考えてる使い道は、",
+        "ゲーム作りやVR、",
+        "あとはロボットの",
+        "練習場だって。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "仮想の部屋なら、ロボットが転んでもお皿は割れないのだ。で、ボクも今日から遊べるのだ?",
+      "news_index": 2,
+      "start_sec": 172.12,
+      "end_sec": 178.25,
+      "caption_phrases": [
+        "仮想の部屋なら、",
+        "ロボットが転んでも",
+        "お皿は割れないのだ。",
+        "で、ボクも今日から",
+        "遊べるのだ?"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "記事には料金も試しかたも載ってなくて、そこは続報待ち。形の正確さも、自社の目標にはまだ届いてないらしいわ。",
+      "news_index": 2,
+      "start_sec": 178.4,
+      "end_sec": 186.59,
+      "caption_phrases": [
+        "記事には料金も",
+        "試しかたも載ってなくて、",
+        "そこは続報待ち。",
+        "形の正確さも、",
+        "自社の目標には",
+        "まだ届いてないらしいわ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "じゃあ生活が変わるのは、もうちょっと先なのだね。",
+      "news_index": 2,
+      "start_sec": 186.74,
+      "end_sec": 189.93,
+      "caption_phrases": [
+        "じゃあ生活が変わるのは、",
+        "もうちょっと先なのだね。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そうね。ゆくゆくは、個人でも自分だけの世界を作って遊べる、その入り口かな。",
+      "news_index": 2,
+      "start_sec": 190.08,
+      "end_sec": 195.27,
+      "caption_phrases": [
+        "そうね。ゆくゆくは、",
+        "個人でも自分だけの",
+        "世界を作って遊べる、",
+        "その入り口かな。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "三本目は少しまじめな話を手短に。アンソロピックのクロード、そのパソコン版のアプリに、説明のない機能が隠れてたの。",
+      "news_index": 3,
+      "start_sec": 195.35,
+      "end_sec": 203.6,
+      "display": "3本目は少しまじめな話を手短に。AnthropicのClaude、そのパソコン版のアプリに、説明のない機能が隠れてたの。",
+      "caption_phrases": [
+        "3本目は",
+        "少しまじめな話を手短に。",
+        "AnthropicのClaude、",
+        "そのパソコン版のアプリに、",
+        "説明のない機能が",
+        "隠れてたの。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "隠し機能!? 上上下下で無敵になるやつなのだ!?",
+      "news_index": 3,
+      "start_sec": 203.75,
+      "end_sec": 207.49,
+      "caption_phrases": [
+        "隠し機能!? ",
+        "上上下下で",
+        "無敵になるやつなのだ!?"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そんな楽しいものじゃないわ。使ってるパソコンがどんな機械かを調べる、いわば身元確認の仕組みよ。",
+      "news_index": 3,
+      "start_sec": 207.64,
+      "end_sec": 213.7,
+      "caption_phrases": [
+        "そんな楽しい",
+        "ものじゃないわ。",
+        "使ってるパソコンが",
+        "どんな機械かを調べる、",
+        "いわば身元確認の",
+        "仕組みよ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "身元確認って、何を見られるのだ?",
+      "news_index": 3,
+      "start_sec": 213.85,
+      "end_sec": 216.66,
+      "caption_phrases": [
+        "身元確認って、",
+        "何を見られるのだ?"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "外の開発者が動かしてみたら、136項目の報告書ができたそうよ。ユーザー名やウイルス対策ソフトの状態、マウスを動かした回数なんかも入ってたって。",
+      "news_index": 3,
+      "start_sec": 216.81,
+      "end_sec": 227.13,
+      "caption_phrases": [
+        "外の開発者が",
+        "動かしてみたら、",
+        "136項目の報告書が",
+        "できたそうよ。",
+        "ユーザー名や",
+        "ウイルス対策ソフトの状態、",
+        "マウスを動かした",
+        "回数なんかも",
+        "入ってたって。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "136項目!? ボクの健康診断より細かいのだ!",
+      "news_index": 3,
+      "start_sec": 227.28,
+      "end_sec": 231.51,
+      "caption_phrases": [
+        "136項目!? ",
+        "ボクの健康診断より",
+        "細かいのだ!"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "ただし、これは調べられる項目の一覧ね。実際に利用者から何が送られたかは、分かっていないの。",
+      "news_index": 3,
+      "start_sec": 231.66,
+      "end_sec": 238.34,
+      "caption_phrases": [
+        "ただし、これは",
+        "調べられる項目の一覧ね。",
+        "実際に利用者から",
+        "何が送られたかは、",
+        "分かっていないの。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "なんでそんなもの、黙って入れてたのだ。",
+      "news_index": 3,
+      "start_sec": 238.49,
+      "end_sec": 240.89,
+      "caption_phrases": [
+        "なんでそんなもの、",
+        "黙って入れてたのだ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "社員の説明では、アカウントを大量に作ったり転売したりする人を見つけるテストで、対象は一部だけ。チャットは読んでいないと言ってるわ。",
+      "news_index": 3,
+      "start_sec": 241.04,
+      "end_sec": 249.51,
+      "caption_phrases": [
+        "社員の説明では、",
+        "アカウントを",
+        "大量に作ったり",
+        "転売したりする人を",
+        "見つけるテストで、",
+        "対象は一部だけ。",
+        "チャットは",
+        "読んでいないと言ってるわ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "お店の防犯カメラは分かるのだ。でも、撮影中の貼り紙は欲しいのだ。",
+      "news_index": 3,
+      "start_sec": 249.66,
+      "end_sec": 254.67,
+      "caption_phrases": [
+        "お店の防犯カメラは",
+        "分かるのだ。",
+        "でも、撮影中の",
+        "貼り紙は欲しいのだ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "まさに、批判が集まったのはその貼り紙がなかったところね。機能はもう止まって、二十八日の最新版からは消えたと報じられてるわ。",
+      "news_index": 3,
+      "start_sec": 254.82,
+      "end_sec": 263.25,
+      "display": "まさに、批判が集まったのはその貼り紙がなかったところね。機能はもう止まって、28日の最新版からは消えたと報じられてるわ。",
+      "caption_phrases": [
+        "まさに、批判が集まったのは",
+        "その貼り紙が",
+        "なかったところね。",
+        "機能はもう止まって、",
+        "28日の最新版からは",
+        "消えたと報じられてるわ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "じゃあボクたちは、アプリを更新しておけばいいのだ!",
+      "news_index": 3,
+      "start_sec": 263.4,
+      "end_sec": 266.66,
+      "caption_phrases": [
+        "じゃあボクたちは、",
+        "アプリを更新して",
+        "おけばいいのだ!"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まずはそれね。便利なアプリほど、何を見てるか時々気にしてあげて。",
+      "news_index": 3,
+      "start_sec": 266.81,
+      "end_sec": 271.09,
+      "caption_phrases": [
+        "まずはそれね。",
+        "便利なアプリほど、",
+        "何を見てるか",
+        "時々気にしてあげて。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "四本目はお金の話。AIにお金をつぎ込んでる会社の、借金にかける保険が、すごく高くなってるの。",
+      "news_index": 4,
+      "start_sec": 271.17,
+      "end_sec": 278.02,
+      "display": "4本目はお金の話。AIにお金をつぎ込んでる会社の、借金にかける保険が、すごく高くなってるの。",
+      "caption_phrases": [
+        "4本目はお金の話。",
+        "AIにお金を",
+        "つぎ込んでる会社の、",
+        "借金にかける保険が、",
+        "すごく高くなってるの。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "借金に保険? 転んだときの保険なら知ってるのだ。",
+      "news_index": 4,
+      "start_sec": 278.17,
+      "end_sec": 281.89,
+      "caption_phrases": [
+        "借金に保険? ",
+        "転んだときの保険なら",
+        "知ってるのだ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "似たようなものよ。貸した相手がお金を返せなくなったとき、代わりに埋め合わせてもらえる契約ね。",
+      "news_index": 4,
+      "start_sec": 282.04,
+      "end_sec": 287.91,
+      "caption_phrases": [
+        "似たようなものよ。",
+        "貸した相手が",
+        "お金を返せなくなったとき、",
+        "代わりに",
+        "埋め合わせてもらえる",
+        "契約ね。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "あ、危なっかしい運転の人ほど、車の保険が高くなるのと同じじゃん!",
+      "news_index": 4,
+      "start_sec": 288.06,
+      "end_sec": 293.21,
+      "caption_phrases": [
+        "あ、危なっかしい",
+        "運転の人ほど、",
+        "車の保険が高くなるのと",
+        "同じじゃん!"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "満点のたとえをありがとう。その保険料が目立って上がったのが、データベースやクラウドで有名なオラクルよ。",
+      "news_index": 4,
+      "start_sec": 293.36,
+      "end_sec": 300.06,
+      "display": "満点のたとえをありがとう。その保険料が目立って上がったのが、データベースやクラウドで有名なOracleよ。",
+      "caption_phrases": [
+        "満点のたとえをありがとう。",
+        "その保険料が",
+        "目立って上がったのが、",
+        "データベースや",
+        "クラウドで有名な",
+        "Oracleよ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "おらくる? 占い師さんみたいな名前なのだ。",
+      "news_index": 4,
+      "start_sec": 300.21,
+      "end_sec": 303.93,
+      "caption_phrases": [
+        "おらくる? ",
+        "占い師さんみたいな",
+        "名前なのだ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "英語だと神様のお告げって意味だから、惜しいわね。十二月四日には、保険料が年に約3.85パーセントまで上がって、過去最高だと報じられたの。",
+      "news_index": 4,
+      "start_sec": 304.08,
+      "end_sec": 313.88,
+      "display": "英語だと神様のお告げって意味だから、惜しいわね。12月4日には、保険料が年に約3.85パーセントまで上がって、過去最高だと報じられたの。",
+      "caption_phrases": [
+        "英語だと",
+        "神様のお告げって意味だから、",
+        "惜しいわね。",
+        "12月4日には、",
+        "保険料が年に",
+        "約3.85パーセントまで",
+        "上がって、過去最高だと",
+        "報じられたの。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "パーセントだと、すごさがぴんと来ないのだ。",
+      "news_index": 4,
+      "start_sec": 314.03,
+      "end_sec": 317.0,
+      "caption_phrases": [
+        "パーセントだと、",
+        "すごさが",
+        "ぴんと来ないのだ。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "100万円を貸した人が、もしもに備えて毎年3万8,500円ほど払う感じ。その後さらに上がった、という報道もあるわ。",
+      "news_index": 4,
+      "start_sec": 317.15,
+      "end_sec": 325.06,
+      "caption_phrases": [
+        "100万円を貸した人が、",
+        "もしもに備えて",
+        "毎年3万8,500円ほど",
+        "払う感じ。",
+        "その後さらに上がった、",
+        "という報道もあるわ。"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "毎年!? 利息でもうけたぶんが、保険でどんどん減っちゃうのだ!",
+      "news_index": 4,
+      "start_sec": 325.21,
+      "end_sec": 329.35,
+      "caption_phrases": [
+        "毎年!? ",
+        "利息でもうけたぶんが、",
+        "保険でどんどん",
+        "減っちゃうのだ!"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それだけ投資家が心配してるのよ。AIを動かす巨大なコンピューター倉庫、データセンターを、借金で建ててるから。",
+      "news_index": 4,
+      "start_sec": 329.5,
+      "end_sec": 337.07,
+      "caption_phrases": [
+        "それだけ投資家が",
+        "心配してるのよ。",
+        "AIを動かす",
+        "巨大なコンピューター倉庫、",
+        "データセンターを、",
+        "借金で建ててるから。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "オラクル、つぶれちゃうのだ?",
+      "news_index": 4,
+      "start_sec": 337.22,
+      "end_sec": 339.84,
+      "display": "Oracle、つぶれちゃうのだ?",
+      "caption_phrases": [
+        "Oracle、",
+        "つぶれちゃうのだ?"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "気が早いわ。すぐ倒れるって話じゃなくて、周りの目が厳しくなったってことよ。",
+      "news_index": 4,
+      "start_sec": 339.99,
+      "end_sec": 344.89,
+      "caption_phrases": [
+        "気が早いわ。",
+        "すぐ倒れるって話じゃなくて、",
+        "周りの目が",
+        "厳しくなったってことよ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ボクたちの暮らしには、どこから響いてくるのだ?",
+      "news_index": 4,
+      "start_sec": 345.04,
+      "end_sec": 348.19,
+      "caption_phrases": [
+        "ボクたちの暮らしには、",
+        "どこから響いてくるのだ?"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "借りるお金が高くつけば、AIの利用料や、新しいサービスの出るペースに跳ね返るかもしれないの。今の安さは、ずっと続く約束じゃないって覚えておきましょ。",
+      "news_index": 4,
+      "start_sec": 348.34,
+      "end_sec": 358.28,
+      "caption_phrases": [
+        "借りるお金が高くつけば、",
+        "AIの利用料や、",
+        "新しいサービスの",
+        "出るペースに",
+        "跳ね返るかもしれないの。",
+        "今の安さは、",
+        "ずっと続く約束じゃないって",
+        "覚えておきましょ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "さあ、明るい話に戻すわよ。五本目は、年明けの一月六日からラスベガスで始まる家電の祭典、シーイーエスの予習。",
+      "news_index": 5,
+      "start_sec": 358.36,
+      "end_sec": 366.63,
+      "display": "さあ、明るい話に戻すわよ。5本目は、年明けの1月6日からラスベガスで始まる家電の祭典、CESの予習。",
+      "caption_phrases": [
+        "さあ、明るい話に戻すわよ。",
+        "5本目は、年明けの",
+        "1月6日から",
+        "ラスベガスで始まる",
+        "家電の祭典、",
+        "CESの予習。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "待ってたのだ! 未来の家電がずらっと並ぶ、大人の文化祭なのだ!",
+      "news_index": 5,
+      "start_sec": 366.78,
+      "end_sec": 371.16,
+      "caption_phrases": [
+        "待ってたのだ! ",
+        "未来の家電が",
+        "ずらっと並ぶ、",
+        "大人の文化祭なのだ!"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今年の目玉候補は、韓国のエルジーが出す家事ロボット、クロイド。なんと、足が生えたの。",
+      "news_index": 5,
+      "start_sec": 371.31,
+      "end_sec": 377.12,
+      "display": "今年の目玉候補は、韓国のLGが出す家事ロボット、CLOiD。なんと、足が生えたの。",
+      "caption_phrases": [
+        "今年の目玉候補は、",
+        "韓国のLGが出す",
+        "家事ロボット、CLOiD。",
+        "なんと、足が生えたの。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "生えた!? おたまじゃくしなのだ!?",
+      "news_index": 5,
+      "start_sec": 377.27,
+      "end_sec": 379.48,
+      "caption_phrases": [
+        "生えた!? ",
+        "おたまじゃくしなのだ!?"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "成長の順番としては、だいたい合ってるわ。前の年は車輪で動いてたのが、今度は二本足で歩く姿を初めて見せるそうよ。",
+      "news_index": 5,
+      "start_sec": 379.63,
+      "end_sec": 387.61,
+      "display": "成長の順番としては、だいたい合ってるわ。前の年は車輪で動いてたのが、今度は2本足で歩く姿を初めて見せるそうよ。",
+      "caption_phrases": [
+        "成長の順番としては、",
+        "だいたい合ってるわ。",
+        "前の年は",
+        "車輪で動いてたのが、",
+        "今度は2本足で歩く姿を",
+        "初めて見せるそうよ。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "車輪でもスイスイ動けそうなのだ。なんでわざわざ足にするのだ?",
+      "news_index": 5,
+      "start_sec": 387.76,
+      "end_sec": 392.23,
+      "caption_phrases": [
+        "車輪でも",
+        "スイスイ動けそうなのだ。",
+        "なんでわざわざ",
+        "足にするのだ?"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "家には段差も階段もあるでしょ。洗濯物を抱えて二階に行くなら、足があると助かるじゃない?",
+      "news_index": 5,
+      "start_sec": 392.38,
+      "end_sec": 398.39,
+      "display": "家には段差も階段もあるでしょ。洗濯物を抱えて2階に行くなら、足があると助かるじゃない?",
+      "caption_phrases": [
+        "家には段差も",
+        "階段もあるでしょ。",
+        "洗濯物を抱えて",
+        "2階に行くなら、",
+        "足があると助かるじゃない?"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "洗濯物をたたんで、二階のタンスまで運んでくれるのだ? 一家に一台なのだー!",
+      "news_index": 5,
+      "start_sec": 398.54,
+      "end_sec": 404.7,
+      "display": "洗濯物をたたんで、2階のタンスまで運んでくれるのだ? 一家に1台なのだー!",
+      "caption_phrases": [
+        "洗濯物をたたんで、",
+        "2階のタンスまで",
+        "運んでくれるのだ? ",
+        "一家に1台なのだー!"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこまでできるかは、まだ見せてもらわないと。値段も発売時期も、発表されてないの。",
+      "news_index": 5,
+      "start_sec": 404.85,
+      "end_sec": 410.42,
+      "caption_phrases": [
+        "そこまでできるかは、",
+        "まだ見せてもらわないと。",
+        "値段も発売時期も、",
+        "発表されてないの。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "お年玉を握って待ってたのに、早すぎたのだ……。",
+      "news_index": 5,
+      "start_sec": 410.57,
+      "end_sec": 415.15,
+      "caption_phrases": [
+        "お年玉を握って",
+        "待ってたのに、",
+        "早すぎたのだ……。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "もう少し身近なものもあるわ。同じエルジーの45インチのゲーム用モニターは、画面を見てるAIに、その場で質問できるのよ。",
+      "news_index": 5,
+      "start_sec": 415.3,
+      "end_sec": 423.83,
+      "display": "もう少し身近なものもあるわ。同じLGの45インチのゲーム用モニターは、画面を見てるAIに、その場で質問できるのよ。",
+      "caption_phrases": [
+        "もう少し",
+        "身近なものもあるわ。",
+        "同じLGの45インチの",
+        "ゲーム用モニターは、",
+        "画面を見てるAIに、",
+        "その場で質問できるのよ。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ボスに勝てないとき、隣で攻略を教えてくれるのだ! 物知りのお兄ちゃんなのだ!",
+      "news_index": 5,
+      "start_sec": 423.98,
+      "end_sec": 429.15,
+      "caption_phrases": [
+        "ボスに勝てないとき、",
+        "隣で攻略を",
+        "教えてくれるのだ! ",
+        "物知りのお兄ちゃんなのだ!"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "コントローラーは奪ってこないから、本物のお兄ちゃんより優秀ね。サムスンは、クリーニングに出すような繊細な服も洗えるAI洗濯乾燥機を出す予定だって。",
+      "news_index": 5,
+      "start_sec": 429.3,
+      "end_sec": 439.06,
+      "display": "コントローラーは奪ってこないから、本物のお兄ちゃんより優秀ね。Samsungは、クリーニングに出すような繊細な服も洗えるAI洗濯乾燥機を出す予定だって。",
+      "caption_phrases": [
+        "コントローラーは",
+        "奪ってこないから、",
+        "本物のお兄ちゃんより",
+        "優秀ね。Samsungは、",
+        "クリーニングに出すような",
+        "繊細な服も洗える",
+        "AI洗濯乾燥機を",
+        "出す予定だって。"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ボクは一着しか持ってないから、洗ってる間は外に出られないのだ。",
+      "news_index": 5,
+      "start_sec": 439.21,
+      "end_sec": 444.12,
+      "display": "ボクは1着しか持ってないから、洗ってる間は外に出られないのだ。",
+      "caption_phrases": [
+        "ボクは1着しか",
+        "持ってないから、",
+        "洗ってる間は",
+        "外に出られないのだ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "まず服を買いなさい。要するに、家電のAIは、しゃべるだけだった段階から家の中で手足を動かす段階に来てるのよ。",
+      "news_index": 5,
+      "start_sec": 444.27,
+      "end_sec": 451.65,
+      "caption_phrases": [
+        "まず服を買いなさい。",
+        "要するに、家電のAIは、",
+        "しゃべるだけだった段階から",
+        "家の中で",
+        "手足を動かす段階に",
+        "来てるのよ。"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "来年、家電を買い替える人は、一月のニュースを見てから決めると楽しそうなのだ。",
+      "news_index": 5,
+      "start_sec": 451.8,
+      "end_sec": 457.16,
+      "display": "来年、家電を買い替える人は、1月のニュースを見てから決めると楽しそうなのだ。",
+      "caption_phrases": [
+        "来年、家電を",
+        "買い替える人は、",
+        "1月のニュースを",
+        "見てから決めると",
+        "楽しそうなのだ。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ラストはお約束の、容量ゼロのメモリ。ピーシー ウォッチの年末座談会で、編集部の人が今年買った物として見せてたの。",
+      "news_index": 6,
+      "start_sec": 457.31,
+      "end_sec": 464.91,
+      "display": "ラストはお約束の、容量ゼロのメモリ。PC Watchの年末座談会で、編集部の人が今年買った物として見せてたの。",
+      "caption_phrases": [
+        "ラストはお約束の、",
+        "容量ゼロのメモリ。",
+        "PC Watchの",
+        "年末座談会で、",
+        "編集部の人が",
+        "今年買った物として",
+        "見せてたの。"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "メモリは、パソコンの作業机だったのだ。ゼロってことは、机の天板がないのだ?",
+      "news_index": 6,
+      "start_sec": 465.06,
+      "end_sec": 470.95,
+      "caption_phrases": [
+        "メモリは、",
+        "パソコンの作業机だったのだ。",
+        "ゼロってことは、",
+        "机の天板がないのだ?"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "そう、何も置けない机。お値段、1万2,000円。",
+      "news_index": 6,
+      "start_sec": 471.1,
+      "end_sec": 474.84,
+      "caption_phrases": [
+        "そう、何も置けない机。",
+        "お値段、1万2,000円。"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ゼロなのに1万2,000円!? ボク、何も入ってない福袋を買わされた気分なのだ!",
+      "news_index": 6,
+      "start_sec": 474.99,
+      "end_sec": 480.66,
+      "caption_phrases": [
+        "ゼロなのに1万2,000円!? ",
+        "ボク、何も入ってない",
+        "福袋を買わされた",
+        "気分なのだ!"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ちゃんと仕事はしてるのよ。空いてる差し込み口に挿すと、きれいに光るの。",
+      "news_index": 6,
+      "start_sec": 480.81,
+      "end_sec": 485.07,
+      "caption_phrases": [
+        "ちゃんと仕事はしてるのよ。",
+        "空いてる差し込み口に",
+        "挿すと、きれいに光るの。"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "光る……だけ? パソコンの中の、クリスマスツリーなのだ?",
+      "news_index": 6,
+      "start_sec": 485.22,
+      "end_sec": 490.64,
+      "caption_phrases": [
+        "光る……だけ? ",
+        "パソコンの中の、",
+        "クリスマスツリーなのだ?"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "そうそう、中が見えるケースを使う人の飾りね。見た目は本物そっくりだから、差し込み口が全部埋まって見栄えがするわけ。",
+      "news_index": 6,
+      "start_sec": 490.79,
+      "end_sec": 498.77,
+      "caption_phrases": [
+        "そうそう、",
+        "中が見えるケースを",
+        "使う人の飾りね。",
+        "見た目は本物そっくりだから、",
+        "差し込み口が",
+        "全部埋まって",
+        "見栄えがするわけ。"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "見栄を張るためのメモリなのだ。ボクのテストの点数も、光らせてごまかすのだ。",
+      "news_index": 6,
+      "start_sec": 498.92,
+      "end_sec": 504.5,
+      "caption_phrases": [
+        "見栄を張るための",
+        "メモリなのだ。",
+        "ボクのテストの点数も、",
+        "光らせてごまかすのだ。"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "零点が光ったら、余計に目立つじゃない。同じ座談会には、特価1,980円の冷却部品や、21万円のアイパッド ミニも出てきたわ。",
+      "news_index": 6,
+      "start_sec": 504.65,
+      "end_sec": 514.04,
+      "display": "0点が光ったら、余計に目立つじゃない。同じ座談会には、特価1,980円の冷却部品や、21万円のiPad miniも出てきたわ。",
+      "caption_phrases": [
+        "0点が光ったら、",
+        "余計に目立つじゃない。",
+        "同じ座談会には、",
+        "特価1,980円の冷却部品や、",
+        "21万円のiPad miniも",
+        "出てきたわ。"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "1,980円から21万円まで、みんな好きな物に使ってるのが、すごくいいのだ。",
+      "news_index": 6,
+      "start_sec": 514.19,
+      "end_sec": 521.18,
+      "caption_phrases": [
+        "1,980円から21万円まで、",
+        "みんな好きな物に",
+        "使ってるのが、",
+        "すごくいいのだ。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "役に立つかだけで選ばないのも、買い物の楽しさよね。ただ、中古やネットでメモリを買う人は、容量の欄だけは必ず見て。",
+      "news_index": 6,
+      "start_sec": 521.33,
+      "end_sec": 529.09,
+      "caption_phrases": [
+        "役に立つかだけで",
+        "選ばないのも、",
+        "買い物の楽しさよね。",
+        "ただ、中古やネットで",
+        "メモリを買う人は、",
+        "容量の欄だけは必ず見て。"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "光る机を買って、作業ができないって泣かないようにするのだ!",
+      "news_index": 6,
+      "start_sec": 529.24,
+      "end_sec": 533.22,
+      "caption_phrases": [
+        "光る机を買って、",
+        "作業ができないって",
+        "泣かないようにするのだ!"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "はい、今朝はここまで。おしゃべりな分身に、動かせる3Dの世界、隠れた身元確認、借金の保険、足の生えたロボット、光るだけのメモリ。",
+      "news_index": 0,
+      "start_sec": 533.37,
+      "end_sec": 543.35,
+      "caption_phrases": [
+        "はい、今朝はここまで。",
+        "おしゃべりな分身に、",
+        "動かせる3Dの世界、",
+        "隠れた身元確認、",
+        "借金の保険、",
+        "足の生えたロボット、",
+        "光るだけのメモリ。"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "ボクは、執事の口の軽さが一番こわかったのだ。冷蔵庫のプリンの件は、AIにも内緒にするのだ。",
+      "news_index": 0,
+      "start_sec": 543.5,
+      "end_sec": 550.44,
+      "caption_phrases": [
+        "ボクは、執事の口の軽さが",
+        "一番こわかったのだ。",
+        "冷蔵庫のプリンの件は、",
+        "AIにも内緒にするのだ。"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "今、全国に向けて自分でしゃべったわよ。",
+      "news_index": 0,
+      "start_sec": 550.59,
+      "end_sec": 553.41,
+      "caption_phrases": [
+        "今、全国に向けて",
+        "自分でしゃべったわよ。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ!? 一番口が軽いの、ボクだったのだ!",
+      "news_index": 0,
+      "start_sec": 553.56,
+      "end_sec": 556.73,
+      "caption_phrases": [
+        "えっ!? 一番口が軽いの、",
+        "ボクだったのだ!"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "気になった話があったら、元の記事ものぞいてみてね。聴いてくれてるかた、寒いから暖かくして、いってらっしゃい。",
+      "news_index": 0,
+      "start_sec": 556.88,
+      "end_sec": 563.57,
+      "caption_phrases": [
+        "気になった話があったら、",
+        "元の記事も",
+        "のぞいてみてね。",
+        "聴いてくれてるかた、",
+        "寒いから暖かくして、",
+        "いってらっしゃい。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "また明日の朝便で会おうなのだー! ばいばいなのだ!",
+      "news_index": 0,
+      "start_sec": 563.72,
+      "end_sec": 566.97,
+      "caption_phrases": [
+        "また明日の朝便で",
+        "会おうなのだー! ",
+        "ばいばいなのだ!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 567.67,
+      "end_sec": 575.97
+    }
+  ],
+  "wall_time_sec": 16.58,
+  "audio_url": "/audio/ai/20261229_050546.mp3?v=1798495399"
+}

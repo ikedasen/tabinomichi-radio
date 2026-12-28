@@ -1,0 +1,1245 @@
+{
+  "profile": "indie",
+  "generated_at": "2026-12-29T05:02:00+09:00",
+  "title": "言葉を押す者たち 〜Baba Is You、ルールそのものを書き換える名作パズル〜",
+  "audio_path": "indie_latest.wav",
+  "duration_sec": 405.58,
+  "script_hash": "sha256:720610900cec010a5f4922de6c4f20b105c0c220505777d45351e42cace91d65",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 8.19
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "旅の道ラジオへようこそ、パーソナリティの四国めたんよ。通勤中の人も、家でのんびりしてる人も、ゆっくりしていって。",
+      "news_index": 1,
+      "start_sec": 8.19,
+      "end_sec": 15.7,
+      "caption_phrases": [
+        "旅の道ラジオへようこそ、",
+        "パーソナリティの",
+        "四国めたんよ。",
+        "通勤中の人も、",
+        "家でのんびり",
+        "してる人も、",
+        "ゆっくりしていって。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "旅の道ラジオへようこそなのだー！パーソナリティのずんだもんなのだ！",
+      "news_index": 1,
+      "start_sec": 15.85,
+      "end_sec": 20.0,
+      "caption_phrases": [
+        "旅の道ラジオへ",
+        "ようこそなのだー！",
+        "パーソナリティの",
+        "ずんだもんなのだ！"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今回は評判の良い既存作レビュー回。主役は『ババ・イズ・ユー』っていうパズルゲームよ。",
+      "news_index": 1,
+      "start_sec": 20.15,
+      "end_sec": 25.93,
+      "display": "今回は評判の良い既存作レビュー回。主役は『Baba Is You』っていうパズルゲームよ。",
+      "caption_phrases": [
+        "今回は評判の良い",
+        "既存作レビュー回。",
+        "主役は",
+        "『Baba Is You』っていう",
+        "パズルゲームよ。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "ババって、トランプのババ抜きのババなのだ？ ボクがババを引くゲームなのだ？",
+      "news_index": 1,
+      "start_sec": 26.08,
+      "end_sec": 31.36,
+      "caption_phrases": [
+        "ババって、",
+        "トランプの",
+        "ババ抜きのババなのだ？ ",
+        "ボクがババを引く",
+        "ゲームなのだ？"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "引かないわよ。ババは主人公の白くて小さい生き物の名前で、タイトルは「ババはあなた」って意味ね。",
+      "news_index": 1,
+      "start_sec": 31.51,
+      "end_sec": 37.98,
+      "caption_phrases": [
+        "引かないわよ。",
+        "ババは主人公の",
+        "白くて小さい",
+        "生き物の名前で、",
+        "タイトルは",
+        "「ババはあなた」って",
+        "意味ね。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "つまり、ボクがババってことなのだ…結局ババを引いてるのだ。",
+      "news_index": 1,
+      "start_sec": 38.13,
+      "end_sec": 42.69,
+      "caption_phrases": [
+        "つまり、",
+        "ボクがババって",
+        "ことなのだ…",
+        "結局ババを",
+        "引いてるのだ。"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "要するに、あなたがババを操作するってだけの話よ。ババ抜きは一回忘れて。",
+      "news_index": 1,
+      "start_sec": 42.84,
+      "end_sec": 47.71,
+      "caption_phrases": [
+        "要するに、",
+        "あなたがババを",
+        "操作するって",
+        "だけの話よ。",
+        "ババ抜きは",
+        "一回忘れて。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ中身ね。このゲーム、ルールそのものが画面に言葉のブロックで置いてあるのよ。",
+      "news_index": 1,
+      "start_sec": 47.79,
+      "end_sec": 52.67,
+      "caption_phrases": [
+        "じゃあ中身ね。",
+        "このゲーム、",
+        "ルールそのものが",
+        "画面に言葉のブロックで",
+        "置いてあるのよ。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "言葉のブロック？ 積み木に「ババ」「イズ」「ユー」って書いてある感じなのだ？",
+      "news_index": 1,
+      "start_sec": 52.82,
+      "end_sec": 58.69,
+      "caption_phrases": [
+        "言葉のブロック？ ",
+        "積み木に",
+        "「ババ」「イズ」「ユー」って",
+        "書いてある",
+        "感じなのだ？"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、それが一列に並ぶと「ババはあなた」ってルールが成立するの。だからババを動かせるのよ。",
+      "news_index": 1,
+      "start_sec": 58.84,
+      "end_sec": 65.11,
+      "caption_phrases": [
+        "そう、それが",
+        "一列に並ぶと",
+        "「ババはあなた」って",
+        "ルールが成立するの。",
+        "だからババを",
+        "動かせるのよ。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "じゃあブロックを押してずらしたら、ルールが壊れるのだ？",
+      "news_index": 1,
+      "start_sec": 65.26,
+      "end_sec": 69.04,
+      "caption_phrases": [
+        "じゃあブロックを",
+        "押してずらしたら、",
+        "ルールが壊れるのだ？"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "今の一言が正解。ブロックを押して文を組み替えると、その場でルールが書き換わるのよ。",
+      "news_index": 1,
+      "start_sec": 69.19,
+      "end_sec": 74.8,
+      "caption_phrases": [
+        "今の一言が正解。",
+        "ブロックを押して",
+        "文を組み替えると、",
+        "その場でルールが",
+        "書き換わるのよ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "ええっ、ゲームのルールを手で押すのだ？ 頭がぐるぐるしてきたのだ…",
+      "news_index": 1,
+      "start_sec": 74.95,
+      "end_sec": 80.26,
+      "caption_phrases": [
+        "ええっ、",
+        "ゲームのルールを",
+        "手で押すのだ？ ",
+        "頭がぐるぐる",
+        "してきたのだ…"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "例えば「壁はストップ」って文を崩すと、壁をすり抜けられるようになるの。",
+      "news_index": 1,
+      "start_sec": 80.41,
+      "end_sec": 85.19,
+      "caption_phrases": [
+        "例えば",
+        "「壁はストップ」って",
+        "文を崩すと、",
+        "壁をすり抜け",
+        "られるようになるの。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "なら「ボクは勝ち」って並べたら、即クリアなのだ！",
+      "news_index": 1,
+      "start_sec": 85.34,
+      "end_sec": 88.86,
+      "caption_phrases": [
+        "なら",
+        "「ボクは勝ち」って",
+        "並べたら、",
+        "即クリアなのだ！"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "実はそれ、ちゃんと通る発想なのよ。「あなた」と「勝ち」が同じものになったら、その瞬間クリア。",
+      "news_index": 1,
+      "start_sec": 89.01,
+      "end_sec": 95.4,
+      "caption_phrases": [
+        "実はそれ、",
+        "ちゃんと通る",
+        "発想なのよ。",
+        "「あなた」と「勝ち」が",
+        "同じものになったら、",
+        "その瞬間クリア。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "えっ、ボケたつもりが正解しちゃったのだ!?",
+      "news_index": 1,
+      "start_sec": 95.55,
+      "end_sec": 98.76,
+      "caption_phrases": [
+        "えっ、ボケたつもりが",
+        "正解しちゃったのだ!?"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "つまり、ズルに見える発想がそのまま答えになるゲームってこと。そこが気持ちいいのよ。",
+      "news_index": 1,
+      "start_sec": 98.91,
+      "end_sec": 104.2,
+      "caption_phrases": [
+        "つまり、",
+        "ズルに見える発想が",
+        "そのまま答えになる",
+        "ゲームってこと。",
+        "そこが気持ちいいのよ。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ステージは二百以上あって、発売は2019年3月13日。パソコンとスイッチで同じ日に出てるわ。",
+      "news_index": 1,
+      "start_sec": 104.28,
+      "end_sec": 111.15,
+      "display": "ステージは200以上あって、発売は2019年3月13日。パソコンとSwitchで同じ日に出てるわ。",
+      "caption_phrases": [
+        "ステージは",
+        "200以上あって、",
+        "発売は",
+        "2019年3月13日。",
+        "パソコンとSwitchで",
+        "同じ日に出てるわ。"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "二百ステージなのだ？ ラジオ一回につき一ステージずつ解けば、ボク二百回出演できるのだ。",
+      "news_index": 1,
+      "start_sec": 111.3,
+      "end_sec": 118.36,
+      "display": "200ステージなのだ？ ラジオ1回につき1ステージずつ解けば、ボク200回出演できるのだ。",
+      "caption_phrases": [
+        "200ステージなのだ？ ",
+        "ラジオ1回につき",
+        "1ステージずつ解けば、",
+        "ボク200回",
+        "出演できるのだ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "番組をあなたの攻略日記にしないで。",
+      "news_index": 1,
+      "start_sec": 118.51,
+      "end_sec": 120.95,
+      "caption_phrases": [
+        "番組をあなたの",
+        "攻略日記にしないで。"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "sasayaki",
+      "text": "…はい、なのだ。",
+      "news_index": 1,
+      "start_sec": 121.1,
+      "end_sec": 122.39
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "日本のスイッチ版は2019年12月16日配信で、発表時の価格は1,500円。スチームだといま1,520円ね。",
+      "news_index": 1,
+      "start_sec": 122.54,
+      "end_sec": 131.35,
+      "display": "日本のSwitch版は2019年12月16日配信で、発表時の価格は1,500円。Steamだといま1,520円ね。",
+      "caption_phrases": [
+        "日本のSwitch版は",
+        "2019年12月16日配信で、",
+        "発表時の価格は",
+        "1,500円。",
+        "Steamだといま",
+        "1,520円ね。"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "1,520円で二百ステージなら、一ステージ8円もしないのだ！ 駄菓子より安いじゃん。",
+      "news_index": 1,
+      "start_sec": 131.5,
+      "end_sec": 138.27,
+      "display": "1,520円で200ステージなら、1ステージ8円もしないのだ！ 駄菓子より安いじゃん。",
+      "caption_phrases": [
+        "1,520円で",
+        "200ステージなら、",
+        "1ステージ",
+        "8円もしないのだ！ ",
+        "駄菓子より安いじゃん。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "計算は合ってる。要するに、値段のわりに頭を使う時間がとんでもなく長いゲームってことね。",
+      "news_index": 1,
+      "start_sec": 138.42,
+      "end_sec": 144.29,
+      "caption_phrases": [
+        "計算は合ってる。",
+        "要するに、",
+        "値段のわりに",
+        "頭を使う時間が",
+        "とんでもなく長い",
+        "ゲームってことね。"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "作ったのはフィンランドの個人開発者。開発も販売も、その人の小さな会社が自分でやってるの。",
+      "news_index": 1,
+      "start_sec": 144.37,
+      "end_sec": 150.68,
+      "caption_phrases": [
+        "作ったのは",
+        "フィンランドの",
+        "個人開発者。",
+        "開発も販売も、",
+        "その人の小さな会社が",
+        "自分でやってるの。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "normal",
+      "text": "一人で二百ステージも作ったのだ？ ボクなら三ステージで寝るのだ。",
+      "news_index": 1,
+      "start_sec": 150.83,
+      "end_sec": 155.2,
+      "display": "一人で200ステージも作ったのだ？ ボクなら3ステージで寝るのだ。",
+      "caption_phrases": [
+        "一人で200ステージも",
+        "作ったのだ？ ",
+        "ボクなら",
+        "3ステージで寝るのだ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかも始まりはゲームジャム。2017年のノルディック・ゲームジャムで作った小さな試作品なのよ。",
+      "news_index": 1,
+      "start_sec": 155.35,
+      "end_sec": 161.58,
+      "display": "しかも始まりはゲームジャム。2017年のNordic Game Jamで作った小さな試作品なのよ。",
+      "caption_phrases": [
+        "しかも始まりは",
+        "ゲームジャム。",
+        "2017年の",
+        "Nordic Game Jamで作った",
+        "小さな試作品なのよ。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "ジャムなのだ？ ずんだジャムを塗りながら作ったのだ？",
+      "news_index": 1,
+      "start_sec": 161.73,
+      "end_sec": 165.44,
+      "caption_phrases": [
+        "ジャムなのだ？ ",
+        "ずんだジャムを",
+        "塗りながら",
+        "作ったのだ？"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "塗らない。ゲームジャムは、決まったテーマで短い期間にゲームを作るお祭りよ。",
+      "news_index": 1,
+      "start_sec": 165.59,
+      "end_sec": 170.49,
+      "caption_phrases": [
+        "塗らない。",
+        "ゲームジャムは、",
+        "決まったテーマで",
+        "短い期間に",
+        "ゲームを作る",
+        "お祭りよ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その年のテーマが「そこにない」って意味の言葉で、作者は否定の「ノット」から発想したらしいわ。",
+      "news_index": 1,
+      "start_sec": 170.57,
+      "end_sec": 176.97,
+      "caption_phrases": [
+        "その年のテーマが",
+        "「そこにない」って",
+        "意味の言葉で、",
+        "作者は否定の",
+        "「ノット」から",
+        "発想したらしいわ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "お題から一語だけ拾って、ゲーム一本になったのだ？ 連想ゲームの達人なのだ。",
+      "news_index": 1,
+      "start_sec": 177.12,
+      "end_sec": 183.97,
+      "caption_phrases": [
+        "お題から",
+        "一語だけ拾って、",
+        "ゲーム一本に",
+        "なったのだ？ ",
+        "連想ゲームの",
+        "達人なのだ。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、しかもそのジャム版で一位を取ってるの。お題をズラして当てるって、このゲームの解き方そのものね。",
+      "news_index": 1,
+      "start_sec": 184.12,
+      "end_sec": 190.34,
+      "display": "そう、しかもそのジャム版で1位を取ってるの。お題をズラして当てるって、このゲームの解き方そのものね。",
+      "caption_phrases": [
+        "そう、しかも",
+        "そのジャム版で",
+        "1位を取ってるの。",
+        "お題をズラして",
+        "当てるって、",
+        "このゲームの",
+        "解き方そのものね。"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "ボクのボケも、ズラして当ててるから実質同じなのだ。",
+      "news_index": 1,
+      "start_sec": 190.49,
+      "end_sec": 194.34,
+      "caption_phrases": [
+        "ボクのボケも、",
+        "ズラして当ててるから",
+        "実質同じなのだ。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "あなたのは、外して滑ってるだけよ。",
+      "news_index": 1,
+      "start_sec": 194.49,
+      "end_sec": 196.72,
+      "caption_phrases": [
+        "あなたのは、",
+        "外して滑ってるだけよ。"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "herohero",
+      "text": "…急に嬉しくなくなったのだ。",
+      "news_index": 1,
+      "start_sec": 196.87,
+      "end_sec": 199.63,
+      "caption_phrases": [
+        "…急に嬉しく",
+        "なくなったのだ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "製品版の前、2018年のアイジーエフで、エクセレンス・イン・デザインと最優秀学生作品の二つを取ってるわ。",
+      "news_index": 1,
+      "start_sec": 199.78,
+      "end_sec": 207.89,
+      "display": "製品版の前、2018年のIGFで、Excellence in Designと最優秀学生作品の二つを取ってるわ。",
+      "caption_phrases": [
+        "製品版の前、",
+        "2018年のIGFで、",
+        "Excellence in Designと",
+        "最優秀学生作品の",
+        "二つを取ってるわ。"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "学生作品で、しかもデザイン賞なのだ!? 夏休みの工作より立派なのだ。",
+      "news_index": 1,
+      "start_sec": 208.04,
+      "end_sec": 214.01,
+      "caption_phrases": [
+        "学生作品で、",
+        "しかもデザイン賞なのだ!? ",
+        "夏休みの工作より",
+        "立派なのだ。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "工作と並べないの。グランプリ候補にもなって、デザイン賞は納得よ。",
+      "news_index": 1,
+      "start_sec": 214.16,
+      "end_sec": 218.7,
+      "caption_phrases": [
+        "工作と並べないの。",
+        "グランプリ候補にも",
+        "なって、",
+        "デザイン賞は納得よ。"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "発売後の評価も高くて、メタクリティックのパソコン版は87点。スチームのレビューは約97%が好評よ。",
+      "news_index": 1,
+      "start_sec": 218.78,
+      "end_sec": 226.54,
+      "display": "発売後の評価も高くて、Metacriticのパソコン版は87点。Steamのレビューは約97%が好評よ。",
+      "caption_phrases": [
+        "発売後の評価も高くて、",
+        "Metacriticの",
+        "パソコン版は87点。",
+        "Steamのレビューは",
+        "約97%が好評よ。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "97%なのだ!? 残りの3%は、たぶん一面目で詰まって泣いてる人なのだ。",
+      "news_index": 1,
+      "start_sec": 226.69,
+      "end_sec": 232.87,
+      "display": "97%なのだ!? 残りの3%は、たぶん1面目で詰まって泣いてる人なのだ。",
+      "caption_phrases": [
+        "97%なのだ!? ",
+        "残りの3%は、",
+        "たぶん1面目で",
+        "詰まって泣いてる",
+        "人なのだ。"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ありえるわね。難しいって評判も込みで、それでも好評が97%ってことよ。",
+      "news_index": 1,
+      "start_sec": 233.02,
+      "end_sec": 238.79,
+      "caption_phrases": [
+        "ありえるわね。",
+        "難しいって",
+        "評判も込みで、",
+        "それでも好評が",
+        "97%ってことよ。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "実際、後半はかなり手ごわいの。作者もインタビューで、難しさについて聞かれてるわ。",
+      "news_index": 1,
+      "start_sec": 238.87,
+      "end_sec": 244.37,
+      "caption_phrases": [
+        "実際、後半は",
+        "かなり手ごわいの。",
+        "作者もインタビューで、",
+        "難しさについて",
+        "聞かれてるわ。"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "tsuntsun",
+      "text": "難しいなら、ルールを「ボクは天才」に書き換えればいいのだ。",
+      "news_index": 1,
+      "start_sec": 244.52,
+      "end_sec": 248.68,
+      "caption_phrases": [
+        "難しいなら、",
+        "ルールを",
+        "「ボクは天才」に",
+        "書き換えればいいのだ。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "残念、その言葉ブロックは置いてないの。使えるのは、ステージに置かれた言葉だけよ。",
+      "news_index": 1,
+      "start_sec": 248.83,
+      "end_sec": 254.11,
+      "caption_phrases": [
+        "残念、",
+        "その言葉ブロックは",
+        "置いてないの。",
+        "使えるのは、",
+        "ステージに置かれた",
+        "言葉だけよ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "天才ブロック、売ってないのだ…",
+      "news_index": 1,
+      "start_sec": 254.26,
+      "end_sec": 257.23,
+      "caption_phrases": [
+        "天才ブロック、",
+        "売ってないのだ…"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "要するに、手持ちの言葉で文を組むパズルってこと。言葉が限られてるから、考えがいがあるのよ。",
+      "news_index": 1,
+      "start_sec": 257.38,
+      "end_sec": 263.75,
+      "caption_phrases": [
+        "要するに、",
+        "手持ちの言葉で",
+        "文を組む",
+        "パズルってこと。",
+        "言葉が限られてるから、",
+        "考えがいがあるのよ。"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "hisohiso",
+      "text": "ここだけの話、私は詰まったら一回寝るの。起きた瞬間に答えが浮かぶこと、けっこうあるのよ。",
+      "news_index": 1,
+      "start_sec": 263.83,
+      "end_sec": 271.03,
+      "caption_phrases": [
+        "ここだけの話、",
+        "私は詰まったら",
+        "一回寝るの。",
+        "起きた瞬間に",
+        "答えが浮かぶこと、",
+        "けっこうあるのよ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "寝るのも攻略法なのだ。それならボク、得意なのだ。",
+      "news_index": 1,
+      "start_sec": 271.18,
+      "end_sec": 274.8,
+      "caption_phrases": [
+        "寝るのも",
+        "攻略法なのだ。",
+        "それならボク、",
+        "得意なのだ。"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "chuuni",
+      "text": "言葉が世界を定め、定められた世界がまた言葉を縛る…私たちもまた、誰かが置いた文の上を歩いているのよ。",
+      "news_index": 1,
+      "start_sec": 274.95,
+      "end_sec": 282.38,
+      "caption_phrases": [
+        "言葉が世界を定め、",
+        "定められた世界が",
+        "また言葉を縛る…",
+        "私たちもまた、",
+        "誰かが置いた文の上を",
+        "歩いているのよ。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "急に哲学なのだ!? めたん、また発病してるのだ！",
+      "news_index": 1,
+      "start_sec": 282.53,
+      "end_sec": 286.19,
+      "caption_phrases": [
+        "急に哲学なのだ!? ",
+        "めたん、また",
+        "発病してるのだ！"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ふふ、ルールが書き換わるゲームの話をしてると、つい出ちゃうのよ。",
+      "news_index": 1,
+      "start_sec": 286.34,
+      "end_sec": 290.36,
+      "caption_phrases": [
+        "ふふ、",
+        "ルールが書き換わる",
+        "ゲームの話を",
+        "してると、",
+        "つい出ちゃうのよ。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "で、発売後もずっと育ってるのが偉いところ。2021年11月17日には、ステージを作れるエディターが無料で追加されたわ。",
+      "news_index": 1,
+      "start_sec": 290.44,
+      "end_sec": 299.05,
+      "caption_phrases": [
+        "で、発売後も",
+        "ずっと育ってるのが",
+        "偉いところ。",
+        "2021年11月17日には、",
+        "ステージを作れる",
+        "エディターが",
+        "無料で追加されたわ。"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "自分でステージを作れるのだ？ ボク、「めたんは静か」ってルールのステージ作るのだ。",
+      "news_index": 1,
+      "start_sec": 299.2,
+      "end_sec": 305.58,
+      "caption_phrases": [
+        "自分でステージを",
+        "作れるのだ？ ",
+        "ボク、",
+        "「めたんは静か」って",
+        "ルールのステージ",
+        "作るのだ。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "sexy",
+      "text": "ずんだもん。",
+      "news_index": 1,
+      "start_sec": 305.73,
+      "end_sec": 306.68
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "sasayaki",
+      "text": "…じょ、冗談なのだ。",
+      "news_index": 1,
+      "start_sec": 306.83,
+      "end_sec": 308.44
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "作ったステージはネットで共有もできるの。要するに、遊ぶ人が問題を出す側にも回れるってことね。",
+      "news_index": 1,
+      "start_sec": 308.59,
+      "end_sec": 314.85,
+      "caption_phrases": [
+        "作ったステージは",
+        "ネットで共有も",
+        "できるの。",
+        "要するに、遊ぶ人が",
+        "問題を出す側にも",
+        "回れるってことね。"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "さらに2026年1月2日には、作者が「たぶん最後の大型更新」と言うアップデートが来たわ。キツネや脳みそみたいな新しい物も増えたのよ。",
+      "news_index": 1,
+      "start_sec": 314.93,
+      "end_sec": 324.46,
+      "caption_phrases": [
+        "さらに",
+        "2026年1月2日には、",
+        "作者が",
+        "「たぶん最後の大型更新」と",
+        "言うアップデートが",
+        "来たわ。",
+        "キツネや脳みそみたいな",
+        "新しい物も増えたのよ。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "発売から7年近くたっても、新しい言葉が増えるのだ!? 愛されてるのだ。",
+      "news_index": 1,
+      "start_sec": 324.61,
+      "end_sec": 330.46,
+      "caption_phrases": [
+        "発売から",
+        "7年近くたっても、",
+        "新しい言葉が",
+        "増えるのだ!? ",
+        "愛されてるのだ。"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "モッドを作る人向けの機能も強化されたの。つまり、遊び続ける人のための更新ってことね。",
+      "news_index": 1,
+      "start_sec": 330.61,
+      "end_sec": 336.33,
+      "caption_phrases": [
+        "モッドを作る人向けの",
+        "機能も強化されたの。",
+        "つまり、",
+        "遊び続ける人のための",
+        "更新ってことね。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "私が好きなのは、解けた瞬間に「そんなのアリ？」って笑っちゃうところ。ルールの穴を自分で見つけた気分になれるのよ。",
+      "news_index": 1,
+      "start_sec": 336.41,
+      "end_sec": 343.75,
+      "caption_phrases": [
+        "私が好きなのは、",
+        "解けた瞬間に",
+        "「そんなのアリ？」って",
+        "笑っちゃうところ。",
+        "ルールの穴を",
+        "自分で見つけた",
+        "気分になれるのよ。"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kamera",
+      "text": "リスナーの皆、ルールの穴を見つけるの、好きじゃないのだ？ ボクは大好きなのだ。",
+      "news_index": 1,
+      "start_sec": 343.9,
+      "end_sec": 349.11,
+      "caption_phrases": [
+        "リスナーの皆、",
+        "ルールの穴を",
+        "見つけるの、",
+        "好きじゃないのだ？ ",
+        "ボクは大好きなのだ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ、現実でルールの穴を探すのはやめてね。",
+      "news_index": 1,
+      "start_sec": 349.26,
+      "end_sec": 352.19,
+      "caption_phrases": [
+        "ただ、現実で",
+        "ルールの穴を探すのは",
+        "やめてね。"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "…ボク、「草むしり当番はボク」って文を崩せば、ずんだ畑の草むしりが消えると思ってたのだ。",
+      "news_index": 1,
+      "start_sec": 352.34,
+      "end_sec": 359.77,
+      "caption_phrases": [
+        "…ボク、",
+        "「草むしり当番はボク」って",
+        "文を崩せば、",
+        "ずんだ畑の草むしりが",
+        "消えると思ってたのだ。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "消えないわよ。要するに、このゲームの中だけで思い切りズルを考えられるのが楽しさってこと。",
+      "news_index": 1,
+      "start_sec": 359.92,
+      "end_sec": 365.69,
+      "caption_phrases": [
+        "消えないわよ。",
+        "要するに、",
+        "このゲームの中だけで",
+        "思い切りズルを",
+        "考えられるのが",
+        "楽しさってこと。"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "パズル好きはもちろん、普段パズルをやらない人も、最初の数面だけ触ってみてほしいわ。見た目はかわいいし、操作はほぼ移動だけだから。",
+      "news_index": 1,
+      "start_sec": 365.77,
+      "end_sec": 374.17,
+      "caption_phrases": [
+        "パズル好きはもちろん、",
+        "普段パズルを",
+        "やらない人も、",
+        "最初の数面だけ",
+        "触ってみてほしいわ。",
+        "見た目はかわいいし、",
+        "操作はほぼ",
+        "移動だけだから。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "リスナーの皆、これは買いなのだ！ 一ステージ8円もしないのだ！",
+      "news_index": 1,
+      "start_sec": 374.32,
+      "end_sec": 378.62,
+      "display": "リスナーの皆、これは買いなのだ！ 1ステージ8円もしないのだ！",
+      "caption_phrases": [
+        "リスナーの皆、",
+        "これは買いなのだ！ ",
+        "1ステージ",
+        "8円もしないのだ！"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "その計算、まだ持ってたのね。",
+      "news_index": 1,
+      "start_sec": 378.77,
+      "end_sec": 380.79,
+      "caption_phrases": [
+        "その計算、",
+        "まだ持ってたのね。"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "というわけで、今回は『ババ・イズ・ユー』をじっくり語ってきたわ。",
+      "news_index": 1,
+      "start_sec": 380.87,
+      "end_sec": 385.05,
+      "display": "というわけで、今回は『Baba Is You』をじっくり語ってきたわ。",
+      "caption_phrases": [
+        "というわけで、",
+        "今回は",
+        "『Baba Is You』を",
+        "じっくり語ってきたわ。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "amaama",
+      "text": "結局ババ抜きじゃなかったのだ。でも最後まで、ボクがババだったのだ。",
+      "news_index": 1,
+      "start_sec": 385.2,
+      "end_sec": 390.18,
+      "caption_phrases": [
+        "結局ババ抜き",
+        "じゃなかったのだ。",
+        "でも最後まで、",
+        "ボクがババだったのだ。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "amaama",
+      "text": "はいはい、あなたはババで、私はその相方。それでいいわ。",
+      "news_index": 1,
+      "start_sec": 390.33,
+      "end_sec": 394.4,
+      "caption_phrases": [
+        "はいはい、",
+        "あなたはババで、",
+        "私はその相方。",
+        "それでいいわ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "それじゃ、また旅の道ラジオで会いましょう。",
+      "news_index": 1,
+      "start_sec": 394.48,
+      "end_sec": 397.08,
+      "caption_phrases": [
+        "それじゃ、また",
+        "旅の道ラジオで",
+        "会いましょう。"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "またなのだー！",
+      "news_index": 1,
+      "start_sec": 397.23,
+      "end_sec": 398.24
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 398.94,
+      "end_sec": 405.58
+    }
+  ],
+  "wall_time_sec": 18.23,
+  "audio_url": "/audio/indie/20261229_050200.mp3?v=1798495413"
+}
