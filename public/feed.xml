@@ -6,9 +6,9 @@
     <link>https://news.tabinomichi.jp</link>
     <description>ずんだもん × めたん × つむぎが届ける、ゲーム &amp; テックニュース雑談ラジオ。朝便と夜便で毎日更新、レトロから新作まで、最新 AI 動向から業界マクロまで雑談形式でサクッと。</description>
     <language>ja</language>
-    <copyright>© 2026 tabinomichi</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 07:03:37 +0900</lastBuildDate>
-    <pubDate>Tue, 29 Dec 2026 07:02:05 +0900</pubDate>
+    <copyright>© 2027 tabinomichi</copyright>
+    <lastBuildDate>Fri, 01 Jan 2027 17:30:41 +0900</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 17:12:09 +0900</pubDate>
     <generator>build_rss_feed.py (tabinomichi radio)</generator>
     <image>
       <url>https://news.tabinomichi.jp/podcast-cover.png?v=1779005902</url>
@@ -29,6 +29,21 @@
     </itunes:category>
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>イーロン・マスクのAIが最前線に復帰 〜Grok 5、総合点は34点から60点へ、AI研究の手伝いも「手加減なし」〜</title>
+      <link>https://news.tabinomichi.jp/radio/20270101_171209</link>
+      <guid isPermaLink="false">tabinomichi-radio-20270101_171209</guid>
+      <pubDate>Fri, 01 Jan 2027 17:12:09 +0900</pubDate>
+      <description>イーロン・マスクさんのスペースエックスが大みそかに出した新しいAI、グロック ファイブのベータ版を深掘り。背景では、前の版が総合34点で出遅れていたこと、公開予定が何度もずれた経緯、クロードの回答で学習していたという報道を整理。技術では総合60点の中身、勝ったテストと負けたテスト、同じ層を何度も通すループ型の仕組み、22万台で11日という学習、仕事一件あたりの費用を解説。含意では、使える人と値段、エンジニアや研究者への影響、AI研究の手伝いを制限しない姿勢とアンソロピックとの違いを考え、展望では一般公開の時期、安全の報告書、次の大型モデル、二月の議会証言を見どころに挙げた。</description>
+      <content:encoded><![CDATA[イーロン・マスクさんのスペースエックスが大みそかに出した新しいAI、グロック ファイブのベータ版を深掘り。背景では、前の版が総合34点で出遅れていたこと、公開予定が何度もずれた経緯、クロードの回答で学習していたという報道を整理。技術では総合60点の中身、勝ったテストと負けたテスト、同じ層を何度も通すループ型の仕組み、22万台で11日という学習、仕事一件あたりの費用を解説。含意では、使える人と値段、エンジニアや研究者への影響、AI研究の手伝いを制限しない姿勢とアンソロピックとの違いを考え、展望では一般公開の時期、安全の報告書、次の大型モデル、二月の議会証言を見どころに挙げた。]]></content:encoded>
+      <enclosure url="https://news.tabinomichi.jp/audio/ai/20270101_171209.mp3?v=1798792233" length="11969558" type="audio/mpeg"/>
+      <itunes:title>イーロン・マスクのAIが最前線に復帰 〜Grok 5、総合点は34点から60点へ、AI研究の手伝いも「手加減なし」〜</itunes:title>
+      <itunes:summary>イーロン・マスクさんのスペースエックスが大みそかに出した新しいAI、グロック ファイブのベータ版を深掘り。背景では、前の版が総合34点で出遅れていたこと、公開予定が何度もずれた経緯、クロードの回答で学習していたという報道を整理。技術では総合60点の中身、勝ったテストと負けたテスト、同じ層を何度も通すループ型の仕組み、22万台で11日という学習、仕事一件あたりの費用を解説。含意では、使える人と値段、エンジニアや研究者への影響、AI研究の手伝いを制限しない姿勢とアンソロピックとの違いを考え、展望では一般公開の時期、安全の報告書、次の大型モデル、二月の議会証言を見どころに挙げた。</itunes:summary>
+      <itunes:image href="https://news.tabinomichi.jp/images/og/20270101_171209.jpg"/>
+      <itunes:duration>12:28</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>おしゃべりな分身と0ギガのメモリ 〜秘密をもらすAIと、足が生えた家事ロボット〜</title>
       <link>https://news.tabinomichi.jp/radio/20261229_050546</link>
@@ -1511,21 +1526,6 @@
       <itunes:summary>アメリカ商務省が十一月十六日に出した、中国企業が外国のデータセンターでAIの計算力を借りる抜け道を塞ぐ暫定ルールを深掘り。背景では、クラウドで使わせることは輸出に当たらないという穴と、タイのサーバーをめぐるムーンショットへの非難、シンガポールのメガスピードへの刑事捜査を、疑いと事実を分けて整理。技術面では、貸す相手で線を引く計算量の基準と、シンガポールやマレーシアなど五か国の名指し許可制を噛み砕いた。含意では、半導体株の急落、東南アジアのデータセンター、そしてチップを止めても蒸留という窓が残る点を検討。展望では、正式な開始時期と審査の実態、捜査の行方、蒸留対策を見どころに挙げた。</itunes:summary>
       <itunes:image href="https://news.tabinomichi.jp/images/og/20261118_050623.jpg"/>
       <itunes:duration>10:36</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>冬を越すカエルは「不凍液で凍らない」のではない 〜体の水の3分の2をわざと凍らせる話〜</title>
-      <link>https://news.tabinomichi.jp/radio/20261118_023450</link>
-      <guid isPermaLink="false">tabinomichi-radio-20261118_023450</guid>
-      <pubDate>Wed, 18 Nov 2026 02:34:50 +0900</pubDate>
-      <description>北アメリカのアメリカアカガエルは冬、落ち葉の下で体の水の約3分の2を氷にして、心臓も呼吸も止めたまま春を待つ。問いでは「冬眠は凍らないように耐えるもの」「不凍液で凍らないはず」という思い込みを立て、南極の魚との違いから、このカエルは本当に凍っていることを確かめた。解説では凍って死ぬ主な理由が細胞の外の氷に水を吸い出されて干からびることだと噛み砕き、氷が皮膚に触れた瞬間に肝臓のグリコーゲンがブドウ糖に変わって細胞を守るしくみ、尿素の働き、肝臓がわざと水を手放す話を追った。広がりでは、アラスカの個体がマイナス18.1度で193日凍ったまま全員生き延びた野外調査、南極の魚の不凍たんぱく質の由来、臓器の冷凍保存の研究への期待ととまだ人には使えていない現状を話した。</description>
-      <content:encoded><![CDATA[北アメリカのアメリカアカガエルは冬、落ち葉の下で体の水の約3分の2を氷にして、心臓も呼吸も止めたまま春を待つ。問いでは「冬眠は凍らないように耐えるもの」「不凍液で凍らないはず」という思い込みを立て、南極の魚との違いから、このカエルは本当に凍っていることを確かめた。解説では凍って死ぬ主な理由が細胞の外の氷に水を吸い出されて干からびることだと噛み砕き、氷が皮膚に触れた瞬間に肝臓のグリコーゲンがブドウ糖に変わって細胞を守るしくみ、尿素の働き、肝臓がわざと水を手放す話を追った。広がりでは、アラスカの個体がマイナス18.1度で193日凍ったまま全員生き延びた野外調査、南極の魚の不凍たんぱく質の由来、臓器の冷凍保存の研究への期待ととまだ人には使えていない現状を話した。]]></content:encoded>
-      <enclosure url="https://news.tabinomichi.jp/audio/zatsugaku/20261118_023450.mp3?v=1794937265" length="12353244" type="audio/mpeg"/>
-      <itunes:title>冬を越すカエルは「不凍液で凍らない」のではない 〜体の水の3分の2をわざと凍らせる話〜</itunes:title>
-      <itunes:summary>北アメリカのアメリカアカガエルは冬、落ち葉の下で体の水の約3分の2を氷にして、心臓も呼吸も止めたまま春を待つ。問いでは「冬眠は凍らないように耐えるもの」「不凍液で凍らないはず」という思い込みを立て、南極の魚との違いから、このカエルは本当に凍っていることを確かめた。解説では凍って死ぬ主な理由が細胞の外の氷に水を吸い出されて干からびることだと噛み砕き、氷が皮膚に触れた瞬間に肝臓のグリコーゲンがブドウ糖に変わって細胞を守るしくみ、尿素の働き、肝臓がわざと水を手放す話を追った。広がりでは、アラスカの個体がマイナス18.1度で193日凍ったまま全員生き延びた野外調査、南極の魚の不凍たんぱく質の由来、臓器の冷凍保存の研究への期待ととまだ人には使えていない現状を話した。</itunes:summary>
-      <itunes:image href="https://news.tabinomichi.jp/images/og/20261118_023450.jpg"/>
-      <itunes:duration>12:52</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

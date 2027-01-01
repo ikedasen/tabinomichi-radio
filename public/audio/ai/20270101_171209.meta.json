@@ -1,0 +1,1950 @@
+{
+  "profile": "ai",
+  "generated_at": "2027-01-01T17:12:09+09:00",
+  "title": "イーロン・マスクのAIが最前線に復帰 〜Grok 5、総合点は34点から60点へ、AI研究の手伝いも「手加減なし」〜",
+  "audio_path": "ai_latest.wav",
+  "duration_sec": 748.03,
+  "script_hash": "sha256:e41b12822186603507c15b923472c13f9a272e24a842505aa08776f49c92af34",
+  "segments": [
+    {
+      "index": -1,
+      "type": "intro",
+      "text": "🎵 ジングル + 旅の道ラジオ！",
+      "start_sec": 0.0,
+      "end_sec": 5.05
+    },
+    {
+      "index": 0,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "intro",
+      "text": "こんばんは、旅の道ラジオ夜便、テック深掘り回。明けましておめでとう、四国めたんよ。",
+      "news_index": 0,
+      "start_sec": 5.05,
+      "end_sec": 11.1,
+      "caption_phrases": [
+        "こんばんは、",
+        "旅の道ラジオ夜便、",
+        "テック深掘り回。",
+        "明けまして",
+        "おめでとう、",
+        "四国めたんよ。"
+      ]
+    },
+    {
+      "index": 1,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "ボク、ずんだもんなのだー! お餅を食べすぎたけど、今夜は1本がっつりいくのだ!",
+      "news_index": 0,
+      "start_sec": 11.25,
+      "end_sec": 16.5,
+      "caption_phrases": [
+        "ボク、ずんだもんなのだー! ",
+        "お餅を食べすぎたけど、",
+        "今夜は1本",
+        "がっつりいくのだ!"
+      ]
+    },
+    {
+      "index": 2,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "今夜の主役は、イーロン・マスクさんのスペースエックス。大みそかに新しいAI、グロック ファイブのベータ版を出したの。",
+      "news_index": 0,
+      "start_sec": 16.65,
+      "end_sec": 23.86,
+      "display": "今夜の主役は、イーロン・マスクさんのSpaceX。大みそかに新しいAI、Grok 5のベータ版を出したの。",
+      "caption_phrases": [
+        "今夜の主役は、",
+        "イーロン・マスクさんの",
+        "SpaceX。",
+        "大みそかに新しいAI、",
+        "Grok 5の",
+        "ベータ版を出したの。"
+      ]
+    },
+    {
+      "index": 3,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "大みそか!? みんなが年越しそばをすすってる時に、AIを出前してきたのだ!",
+      "news_index": 0,
+      "start_sec": 24.01,
+      "end_sec": 29.12,
+      "caption_phrases": [
+        "大みそか!? みんなが",
+        "年越しそばを",
+        "すすってる時に、",
+        "AIを出前してきたのだ!"
+      ]
+    },
+    {
+      "index": 4,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "しかも中身が濃い出前よ。AIの総合点が、前の版の34点から60点まで跳ね上がったの。",
+      "news_index": 0,
+      "start_sec": 29.27,
+      "end_sec": 36.05,
+      "caption_phrases": [
+        "しかも中身が",
+        "濃い出前よ。",
+        "AIの総合点が、",
+        "前の版の34点から",
+        "60点まで",
+        "跳ね上がったの。"
+      ]
+    },
+    {
+      "index": 5,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "補習組の子が、冬休み明けにいきなり上位グループに座ってるのだ。何があったのだ?",
+      "news_index": 0,
+      "start_sec": 36.2,
+      "end_sec": 42.14,
+      "caption_phrases": [
+        "補習組の子が、",
+        "冬休み明けに",
+        "いきなり上位グループに",
+        "座ってるのだ。",
+        "何があったのだ?"
+      ]
+    },
+    {
+      "index": 6,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "背景、中身、私たちへの影響、これからの注目点の順で、じっくりいくわね。",
+      "news_index": 0,
+      "start_sec": 42.29,
+      "end_sec": 47.85,
+      "caption_phrases": [
+        "背景、中身、",
+        "私たちへの影響、",
+        "これからの",
+        "注目点の順で、",
+        "じっくりいくわね。"
+      ]
+    },
+    {
+      "index": 7,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "まず作った会社から。グロックはもともと、マスクさんのエックスエーアイって会社のAIで、去年の二月にスペースエックスがその会社を買ったの。",
+      "news_index": 1,
+      "start_sec": 47.93,
+      "end_sec": 56.84,
+      "display": "まず作った会社から。Grokはもともと、マスクさんのxAIって会社のAIで、去年の2月にSpaceXがその会社を買ったの。",
+      "caption_phrases": [
+        "まず作った会社から。",
+        "Grokはもともと、",
+        "マスクさんの",
+        "xAIって会社のAIで、",
+        "去年の2月に",
+        "SpaceXが",
+        "その会社を買ったの。"
+      ]
+    },
+    {
+      "index": 8,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ロケットの会社が、おしゃべりAIも飛ばしてるのだ!",
+      "news_index": 1,
+      "start_sec": 56.99,
+      "end_sec": 60.39,
+      "caption_phrases": [
+        "ロケットの会社が、",
+        "おしゃべりAIも",
+        "飛ばしてるのだ!"
+      ]
+    },
+    {
+      "index": 9,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そういうこと。で、前の版のグロック ヨンテンナナが出たのが九月二十一日だから、今回まで百日ちょっとね。",
+      "news_index": 1,
+      "start_sec": 60.54,
+      "end_sec": 67.59,
+      "display": "そういうこと。で、前の版のGrok 4.7が出たのが9月21日だから、今回まで100日ちょっとね。",
+      "caption_phrases": [
+        "そういうこと。",
+        "で、前の版の",
+        "Grok 4.7が",
+        "出たのが9月21日だから、",
+        "今回まで",
+        "100日ちょっとね。"
+      ]
+    },
+    {
+      "index": 10,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "前の版は、どんな子だったのだ?",
+      "news_index": 1,
+      "start_sec": 67.74,
+      "end_sec": 70.21,
+      "caption_phrases": [
+        "前の版は、",
+        "どんな子だったのだ?"
+      ]
+    },
+    {
+      "index": 11,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "値札は安いのに、長々と考え込むAIだったの。出力の量が前の版の倍以上に増えて、仕事一件で見ると割安とは言いにくい、って海外メディアに指摘されてたわ。",
+      "news_index": 1,
+      "start_sec": 70.36,
+      "end_sec": 81.34,
+      "caption_phrases": [
+        "値札は安いのに、",
+        "長々と考え込む",
+        "AIだったの。",
+        "出力の量が",
+        "前の版の倍以上に増えて、",
+        "仕事一件で見ると",
+        "割安とは言いにくい、",
+        "って海外メディアに",
+        "指摘されてたわ。"
+      ]
+    },
+    {
+      "index": 12,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "一皿100円の回転寿司で、気づいたら皿が塔になってたのだ。",
+      "news_index": 1,
+      "start_sec": 81.49,
+      "end_sec": 86.27,
+      "caption_phrases": [
+        "一皿100円の",
+        "回転寿司で、",
+        "気づいたら皿が",
+        "塔になってたのだ。"
+      ]
+    },
+    {
+      "index": 13,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "いい例えね。しかもその間に、ライバルはどんどん先へ行ったの。",
+      "news_index": 1,
+      "start_sec": 86.42,
+      "end_sec": 90.41,
+      "caption_phrases": [
+        "いい例えね。",
+        "しかもその間に、",
+        "ライバルは",
+        "どんどん先へ行ったの。"
+      ]
+    },
+    {
+      "index": 14,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "この番組でも話したのだ。クロードのオーパス ゴーテンロクが65点で一位だったのだ。",
+      "news_index": 1,
+      "start_sec": 90.56,
+      "end_sec": 97.82,
+      "display": "この番組でも話したのだ。ClaudeのOpus 5.6が65点で1位だったのだ。",
+      "caption_phrases": [
+        "この番組でも",
+        "話したのだ。",
+        "ClaudeのOpus 5.6が",
+        "65点で1位だったのだ。"
+      ]
+    },
+    {
+      "index": 15,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "オープンエーアイのアストラが61点、グーグルのジェミニ フォー ネオンが59点。グロックだけが34点で、ひとり置いていかれてたのよ。",
+      "news_index": 1,
+      "start_sec": 97.97,
+      "end_sec": 106.88,
+      "display": "OpenAIのAstraが61点、GoogleのGemini 4 Neonが59点。Grokだけが34点で、ひとり置いていかれてたのよ。",
+      "caption_phrases": [
+        "OpenAIの",
+        "Astraが61点、",
+        "GoogleのGemini 4 Neonが",
+        "59点。",
+        "Grokだけが34点で、",
+        "ひとり置いていかれてたのよ。"
+      ]
+    },
+    {
+      "index": 16,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "徒競走で、みんながゴールテープの前にいるのに、ひとりだけ靴ひもを結んでたのだ!",
+      "news_index": 1,
+      "start_sec": 107.03,
+      "end_sec": 112.29,
+      "caption_phrases": [
+        "徒競走で、",
+        "みんながゴールテープの",
+        "前にいるのに、",
+        "ひとりだけ",
+        "靴ひもを結んでたのだ!"
+      ]
+    },
+    {
+      "index": 17,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこにマスクさんの予告が重なるの。グロック ファイブは、おととしの八月に、年内に出すって言ってたものなのよ。",
+      "news_index": 1,
+      "start_sec": 112.44,
+      "end_sec": 119.12,
+      "display": "そこにマスクさんの予告が重なるの。Grok 5は、おととしの8月に、年内に出すって言ってたものなのよ。",
+      "caption_phrases": [
+        "そこにマスクさんの",
+        "予告が重なるの。",
+        "Grok 5は、",
+        "おととしの8月に、",
+        "年内に出すって",
+        "言ってたものなのよ。"
+      ]
+    },
+    {
+      "index": 18,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "おととしの年内!? 一年まるごと遅刻なのだ!",
+      "news_index": 1,
+      "start_sec": 119.27,
+      "end_sec": 123.02,
+      "caption_phrases": [
+        "おととしの年内!? ",
+        "一年まるごと",
+        "遅刻なのだ!"
+      ]
+    },
+    {
+      "index": 19,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そのあとも十一月、十二月と、別の大きさのモデルを、もうすぐ出すって言っては入れ替えてたの。今回のモデルも、直前まではグロック ヨンテンハチとして出る予定だったと伝えられてるわ。",
+      "news_index": 1,
+      "start_sec": 123.17,
+      "end_sec": 134.9,
+      "display": "そのあとも11月、12月と、別の大きさのモデルを、もうすぐ出すって言っては入れ替えてたの。今回のモデルも、直前まではGrok 4.8として出る予定だったと伝えられてるわ。",
+      "caption_phrases": [
+        "そのあとも",
+        "11月、12月と、",
+        "別の大きさのモデルを、",
+        "もうすぐ出すって",
+        "言っては",
+        "入れ替えてたの。",
+        "今回のモデルも、",
+        "直前までは",
+        "Grok 4.8として",
+        "出る予定だったと",
+        "伝えられてるわ。"
+      ]
+    },
+    {
+      "index": 20,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "四コンマ八のはずが、急に五になったのだ? 身長を盛る時の四捨五入なのだ!",
+      "news_index": 1,
+      "start_sec": 135.05,
+      "end_sec": 141.77,
+      "display": "4.8のはずが、急に5になったのだ? 身長を盛る時の四捨五入なのだ!",
+      "caption_phrases": [
+        "4.8のはずが、",
+        "急に5になったのだ? ",
+        "身長を盛る時の",
+        "四捨五入なのだ!"
+      ]
+    },
+    {
+      "index": 21,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "もう一つ、直前に重たい報道もあったわ。ニューヨーク タイムズが十二月三十日に、グロックの学習にクロードの回答がこっそり使われてた、って報じたの。",
+      "news_index": 1,
+      "start_sec": 141.92,
+      "end_sec": 151.62,
+      "display": "もう一つ、直前に重たい報道もあったわ。ニューヨーク タイムズが12月30日に、Grokの学習にClaudeの回答がこっそり使われてた、って報じたの。",
+      "caption_phrases": [
+        "もう一つ、直前に",
+        "重たい報道もあったわ。",
+        "ニューヨーク タイムズが",
+        "12月30日に、",
+        "Grokの学習に",
+        "Claudeの回答が",
+        "こっそり使われてた、",
+        "って報じたの。"
+      ]
+    },
+    {
+      "index": 22,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "クロードの回答を使う? 頭のいい子のノートを写した、ってことなのだ?",
+      "news_index": 1,
+      "start_sec": 151.77,
+      "end_sec": 156.91,
+      "display": "Claudeの回答を使う? 頭のいい子のノートを写した、ってことなのだ?",
+      "caption_phrases": [
+        "Claudeの回答を使う? ",
+        "頭のいい子の",
+        "ノートを写した、",
+        "ってことなのだ?"
+      ]
+    },
+    {
+      "index": 23,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そう、蒸留っていう方法ね。アンソロピックの規約では禁止で、抗議があったあと、担当の技術者はクロードを使えなくなった、と報じられてるわ。",
+      "news_index": 1,
+      "start_sec": 157.06,
+      "end_sec": 165.91,
+      "display": "そう、蒸留っていう方法ね。Anthropicの規約では禁止で、抗議があったあと、担当の技術者はClaudeを使えなくなった、と報じられてるわ。",
+      "caption_phrases": [
+        "そう、蒸留っていう",
+        "方法ね。",
+        "Anthropicの",
+        "規約では禁止で、",
+        "抗議があったあと、",
+        "担当の技術者は",
+        "Claudeを使えなくなった、",
+        "と報じられてるわ。"
+      ]
+    },
+    {
+      "index": 24,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "じゃあグロック ファイブの60点も、写したノートのおかげなのだ?",
+      "news_index": 1,
+      "start_sec": 166.06,
+      "end_sec": 170.45,
+      "display": "じゃあGrok 5の60点も、写したノートのおかげなのだ?",
+      "caption_phrases": [
+        "じゃあ",
+        "Grok 5の60点も、",
+        "写したノートの",
+        "おかげなのだ?"
+      ]
+    },
+    {
+      "index": 25,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "そこは分かってないの。半導体の調査会社セミアナリシスの代表は、間違え方の癖がクロードとは根本的に違う、って反論してるわ。",
+      "news_index": 1,
+      "start_sec": 170.6,
+      "end_sec": 179.63,
+      "display": "そこは分かってないの。半導体の調査会社SemiAnalysisの代表は、間違え方の癖がClaudeとは根本的に違う、って反論してるわ。",
+      "caption_phrases": [
+        "そこは分かってないの。",
+        "半導体の調査会社",
+        "SemiAnalysisの代表は、",
+        "間違え方の癖が",
+        "Claudeとは",
+        "根本的に違う、",
+        "って反論してるわ。"
+      ]
+    },
+    {
+      "index": 26,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "カンニングなら、間違いまで同じになるはずなのだ。名探偵なのだ。",
+      "news_index": 1,
+      "start_sec": 179.78,
+      "end_sec": 184.86,
+      "caption_phrases": [
+        "カンニングなら、",
+        "間違いまで",
+        "同じになるはずなのだ。",
+        "名探偵なのだ。"
+      ]
+    },
+    {
+      "index": 27,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "しかもアンソロピックは、そのスペースエックスに、計算用の設備の代金を月に30億ドル払う見込みだそうよ。要するに、ライバルで、お客さんで、もめごとの相手なの。",
+      "news_index": 1,
+      "start_sec": 185.01,
+      "end_sec": 195.69,
+      "display": "しかもAnthropicは、そのSpaceXに、計算用の設備の代金を月に30億ドル払う見込みだそうよ。要するに、ライバルで、お客さんで、もめごとの相手なの。",
+      "caption_phrases": [
+        "しかもAnthropicは、",
+        "そのSpaceXに、",
+        "計算用の設備の代金を",
+        "月に30億ドル",
+        "払う見込みだそうよ。",
+        "要するに、ライバルで、",
+        "お客さんで、",
+        "もめごとの相手なの。"
+      ]
+    },
+    {
+      "index": 28,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "同じ家に住みながら、毎日けんかしてる兄弟なのだ……。",
+      "news_index": 1,
+      "start_sec": 195.84,
+      "end_sec": 200.33,
+      "caption_phrases": [
+        "同じ家に住みながら、",
+        "毎日けんかしてる",
+        "兄弟なのだ……。"
+      ]
+    },
+    {
+      "index": 29,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "じゃあ中身ね。総合点を出したのは、アーティフィシャル アナリシスっていう外の調査会社よ。",
+      "news_index": 2,
+      "start_sec": 200.48,
+      "end_sec": 205.75,
+      "display": "じゃあ中身ね。総合点を出したのは、Artificial Analysisっていう外の調査会社よ。",
+      "caption_phrases": [
+        "じゃあ中身ね。",
+        "総合点を出したのは、",
+        "Artificial Analysisっていう",
+        "外の調査会社よ。"
+      ]
+    },
+    {
+      "index": 30,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "いろんなテストを束ねた、AIの通知表なのだ! 自分で書いた通知表じゃないのだ。",
+      "news_index": 2,
+      "start_sec": 205.9,
+      "end_sec": 211.35,
+      "caption_phrases": [
+        "いろんなテストを束ねた、",
+        "AIの通知表なのだ! ",
+        "自分で書いた",
+        "通知表じゃないのだ。"
+      ]
+    },
+    {
+      "index": 31,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "よく覚えてたわね。結果は60点で、ジェミニのネオンの59点と肩を並べて、上にいるのはアンソロピックとオープンエーアイだけよ。",
+      "news_index": 2,
+      "start_sec": 211.5,
+      "end_sec": 219.95,
+      "display": "よく覚えてたわね。結果は60点で、GeminiのNeonの59点と肩を並べて、上にいるのはAnthropicとOpenAIだけよ。",
+      "caption_phrases": [
+        "よく覚えてたわね。",
+        "結果は60点で、",
+        "GeminiのNeonの",
+        "59点と肩を並べて、",
+        "上にいるのは",
+        "AnthropicとOpenAIだけよ。"
+      ]
+    },
+    {
+      "index": 32,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "会社で数えたら銅メダルなのだ! 首位は入れ替わってないのだ?",
+      "news_index": 2,
+      "start_sec": 220.1,
+      "end_sec": 224.59,
+      "caption_phrases": [
+        "会社で数えたら",
+        "銅メダルなのだ! ",
+        "首位は",
+        "入れ替わってないのだ?"
+      ]
+    },
+    {
+      "index": 33,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、首位はオーパスのまま。でも三か月ちょっとで26点の伸びは破格ね。",
+      "news_index": 2,
+      "start_sec": 224.74,
+      "end_sec": 229.61,
+      "display": "そう、首位はOpusのまま。でも3か月ちょっとで26点の伸びは破格ね。",
+      "caption_phrases": [
+        "そう、首位は",
+        "Opusのまま。",
+        "でも3か月ちょっとで",
+        "26点の伸びは破格ね。"
+      ]
+    },
+    {
+      "index": 34,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "どの科目が、そんなに伸びたのだ?",
+      "news_index": 2,
+      "start_sec": 229.76,
+      "end_sec": 232.26,
+      "caption_phrases": [
+        "どの科目が、",
+        "そんなに伸びたのだ?"
+      ]
+    },
+    {
+      "index": 35,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "分かりやすいのがターミナル ベンチ。文字を打ち込む画面だけで、パソコンの作業を最後までやらせるテストよ。",
+      "news_index": 2,
+      "start_sec": 232.41,
+      "end_sec": 238.71,
+      "display": "分かりやすいのがTerminal-Bench。文字を打ち込む画面だけで、パソコンの作業を最後までやらせるテストよ。",
+      "caption_phrases": [
+        "分かりやすいのが",
+        "Terminal-Bench。",
+        "文字を打ち込む画面だけで、",
+        "パソコンの作業を",
+        "最後までやらせる",
+        "テストよ。"
+      ]
+    },
+    {
+      "index": 36,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "黒い画面に文字がだーっと流れる、映画のハッカーのやつなのだ!",
+      "news_index": 2,
+      "start_sec": 238.86,
+      "end_sec": 243.01,
+      "caption_phrases": [
+        "黒い画面に",
+        "文字がだーっと流れる、",
+        "映画のハッカーの",
+        "やつなのだ!"
+      ]
+    },
+    {
+      "index": 37,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そう、あの画面ね。前の版の25.3パーセントから67.7パーセントに伸びて、アストラの66.2を超えたけど、オーパスの73.7には届かなかったわ。",
+      "news_index": 2,
+      "start_sec": 243.16,
+      "end_sec": 254.36,
+      "display": "そう、あの画面ね。前の版の25.3パーセントから67.7パーセントに伸びて、Astraの66.2を超えたけど、Opusの73.7には届かなかったわ。",
+      "caption_phrases": [
+        "そう、あの画面ね。",
+        "前の版の",
+        "25.3パーセントから",
+        "67.7パーセントに伸びて、",
+        "Astraの66.2を超えたけど、",
+        "Opusの73.7には",
+        "届かなかったわ。"
+      ]
+    },
+    {
+      "index": 38,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "四問に一問しか解けなかった子が、三問に二問は解けるようになったのだ!",
+      "news_index": 2,
+      "start_sec": 254.51,
+      "end_sec": 259.95,
+      "display": "4問に1問しか解けなかった子が、3問に2問は解けるようになったのだ!",
+      "caption_phrases": [
+        "4問に1問しか",
+        "解けなかった子が、",
+        "3問に2問は",
+        "解けるようになったのだ!"
+      ]
+    },
+    {
+      "index": 39,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "次は一位を取った科目。ブリーフケースっていう、分析や報告書づくりを任せるテストで、1,822点、ソネット ゴーテンゴの1,804点を少し上回ったわ。",
+      "news_index": 2,
+      "start_sec": 260.1,
+      "end_sec": 271.38,
+      "display": "次は1位を取った科目。Briefcaseっていう、分析や報告書づくりを任せるテストで、1,822点、Sonnet 5.5の1,804点を少し上回ったわ。",
+      "caption_phrases": [
+        "次は1位を取った科目。",
+        "Briefcaseっていう、",
+        "分析や報告書づくりを",
+        "任せるテストで、",
+        "1,822点、",
+        "Sonnet 5.5の1,804点を",
+        "少し上回ったわ。"
+      ]
+    },
+    {
+      "index": 40,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "スーツを着たら化けるタイプだったのだ!",
+      "news_index": 2,
+      "start_sec": 271.53,
+      "end_sec": 274.19,
+      "caption_phrases": [
+        "スーツを着たら",
+        "化けるタイプだったのだ!"
+      ]
+    },
+    {
+      "index": 41,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "特に、資料の見せ方が大きく伸びたそうよ。つまり、賢さだけじゃなくて、仕上げが丁寧になったってこと。",
+      "news_index": 2,
+      "start_sec": 274.34,
+      "end_sec": 281.1,
+      "caption_phrases": [
+        "特に、資料の見せ方が",
+        "大きく伸びたそうよ。",
+        "つまり、",
+        "賢さだけじゃなくて、",
+        "仕上げが丁寧に",
+        "なったってこと。"
+      ]
+    },
+    {
+      "index": 42,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "ロケットの会社らしい科目は、ないのだ?",
+      "news_index": 2,
+      "start_sec": 281.25,
+      "end_sec": 284.11,
+      "caption_phrases": [
+        "ロケットの会社らしい",
+        "科目は、ないのだ?"
+      ]
+    },
+    {
+      "index": 43,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "あるわよ、テスラベンチ。テスラで、車や人型ロボットのソフトを作る技術者の仕事ができるかを見る、自社のテストね。",
+      "news_index": 2,
+      "start_sec": 284.26,
+      "end_sec": 291.68,
+      "display": "あるわよ、TeslaBench。テスラで、車や人型ロボットのソフトを作る技術者の仕事ができるかを見る、自社のテストね。",
+      "caption_phrases": [
+        "あるわよ、TeslaBench。",
+        "テスラで、",
+        "車や人型ロボットの",
+        "ソフトを作る",
+        "技術者の仕事が",
+        "できるかを見る、",
+        "自社のテストね。"
+      ]
+    },
+    {
+      "index": 44,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "自分の家で作ったテストなのだ? おばあちゃんが審査員の、のど自慢なのだ。",
+      "news_index": 2,
+      "start_sec": 291.83,
+      "end_sec": 297.55,
+      "caption_phrases": [
+        "自分の家で",
+        "作ったテストなのだ? ",
+        "おばあちゃんが",
+        "審査員の、",
+        "のど自慢なのだ。"
+      ]
+    },
+    {
+      "index": 45,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そこは割り引いて見るところね。85.3パーセントで一位だけど、オーパスも82.7で、差は3点もないわ。",
+      "news_index": 2,
+      "start_sec": 297.7,
+      "end_sec": 305.2,
+      "display": "そこは割り引いて見るところね。85.3パーセントで1位だけど、Opusも82.7で、差は3点もないわ。",
+      "caption_phrases": [
+        "そこは割り引いて",
+        "見るところね。",
+        "85.3パーセントで",
+        "1位だけど、",
+        "Opusも82.7で、",
+        "差は3点もないわ。"
+      ]
+    },
+    {
+      "index": 46,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "じゃあ逆に、ボロ負けした科目もあるのだ?",
+      "news_index": 2,
+      "start_sec": 305.35,
+      "end_sec": 308.33,
+      "caption_phrases": [
+        "じゃあ逆に、",
+        "ボロ負けした科目も",
+        "あるのだ?"
+      ]
+    },
+    {
+      "index": 47,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "あるわ。専門家でも手こずる難問を集めたテストだと、グロックは60.2パーセントで、オーパスは75.9、アストラも73.9よ。",
+      "news_index": 2,
+      "start_sec": 308.48,
+      "end_sec": 317.71,
+      "display": "あるわ。専門家でも手こずる難問を集めたテストだと、Grokは60.2パーセントで、Opusは75.9、Astraも73.9よ。",
+      "caption_phrases": [
+        "あるわ。",
+        "専門家でも手こずる",
+        "難問を集めたテストだと、",
+        "Grokは60.2パーセントで、",
+        "Opusは75.9、",
+        "Astraも73.9よ。"
+      ]
+    },
+    {
+      "index": 48,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "知らないことを聞かれたら、知ったかぶりするのだ?",
+      "news_index": 2,
+      "start_sec": 317.86,
+      "end_sec": 321.24,
+      "caption_phrases": [
+        "知らないことを",
+        "聞かれたら、",
+        "知ったかぶりするのだ?"
+      ]
+    },
+    {
+      "index": 49,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこはむしろ長所よ。知らない問題で作り話をする割合は6パーセントで、調査会社が測った中でもかなり低い部類なの。",
+      "news_index": 2,
+      "start_sec": 321.39,
+      "end_sec": 329.31,
+      "caption_phrases": [
+        "そこはむしろ長所よ。",
+        "知らない問題で",
+        "作り話をする割合は",
+        "6パーセントで、",
+        "調査会社が測った中でも",
+        "かなり低い部類なの。"
+      ]
+    },
+    {
+      "index": 50,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "分からない時に、分からないって言える子なのだ。ボクより大人なのだ。",
+      "news_index": 2,
+      "start_sec": 329.46,
+      "end_sec": 333.86,
+      "caption_phrases": [
+        "分からない時に、",
+        "分からないって",
+        "言える子なのだ。",
+        "ボクより大人なのだ。"
+      ]
+    },
+    {
+      "index": 51,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次は仕組みね。キーワードはループ型、普通のAIは文章を何十もの層に一回ずつ通すけど、これは同じ層を何度も通すの。",
+      "news_index": 2,
+      "start_sec": 334.01,
+      "end_sec": 342.28,
+      "caption_phrases": [
+        "次は仕組みね。",
+        "キーワードはループ型、",
+        "普通のAIは文章を",
+        "何十もの層に",
+        "一回ずつ通すけど、",
+        "これは同じ層を",
+        "何度も通すの。"
+      ]
+    },
+    {
+      "index": 52,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "同じところを何度も? 漢字ドリルを、もう一周するみたいなことなのだ?",
+      "news_index": 2,
+      "start_sec": 342.43,
+      "end_sec": 347.49,
+      "caption_phrases": [
+        "同じところを何度も? ",
+        "漢字ドリルを、",
+        "もう一周するみたいな",
+        "ことなのだ?"
+      ]
+    },
+    {
+      "index": 53,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "かなり近いわ。パラメータ、ようはAIの中の調整つまみは1.8兆個で、前のグロック ヨンテンナナの2.1兆個より、むしろ少ないのよ。",
+      "news_index": 2,
+      "start_sec": 347.64,
+      "end_sec": 357.2,
+      "display": "かなり近いわ。パラメータ、ようはAIの中の調整つまみは1.8兆個で、前のGrok 4.7の2.1兆個より、むしろ少ないのよ。",
+      "caption_phrases": [
+        "かなり近いわ。",
+        "パラメータ、ようは",
+        "AIの中の調整つまみは",
+        "1.8兆個で、",
+        "前のGrok 4.7の",
+        "2.1兆個より、",
+        "むしろ少ないのよ。"
+      ]
+    },
+    {
+      "index": 54,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "ダイエットしたのに、腕相撲が強くなったのだ!?",
+      "news_index": 2,
+      "start_sec": 357.35,
+      "end_sec": 360.62,
+      "caption_phrases": [
+        "ダイエットしたのに、",
+        "腕相撲が強くなったのだ!?"
+      ]
+    },
+    {
+      "index": 55,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そして学習の規模がすごいの。エヌビディアのAI用チップを22万台つないで、11日で終えたと会社は発表してるわ。",
+      "news_index": 2,
+      "start_sec": 360.77,
+      "end_sec": 368.64,
+      "display": "そして学習の規模がすごいの。NVIDIAのAI用チップを22万台つないで、11日で終えたと会社は発表してるわ。",
+      "caption_phrases": [
+        "そして学習の",
+        "規模がすごいの。",
+        "NVIDIAのAI用チップを",
+        "22万台つないで、",
+        "11日で終えたと",
+        "会社は発表してるわ。"
+      ]
+    },
+    {
+      "index": 56,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "11日!? ボクの冬休みの宿題より早く終わってるのだ!",
+      "news_index": 2,
+      "start_sec": 368.79,
+      "end_sec": 373.04,
+      "caption_phrases": [
+        "11日!? ボクの",
+        "冬休みの宿題より",
+        "早く終わってるのだ!"
+      ]
+    },
+    {
+      "index": 57,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "あなたの宿題は終わってないでしょ。読んだ文章は100兆トークン、トークンは文章を細かく刻んだかけらのことね。",
+      "news_index": 2,
+      "start_sec": 373.19,
+      "end_sec": 379.93,
+      "caption_phrases": [
+        "あなたの宿題は",
+        "終わってないでしょ。",
+        "読んだ文章は",
+        "100兆トークン、",
+        "トークンは文章を",
+        "細かく刻んだ",
+        "かけらのことね。"
+      ]
+    },
+    {
+      "index": 58,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "十二月十二日に学習を始めて、大みそかに出したって聞いたのだ。おせちだって、もうちょっと前から仕込むのだ!",
+      "news_index": 2,
+      "start_sec": 380.08,
+      "end_sec": 388.33,
+      "display": "12月12日に学習を始めて、大みそかに出したって聞いたのだ。おせちだって、もうちょっと前から仕込むのだ!",
+      "caption_phrases": [
+        "12月12日に",
+        "学習を始めて、",
+        "大みそかに出したって",
+        "聞いたのだ。",
+        "おせちだって、",
+        "もうちょっと前から",
+        "仕込むのだ!"
+      ]
+    },
+    {
+      "index": 59,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "最後に費用。調査会社の計算だと、仕事一件あたり、ヨンテンナナの一番上の設定が14.48ドル、グロック ファイブは、一番上の設定と同じ60点が取れる、一段手前の高めの設定で2.98ドルよ。",
+      "news_index": 2,
+      "start_sec": 388.48,
+      "end_sec": 403.54,
+      "display": "最後に費用。調査会社の計算だと、仕事一件あたり、4.7の一番上の設定が14.48ドル、Grok 5は、一番上の設定と同じ60点が取れる、一段手前の高めの設定で2.98ドルよ。",
+      "caption_phrases": [
+        "最後に費用。",
+        "調査会社の計算だと、",
+        "仕事一件あたり、",
+        "4.7の一番上の設定が",
+        "14.48ドル、",
+        "Grok 5は、",
+        "一番上の設定と",
+        "同じ60点が取れる、",
+        "一段手前の",
+        "高めの設定で",
+        "2.98ドルよ。"
+      ]
+    },
+    {
+      "index": 60,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "およそ五分の一なのだ! 高く積んだお皿の塔が、片付いたのだ!",
+      "news_index": 2,
+      "start_sec": 403.69,
+      "end_sec": 408.53,
+      "caption_phrases": [
+        "およそ五分の一なのだ! ",
+        "高く積んだお皿の塔が、",
+        "片付いたのだ!"
+      ]
+    },
+    {
+      "index": 61,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ただし最安とは言えないの。海外メディアが同じ調査会社の図から読み取った数字だと、オーパスは61点を約2.20ドルで取ってるわ。",
+      "news_index": 2,
+      "start_sec": 408.68,
+      "end_sec": 417.54,
+      "display": "ただし最安とは言えないの。海外メディアが同じ調査会社の図から読み取った数字だと、Opusは61点を約2.20ドルで取ってるわ。",
+      "caption_phrases": [
+        "ただし最安とは",
+        "言えないの。",
+        "海外メディアが",
+        "同じ調査会社の図から",
+        "読み取った数字だと、",
+        "Opusは61点を",
+        "約2.20ドルで取ってるわ。"
+      ]
+    },
+    {
+      "index": 62,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "あれ? スペースエックスは、うちのほうがずっと安いって言ってなかったのだ?",
+      "news_index": 2,
+      "start_sec": 417.69,
+      "end_sec": 422.77,
+      "display": "あれ? SpaceXは、うちのほうがずっと安いって言ってなかったのだ?",
+      "caption_phrases": [
+        "あれ? SpaceXは、",
+        "うちのほうが",
+        "ずっと安いって",
+        "言ってなかったのだ?"
+      ]
+    },
+    {
+      "index": 63,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "そこが落とし穴。会社が出した4.27ドル対15.62ドルって図は、自分は高めの設定、オーパスは一番お金のかかる設定で比べてるのよ。",
+      "news_index": 2,
+      "start_sec": 422.92,
+      "end_sec": 432.3,
+      "display": "そこが落とし穴。会社が出した4.27ドル対15.62ドルって図は、自分は高めの設定、Opusは一番お金のかかる設定で比べてるのよ。",
+      "caption_phrases": [
+        "そこが落とし穴。",
+        "会社が出した",
+        "4.27ドル対15.62ドル",
+        "って図は、",
+        "自分は高めの設定、",
+        "Opusは一番",
+        "お金のかかる設定で",
+        "比べてるのよ。"
+      ]
+    },
+    {
+      "index": 64,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "自分は並盛り、相手は特盛りの値段で比べてたのだ! ずるいのだ!",
+      "news_index": 2,
+      "start_sec": 432.45,
+      "end_sec": 437.6,
+      "caption_phrases": [
+        "自分は並盛り、",
+        "相手は特盛りの",
+        "値段で比べてたのだ! ",
+        "ずるいのだ!"
+      ]
+    },
+    {
+      "index": 65,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "並べ方には気をつけましょ、って話ね。要するに、前の自分よりは劇的に安く、ライバルとはいい勝負ってこと。",
+      "news_index": 2,
+      "start_sec": 437.75,
+      "end_sec": 445.28,
+      "caption_phrases": [
+        "並べ方には",
+        "気をつけましょ、",
+        "って話ね。",
+        "要するに、前の自分よりは",
+        "劇的に安く、",
+        "ライバルとは",
+        "いい勝負ってこと。"
+      ]
+    },
+    {
+      "index": 66,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "ここからが本題。これが私たちにどう関わるか、分けて考えましょう。",
+      "news_index": 3,
+      "start_sec": 445.36,
+      "end_sec": 449.76,
+      "caption_phrases": [
+        "ここからが本題。",
+        "これが私たちに",
+        "どう関わるか、",
+        "分けて考えましょう。"
+      ]
+    },
+    {
+      "index": 67,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "まずボクなのだ。今夜、布団の中でグロック ファイブとおしゃべりできるのだ?",
+      "news_index": 3,
+      "start_sec": 449.91,
+      "end_sec": 455.06,
+      "display": "まずボクなのだ。今夜、布団の中でGrok 5とおしゃべりできるのだ?",
+      "caption_phrases": [
+        "まずボクなのだ。",
+        "今夜、布団の中で",
+        "Grok 5と",
+        "おしゃべりできるのだ?"
+      ]
+    },
+    {
+      "index": 68,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "普通の人はまだね。月に200ドルのウルトラって会員が対象で、ほかの人は専用のページから申し込んで、順番待ちよ。",
+      "news_index": 3,
+      "start_sec": 455.21,
+      "end_sec": 462.91,
+      "display": "普通の人はまだね。月に200ドルのUltraって会員が対象で、ほかの人は専用のページから申し込んで、順番待ちよ。",
+      "caption_phrases": [
+        "普通の人はまだね。",
+        "月に200ドルの",
+        "Ultraって会員が対象で、",
+        "ほかの人は",
+        "専用のページから",
+        "申し込んで、",
+        "順番待ちよ。"
+      ]
+    },
+    {
+      "index": 69,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "namidame",
+      "text": "月200ドル!? お年玉が、松の内に消えるのだ……。",
+      "news_index": 3,
+      "start_sec": 463.06,
+      "end_sec": 467.85,
+      "caption_phrases": [
+        "月200ドル!? ",
+        "お年玉が、",
+        "松の内に消えるのだ……。"
+      ]
+    },
+    {
+      "index": 70,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次はアプリを作る人。利用料は百万トークンあたり、入力2ドルに出力6ドルで前の版と同じ、試験中は半額よ。",
+      "news_index": 3,
+      "start_sec": 468.0,
+      "end_sec": 476.08,
+      "caption_phrases": [
+        "次はアプリを作る人。",
+        "利用料は",
+        "百万トークンあたり、",
+        "入力2ドルに",
+        "出力6ドルで",
+        "前の版と同じ、",
+        "試験中は半額よ。"
+      ]
+    },
+    {
+      "index": 71,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "オーパスは、入力4ドルに出力20ドルだったのだ。値札だけなら、グロックがだいぶ安いのだ!",
+      "news_index": 3,
+      "start_sec": 476.23,
+      "end_sec": 482.86,
+      "display": "Opusは、入力4ドルに出力20ドルだったのだ。値札だけなら、Grokがだいぶ安いのだ!",
+      "caption_phrases": [
+        "Opusは、入力4ドルに",
+        "出力20ドルだったのだ。",
+        "値札だけなら、",
+        "Grokがだいぶ安いのだ!"
+      ]
+    },
+    {
+      "index": 72,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そこで、さっきの回転寿司よ。一皿の単価じゃなくて、仕事が一件片付くまでのお会計で見るのが、AI選びのコツなの。",
+      "news_index": 3,
+      "start_sec": 483.01,
+      "end_sec": 490.82,
+      "caption_phrases": [
+        "そこで、",
+        "さっきの回転寿司よ。",
+        "一皿の単価じゃなくて、",
+        "仕事が一件片付くまでの",
+        "お会計で見るのが、",
+        "AI選びのコツなの。"
+      ]
+    },
+    {
+      "index": 73,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "ボク、今年は賢い消費者になるのだ。で、会社で働いてる人には関係あるのだ?",
+      "news_index": 3,
+      "start_sec": 490.97,
+      "end_sec": 497.78,
+      "caption_phrases": [
+        "ボク、今年は",
+        "賢い消費者になるのだ。",
+        "で、会社で",
+        "働いてる人には",
+        "関係あるのだ?"
+      ]
+    },
+    {
+      "index": 74,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "あるわ。報告書や分析の仕事が得意なAIが四社から出そろったから、会社は一社に縛られずに選べて、値段の交渉もしやすくなるはずよ。",
+      "news_index": 3,
+      "start_sec": 497.93,
+      "end_sec": 507.26,
+      "display": "あるわ。報告書や分析の仕事が得意なAIが4社から出そろったから、会社は一社に縛られずに選べて、値段の交渉もしやすくなるはずよ。",
+      "caption_phrases": [
+        "あるわ。",
+        "報告書や分析の",
+        "仕事が得意なAIが",
+        "4社から出そろったから、",
+        "会社は一社に",
+        "縛られずに選べて、",
+        "値段の交渉も",
+        "しやすくなるはずよ。"
+      ]
+    },
+    {
+      "index": 75,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "商店街にラーメン屋が四軒並んだら、どこも味玉をサービスし始めるのだ!",
+      "news_index": 3,
+      "start_sec": 507.41,
+      "end_sec": 513.07,
+      "display": "商店街にラーメン屋が4軒並んだら、どこも味玉をサービスし始めるのだ!",
+      "caption_phrases": [
+        "商店街に",
+        "ラーメン屋が4軒並んだら、",
+        "どこも味玉を",
+        "サービスし始めるのだ!"
+      ]
+    },
+    {
+      "index": 76,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そして今回、一番議論を呼びそうなのが研究者への影響。マスクさんは、グロック ファイブはAIの研究を手伝う力を弱めてない、ってエックスで強調したの。",
+      "news_index": 3,
+      "start_sec": 513.22,
+      "end_sec": 523.47,
+      "display": "そして今回、一番議論を呼びそうなのが研究者への影響。マスクさんは、Grok 5はAIの研究を手伝う力を弱めてない、ってXで強調したの。",
+      "caption_phrases": [
+        "そして今回、",
+        "一番議論を呼びそうなのが",
+        "研究者への影響。",
+        "マスクさんは、",
+        "Grok 5は",
+        "AIの研究を手伝う力を",
+        "弱めてない、",
+        "ってXで強調したの。"
+      ]
+    },
+    {
+      "index": 77,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "弱めてない? わざわざ言うってことは、弱めてる会社があるのだ?",
+      "news_index": 3,
+      "start_sec": 523.62,
+      "end_sec": 528.29,
+      "caption_phrases": [
+        "弱めてない? ",
+        "わざわざ言うってことは、",
+        "弱めてる会社があるのだ?"
+      ]
+    },
+    {
+      "index": 78,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "前に話した、アンソロピックのオーパスね。AIの土台を作る学習の研究は、見張り番が止めるようになってるの。",
+      "news_index": 3,
+      "start_sec": 528.44,
+      "end_sec": 535.6,
+      "display": "前に話した、AnthropicのOpusね。AIの土台を作る学習の研究は、見張り番が止めるようになってるの。",
+      "caption_phrases": [
+        "前に話した、",
+        "AnthropicのOpusね。",
+        "AIの土台を作る",
+        "学習の研究は、",
+        "見張り番が",
+        "止めるようになってるの。"
+      ]
+    },
+    {
+      "index": 79,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "教頭先生が代わりに出てくる、あれなのだ!",
+      "news_index": 3,
+      "start_sec": 535.75,
+      "end_sec": 538.76,
+      "caption_phrases": [
+        "教頭先生が",
+        "代わりに出てくる、",
+        "あれなのだ!"
+      ]
+    },
+    {
+      "index": 80,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "それそれ。マスクさんは同じ分野の人を助けたいって言うけど、よそで断られた研究者がお客さんになるんだから、商売上手でもあるのよ。",
+      "news_index": 3,
+      "start_sec": 538.91,
+      "end_sec": 547.68,
+      "caption_phrases": [
+        "それそれ。",
+        "マスクさんは",
+        "同じ分野の人を",
+        "助けたいって言うけど、",
+        "よそで断られた研究者が",
+        "お客さんになるんだから、",
+        "商売上手でもあるのよ。"
+      ]
+    },
+    {
+      "index": 81,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "出禁になった人だけ集めて、大繁盛する居酒屋なのだ。で、研究を手伝う力は本当に一位なのだ?",
+      "news_index": 3,
+      "start_sec": 547.83,
+      "end_sec": 556.32,
+      "caption_phrases": [
+        "出禁になった人だけ集めて、",
+        "大繁盛する",
+        "居酒屋なのだ。",
+        "で、研究を手伝う力は",
+        "本当に一位なのだ?"
+      ]
+    },
+    {
+      "index": 82,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "フロンティア アールエスアイっていう、AIを改良する仕事のテストで、会社の発表だと一位よ。150点満点で83.44点、アストラが80.41点、オーパスは63.45点ね。",
+      "news_index": 3,
+      "start_sec": 556.47,
+      "end_sec": 569.56,
+      "display": "Frontier RSIっていう、AIを改良する仕事のテストで、会社の発表だと1位よ。150点満点で83.44点、Astraが80.41点、Opusは63.45点ね。",
+      "caption_phrases": [
+        "Frontier RSIっていう、",
+        "AIを改良する",
+        "仕事のテストで、",
+        "会社の発表だと1位よ。",
+        "150点満点で",
+        "83.44点、",
+        "Astraが80.41点、",
+        "Opusは63.45点ね。"
+      ]
+    },
+    {
+      "index": 83,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "オーパスが、そこだけ急に低いのだ! お腹でも痛かったのだ?",
+      "news_index": 3,
+      "start_sec": 569.71,
+      "end_sec": 573.79,
+      "display": "Opusが、そこだけ急に低いのだ! お腹でも痛かったのだ?",
+      "caption_phrases": [
+        "Opusが、",
+        "そこだけ急に低いのだ! ",
+        "お腹でも痛かったのだ?"
+      ]
+    },
+    {
+      "index": 84,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "それがね、クロードが断った課題が四つあったそうなの。それを外しても一位のままなのか、って専門のニュースレターが問いかけてるわ。",
+      "news_index": 3,
+      "start_sec": 573.94,
+      "end_sec": 581.99,
+      "display": "それがね、Claudeが断った課題が4つあったそうなの。それを外しても1位のままなのか、って専門のニュースレターが問いかけてるわ。",
+      "caption_phrases": [
+        "それがね、",
+        "Claudeが断った課題が",
+        "4つあったそうなの。",
+        "それを外しても",
+        "1位のままなのか、",
+        "って専門の",
+        "ニュースレターが",
+        "問いかけてるわ。"
+      ]
+    },
+    {
+      "index": 85,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "gurugru",
+      "text": "白紙で出した答案と比べて、勝ったって言ってるかもしれないのだ!",
+      "news_index": 3,
+      "start_sec": 582.14,
+      "end_sec": 587.34,
+      "caption_phrases": [
+        "白紙で出した",
+        "答案と比べて、",
+        "勝ったって言ってるかも",
+        "しれないのだ!"
+      ]
+    },
+    {
+      "index": 86,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "しかも四つの分野のうち三つはアストラの勝ち。グロックはチップの計算を速くする分野で、大差をつけて逆転したの。",
+      "news_index": 3,
+      "start_sec": 587.49,
+      "end_sec": 595.12,
+      "display": "しかも4つの分野のうち3つはAstraの勝ち。Grokはチップの計算を速くする分野で、大差をつけて逆転したの。",
+      "caption_phrases": [
+        "しかも4つの分野のうち",
+        "3つはAstraの勝ち。",
+        "Grokはチップの計算を",
+        "速くする分野で、",
+        "大差をつけて",
+        "逆転したの。"
+      ]
+    },
+    {
+      "index": 87,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "一科目だけ飛び抜けて、合計で勝つタイプなのだ。でも、AIがAIを改良するって、ちょっと怖くないのだ?",
+      "news_index": 3,
+      "start_sec": 595.27,
+      "end_sec": 603.17,
+      "caption_phrases": [
+        "一科目だけ飛び抜けて、",
+        "合計で勝つタイプなのだ。",
+        "でも、AIが",
+        "AIを改良するって、",
+        "ちょっと怖くないのだ?"
+      ]
+    },
+    {
+      "index": 88,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "怖いって思うのは自然ね。人の確認が追いつかない速さで進むかもしれない、って心配されてるのよ。",
+      "news_index": 3,
+      "start_sec": 603.32,
+      "end_sec": 609.75,
+      "caption_phrases": [
+        "怖いって思うのは",
+        "自然ね。",
+        "人の確認が",
+        "追いつかない速さで",
+        "進むかもしれない、",
+        "って心配されてるのよ。"
+      ]
+    },
+    {
+      "index": 89,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "miage",
+      "text": "じゃあグロックは、何でも手伝っちゃうのだ?",
+      "news_index": 3,
+      "start_sec": 609.9,
+      "end_sec": 612.87,
+      "display": "じゃあGrokは、何でも手伝っちゃうのだ?",
+      "caption_phrases": [
+        "じゃあGrokは、",
+        "何でも手伝っちゃうのだ?"
+      ]
+    },
+    {
+      "index": 90,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "そうじゃないわ。サイバー攻撃の悪用を防ぐ仕組みは入れてるし、生物の危険な質問を断るテストの結果も載せてるの。",
+      "news_index": 3,
+      "start_sec": 613.02,
+      "end_sec": 620.47,
+      "caption_phrases": [
+        "そうじゃないわ。",
+        "サイバー攻撃の悪用を",
+        "防ぐ仕組みは入れてるし、",
+        "生物の危険な質問を",
+        "断るテストの結果も",
+        "載せてるの。"
+      ]
+    },
+    {
+      "index": 91,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ただ、AI研究の手伝いをどこで止めるかは発表に書いてないの。つまり、締めすぎと緩めすぎのどっちが正解か、まだ誰も答えを持ってないってことね。",
+      "news_index": 3,
+      "start_sec": 620.55,
+      "end_sec": 629.77,
+      "caption_phrases": [
+        "ただ、AI研究の手伝いを",
+        "どこで止めるかは",
+        "発表に書いてないの。",
+        "つまり、締めすぎと",
+        "緩めすぎの",
+        "どっちが正解か、",
+        "まだ誰も答えを",
+        "持ってないってことね。"
+      ]
+    },
+    {
+      "index": 92,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "nagomi",
+      "text": "まとめると、ボクの毎日はすぐには変わらないけど、AIのお店選びは楽しくなるのだ。",
+      "news_index": 3,
+      "start_sec": 629.92,
+      "end_sec": 635.91,
+      "caption_phrases": [
+        "まとめると、ボクの毎日は",
+        "すぐには変わらないけど、",
+        "AIのお店選びは",
+        "楽しくなるのだ。"
+      ]
+    },
+    {
+      "index": 93,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "最後に、これから何を見ておけばいいか。四つあるわ。",
+      "news_index": 4,
+      "start_sec": 636.06,
+      "end_sec": 639.5,
+      "display": "最後に、これから何を見ておけばいいか。4つあるわ。",
+      "caption_phrases": [
+        "最後に、これから何を",
+        "見ておけばいいか。",
+        "4つあるわ。"
+      ]
+    },
+    {
+      "index": 94,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "お箸を四本、立てたのだ!",
+      "news_index": 4,
+      "start_sec": 639.65,
+      "end_sec": 641.68,
+      "display": "お箸を4本、立てたのだ!"
+    },
+    {
+      "index": 95,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "tsuntsun",
+      "text": "ご飯に立てるのだけはやめてね。一つ目は一般公開の日、予告がずれ続けてきた会社だから、日付より実物で判断しましょ。",
+      "news_index": 4,
+      "start_sec": 641.83,
+      "end_sec": 649.6,
+      "caption_phrases": [
+        "ご飯に立てるのだけは",
+        "やめてね。",
+        "一つ目は一般公開の日、",
+        "予告がずれ続けてきた",
+        "会社だから、",
+        "日付より実物で",
+        "判断しましょ。"
+      ]
+    },
+    {
+      "index": 96,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "niyari",
+      "text": "もうすぐって言われても、信じるのは玄関に届いてからなのだ。",
+      "news_index": 4,
+      "start_sec": 649.75,
+      "end_sec": 654.23,
+      "caption_phrases": [
+        "もうすぐって言われても、",
+        "信じるのは",
+        "玄関に届いてからなのだ。"
+      ]
+    },
+    {
+      "index": 97,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "二つ目は安全の報告書。モデルカードっていう、性能や危険を調べた説明書で、会社はこれから出すと言ってるわ。",
+      "news_index": 4,
+      "start_sec": 654.38,
+      "end_sec": 661.73,
+      "caption_phrases": [
+        "二つ目は安全の報告書。",
+        "モデルカードっていう、",
+        "性能や危険を調べた",
+        "説明書で、",
+        "会社はこれから",
+        "出すと言ってるわ。"
+      ]
+    },
+    {
+      "index": 98,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "kangae",
+      "text": "説明書が後から届く家電なのだ……。三つ目は?",
+      "news_index": 4,
+      "start_sec": 661.88,
+      "end_sec": 665.34,
+      "caption_phrases": [
+        "説明書が後から届く",
+        "家電なのだ……。",
+        "三つ目は?"
+      ]
+    },
+    {
+      "index": 99,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "次の大型モデル。マスクさんは、倍の3.6兆個の版の学習が一月十三日ごろに終わる見込みで、グロック ファイブより明らかに良くなるって言ってるの。",
+      "news_index": 4,
+      "start_sec": 665.49,
+      "end_sec": 674.98,
+      "display": "次の大型モデル。マスクさんは、倍の3.6兆個の版の学習が1月13日ごろに終わる見込みで、Grok 5より明らかに良くなるって言ってるの。",
+      "caption_phrases": [
+        "次の大型モデル。",
+        "マスクさんは、",
+        "倍の3.6兆個の版の学習が",
+        "1月13日ごろに",
+        "終わる見込みで、",
+        "Grok 5より",
+        "明らかに良くなるって",
+        "言ってるの。"
+      ]
+    },
+    {
+      "index": 100,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "えっ、五が出たばっかりなのに、もう次の予告編なのだ!?",
+      "news_index": 4,
+      "start_sec": 675.13,
+      "end_sec": 679.0,
+      "display": "えっ、5が出たばっかりなのに、もう次の予告編なのだ!?",
+      "caption_phrases": [
+        "えっ、5が出た",
+        "ばっかりなのに、",
+        "もう次の予告編なのだ!?"
+      ]
+    },
+    {
+      "index": 101,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "kangae",
+      "text": "予告編は話半分でね。四つ目は二月九日のアメリカの議会、マスクさんやアンソロピックのアモデイさんたち五人のトップが、AIの安全について証言する予定よ。",
+      "news_index": 4,
+      "start_sec": 679.15,
+      "end_sec": 690.12,
+      "display": "予告編は話半分でね。4つ目は2月9日のアメリカの議会、マスクさんやAnthropicのアモデイさんたち5人のトップが、AIの安全について証言する予定よ。",
+      "caption_phrases": [
+        "予告編は話半分でね。",
+        "4つ目は2月9日の",
+        "アメリカの議会、",
+        "マスクさんや",
+        "Anthropicの",
+        "アモデイさんたち",
+        "5人のトップが、",
+        "AIの安全について",
+        "証言する予定よ。"
+      ]
+    },
+    {
+      "index": 102,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "shock",
+      "text": "けんか中のみんなが、同じ部屋に並ぶのだ!? 席順を決める人の胃が心配なのだ!",
+      "news_index": 4,
+      "start_sec": 690.27,
+      "end_sec": 695.82,
+      "caption_phrases": [
+        "けんか中のみんなが、",
+        "同じ部屋に並ぶのだ!? ",
+        "席順を決める人の",
+        "胃が心配なのだ!"
+      ]
+    },
+    {
+      "index": 103,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "手伝いを制限する会社と、制限しない会社。その違いが、ルール作りの場で正面からぶつかるかもしれないわ。",
+      "news_index": 4,
+      "start_sec": 695.97,
+      "end_sec": 703.05,
+      "caption_phrases": [
+        "手伝いを制限する会社と、",
+        "制限しない会社。",
+        "その違いが、",
+        "ルール作りの場で",
+        "正面からぶつかるかも",
+        "しれないわ。"
+      ]
+    },
+    {
+      "index": 104,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "mic",
+      "text": "今夜は、マスクさんのグロック ファイブが、34点から60点まで駆け上がった話だったのだ。",
+      "news_index": 5,
+      "start_sec": 703.2,
+      "end_sec": 709.47,
+      "display": "今夜は、マスクさんのGrok 5が、34点から60点まで駆け上がった話だったのだ。",
+      "caption_phrases": [
+        "今夜は、",
+        "マスクさんのGrok 5が、",
+        "34点から60点まで",
+        "駆け上がった話だったのだ。"
+      ]
+    },
+    {
+      "index": 105,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "normal",
+      "text": "まとめるわね、総合は60点で会社別なら三番手、事務仕事とAIの改良では一位、難問はまだ苦手。値段は据え置きだけど、使えるのはまだ一部の人だけよ。",
+      "news_index": 5,
+      "start_sec": 709.62,
+      "end_sec": 720.4,
+      "display": "まとめるわね、総合は60点で会社別なら3番手、事務仕事とAIの改良では1位、難問はまだ苦手。値段は据え置きだけど、使えるのはまだ一部の人だけよ。",
+      "caption_phrases": [
+        "まとめるわね、",
+        "総合は60点で",
+        "会社別なら3番手、",
+        "事務仕事と",
+        "AIの改良では1位、",
+        "難問はまだ苦手。",
+        "値段は据え置きだけど、",
+        "使えるのは",
+        "まだ一部の人だけよ。"
+      ]
+    },
+    {
+      "index": 106,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "yubisashi",
+      "text": "回転寿司のお会計と、並盛りと特盛りと、出禁の人が集まる居酒屋。親戚の集まりで言うのだ!",
+      "news_index": 5,
+      "start_sec": 720.55,
+      "end_sec": 727.47,
+      "caption_phrases": [
+        "回転寿司のお会計と、",
+        "並盛りと特盛りと、",
+        "出禁の人が集まる居酒屋。",
+        "親戚の集まりで言うのだ!"
+      ]
+    },
+    {
+      "index": 107,
+      "type": "speech",
+      "speaker": "metan",
+      "tone": "niyari",
+      "text": "居酒屋の話は、AI研究の手伝いのことだって添えてね。聴いてくれてるかた、今年もよろしくね、今夜はゆっくり休んで。",
+      "news_index": 5,
+      "start_sec": 727.62,
+      "end_sec": 735.47,
+      "caption_phrases": [
+        "居酒屋の話は、",
+        "AI研究の",
+        "手伝いのことだって",
+        "添えてね。",
+        "聴いてくれてるかた、",
+        "今年もよろしくね、",
+        "今夜はゆっくり休んで。"
+      ]
+    },
+    {
+      "index": 108,
+      "type": "speech",
+      "speaker": "zunda",
+      "tone": "heart",
+      "text": "今年もよろしくなのだー! おやすみなさいなのだ!",
+      "news_index": 5,
+      "start_sec": 735.62,
+      "end_sec": 739.03,
+      "caption_phrases": [
+        "今年も",
+        "よろしくなのだー! ",
+        "おやすみなさいなのだ!"
+      ]
+    },
+    {
+      "index": 9999,
+      "type": "outro",
+      "text": "🎵 ジングル + またね！",
+      "start_sec": 739.73,
+      "end_sec": 748.03
+    }
+  ],
+  "wall_time_sec": 19.22,
+  "audio_url": "/audio/ai/20270101_171209.mp3?v=1798792233"
+}
